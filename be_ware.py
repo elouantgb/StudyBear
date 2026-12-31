@@ -327,7 +327,7 @@ MATIERES = {
             ],
             [
                 "Les femmes n'ont joué aucun rôle économique en 1914–1918.",
-                false,
+               False,
                 "Elles ont massivement remplacé les hommes dans les usines et les champs."
             ],
             [
