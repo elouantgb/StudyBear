@@ -1,0 +1,592 @@
+{
+ "5e-histoire-1": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "🕌",
+  "titre": "Byzance et l'Europe carolingienne",
+  "video": "",
+  "cours": [
+   "L'Empire byzantin prolonge l'Empire romain d'Orient autour de Constantinople.",
+   "Au VIe siècle, l'empereur Justinien cherche à reconquérir des territoires et fait construire Sainte-Sophie.",
+   "Charlemagne, roi des Francs, est couronné empereur à Rome par le pape en 800."
+  ],
+  "cartes": [
+   [
+    "Capitale de l'Empire byzantin",
+    "Constantinople"
+   ],
+   [
+    "Année du couronnement de Charlemagne",
+    "800"
+   ],
+   [
+    "Grande église bâtie sous Justinien",
+    "Sainte-Sophie"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui couronne Charlemagne empereur ?",
+    [
+     "Le patriarche de Constantinople",
+     "Clovis",
+     "Le pape Léon III"
+    ],
+    2
+   ],
+   [
+    "Quelle langue domine dans l'Empire byzantin ?",
+    [
+     "L'arabe",
+     "Le grec",
+     "Le francique"
+    ],
+    1
+   ],
+   [
+    "En 1054, le schisme sépare :",
+    [
+     "catholiques et orthodoxes",
+     "chrétiens et musulmans",
+     "catholiques et protestants"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'empereur byzantin a aussi un rôle religieux.",
+    true
+   ],
+   [
+    "Charlemagne régnait depuis Constantinople.",
+    false
+   ]
+  ]
+ },
+ "5e-histoire-2": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "🌙",
+  "titre": "La naissance de l'islam et ses empires",
+  "video": "",
+  "cours": [
+   "Selon la tradition musulmane, Mahomet reçoit une révélation au début du VIIe siècle.",
+   "En 622, l'Hégire marque son départ de La Mecque vers Médine et le début du calendrier musulman.",
+   "Après sa mort en 632, les califes mènent des conquêtes et fondent un vaste empire.",
+   "Les Omeyyades règnent à Damas, puis les Abbassides à Bagdad."
+  ],
+  "cartes": [
+   [
+    "Date de l'Hégire",
+    "622"
+   ],
+   [
+    "Livre saint de l'islam",
+    "Le Coran"
+   ],
+   [
+    "Capitale des Abbassides",
+    "Bagdad"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qu'est-ce qu'un calife ?",
+    [
+     "Un successeur du Prophète à la tête des musulmans",
+     "Un marchand",
+     "Un juge byzantin"
+    ],
+    0
+   ],
+   [
+    "Capitale des Omeyyades :",
+    [
+     "Le Caire",
+     "Cordoue uniquement",
+     "Damas"
+    ],
+    2
+   ],
+   [
+    "La ville vers laquelle les musulmans prient est :",
+    [
+     "Bagdad",
+     "La Mecque",
+     "Damas"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Médine est liée à l'Hégire.",
+    true
+   ],
+   [
+    "La conquête arabe s'est limitée à la péninsule Arabique.",
+    false
+   ]
+  ]
+ },
+ "5e-histoire-3": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "⛵",
+  "titre": "Chrétiens et musulmans : des mondes en contact",
+  "video": "",
+  "cours": [
+   "En Méditerranée, les mondes chrétiens et musulman se combattent mais aussi commercent.",
+   "La première croisade, lancée par le pape Urbain II en 1095, aboutit à la prise de Jérusalem en 1099.",
+   "Des savoirs passent par l'Espagne et la Sicile, grâce à des traductions.",
+   "Les marchands de Venise et de Gênes développent le commerce avec l'Orient."
+  ],
+  "cartes": [
+   [
+    "Pape qui appelle à la première croisade",
+    "Urbain II"
+   ],
+   [
+    "Année de la prise de Jérusalem par les croisés",
+    "1099"
+   ],
+   [
+    "Reconquête chrétienne de l'Espagne",
+    "La Reconquista"
+   ]
+  ],
+  "qcm": [
+   [
+    "Où est prêché l'appel à la croisade en 1095 ?",
+    [
+     "À Reims",
+     "À Clermont",
+     "À Rome"
+    ],
+    1
+   ],
+   [
+    "Quel chef reprend Jérusalem en 1187 ?",
+    [
+     "Saladin",
+     "Soliman",
+     "Haroun al-Rachid"
+    ],
+    0
+   ],
+   [
+    "Les chiffres dits « arabes » viennent à l'origine :",
+    [
+     "de Rome",
+     "de Grèce",
+     "d'Inde"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les contacts entre ces mondes ont aussi été commerciaux et culturels.",
+    true
+   ],
+   [
+    "La première croisade a eu lieu au XVIe siècle.",
+    false
+   ]
+  ]
+ },
+ "5e-histoire-4": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "🏰",
+  "titre": "La société féodale",
+  "video": "",
+  "cours": [
+   "Au Moyen Âge, un seigneur domine la terre et les hommes de sa seigneurie.",
+   "Le vassal prête hommage à son suzerain et reçoit un fief en échange de sa fidélité et de son aide.",
+   "Les paysans, la grande majorité de la population, paient des redevances et doivent des corvées."
+  ],
+  "cartes": [
+   [
+    "Terre donnée au vassal",
+    "Le fief"
+   ],
+   [
+    "Travaux gratuits dus au seigneur",
+    "Les corvées"
+   ],
+   [
+    "Cérémonie liant vassal et seigneur",
+    "L'hommage"
+   ]
+  ],
+  "qcm": [
+   [
+    "La réserve est :",
+    [
+     "la tenure du paysan",
+     "un impôt de l'Église",
+     "la partie de la seigneurie exploitée pour le seigneur"
+    ],
+    2
+   ],
+   [
+    "La dîme est versée :",
+    [
+     "au roi",
+     "à l'Église",
+     "aux marchands"
+    ],
+    1
+   ],
+   [
+    "Un serf est :",
+    [
+     "un paysan non libre",
+     "un chevalier",
+     "un moine"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les chevaliers combattent à cheval.",
+    true
+   ],
+   [
+    "La majorité des gens vivaient en ville au XIe siècle.",
+    false
+   ]
+  ]
+ },
+ "5e-histoire-5": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "⛪",
+  "titre": "L'Église et la société",
+  "video": "",
+  "cours": [
+   "L'Église encadre la vie des fidèles du baptême à la mort.",
+   "Les clercs comprennent le clergé séculier, qui vit parmi les fidèles, et le clergé régulier, qui suit une règle.",
+   "Les églises romanes puis gothiques montrent l'importance de la foi."
+  ],
+  "cartes": [
+   [
+    "Lieu de vie des moines",
+    "Le monastère ou l'abbaye"
+   ],
+   [
+    "Chef d'un diocèse",
+    "L'évêque"
+   ],
+   [
+    "Art aux arcs brisés et grands vitraux",
+    "L'art gothique"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui dirige une paroisse ?",
+    [
+     "Le curé",
+     "L'abbé",
+     "Le pape"
+    ],
+    0
+   ],
+   [
+    "La règle de saint Benoît organise la vie :",
+    [
+     "des chevaliers",
+     "des marchands",
+     "des moines"
+    ],
+    2
+   ],
+   [
+    "Un arc en plein cintre est typique de l'art :",
+    [
+     "gothique",
+     "roman",
+     "antique grec uniquement"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le pape est le chef de l'Église catholique.",
+    true
+   ],
+   [
+    "Les moines appartiennent au clergé séculier.",
+    false
+   ]
+  ]
+ },
+ "5e-histoire-6": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "👑",
+  "titre": "L'affirmation de l'État capétien",
+  "video": "",
+  "cours": [
+   "Les Capétiens règnent à partir d'Hugues Capet en 987.",
+   "Peu à peu, les rois agrandissent le domaine royal et imposent leur autorité aux grands seigneurs.",
+   "Philippe Auguste gagne la bataille de Bouvines en 1214.",
+   "Louis IX, dit Saint Louis, renforce la justice royale."
+  ],
+  "cartes": [
+   [
+    "Année de l'élection d'Hugues Capet",
+    "987"
+   ],
+   [
+    "Bataille de 1214",
+    "Bouvines"
+   ],
+   [
+    "Roi appelé Saint Louis",
+    "Louis IX"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel roi a gagné à Bouvines ?",
+    [
+     "Louis IX",
+     "Philippe Auguste",
+     "Hugues Capet"
+    ],
+    1
+   ],
+   [
+    "Jeanne d'Arc délivre Orléans en :",
+    [
+     "1429",
+     "1214",
+     "1515"
+    ],
+    0
+   ],
+   [
+    "La guerre de Cent Ans oppose surtout la France et :",
+    [
+     "l'Espagne",
+     "l'Empire ottoman",
+     "l'Angleterre"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le domaine royal s'est agrandi entre le XIe et le XVe siècle.",
+    true
+   ],
+   [
+    "Hugues Capet a régné sur un domaine plus vaste que celui de Louis IX.",
+    false
+   ]
+  ]
+ },
+ "5e-histoire-7": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "🧭",
+  "titre": "Grandes découvertes et empires",
+  "video": "",
+  "cours": [
+   "Aux XVe et XVIe siècles, Portugais et Espagnols explorent de nouvelles routes maritimes.",
+   "Christophe Colomb atteint l'Amérique en 1492 et Vasco de Gama l'Inde en 1498.",
+   "L'expédition de Magellan, achevée par Elcano, réalise le premier tour du monde (1519-1522).",
+   "Charles Quint et Soliman le Magnifique dirigent alors deux vastes empires rivaux."
+  ],
+  "cartes": [
+   [
+    "Année du premier voyage de Colomb",
+    "1492"
+   ],
+   [
+    "Navigateur atteignant l'Inde par le sud de l'Afrique",
+    "Vasco de Gama"
+   ],
+   [
+    "Sultan ottoman rival de Charles Quint",
+    "Soliman le Magnifique"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui achève le premier tour du monde ?",
+    [
+     "Magellan",
+     "Colomb",
+     "Elcano"
+    ],
+    2
+   ],
+   [
+    "Capitale de l'Empire ottoman :",
+    [
+     "Bagdad",
+     "Istanbul",
+     "Damas"
+    ],
+    1
+   ],
+   [
+    "Cortés conquiert l'empire :",
+    [
+     "aztèque",
+     "inca",
+     "mongol"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La conquête a provoqué un effondrement de la population amérindienne.",
+    true
+   ],
+   [
+    "Magellan est rentré vivant en Espagne.",
+    false
+   ]
+  ]
+ },
+ "5e-histoire-8": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "📖",
+  "titre": "Humanisme, Renaissance et Réformes",
+  "video": "",
+  "cours": [
+   "Les humanistes placent l'être humain au centre de leur réflexion et relisent les textes antiques.",
+   "L'imprimerie mise au point par Gutenberg vers 1450 diffuse les idées.",
+   "En 1517, Luther critique l'Église : c'est le début de la Réforme protestante.",
+   "L'Église catholique répond par le concile de Trente."
+  ],
+  "cartes": [
+   [
+    "Inventeur de l'imprimerie à caractères mobiles en Europe",
+    "Gutenberg"
+   ],
+   [
+    "Année des 95 thèses de Luther",
+    "1517"
+   ],
+   [
+    "Peintre de la Joconde",
+    "Léonard de Vinci"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui est un réformateur installé à Genève ?",
+    [
+     "Calvin",
+     "Érasme",
+     "Copernic"
+    ],
+    0
+   ],
+   [
+    "Copernic affirme que la Terre :",
+    [
+     "est au centre de l'Univers",
+     "est immobile",
+     "tourne autour du Soleil"
+    ],
+    2
+   ],
+   [
+    "L'édit de Nantes (1598) accorde aux protestants :",
+    [
+     "le trône",
+     "une liberté de culte limitée",
+     "l'exil obligatoire"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La Renaissance artistique commence en Italie.",
+    true
+   ],
+   [
+    "Luther voulait à l'origine fonder l'art gothique.",
+    false
+   ]
+  ]
+ },
+ "5e-histoire-9": {
+  "niveau": "5e",
+  "nom": "Histoire",
+  "icone": "☀️",
+  "titre": "Du prince de la Renaissance au roi absolu",
+  "video": "",
+  "cours": [
+   "François Ier renforce le pouvoir royal et protège les arts.",
+   "L'ordonnance de Villers-Cotterêts (1539) impose le français dans les actes officiels.",
+   "Louis XIV gouverne en monarque absolu de droit divin et installe la cour à Versailles en 1682."
+  ],
+  "cartes": [
+   [
+    "Bataille de 1515",
+    "Marignan"
+   ],
+   [
+    "Surnom de Louis XIV",
+    "Le Roi-Soleil"
+   ],
+   [
+    "Année de l'installation à Versailles",
+    "1682"
+   ]
+  ],
+  "qcm": [
+   [
+    "Louis XIV révoque l'édit de Nantes en :",
+    [
+     "1598",
+     "1685",
+     "1789"
+    ],
+    1
+   ],
+   [
+    "Une monarchie absolue signifie que le roi :",
+    [
+     "détient les principaux pouvoirs",
+     "est élu",
+     "partage tout avec un parlement élu"
+    ],
+    0
+   ],
+   [
+    "Henri IV signe en 1598 :",
+    [
+     "l'ordonnance de Villers-Cotterêts",
+     "le concordat de Bologne",
+     "l'édit de Nantes"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le roi absolu dit tenir son pouvoir de Dieu.",
+    true
+   ],
+   [
+    "François Ier a régné après Louis XIV.",
+    false
+   ]
+  ]
+ }
+}

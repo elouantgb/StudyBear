@@ -1,0 +1,1124 @@
+{
+ "Terminale-philosophie-1": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "L'art",
+  "video": "",
+  "cours": [
+   "L'art désigne à l'origine un savoir-faire (technè en grec) avant de désigner les beaux-arts.",
+   "Kant distingue l'agréable, qui plaît aux sens et dépend de chacun, du beau, qui prétend à l'accord de tous sans concept.",
+   "Pour Platon, l'art imitatif est éloigné de la vérité, tandis qu'Aristote voit dans l'imitation une source de plaisir et de connaissance.",
+   "Le génie, selon Kant, est le talent qui donne à l'art ses règles sans pouvoir les expliquer entièrement."
+  ],
+  "cartes": [
+   [
+    "Que signifie le mot grec technè ?",
+    "Un savoir-faire, un art au sens large (d'où « technique »)"
+   ],
+   [
+    "Selon Kant, qu'est-ce qui distingue le beau de l'agréable ?",
+    "Le beau prétend à l'universalité, l'agréable reste personnel"
+   ],
+   [
+    "Qu'appelle-t-on la mimèsis ?",
+    "L'imitation ou la représentation de la réalité par l'art"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel philosophe critique l'art comme une imitation d'imitation ?",
+    [
+     "Platon",
+     "Kant",
+     "Hegel"
+    ],
+    0
+   ],
+   [
+    "Dans quel ouvrage Kant analyse-t-il le jugement esthétique ?",
+    [
+     "Fondements de la métaphysique des mœurs",
+     "Critique de la raison pratique",
+     "Critique de la faculté de juger"
+    ],
+    2
+   ],
+   [
+    "Pour Kant, le jugement de beau est :",
+    [
+     "désintéressé",
+     "fondé sur l'utilité",
+     "une connaissance scientifique"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Pour Aristote, l'imitation procure du plaisir et permet d'apprendre.",
+    true
+   ],
+   [
+    "Pour Kant, le génie applique des règles apprises qu'il peut entièrement expliquer.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-2": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "Le bonheur",
+  "video": "",
+  "cours": [
+   "Le bonheur désigne un état de satisfaction complet et durable, distinct du plaisir passager.",
+   "Pour Aristote, c'est le souverain bien, atteint par une vie conforme à la vertu et à la raison.",
+   "Épicure le définit par l'absence de douleur du corps (aponie) et de trouble de l'âme (ataraxie).",
+   "Kant le considère comme un idéal de l'imagination et non comme un fondement de la morale."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'ataraxie ?",
+    "L'absence de trouble de l'âme"
+   ],
+   [
+    "Quelle distinction stoïcienne aide à être heureux ?",
+    "Entre ce qui dépend de nous et ce qui n'en dépend pas"
+   ],
+   [
+    "Qu'est-ce que l'eudémonisme ?",
+    "Une doctrine qui fait du bonheur le but de la vie morale"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel auteur classe les désirs en naturels et vains ?",
+    [
+     "Descartes",
+     "Épicure",
+     "Kant"
+    ],
+    1
+   ],
+   [
+    "Pour Aristote, le bonheur est :",
+    [
+     "le souverain bien, recherché pour lui-même",
+     "un simple moyen d'obtenir la richesse",
+     "une suite de plaisirs au hasard"
+    ],
+    0
+   ],
+   [
+    "Qui distingue ce qui dépend de nous de ce qui n'en dépend pas ?",
+    [
+     "Hume",
+     "Nietzsche",
+     "Épictète"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Épicure recommande de satisfaire sans limite tous les désirs.",
+    false
+   ],
+   [
+    "Pour Kant, faire son devoir rend digne d'être heureux, sans garantir le bonheur.",
+    true
+   ]
+  ]
+ },
+ "Terminale-philosophie-3": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La conscience",
+  "video": "",
+  "cours": [
+   "La conscience est la capacité de se représenter ses pensées, ses actes et le monde.",
+   "On distingue la conscience immédiate, spontanée, de la conscience réfléchie, qui revient sur elle-même.",
+   "Descartes trouve dans le cogito, « je pense, donc je suis », une première certitude qui résiste au doute.",
+   "Husserl souligne que toute conscience est conscience de quelque chose : c'est l'intentionnalité."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'intentionnalité ?",
+    "Le fait que toute conscience vise un objet"
+   ],
+   [
+    "Que désigne la conscience morale ?",
+    "La capacité de juger le bien et le mal de ses actes"
+   ],
+   [
+    "Que signifie le cogito ?",
+    "La certitude d'exister tant que l'on pense"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui formule « je pense, donc je suis » ?",
+    [
+     "Freud",
+     "Descartes",
+     "Rousseau"
+    ],
+    1
+   ],
+   [
+    "La conscience réfléchie est :",
+    [
+     "le sommeil sans rêve",
+     "un retour de la conscience sur elle-même",
+     "un réflexe corporel"
+    ],
+    1
+   ],
+   [
+    "Quel philosophe est associé à l'intentionnalité ?",
+    [
+     "Épicure",
+     "Machiavel",
+     "Husserl"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Pour Descartes, je peux douter de l'existence de mon corps sans douter que je pense.",
+    true
+   ],
+   [
+    "Conscience morale et conscience psychologique sont exactement la même chose.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-4": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "Le devoir",
+  "video": "",
+  "cours": [
+   "Le devoir est une obligation que l'on reconnaît, à distinguer de la contrainte subie.",
+   "Chez Kant, une action a une valeur morale si elle est faite par devoir, et non seulement conformément au devoir.",
+   "L'impératif catégorique commande d'agir selon une maxime que l'on puisse vouloir comme loi universelle.",
+   "L'utilitarisme, lui, juge les actes à leurs conséquences sur le bonheur du plus grand nombre."
+  ],
+  "cartes": [
+   [
+    "Différence entre obligation et contrainte ?",
+    "L'obligation s'adresse à une liberté, la contrainte s'impose par la force"
+   ],
+   [
+    "Qu'est-ce qu'un impératif hypothétique ?",
+    "Un commandement conditionnel : si tu veux ceci, fais cela"
+   ],
+   [
+    "Qui sont les grands représentants de l'utilitarisme ?",
+    "Bentham et John Stuart Mill"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'impératif catégorique commande :",
+    [
+     "sans condition",
+     "uniquement par intérêt",
+     "seulement si cela est utile"
+    ],
+    0
+   ],
+   [
+    "Un marchand honnête par pur intérêt agit :",
+    [
+     "par devoir",
+     "contre le devoir",
+     "conformément au devoir mais pas par devoir"
+    ],
+    2
+   ],
+   [
+    "Quel courant évalue l'action par ses conséquences ?",
+    [
+     "L'utilitarisme",
+     "Le stoïcisme",
+     "La morale kantienne"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Kant demande de ne jamais traiter l'humanité seulement comme un moyen.",
+    true
+   ],
+   [
+    "Pour Kant, obéir par peur d'une sanction est un acte pleinement moral.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-5": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "L'État",
+  "video": "",
+  "cours": [
+   "L'État est l'ensemble des institutions qui exercent un pouvoir souverain sur une population et un territoire.",
+   "Les théories du contrat (Hobbes, Locke, Rousseau) expliquent sa légitimité par un accord entre les individus.",
+   "Max Weber le définit par le monopole de la violence physique légitime.",
+   "Marx y voit un instrument de domination de classe, et les anarchistes en contestent la nécessité."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la souveraineté ?",
+    "Un pouvoir suprême qui ne dépend d'aucun autre"
+   ],
+   [
+    "Qu'est-ce que l'état de nature ?",
+    "La fiction d'une humanité sans pouvoir politique"
+   ],
+   [
+    "Quel principe Montesquieu défend-il contre l'abus de pouvoir ?",
+    "La séparation des pouvoirs"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui écrit le Léviathan ?",
+    [
+     "Rousseau",
+     "Hobbes",
+     "Locke"
+    ],
+    1
+   ],
+   [
+    "Qui définit l'État par le monopole de la violence légitime ?",
+    [
+     "Max Weber",
+     "Kant",
+     "Platon"
+    ],
+    0
+   ],
+   [
+    "Pour Rousseau, la loi exprime :",
+    [
+     "la volonté du plus fort",
+     "l'intérêt d'un seul",
+     "la volonté générale"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Pour Hobbes, l'état de nature est une guerre de chacun contre chacun.",
+    true
+   ],
+   [
+    "État et nation sont toujours des notions identiques.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-6": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "L'inconscient",
+  "video": "",
+  "cours": [
+   "L'inconscient désigne les processus psychiques qui échappent à la conscience tout en agissant sur elle.",
+   "Freud le conçoit comme le lieu de désirs refoulés qui reviennent dans les rêves, les lapsus et les symptômes.",
+   "Sa seconde topique distingue le ça, le moi et le surmoi.",
+   "Sartre et Alain critiquent cette hypothèse, qui risque selon eux de diminuer la responsabilité du sujet."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le refoulement ?",
+    "Le mécanisme qui écarte de la conscience un désir inacceptable"
+   ],
+   [
+    "Quelles sont les trois instances de la seconde topique ?",
+    "Le ça, le moi et le surmoi"
+   ],
+   [
+    "Que sont les « petites perceptions » de Leibniz ?",
+    "Des perceptions trop faibles pour être aperçues"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour Freud, la « voie royale » vers l'inconscient est :",
+    [
+     "l'observation du ciel",
+     "l'interprétation des rêves",
+     "la géométrie"
+    ],
+    1
+   ],
+   [
+    "Quel philosophe oppose à l'inconscient la mauvaise foi ?",
+    [
+     "Freud",
+     "Sartre",
+     "Aristote"
+    ],
+    1
+   ],
+   [
+    "Le surmoi représente surtout :",
+    [
+     "la perception visuelle",
+     "les pulsions brutes",
+     "les interdits intériorisés"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un lapsus peut, selon Freud, révéler un désir refoulé.",
+    true
+   ],
+   [
+    "Freud est le premier à avoir envisagé des perceptions non conscientes.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-7": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La justice",
+  "video": "",
+  "cours": [
+   "La justice désigne à la fois une vertu, un idéal d'équité et une institution qui applique le droit.",
+   "Le droit positif est l'ensemble des lois en vigueur, tandis que le droit naturel désigne des principes supposés universels.",
+   "Aristote distingue la justice distributive, proportionnelle au mérite, de la justice corrective, qui rétablit l'égalité dans les échanges.",
+   "Rawls propose de choisir les principes de justice derrière un voile d'ignorance."
+  ],
+  "cartes": [
+   [
+    "Différence entre légal et légitime ?",
+    "Le légal est conforme à la loi, le légitime à ce qui est juste"
+   ],
+   [
+    "Qu'est-ce que l'équité ?",
+    "La correction de la loi générale pour l'adapter au cas particulier"
+   ],
+   [
+    "Qu'est-ce que le voile d'ignorance ?",
+    "Choisir les règles sans connaître sa future place dans la société"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a écrit Théorie de la justice (1971) ?",
+    [
+     "John Rawls",
+     "Karl Marx",
+     "David Hume"
+    ],
+    0
+   ],
+   [
+    "Le droit positif désigne :",
+    [
+     "les seules règles favorables",
+     "une morale universelle",
+     "les lois effectivement en vigueur"
+    ],
+    2
+   ],
+   [
+    "La justice distributive répartit :",
+    [
+     "selon une proportion, par exemple le mérite",
+     "toujours à parts strictement égales",
+     "au hasard"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Tout ce qui est légal est nécessairement juste.",
+    false
+   ],
+   [
+    "Pascal souligne le lien problématique entre la justice et la force.",
+    true
+   ]
+  ]
+ },
+ "Terminale-philosophie-8": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "Le langage",
+  "video": "",
+  "cours": [
+   "Le langage est la faculté de communiquer et de penser au moyen de signes.",
+   "Saussure distingue la langue, système collectif, de la parole, usage individuel, et décrit le signe comme union d'un signifiant et d'un signifié.",
+   "Benveniste montre que la communication des abeilles diffère du langage humain car elle ne permet pas le dialogue.",
+   "Austin montre que certaines paroles accomplissent des actes : ce sont les énoncés performatifs."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le signifiant ?",
+    "La forme sonore ou écrite du signe"
+   ],
+   [
+    "Qu'est-ce qu'un énoncé performatif ?",
+    "Un énoncé qui fait ce qu'il dit, comme « je promets »"
+   ],
+   [
+    "Que veut dire « le signe est arbitraire » ?",
+    "Il n'y a pas de lien naturel entre le son et le sens"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui fonde la linguistique structurale moderne ?",
+    [
+     "Locke",
+     "Saussure",
+     "Bergson"
+    ],
+    1
+   ],
+   [
+    "Quel énoncé est performatif ?",
+    [
+     "« Je vous déclare mariés »",
+     "« Il pleut »",
+     "« La Terre est ronde »"
+    ],
+    0
+   ],
+   [
+    "Pour Descartes, le langage manifeste chez l'homme :",
+    [
+     "la seule force physique",
+     "un simple réflexe",
+     "la pensée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Pour Hegel, c'est dans les mots que nous pensons.",
+    true
+   ],
+   [
+    "Selon Saussure, langue et parole sont synonymes.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-9": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La liberté",
+  "video": "",
+  "cours": [
+   "La liberté peut désigner l'absence d'entraves, la capacité de choisir ou l'autonomie, c'est-à-dire obéir à la loi qu'on se donne.",
+   "Spinoza soutient que les hommes se croient libres parce qu'ils ignorent les causes qui les déterminent.",
+   "Sartre affirme que l'homme est condamné à être libre car son existence précède son essence.",
+   "En politique, la loi peut garantir la liberté au lieu de la limiter seulement."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le libre arbitre ?",
+    "Le pouvoir de choisir sans être entièrement déterminé"
+   ],
+   [
+    "Qu'est-ce que le déterminisme ?",
+    "L'idée que tout événement découle nécessairement de causes"
+   ],
+   [
+    "Que signifie autonomie ?",
+    "Se donner à soi-même sa loi"
+   ]
+  ],
+  "qcm": [
+   [
+    "« L'existence précède l'essence » est associé à :",
+    [
+     "Spinoza",
+     "Sartre",
+     "Leibniz"
+    ],
+    1
+   ],
+   [
+    "Pour Spinoza, devenir plus libre passe par :",
+    [
+     "le caprice",
+     "la connaissance des causes qui nous déterminent",
+     "l'ignorance"
+    ],
+    1
+   ],
+   [
+    "Pour Rousseau, l'obéissance à la loi qu'on s'est prescrite est :",
+    [
+     "esclavage",
+     "hasard",
+     "liberté"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Pour Spinoza, la pierre qui tombe et l'homme échappent tous deux à la causalité.",
+    false
+   ],
+   [
+    "Pour Kant, la loi morale suppose que la volonté soit libre.",
+    true
+   ]
+  ]
+ },
+ "Terminale-philosophie-10": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La nature",
+  "video": "",
+  "cours": [
+   "La nature désigne soit l'ensemble de ce qui existe sans l'intervention humaine, soit l'essence d'un être.",
+   "On l'oppose souvent à la culture, c'est-à-dire à ce qui est acquis et transmis.",
+   "Descartes espère que la science nous rendra « comme maîtres et possesseurs de la nature ».",
+   "Hans Jonas propose un principe de responsabilité envers les générations futures face à la puissance technique."
+  ],
+  "cartes": [
+   [
+    "Différence entre inné et acquis ?",
+    "L'inné est donné à la naissance, l'acquis vient de l'apprentissage"
+   ],
+   [
+    "Qu'est-ce qu'une conception mécaniste de la nature ?",
+    "Expliquer les phénomènes par la matière et le mouvement"
+   ],
+   [
+    "Quel anthropologue voit dans la prohibition de l'inceste le passage de la nature à la culture ?",
+    "Claude Lévi-Strauss"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui formule le « principe responsabilité » ?",
+    [
+     "Hans Jonas",
+     "Auguste Comte",
+     "Thomas Hobbes"
+    ],
+    0
+   ],
+   [
+    "La formule « maîtres et possesseurs de la nature » est de :",
+    [
+     "Rousseau",
+     "Épicure",
+     "Descartes"
+    ],
+    2
+   ],
+   [
+    "La culture désigne ici :",
+    [
+     "ce qui est acquis et transmis",
+     "les seuls paysages",
+     "ce qui est biologiquement fixé"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Aristote définit la nature comme un principe interne de mouvement et de repos.",
+    true
+   ],
+   [
+    "Chez Rousseau, l'état de nature est une description historique parfaitement attestée.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-11": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La raison",
+  "video": "",
+  "cours": [
+   "La raison est la faculté de juger, de raisonner et de distinguer le vrai du faux.",
+   "Le rationalisme (Descartes, Leibniz) voit en elle une source de connaissances, tandis que l'empirisme (Locke, Hume) insiste sur l'expérience.",
+   "Kant cherche les limites de la raison : elle ne peut connaître que ce qui peut être donné dans l'expérience.",
+   "Le rationnel relève de la logique, le raisonnable de la prudence et du respect d'autrui."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une déduction ?",
+    "Tirer nécessairement une conclusion à partir de prémisses"
+   ],
+   [
+    "Qu'est-ce que l'induction ?",
+    "Passer de cas particuliers à une loi générale"
+   ],
+   [
+    "Qu'est-ce que l'empirisme ?",
+    "La doctrine qui fait dériver les connaissances de l'expérience"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un empiriste ?",
+    [
+     "Leibniz",
+     "Hume",
+     "Descartes"
+    ],
+    1
+   ],
+   [
+    "Quelle démonstration procède par prémisses et conclusion nécessaire ?",
+    [
+     "La déduction",
+     "L'opinion",
+     "L'intuition sensible"
+    ],
+    0
+   ],
+   [
+    "Pour Descartes, le bon sens est :",
+    [
+     "réservé aux savants",
+     "inutile",
+     "la chose du monde la mieux partagée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'induction à partir d'un grand nombre de cas garantit une certitude logique absolue.",
+    false
+   ],
+   [
+    "Pour Pascal, le cœur connaît aussi les premiers principes.",
+    true
+   ]
+  ]
+ },
+ "Terminale-philosophie-12": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La religion",
+  "video": "",
+  "cours": [
+   "La religion rassemble des croyances et des pratiques liées au sacré qui unissent une communauté.",
+   "Durkheim insiste sur sa fonction sociale : elle relie les membres d'un groupe autour de choses sacrées.",
+   "Pascal distingue le Dieu sensible au cœur des démonstrations purement rationnelles.",
+   "Feuerbach, Marx, Nietzsche et Freud en proposent des critiques en y voyant une production humaine."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le sacré ?",
+    "Ce qui est séparé, protégé par des interdits, distinct du profane"
+   ],
+   [
+    "Que dit Marx de la religion ?",
+    "Qu'elle est « l'opium du peuple »"
+   ],
+   [
+    "Qu'est-ce que la laïcité ?",
+    "La séparation des institutions publiques et des religions, garantissant la liberté de conscience"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui étudie les Formes élémentaires de la vie religieuse ?",
+    [
+     "Bergson",
+     "Durkheim",
+     "Descartes"
+    ],
+    1
+   ],
+   [
+    "Le pari sur l'existence de Dieu est proposé par :",
+    [
+     "Hume",
+     "Pascal",
+     "Spinoza"
+    ],
+    1
+   ],
+   [
+    "La foi se distingue du savoir parce qu'elle :",
+    [
+     "exclut toute conviction",
+     "repose sur le calcul",
+     "n'est pas fondée sur une démonstration"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Pour Freud, la religion est une illusion liée au désir de protection.",
+    true
+   ],
+   [
+    "La laïcité française interdit aux citoyens d'avoir une religion.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-13": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La science",
+  "video": "",
+  "cours": [
+   "La science produit des connaissances méthodiques, contrôlées par le raisonnement et l'expérience.",
+   "Bachelard montre qu'elle se construit contre l'opinion et en surmontant des obstacles épistémologiques.",
+   "Popper fait de la falsifiabilité le critère d'une théorie scientifique.",
+   "La démonstration vaut surtout en logique et en mathématiques, tandis que les sciences de la nature confrontent leurs hypothèses à l'expérience."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la falsifiabilité ?",
+    "La possibilité pour une théorie d'être contredite par une observation"
+   ],
+   [
+    "Qu'est-ce qu'une hypothèse ?",
+    "Une explication provisoire à mettre à l'épreuve"
+   ],
+   [
+    "Comment Kuhn appelle-t-il le cadre partagé d'une science ?",
+    "Un paradigme"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui propose le critère de falsifiabilité ?",
+    [
+     "Popper",
+     "Comte",
+     "Pascal"
+    ],
+    0
+   ],
+   [
+    "Pour Bachelard, l'opinion :",
+    [
+     "est toujours vraie",
+     "fonde la science",
+     "pense mal et doit être dépassée"
+    ],
+    2
+   ],
+   [
+    "Qui décrit les révolutions scientifiques ?",
+    [
+     "Thomas Kuhn",
+     "John Locke",
+     "Épictète"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Pour Popper, une expérience réussie prouve définitivement une théorie.",
+    false
+   ],
+   [
+    "Claude Bernard a analysé la méthode expérimentale en biologie et médecine.",
+    true
+   ]
+  ]
+ },
+ "Terminale-philosophie-14": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La technique",
+  "video": "",
+  "cours": [
+   "La technique est l'ensemble des procédés et des outils permettant de produire un résultat.",
+   "Le mythe de Prométhée, raconté par Platon, la présente comme ce qui compense la faiblesse naturelle de l'homme.",
+   "Bergson propose d'appeler l'être humain Homo faber, fabricant d'outils.",
+   "Heidegger voit dans la technique moderne une manière de traiter la nature comme un stock disponible."
+  ],
+  "cartes": [
+   [
+    "Que vole Prométhée pour les hommes ?",
+    "Le feu et le savoir technique"
+   ],
+   [
+    "Que signifie Homo faber ?",
+    "L'homme fabricant"
+   ],
+   [
+    "Pour Aristote, l'homme a-t-il la main parce qu'il est intelligent ?",
+    "Oui : c'est parce qu'il est intelligent qu'il a des mains"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le terme Homo faber est mis en avant par :",
+    [
+     "Hobbes",
+     "Bergson",
+     "Kant"
+    ],
+    1
+   ],
+   [
+    "Qui critique l'arraisonnement de la nature par la technique ?",
+    [
+     "Heidegger",
+     "Descartes",
+     "Bentham"
+    ],
+    0
+   ],
+   [
+    "Dans quel dialogue de Platon figure le mythe de Prométhée ?",
+    [
+     "Phédon",
+     "Le Banquet",
+     "Protagoras"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La technique peut libérer de certaines peines tout en créant de nouvelles dépendances.",
+    true
+   ],
+   [
+    "La technique n'apparaît qu'avec la science moderne.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-15": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "Le temps",
+  "video": "",
+  "cours": [
+   "Le temps est la dimension du changement, qu'on peut mesurer mais qu'il est difficile de définir.",
+   "Augustin montre que le passé n'est plus et que l'avenir n'est pas encore : ils existent par la mémoire et l'attente.",
+   "Bergson distingue le temps spatialisé des horloges de la durée vécue.",
+   "Kant fait du temps une forme a priori de la sensibilité."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la durée chez Bergson ?",
+    "Le temps vécu, continu et qualitatif de la conscience"
+   ],
+   [
+    "Selon Augustin, comment le passé est-il présent ?",
+    "Par la mémoire"
+   ],
+   [
+    "Que signifie irréversibilité du temps ?",
+    "On ne peut pas revenir en arrière"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui distingue la durée du temps des horloges ?",
+    [
+     "Aristote",
+     "Bergson",
+     "Locke"
+    ],
+    1
+   ],
+   [
+    "Pour Kant, le temps est :",
+    [
+     "une simple convention sociale",
+     "une forme a priori de la sensibilité",
+     "une substance matérielle"
+    ],
+    1
+   ],
+   [
+    "Le divertissement, comme fuite de soi et de l'avenir mortel, est analysé par :",
+    [
+     "Comte",
+     "Mill",
+     "Pascal"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Aristote lie le temps au mouvement, qu'il permet de nombrer.",
+    true
+   ],
+   [
+    "Pour Bergson, la durée se découpe parfaitement en instants identiques.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-16": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "Le travail",
+  "video": "",
+  "cours": [
+   "Le travail est une activité par laquelle l'homme transforme la nature pour répondre à ses besoins.",
+   "Pour Hegel, le serviteur se forme et prend conscience de lui-même en façonnant les choses.",
+   "Marx dénonce le travail aliéné, où l'ouvrier est dépossédé de son produit et de son activité.",
+   "Arendt distingue le travail lié à la vie, l'œuvre qui fabrique un monde durable et l'action politique."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'aliénation ?",
+    "Une dépossession qui rend l'homme étranger à lui-même"
+   ],
+   [
+    "Qu'est-ce que la division du travail ?",
+    "La répartition des tâches entre travailleurs spécialisés"
+   ],
+   [
+    "Quelles sont les trois activités selon Arendt ?",
+    "Travail, œuvre et action"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui décrit la manufacture d'épingles ?",
+    [
+     "Adam Smith",
+     "Husserl",
+     "Sartre"
+    ],
+    0
+   ],
+   [
+    "La dialectique du maître et du serviteur est de :",
+    [
+     "Descartes",
+     "Épicure",
+     "Hegel"
+    ],
+    2
+   ],
+   [
+    "Chez Marx, l'aliénation concerne notamment :",
+    [
+     "le produit et l'activité de travail",
+     "les rêves",
+     "la seule météo"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mot « travail » est généralement rattaché au latin tripalium, un instrument de torture ou de contrainte.",
+    true
+   ],
+   [
+    "Pour Arendt, travail et œuvre sont strictement synonymes.",
+    false
+   ]
+  ]
+ },
+ "Terminale-philosophie-17": {
+  "niveau": "Terminale",
+  "nom": "Philosophie",
+  "icone": "🤔",
+  "titre": "La vérité",
+  "video": "",
+  "cours": [
+   "La vérité qualifie un jugement ou un énoncé, et non une chose elle-même.",
+   "On la définit classiquement comme l'accord de la pensée avec la réalité.",
+   "La cohérence logique est nécessaire mais ne suffit pas à établir la vérité d'une affirmation sur le monde.",
+   "Elle s'oppose à l'erreur, à l'illusion et au mensonge, qui est une tromperie volontaire."
+  ],
+  "cartes": [
+   [
+    "Différence entre erreur et mensonge ?",
+    "L'erreur est involontaire, le mensonge volontaire"
+   ],
+   [
+    "Qu'est-ce que le scepticisme ?",
+    "La suspension du jugement faute de certitude"
+   ],
+   [
+    "Qu'est-ce que l'évidence chez Descartes ?",
+    "Ce qui se présente clairement et distinctement à l'esprit"
+   ]
+  ],
+  "qcm": [
+   [
+    "La vérité-correspondance est l'accord entre :",
+    [
+     "deux opinions majoritaires",
+     "la pensée et la réalité",
+     "un désir et un plaisir"
+    ],
+    1
+   ],
+   [
+    "Qui est associé au scepticisme antique ?",
+    [
+     "Pyrrhon",
+     "Marx",
+     "Aristote"
+    ],
+    0
+   ],
+   [
+    "Une illusion se distingue d'une erreur car elle :",
+    [
+     "est toujours volontaire",
+     "n'a aucune cause",
+     "peut persister même quand on la connaît"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un raisonnement valide a forcément une conclusion vraie, même avec des prémisses fausses.",
+    false
+   ],
+   [
+    "Nietzsche interroge la valeur que nous accordons à la vérité.",
+    true
+   ]
+  ]
+ }
+}

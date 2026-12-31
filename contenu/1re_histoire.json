@@ -1,0 +1,662 @@
+{
+ "1re-histoire-1": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "🇫🇷",
+  "titre": "La Révolution française et l'Empire",
+  "video": "",
+  "cours": [
+   "En 1789, les états généraux débouchent sur la prise de la Bastille, l'abolition des privilèges et la Déclaration des droits de l'homme et du citoyen.",
+   "La République est proclamée en 1792, Louis XVI est exécuté en 1793 et la Terreur s'installe jusqu'en 1794.",
+   "Napoléon Bonaparte prend le pouvoir en 1799 et devient empereur en 1804.",
+   "Le Consulat et l'Empire stabilisent certains acquis (Code civil) tout en limitant les libertés, jusqu'en 1815."
+  ],
+  "cartes": [
+   [
+    "Date de la Déclaration des droits de l'homme ?",
+    "26 août 1789"
+   ],
+   [
+    "Année de la proclamation de la République ?",
+    "1792"
+   ],
+   [
+    "Année de promulgation du Code civil ?",
+    "1804"
+   ]
+  ],
+  "qcm": [
+   [
+    "La nuit du 4 août 1789 voit",
+    [
+     "la mort du roi",
+     "l'abolition des privilèges",
+     "le sacre de Napoléon"
+    ],
+    1
+   ],
+   [
+    "Le coup d'État de Bonaparte a lieu en",
+    [
+     "1795",
+     "1804",
+     "1799"
+    ],
+    2
+   ],
+   [
+    "Robespierre est renversé en",
+    [
+     "1791",
+     "1799",
+     "1794"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'esclavage, aboli en 1794, est rétabli par Bonaparte en 1802.",
+    true
+   ],
+   [
+    "Le Code civil établit l'égalité entre mari et femme.",
+    false
+   ]
+  ]
+ },
+ "1re-histoire-2": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "👑",
+  "titre": "L'Europe entre restauration et révolution (1815-1848)",
+  "video": "",
+  "cours": [
+   "Le congrès de Vienne (1814-1815) redessine l'Europe et veut rétablir l'équilibre des puissances.",
+   "En France, la Charte de 1814 encadre la Restauration des Bourbons.",
+   "Les Trois Glorieuses de 1830 portent Louis-Philippe au pouvoir sous la monarchie de Juillet.",
+   "Des mouvements libéraux et nationaux, comme l'indépendance grecque et belge, contestent l'ordre de Vienne."
+  ],
+  "cartes": [
+   [
+    "Congrès qui réorganise l'Europe en 1815 ?",
+    "Le congrès de Vienne"
+   ],
+   [
+    "Roi porté au pouvoir en 1830 ?",
+    "Louis-Philippe"
+   ],
+   [
+    "Qu'est-ce que le suffrage censitaire ?",
+    "Seuls votent ceux qui paient un certain impôt"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les Trois Glorieuses ont lieu en",
+    [
+     "juillet 1830",
+     "février 1848",
+     "mai 1815"
+    ],
+    0
+   ],
+   [
+    "Metternich représente",
+    [
+     "l'Autriche",
+     "la Russie",
+     "le Royaume-Uni"
+    ],
+    0
+   ],
+   [
+    "La Belgique devient indépendante à partir de",
+    [
+     "1815",
+     "1871",
+     "1830"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La Charte de 1814 rétablit intégralement l'Ancien Régime.",
+    false
+   ],
+   [
+    "La Grèce obtient son indépendance de l'Empire ottoman vers 1830.",
+    true
+   ]
+  ]
+ },
+ "1re-histoire-3": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "✊",
+  "titre": "1848 et la Deuxième République",
+  "video": "",
+  "cours": [
+   "En février 1848, la monarchie de Juillet tombe et la Deuxième République est proclamée.",
+   "Elle instaure le suffrage universel masculin et abolit l'esclavage.",
+   "Le « printemps des peuples » secoue une grande partie de l'Europe, avant d'être réprimé.",
+   "Louis-Napoléon Bonaparte est élu président en décembre 1848 puis réalise un coup d'État le 2 décembre 1851."
+  ],
+  "cartes": [
+   [
+    "Qui porte le décret d'abolition de l'esclavage de 1848 ?",
+    "Victor Schœlcher"
+   ],
+   [
+    "Premier président de la République française ?",
+    "Louis-Napoléon Bonaparte"
+   ],
+   [
+    "Nom des révolutions européennes de 1848 ?",
+    "Le printemps des peuples"
+   ]
+  ],
+  "qcm": [
+   [
+    "En 1848, le droit de vote est accordé",
+    [
+     "à tous les hommes majeurs",
+     "aux femmes et aux hommes",
+     "aux seuls riches"
+    ],
+    0
+   ],
+   [
+    "La répression de juin 1848 frappe",
+    [
+     "des nobles",
+     "des marins anglais",
+     "des ouvriers parisiens"
+    ],
+    2
+   ],
+   [
+    "Le coup d'État de Louis-Napoléon date de",
+    [
+     "1848",
+     "1870",
+     "1851"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les femmes obtiennent le droit de vote en 1848.",
+    false
+   ],
+   [
+    "La plupart des révolutions de 1848 en Europe échouent.",
+    true
+   ]
+  ]
+ },
+ "1re-histoire-4": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Le Second Empire",
+  "video": "",
+  "cours": [
+   "Le Second Empire, proclamé en 1852, évolue d'un régime autoritaire vers un régime plus libéral dans les années 1860.",
+   "L'industrialisation, les chemins de fer et les travaux d'Haussmann transforment le pays.",
+   "La loi Ollivier de 1864 reconnaît le droit de grève sous conditions.",
+   "La défaite de Sedan face à la Prusse en 1870 entraîne la chute du régime."
+  ],
+  "cartes": [
+   [
+    "Préfet qui transforme Paris ?",
+    "Haussmann"
+   ],
+   [
+    "Bataille qui provoque la chute de l'Empire ?",
+    "Sedan (1870)"
+   ],
+   [
+    "Droit reconnu en 1864 ?",
+    "La grève"
+   ]
+  ],
+  "qcm": [
+   [
+    "Napoléon III est auparavant",
+    [
+     "Louis-Napoléon Bonaparte",
+     "le duc d'Orléans",
+     "Charles X"
+    ],
+    0
+   ],
+   [
+    "Le traité de libre-échange de 1860 est signé avec",
+    [
+     "le Royaume-Uni",
+     "la Russie",
+     "la Prusse"
+    ],
+    0
+   ],
+   [
+    "La République est proclamée le",
+    [
+     "14 juillet 1870",
+     "2 décembre 1852",
+     "4 septembre 1870"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Second Empire conserve le suffrage universel masculin.",
+    true
+   ],
+   [
+    "Le régime reste aussi autoritaire du début à la fin.",
+    false
+   ]
+  ]
+ },
+ "1re-histoire-5": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "🗺️",
+  "titre": "Les unités italienne et allemande",
+  "video": "",
+  "cours": [
+   "L'idée de nation anime l'Europe et remet en cause les frontières issues de 1815.",
+   "En Italie, le royaume de Piémont-Sardaigne, avec Cavour, et Garibaldi conduisent à l'unité proclamée en 1861.",
+   "En Allemagne, Bismarck unifie autour de la Prusse par des guerres contre le Danemark, l'Autriche et la France.",
+   "L'Empire allemand est proclamé à Versailles en janvier 1871, et la France perd l'Alsace et une partie de la Lorraine."
+  ],
+  "cartes": [
+   [
+    "Ministre artisan de l'unité italienne ?",
+    "Cavour"
+   ],
+   [
+    "Chancelier de l'unité allemande ?",
+    "Bismarck"
+   ],
+   [
+    "Lieu de proclamation de l'Empire allemand ?",
+    "La galerie des Glaces à Versailles"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'expédition des Mille est menée par",
+    [
+     "Garibaldi",
+     "Mazzini seul",
+     "Victor-Emmanuel II en personne"
+    ],
+    0
+   ],
+   [
+    "La bataille de Sadowa (1866) oppose la Prusse à",
+    [
+     "la France",
+     "l'Autriche",
+     "la Russie"
+    ],
+    1
+   ],
+   [
+    "Rome devient capitale de l'Italie après",
+    [
+     "1848",
+     "1870",
+     "1861"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le premier roi d'Italie est Victor-Emmanuel II.",
+    true
+   ],
+   [
+    "L'unité allemande est réalisée autour de l'Autriche.",
+    false
+   ]
+  ]
+ },
+ "1re-histoire-6": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "⚖️",
+  "titre": "La Troisième République : installation",
+  "video": "",
+  "cours": [
+   "La Commune de Paris est écrasée pendant la Semaine sanglante de mai 1871.",
+   "Les lois constitutionnelles de 1875 organisent le régime et la crise de 1877 confirme le rôle du Parlement.",
+   "Les grandes lois de liberté (presse 1881, syndicats 1884, associations 1901) enracinent la République.",
+   "Les lois Ferry rendent l'école primaire gratuite, puis obligatoire et laïque en 1881-1882."
+  ],
+  "cartes": [
+   [
+    "Année de la loi sur la liberté de la presse ?",
+    "1881"
+   ],
+   [
+    "Année de séparation des Églises et de l'État ?",
+    "1905"
+   ],
+   [
+    "Qui écrase la Commune ?",
+    "Le gouvernement de Versailles dirigé par Thiers"
+   ]
+  ],
+  "qcm": [
+   [
+    "La loi Waldeck-Rousseau de 1884 autorise",
+    [
+     "le divorce par consentement",
+     "le vote des femmes",
+     "les syndicats"
+    ],
+    2
+   ],
+   [
+    "L'hymne national est rétabli en 1879 :",
+    [
+     "La Marseillaise",
+     "Le Chant du départ",
+     "L'Internationale"
+    ],
+    0
+   ],
+   [
+    "La loi de 1905 garantit",
+    [
+     "une religion d'État",
+     "la liberté de conscience",
+     "la censure"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La fête nationale du 14 juillet est instituée en 1880.",
+    true
+   ],
+   [
+    "Les femmes votent sous la Troisième République pour les législatives.",
+    false
+   ]
+  ]
+ },
+ "1re-histoire-7": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "📰",
+  "titre": "La République à l'épreuve : crises et société",
+  "video": "",
+  "cours": [
+   "L'affaire Dreyfus (1894-1906) divise la France autour de la condamnation injuste d'un officier juif.",
+   "Zola publie « J'accuse… ! » en 1898, et Dreyfus est réhabilité en 1906.",
+   "Le boulangisme et l'anarchisme avaient auparavant ébranlé le régime.",
+   "L'industrialisation crée une société ouvrière qui s'organise, tandis que la majorité des Français reste rurale."
+  ],
+  "cartes": [
+   [
+    "Année de la réhabilitation de Dreyfus ?",
+    "1906"
+   ],
+   [
+    "Auteur de « J'accuse » ?",
+    "Émile Zola"
+   ],
+   [
+    "Syndicat fondé en 1895 ?",
+    "La CGT"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dreyfus a été accusé",
+    [
+     "de meurtre",
+     "de fraude électorale",
+     "d'espionnage au profit de l'Allemagne"
+    ],
+    2
+   ],
+   [
+    "La SFIO, parti socialiste unifié, est fondée en",
+    [
+     "1905",
+     "1871",
+     "1920"
+    ],
+    0
+   ],
+   [
+    "Jean Jaurès est assassiné en",
+    [
+     "1914",
+     "1906",
+     "1918"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'affaire Dreyfus révèle un fort antisémitisme.",
+    true
+   ],
+   [
+    "La France de 1900 est majoritairement urbaine.",
+    false
+   ]
+  ]
+ },
+ "1re-histoire-8": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "🌍",
+  "titre": "Métropole et colonies",
+  "video": "",
+  "cours": [
+   "La conquête de l'Algérie commence en 1830, et la France étend ensuite son empire en Afrique et en Asie.",
+   "Les motivations sont économiques, stratégiques et idéologiques, au nom d'une prétendue « mission civilisatrice ».",
+   "Les populations colonisées sont soumises au statut de l'indigénat et à des violences.",
+   "L'empire suscite des résistances et des débats, mais aussi une propagande en métropole."
+  ],
+  "cartes": [
+   [
+    "Début de la conquête de l'Algérie ?",
+    "1830"
+   ],
+   [
+    "Qu'est-ce que le Code de l'indigénat ?",
+    "Un régime répressif d'exception imposé aux colonisés"
+   ],
+   [
+    "Homme politique défenseur de la colonisation en 1885 ?",
+    "Jules Ferry"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le protectorat sur la Tunisie date de",
+    [
+     "1881",
+     "1830",
+     "1912"
+    ],
+    0
+   ],
+   [
+    "L'Algérie est organisée en 1848 en",
+    [
+     "protectorat",
+     "royaume indépendant",
+     "départements français"
+    ],
+    2
+   ],
+   [
+    "Qui critique Ferry à la Chambre en 1885 ?",
+    [
+     "Bismarck",
+     "Clemenceau",
+     "Napoléon III"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les colonisés d'Algérie avaient tous les mêmes droits que les citoyens de métropole.",
+    false
+   ],
+   [
+    "Le Maroc devient protectorat français en 1912.",
+    true
+   ]
+  ]
+ },
+ "1re-histoire-9": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "⚔️",
+  "titre": "La Première Guerre mondiale : un embrasement",
+  "video": "",
+  "cours": [
+   "L'attentat de Sarajevo du 28 juin 1914 déclenche une crise qui entraîne les alliances européennes dans la guerre.",
+   "Après la guerre de mouvement, le front occidental se fige en guerre de position à la fin de 1914.",
+   "Verdun et la Somme en 1916 illustrent la violence de masse.",
+   "En 1917, les États-Unis entrent en guerre et la révolution éclate en Russie ; l'armistice est signé le 11 novembre 1918."
+  ],
+  "cartes": [
+   [
+    "Date de l'armistice ?",
+    "11 novembre 1918"
+   ],
+   [
+    "Grande bataille française de 1916 ?",
+    "Verdun"
+   ],
+   [
+    "Victime de l'attentat de Sarajevo ?",
+    "L'archiduc François-Ferdinand"
+   ]
+  ],
+  "qcm": [
+   [
+    "La première bataille de la Marne a lieu en",
+    [
+     "1916",
+     "1914",
+     "1918"
+    ],
+    1
+   ],
+   [
+    "En 1915, le génocide perpétré dans l'Empire ottoman vise",
+    [
+     "les Belges",
+     "les Arméniens",
+     "les Grecs de Crète seulement"
+    ],
+    1
+   ],
+   [
+    "La Russie sort de la guerre par le traité de",
+    [
+     "Versailles",
+     "Vienne",
+     "Brest-Litovsk"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les civils sont aussi victimes de la guerre.",
+    true
+   ],
+   [
+    "Les États-Unis entrent en guerre en 1914.",
+    false
+   ]
+  ]
+ },
+ "1re-histoire-10": {
+  "niveau": "1re",
+  "nom": "Histoire",
+  "icone": "🏭",
+  "titre": "Guerre totale et sorties de guerre",
+  "video": "",
+  "cours": [
+   "La Grande Guerre mobilise soldats, économie, science et opinion : c'est une guerre totale.",
+   "Les femmes remplacent en partie les hommes dans les usines et les champs.",
+   "Les traités de paix, dont celui de Versailles en 1919, redessinent l'Europe et créent la Société des Nations.",
+   "La guerre laisse des millions de morts, des mutilés, des régions dévastées et des mémoires durables."
+  ],
+  "cartes": [
+   [
+    "Date du traité de Versailles ?",
+    "28 juin 1919"
+   ],
+   [
+    "Organisation créée pour garantir la paix ?",
+    "La Société des Nations"
+   ],
+   [
+    "Qu'est-ce que l'Union sacrée ?",
+    "Le rassemblement politique autour de la défense nationale en 1914"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'article 231 du traité de Versailles porte sur",
+    [
+     "la liberté des mers",
+     "la responsabilité de la guerre",
+     "l'Union européenne"
+    ],
+    1
+   ],
+   [
+    "Parmi les empires disparus après la guerre :",
+    [
+     "l'Empire britannique",
+     "l'Autriche-Hongrie",
+     "l'Empire japonais"
+    ],
+    1
+   ],
+   [
+    "Les 14 points sont proposés par",
+    [
+     "Wilson",
+     "Clemenceau",
+     "Lloyd George"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Sénat américain a ratifié le traité de Versailles.",
+    false
+   ],
+   [
+    "La guerre a fait environ 10 millions de morts militaires.",
+    true
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1322 @@
+{
+ "1re-francais-1": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🖋️",
+  "titre": "Poésie du XIXe au XXIe siècle : repères",
+  "video": "",
+  "cours": [
+   "La poésie travaille le rythme, les sonorités et les images.",
+   "Le XIXe siècle voit se succéder romantisme, Parnasse et symbolisme, puis viennent le surréalisme et des formes très libres.",
+   "Le vers régulier cohabite avec le vers libre et le poème en prose.",
+   "L'alexandrin compte douze syllabes, avec traditionnellement une césure au milieu."
+  ],
+  "cartes": [
+   [
+    "Nombre de syllabes d'un alexandrin ?",
+    "Douze"
+   ],
+   [
+    "Qu'est-ce qu'un sonnet ?",
+    "Un poème de deux quatrains et deux tercets"
+   ],
+   [
+    "Différence entre métaphore et comparaison ?",
+    "La comparaison emploie un outil comparatif"
+   ]
+  ],
+  "qcm": [
+   [
+    "La répétition d'un même son consonantique est",
+    [
+     "une assonance",
+     "une anaphore",
+     "une allitération"
+    ],
+    2
+   ],
+   [
+    "La répétition d'un mot en début de vers est",
+    [
+     "un enjambement",
+     "une litote",
+     "une anaphore"
+    ],
+    2
+   ],
+   [
+    "Chef de file du surréalisme :",
+    [
+     "Victor Hugo",
+     "Boileau",
+     "André Breton"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le e muet se prononce devant une consonne à l'intérieur du vers régulier.",
+    true
+   ],
+   [
+    "Un poème doit obligatoirement rimer.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-2": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🎒",
+  "titre": "Rimbaud, Cahier de Douai",
+  "video": "",
+  "cours": [
+   "Arthur Rimbaud, né en 1854 à Charleville, écrit les poèmes du Cahier de Douai en 1870.",
+   "Le recueil mêle révolte, satire politique, sensualité et goût de la fugue.",
+   "Le parcours associé est « émancipations créatrices ».",
+   "Le jeune poète joue avec les formes héritées pour s'en libérer."
+  ],
+  "cartes": [
+   [
+    "Année de composition des poèmes du Cahier de Douai ?",
+    "1870"
+   ],
+   [
+    "Ville natale de Rimbaud ?",
+    "Charleville"
+   ],
+   [
+    "Parcours associé ?",
+    "Émancipations créatrices"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Ma Bohème » a pour forme",
+    [
+     "une fable",
+     "une ode en prose",
+     "un sonnet"
+    ],
+    2
+   ],
+   [
+    "« Le Dormeur du val » évoque",
+    [
+     "un marin en voyage",
+     "un roi endormi",
+     "un jeune soldat mort"
+    ],
+    2
+   ],
+   [
+    "Rimbaud cesse d'écrire de la poésie vers",
+    [
+     "l'âge de vingt ans environ",
+     "soixante ans",
+     "dix ans"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La fugue et l'errance sont des thèmes du recueil.",
+    true
+   ],
+   [
+    "Rimbaud est un poète du XVIIe siècle.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-3": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🔧",
+  "titre": "Ponge, La Rage de l'expression",
+  "video": "",
+  "cours": [
+   "Francis Ponge publie La Rage de l'expression en 1952.",
+   "Il cherche à dire les choses du monde avec précision, en montrant ses essais et ses reprises.",
+   "L'œuvre expose les brouillons et le travail du langage plutôt qu'un poème achevé.",
+   "Le parcours associé est « dans l'atelier du poète »."
+  ],
+  "cartes": [
+   [
+    "Autre recueil célèbre de Ponge ?",
+    "Le Parti pris des choses"
+   ],
+   [
+    "Parcours associé ?",
+    "Dans l'atelier du poète"
+   ],
+   [
+    "Que montre Ponge dans ce livre ?",
+    "La fabrique du texte, avec ses variantes"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Rage de l'expression paraît en",
+    [
+     "1857",
+     "1913",
+     "1952"
+    ],
+    2
+   ],
+   [
+    "Ponge prend souvent pour objets",
+    [
+     "des héros mythologiques",
+     "des batailles antiques",
+     "des choses et des êtres ordinaires"
+    ],
+    2
+   ],
+   [
+    "Le dictionnaire est pour Ponge",
+    [
+     "un outil de recherche sur les mots",
+     "un objet à bannir",
+     "une rime"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Ponge intègre ses hésitations au texte.",
+    true
+   ],
+   [
+    "Le livre est une pièce de théâtre.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-4": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🌲",
+  "titre": "Dorion, Mes forêts",
+  "video": "",
+  "cours": [
+   "Hélène Dorion est une poétesse québécoise née en 1958.",
+   "Mes forêts, paru en 2021, mêle l'observation de la nature et l'exploration de soi.",
+   "La forêt y est à la fois un lieu réel et un espace intérieur et historique.",
+   "Le parcours associé est « la poésie, la nature, l'intime »."
+  ],
+  "cartes": [
+   [
+    "Nationalité d'Hélène Dorion ?",
+    "Canadienne (québécoise)"
+   ],
+   [
+    "Année de parution de Mes forêts ?",
+    "2021"
+   ],
+   [
+    "Parcours associé ?",
+    "La poésie, la nature, l'intime"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans le recueil, la forêt est surtout",
+    [
+     "un décor de chasse royale",
+     "un miroir de l'intime et du monde",
+     "un sujet purement technique"
+    ],
+    1
+   ],
+   [
+    "L'écriture de Dorion privilégie",
+    [
+     "le vers libre",
+     "l'alexandrin rimé strict",
+     "le dialogue théâtral"
+    ],
+    0
+   ],
+   [
+    "Mes forêts est une œuvre du",
+    [
+     "XVIe siècle",
+     "XIXe siècle",
+     "XXIe siècle"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le recueil interroge aussi l'époque contemporaine.",
+    true
+   ],
+   [
+    "Hélène Dorion est une romancière du XIXe siècle.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-5": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Le roman et le récit du Moyen Âge à nos jours",
+  "video": "",
+  "cours": [
+   "Le roman tire son nom de la langue romane dans laquelle étaient écrits les premiers récits médiévaux.",
+   "Il raconte une histoire à travers un narrateur, des personnages, un temps et un espace.",
+   "La focalisation peut être zéro, interne ou externe.",
+   "Le réalisme et le naturalisme dominent une partie du XIXe siècle, le Nouveau Roman interroge le genre au XXe."
+  ],
+  "cartes": [
+   [
+    "Trois focalisations ?",
+    "Zéro, interne, externe"
+   ],
+   [
+    "Chef de file du naturalisme ?",
+    "Émile Zola"
+   ],
+   [
+    "Qu'est-ce qu'une analepse ?",
+    "Un retour en arrière"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un narrateur qui sait tout correspond à la focalisation",
+    [
+     "zéro",
+     "interne",
+     "externe"
+    ],
+    0
+   ],
+   [
+    "Un sommaire dans le récit",
+    [
+     "résume en peu de lignes une longue durée",
+     "suspend l'histoire pour décrire",
+     "reproduit un dialogue"
+    ],
+    0
+   ],
+   [
+    "L'auteur est",
+    [
+     "la voix fictive qui raconte toujours",
+     "la personne réelle qui écrit",
+     "un personnage"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Narrateur et auteur sont toujours identiques.",
+    false
+   ],
+   [
+    "Une prolepse anticipe un événement.",
+    true
+   ]
+  ]
+ },
+ "1re-francais-6": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🛡️",
+  "titre": "Chrétien de Troyes, Le Chevalier de la charrette",
+  "video": "",
+  "cours": [
+   "Ce roman en vers du XIIe siècle raconte comment Lancelot part délivrer la reine Guenièvre.",
+   "Lancelot accepte de monter dans une charrette infamante par amour.",
+   "Le récit illustre la fin'amor, où le chevalier sert sa dame.",
+   "Le parcours associé est « le roman et l'invention de l'amour »."
+  ],
+  "cartes": [
+   [
+    "Héros du roman ?",
+    "Lancelot"
+   ],
+   [
+    "Qui est aimée de Lancelot ?",
+    "La reine Guenièvre"
+   ],
+   [
+    "Parcours associé ?",
+    "Le roman et l'invention de l'amour"
+   ]
+  ],
+  "qcm": [
+   [
+    "Monter dans la charrette est",
+    [
+     "une honte",
+     "un honneur royal",
+     "une fête"
+    ],
+    0
+   ],
+   [
+    "Le ravisseur de la reine est",
+    [
+     "Arthur",
+     "Méléagant",
+     "Gauvain"
+    ],
+    1
+   ],
+   [
+    "L'époux de Guenièvre est",
+    [
+     "Lancelot",
+     "le roi Arthur",
+     "le roi Marc"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le roman est écrit en octosyllabes.",
+    true
+   ],
+   [
+    "Il date du XVIIIe siècle.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-7": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🍲",
+  "titre": "Zola, Pot-Bouille",
+  "video": "",
+  "cours": [
+   "Publié en 1882, Pot-Bouille appartient au cycle des Rougon-Macquart.",
+   "Octave Mouret arrive dans un immeuble bourgeois parisien.",
+   "Derrière la façade respectable, le roman révèle adultères, hypocrisie et calculs d'argent.",
+   "Le parcours associé est « dévoiler les rouages de la société »."
+  ],
+  "cartes": [
+   [
+    "Personnage principal ?",
+    "Octave Mouret"
+   ],
+   [
+    "Cycle romanesque ?",
+    "Les Rougon-Macquart"
+   ],
+   [
+    "Classe sociale surtout critiquée ?",
+    "La bourgeoisie"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le lieu central est",
+    [
+     "un immeuble parisien",
+     "une mine",
+     "une gare"
+    ],
+    0
+   ],
+   [
+    "Octave Mouret réapparaît ensuite dans",
+    [
+     "Germinal",
+     "L'Assommoir",
+     "Au Bonheur des Dames"
+    ],
+    2
+   ],
+   [
+    "Le naturalisme s'inspire",
+    [
+     "des contes de fées",
+     "de la poésie lyrique",
+     "de la démarche des sciences"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Zola oppose les apparences vertueuses aux comportements réels.",
+    true
+   ],
+   [
+    "Pot-Bouille est un recueil de poèmes.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-8": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🌺",
+  "titre": "Schwarz-Bart, Pluie et vent sur Télumée Miracle",
+  "video": "",
+  "cours": [
+   "Simone Schwarz-Bart publie ce roman en 1972.",
+   "La narratrice, Télumée, raconte sa vie et celle d'une lignée de femmes en Guadeloupe.",
+   "La mémoire de l'esclavage, la transmission et la résistance à l'adversité traversent le récit.",
+   "Le parcours associé est « tisser les mémoires, habiter le monde »."
+  ],
+  "cartes": [
+   [
+    "Cadre du roman ?",
+    "La Guadeloupe"
+   ],
+   [
+    "Grand-mère essentielle pour Télumée ?",
+    "Reine Sans Nom (Toussine)"
+   ],
+   [
+    "Année de parution ?",
+    "1972"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le récit est mené",
+    [
+     "par un colon anonyme",
+     "à la première personne par Télumée",
+     "par lettres entre deux amis"
+    ],
+    1
+   ],
+   [
+    "La langue du roman est nourrie",
+    [
+     "du latin juridique",
+     "d'images et de la culture créoles",
+     "de l'ancien français"
+    ],
+    1
+   ],
+   [
+    "Un thème central est",
+    [
+     "la transmission entre femmes",
+     "la conquête spatiale",
+     "la cour de Louis XIV"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La mémoire de l'esclavage est présente dans le roman.",
+    true
+   ],
+   [
+    "L'action se déroule au Moyen Âge.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-9": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "💡",
+  "titre": "La littérature d'idées du XVIe au XVIIIe siècle",
+  "video": "",
+  "cours": [
+   "La littérature d'idées argumente pour défendre ou critiquer des opinions.",
+   "L'humanisme au XVIe siècle place l'être humain et le savoir au centre.",
+   "Les Lumières au XVIIIe siècle promeuvent la raison, la tolérance et la liberté.",
+   "L'argumentation peut être directe (essai, discours) ou indirecte (conte, fable, roman épistolaire)."
+  ],
+  "cartes": [
+   [
+    "Différence entre convaincre et persuader ?",
+    "Convaincre vise la raison, persuader les émotions"
+   ],
+   [
+    "Œuvre collective dirigée par Diderot et d'Alembert ?",
+    "L'Encyclopédie"
+   ],
+   [
+    "Exemple d'argumentation indirecte ?",
+    "La fable"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'ironie consiste à",
+    [
+     "répéter un son",
+     "faire entendre autre chose que ce qu'on dit, souvent le contraire",
+     "décrire un paysage"
+    ],
+    1
+   ],
+   [
+    "Un mouvement du XVIe siècle est",
+    [
+     "le romantisme",
+     "le surréalisme",
+     "l'humanisme"
+    ],
+    2
+   ],
+   [
+    "Candide est un",
+    [
+     "sonnet",
+     "conte philosophique",
+     "drame romantique"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les Lumières critiquent l'intolérance.",
+    true
+   ],
+   [
+    "Un essai est toujours une fiction.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-10": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "⛓️",
+  "titre": "La Boétie, Discours de la servitude volontaire",
+  "video": "",
+  "cours": [
+   "Étienne de La Boétie écrit ce texte au XVIe siècle, très jeune.",
+   "Il se demande pourquoi tant d'hommes obéissent à un seul tyran.",
+   "Selon lui, la tyrannie repose sur le consentement, l'habitude et un réseau d'intérêts.",
+   "Le parcours associé est « « défendre » et « entretenir » la liberté »."
+  ],
+  "cartes": [
+   [
+    "Grand ami de La Boétie ?",
+    "Montaigne"
+   ],
+   [
+    "Sur quoi repose le pouvoir du tyran ?",
+    "Sur le consentement de ceux qui le servent"
+   ],
+   [
+    "Comment renverser le tyran selon La Boétie ?",
+    "Cesser de le servir"
+   ]
+  ],
+  "qcm": [
+   [
+    "La première cause de la servitude est pour lui",
+    [
+     "le climat",
+     "l'habitude",
+     "la pauvreté seule"
+    ],
+    1
+   ],
+   [
+    "Le texte est aussi appelé",
+    [
+     "le Contr'un",
+     "le Contrat social",
+     "le Prince"
+    ],
+    0
+   ],
+   [
+    "Le siècle de l'œuvre est le",
+    [
+     "XVIIIe",
+     "XXe",
+     "XVIe"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La Boétie appelle à un massacre du tyran.",
+    false
+   ],
+   [
+    "La servitude volontaire est un paradoxe central du texte.",
+    true
+   ]
+  ]
+ },
+ "1re-francais-11": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🔭",
+  "titre": "Fontenelle, Entretiens sur la pluralité des mondes",
+  "video": "",
+  "cours": [
+   "Publié en 1686, l'ouvrage met en scène un philosophe et une marquise qui conversent le soir.",
+   "Il vulgarise l'astronomie de Copernic.",
+   "Il imagine que d'autres mondes pourraient être habités.",
+   "Le parcours associé est « le goût de la science »."
+  ],
+  "cartes": [
+   [
+    "Forme de l'ouvrage ?",
+    "Des entretiens (dialogues) répartis en soirées"
+   ],
+   [
+    "Interlocutrice du philosophe ?",
+    "Une marquise"
+   ],
+   [
+    "Parcours associé ?",
+    "Le goût de la science"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le modèle astronomique défendu est",
+    [
+     "géocentrique",
+     "d'une Terre plate",
+     "héliocentrique"
+    ],
+    2
+   ],
+   [
+    "L'ouvrage cherche à",
+    [
+     "rendre la science accessible et plaisante",
+     "interdire l'astronomie",
+     "raconter une guerre"
+    ],
+    0
+   ],
+   [
+    "Il est publié à la fin du",
+    [
+     "XVe siècle",
+     "XIXe siècle",
+     "XVIIe siècle"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La galanterie de la conversation sert la pédagogie.",
+    true
+   ],
+   [
+    "Fontenelle affirme avoir prouvé l'existence d'habitants sur la Lune.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-12": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "✉️",
+  "titre": "Graffigny, Lettres d'une Péruvienne",
+  "video": "",
+  "cours": [
+   "Ce roman épistolaire de Françoise de Graffigny paraît en 1747, avec une version augmentée en 1752.",
+   "Zilia, jeune Péruvienne enlevée, découvre la France et écrit à son fiancé Aza.",
+   "Son regard étranger critique les mœurs françaises et la condition des femmes.",
+   "Le parcours associé est « un nouvel univers s'est offert à mes yeux »."
+  ],
+  "cartes": [
+   [
+    "Héroïne ?",
+    "Zilia"
+   ],
+   [
+    "Genre du livre ?",
+    "Roman épistolaire"
+   ],
+   [
+    "Moyen d'écriture péruvien de Zilia au début ?",
+    "Les quipos, cordons noués"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le fiancé de Zilia se nomme",
+    [
+     "Déterville",
+     "Aza",
+     "Usbek"
+    ],
+    1
+   ],
+   [
+    "Le procédé du regard étranger se trouve aussi dans",
+    [
+     "Phèdre",
+     "les Lettres persanes",
+     "Germinal"
+    ],
+    1
+   ],
+   [
+    "À la fin, Zilia choisit",
+    [
+     "de vivre libre sans épouser Déterville",
+     "d'épouser Aza",
+     "de devenir reine"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le roman critique l'éducation donnée aux femmes.",
+    true
+   ],
+   [
+    "Les lettres sont écrites par un narrateur omniscient.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-13": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🎭",
+  "titre": "Le théâtre du XVIIe au XXIe siècle",
+  "video": "",
+  "cours": [
+   "Le théâtre est destiné à la représentation : répliques et didascalies composent le texte.",
+   "Le classicisme impose les unités d'action, de temps et de lieu, et la bienséance.",
+   "Le drame romantique mêle les registres et s'affranchit de ces règles.",
+   "La double énonciation signifie que les paroles s'adressent aux personnages et au public."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une didascalie ?",
+    "Une indication scénique"
+   ],
+   [
+    "Qu'est-ce qu'un aparté ?",
+    "Une réplique que les autres personnages sont censés ne pas entendre"
+   ],
+   [
+    "Les trois unités ?",
+    "Action, temps, lieu"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un long discours d'un personnage seul en scène est",
+    [
+     "un monologue",
+     "un aparté collectif",
+     "une didascalie"
+    ],
+    0
+   ],
+   [
+    "Le quiproquo est",
+    [
+     "la mort du héros",
+     "un décor",
+     "une méprise sur une personne ou une chose"
+    ],
+    2
+   ],
+   [
+    "La tragédie classique compte généralement",
+    [
+     "un acte",
+     "cinq actes",
+     "dix actes"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le spectateur peut en savoir plus que les personnages.",
+    true
+   ],
+   [
+    "Le drame romantique respecte strictement les trois unités.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-14": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🤥",
+  "titre": "Corneille, Le Menteur",
+  "video": "",
+  "cours": [
+   "Le Menteur est une comédie en vers créée dans les années 1640.",
+   "Dorante, jeune homme arrivé à Paris, invente des récits extraordinaires.",
+   "Ses mensonges créent des quiproquos, notamment entre Clarice et Lucrèce.",
+   "Le parcours associé est « mensonge et comédie »."
+  ],
+  "cartes": [
+   [
+    "Héros de la pièce ?",
+    "Dorante"
+   ],
+   [
+    "Valet de Dorante ?",
+    "Cliton"
+   ],
+   [
+    "Parcours associé ?",
+    "Mensonge et comédie"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dorante confond",
+    [
+     "son père et son valet",
+     "les prénoms de Clarice et Lucrèce",
+     "Paris et Rome"
+    ],
+    1
+   ],
+   [
+    "Le père de Dorante est",
+    [
+     "Alcippe",
+     "Cliton",
+     "Géronte"
+    ],
+    2
+   ],
+   [
+    "La pièce est",
+    [
+     "une tragédie",
+     "un drame romantique",
+     "une comédie"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mensonge est aussi un art de l'invention et du spectacle.",
+    true
+   ],
+   [
+    "La pièce est écrite en vers libres sans rime.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-15": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "💔",
+  "titre": "Musset, On ne badine pas avec l'amour",
+  "video": "",
+  "cours": [
+   "Cette pièce en prose paraît en 1834.",
+   "Perdican et Camille, cousins promis au mariage, s'affrontent par orgueil.",
+   "Perdican courtise Rosette pour blesser Camille, et Rosette en meurt.",
+   "Le parcours associé est « les jeux du cœur et de la parole »."
+  ],
+  "cartes": [
+   [
+    "Héros et héroïne ?",
+    "Perdican et Camille"
+   ],
+   [
+    "Victime du jeu amoureux ?",
+    "Rosette"
+   ],
+   [
+    "Genre proche de la pièce ?",
+    "Le proverbe dramatique et le drame romantique"
+   ]
+  ],
+  "qcm": [
+   [
+    "Camille sort",
+    [
+     "de prison",
+     "du couvent",
+     "d'un navire"
+    ],
+    1
+   ],
+   [
+    "La fin de la pièce est",
+    [
+     "tragique",
+     "un double mariage",
+     "une victoire militaire"
+    ],
+    0
+   ],
+   [
+    "La pièce date du",
+    [
+     "XVIIe siècle",
+     "XIXe siècle",
+     "XXIe siècle"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Des personnages grotesques côtoient le drame.",
+    true
+   ],
+   [
+    "Perdican épouse finalement Camille.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-16": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🗯️",
+  "titre": "Sarraute, Pour un oui ou pour un non",
+  "video": "",
+  "cours": [
+   "Nathalie Sarraute écrit cette courte pièce au début des années 1980.",
+   "Deux amis de longue date s'expliquent sur une intonation qui a blessé.",
+   "La pièce explore les « tropismes », mouvements intérieurs à peine perceptibles sous les paroles.",
+   "Le parcours associé est « théâtre et dispute »."
+  ],
+  "cartes": [
+   [
+    "Cause de la dispute ?",
+    "L'intonation d'une phrase banale"
+   ],
+   [
+    "Comment sont désignés les deux amis ?",
+    "H.1 et H.2"
+   ],
+   [
+    "Mot forgé par Sarraute pour ces mouvements ?",
+    "Tropismes"
+   ]
+  ],
+  "qcm": [
+   [
+    "Sarraute est associée au",
+    [
+     "classicisme",
+     "Parnasse",
+     "Nouveau Roman"
+    ],
+    2
+   ],
+   [
+    "L'action repose surtout sur",
+    [
+     "des batailles",
+     "des changements de décor",
+     "la parole et les sous-entendus"
+    ],
+    2
+   ],
+   [
+    "Parcours associé :",
+    [
+     "mensonge et comédie",
+     "théâtre et dispute",
+     "le goût de la science"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les personnages sont peu caractérisés socialement.",
+    true
+   ],
+   [
+    "La pièce respecte le modèle de la tragédie en cinq actes.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-17": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🧩",
+  "titre": "Grammaire : subordonnées et propositions",
+  "video": "",
+  "cours": [
+   "Une phrase complexe contient plusieurs propositions, juxtaposées, coordonnées ou subordonnées.",
+   "La relative est introduite par un pronom relatif et complète un antécédent.",
+   "La complétive introduite par « que » peut être complément d'objet du verbe.",
+   "La circonstancielle exprime le temps, la cause, la conséquence, le but, la concession ou la condition."
+  ],
+  "cartes": [
+   [
+    "« Le livre que je lis » : nature de « que je lis » ?",
+    "Proposition subordonnée relative"
+   ],
+   [
+    "« Je crois qu'il viendra » : nature de la subordonnée ?",
+    "Complétive, COD de « crois »"
+   ],
+   [
+    "« Bien qu'il pleuve » exprime ?",
+    "La concession"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Parce que » introduit une circonstancielle de",
+    [
+     "but",
+     "temps",
+     "cause"
+    ],
+    2
+   ],
+   [
+    "« Pour que » exprime",
+    [
+     "la cause",
+     "la concession",
+     "le but"
+    ],
+    2
+   ],
+   [
+    "« Mais » est",
+    [
+     "un pronom relatif",
+     "une conjonction de coordination",
+     "une préposition"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Bien que » est suivi du subjonctif.",
+    true
+   ],
+   [
+    "Une relative complète toujours un verbe.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-18": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "❓",
+  "titre": "Grammaire : interrogation et négation",
+  "video": "",
+  "cours": [
+   "L'interrogation est totale quand on répond par oui ou non, partielle quand elle porte sur un élément.",
+   "Elle peut être directe ou indirecte, cette dernière sans point d'interrogation ni inversion dans l'usage soigné.",
+   "La négation totale porte sur toute la phrase, la partielle sur un élément (personne, rien, jamais).",
+   "La tournure « ne… que » exprime la restriction, non une véritable négation."
+  ],
+  "cartes": [
+   [
+    "« Viens-tu ? » : interrogation totale ou partielle ?",
+    "Totale"
+   ],
+   [
+    "« Je me demande où il est » : type ?",
+    "Interrogative indirecte partielle"
+   ],
+   [
+    "Valeur de « il ne lit que des romans » ?",
+    "La restriction"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Personne n'est venu » contient une négation",
+    [
+     "totale",
+     "partielle",
+     "restrictive"
+    ],
+    1
+   ],
+   [
+    "Une interrogation qui n'attend pas de réponse est",
+    [
+     "indirecte",
+     "partielle",
+     "rhétorique"
+    ],
+    2
+   ],
+   [
+    "« Il ne vient pas » est une négation",
+    [
+     "restrictive",
+     "totale",
+     "explétive"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le « ne » explétif a une valeur négative forte.",
+    false
+   ],
+   [
+    "L'interrogative indirecte est une subordonnée.",
+    true
+   ]
+  ]
+ },
+ "1re-francais-19": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "📝",
+  "titre": "Méthode : commentaire et dissertation",
+  "video": "",
+  "cours": [
+   "Le commentaire propose une interprétation organisée d'un texte à partir de procédés précis.",
+   "La dissertation construit une réflexion argumentée sur une question liée à une œuvre et à son parcours.",
+   "L'introduction présente le sujet, pose une problématique et annonce le plan.",
+   "Chaque argument s'appuie sur des exemples analysés, et la conclusion répond à la problématique."
+  ],
+  "cartes": [
+   [
+    "Durée de l'écrit de français ?",
+    "4 heures"
+   ],
+   [
+    "Qu'est-ce qu'une problématique ?",
+    "La question directrice du devoir"
+   ],
+   [
+    "À éviter dans un commentaire ?",
+    "La paraphrase"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'écrit du bac propose au choix",
+    [
+     "dictée ou QCM",
+     "commentaire ou dissertation",
+     "exposé ou dessin"
+    ],
+    1
+   ],
+   [
+    "Dans un commentaire, une figure de style doit être",
+    [
+     "seulement nommée",
+     "ignorée",
+     "analysée pour son effet"
+    ],
+    2
+   ],
+   [
+    "La conclusion doit",
+    [
+     "introduire un long argument neuf",
+     "recopier le sujet seul",
+     "répondre à la problématique"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La dissertation en voie générale porte sur une œuvre au programme.",
+    true
+   ],
+   [
+    "L'introduction est facultative.",
+    false
+   ]
+  ]
+ },
+ "1re-francais-20": {
+  "niveau": "1re",
+  "nom": "Français",
+  "icone": "🎤",
+  "titre": "Méthode : l'oral",
+  "video": "",
+  "cours": [
+   "L'épreuve orale dure vingt minutes, précédées de trente minutes de préparation.",
+   "La première partie comprend lecture à voix haute, explication linéaire et question de grammaire.",
+   "La seconde est un entretien sur une œuvre choisie par le candidat.",
+   "Une lecture expressive et une explication suivant le mouvement du texte sont valorisées."
+  ],
+  "cartes": [
+   [
+    "Durée de préparation ?",
+    "30 minutes"
+   ],
+   [
+    "Qu'est-ce qu'une explication linéaire ?",
+    "Une analyse qui suit l'ordre du texte"
+   ],
+   [
+    "Sur quoi porte l'entretien ?",
+    "Une œuvre choisie par le candidat"
+   ]
+  ],
+  "qcm": [
+   [
+    "Durée de passage à l'oral :",
+    [
+     "1 heure",
+     "20 minutes",
+     "5 minutes"
+    ],
+    1
+   ],
+   [
+    "La question de grammaire porte sur",
+    [
+     "un élément du texte expliqué",
+     "l'histoire de France",
+     "une langue étrangère"
+    ],
+    0
+   ],
+   [
+    "La lecture à voix haute est",
+    [
+     "interdite",
+     "facultative et non évaluée",
+     "notée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le descriptif des textes étudiés est pris en compte pour l'interrogation.",
+    true
+   ],
+   [
+    "Le candidat choisit librement le texte qu'on lui fait expliquer le jour même.",
+    false
+   ]
+  ]
+ }
+}

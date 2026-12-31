@@ -1,0 +1,794 @@
+{
+ "4e-physique-chimie-1": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🧊",
+  "titre": "États de la matière et changements d'état",
+  "video": "",
+  "cours": [
+   "La matière existe notamment à l'état solide, liquide ou gazeux.",
+   "Lors d'un changement d'état, la masse se conserve mais le volume peut varier.",
+   "Un corps pur change d'état à température constante sous pression donnée.",
+   "Sous la pression atmosphérique normale, l'eau pure bout à 100 °C et gèle à 0 °C."
+  ],
+  "cartes": [
+   [
+    "Passage de solide à liquide ?",
+    "La fusion"
+   ],
+   [
+    "Passage de gaz à liquide ?",
+    "La liquéfaction"
+   ],
+   [
+    "Température d'ébullition de l'eau pure à pression normale ?",
+    "100 °C"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quand l'eau gèle, sa masse :",
+    [
+     "augmente",
+     "se conserve",
+     "s'annule"
+    ],
+    1
+   ],
+   [
+    "La vaporisation est le passage :",
+    [
+     "liquide → gaz",
+     "gaz → solide",
+     "solide → liquide"
+    ],
+    0
+   ],
+   [
+    "Les molécules d'un gaz sont :",
+    [
+     "immobiles et ordonnées",
+     "collées en un seul bloc",
+     "dispersées et agitées"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La glace occupe un volume plus grand que la même masse d'eau liquide.",
+    true
+   ],
+   [
+    "La dissolution du sucre est une fusion.",
+    false
+   ]
+  ]
+ },
+ "4e-physique-chimie-2": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "⚖️",
+  "titre": "Masse volumique",
+  "video": "",
+  "cours": [
+   "La masse volumique d'un corps est ρ = m ÷ V.",
+   "Elle s'exprime par exemple en kg/m³ ou en g/cm³.",
+   "L'eau liquide a une masse volumique d'environ 1 000 kg/m³, soit 1 g/mL.",
+   "Elle aide à identifier une substance."
+  ],
+  "cartes": [
+   [
+    "Formule de la masse volumique ?",
+    "ρ = m / V"
+   ],
+   [
+    "Masse d'un litre d'eau ?",
+    "Environ 1 kg"
+   ],
+   [
+    "Instrument pour mesurer un volume de liquide ?",
+    "Une éprouvette graduée"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un objet de 54 g et 20 cm³ a une masse volumique de :",
+    [
+     "1 080 g/cm³",
+     "0,37 g/cm³",
+     "2,7 g/cm³"
+    ],
+    2
+   ],
+   [
+    "Une huile moins dense que l'eau et non miscible :",
+    [
+     "coule au fond",
+     "flotte au-dessus",
+     "se dissout entièrement"
+    ],
+    1
+   ],
+   [
+    "Masse de 50 cm³ d'un matériau à 8 g/cm³ :",
+    [
+     "400 g",
+     "6,25 g",
+     "58 g"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "1 g/cm³ équivaut à 1 000 kg/m³.",
+    true
+   ],
+   [
+    "La masse volumique d'un matériau double si l'on prend un échantillon deux fois plus gros.",
+    false
+   ]
+  ]
+ },
+ "4e-physique-chimie-3": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🥤",
+  "titre": "Mélanges, solubilité et séparation",
+  "video": "",
+  "cours": [
+   "Un mélange homogène ne laisse pas distinguer ses constituants à l'œil nu.",
+   "Dans une dissolution, le soluté se disperse dans le solvant et la masse totale se conserve.",
+   "La solubilité est la masse maximale de soluté dissous par litre de solvant à une température donnée.",
+   "Filtration, décantation, évaporation et distillation séparent des constituants."
+  ],
+  "cartes": [
+   [
+    "Mélange saturé : définition ?",
+    "Le solvant ne peut plus dissoudre le soluté"
+   ],
+   [
+    "Technique pour retenir un solide en suspension ?",
+    "La filtration"
+   ],
+   [
+    "Liquides qui ne se mélangent pas ?",
+    "Non miscibles"
+   ]
+  ],
+  "qcm": [
+   [
+    "10 g de sel dissous dans 100 g d'eau donnent une solution de masse :",
+    [
+     "110 g",
+     "100 g",
+     "90 g"
+    ],
+    0
+   ],
+   [
+    "Pour récupérer le sel d'une eau salée :",
+    [
+     "on filtre simplement",
+     "on décante une seconde",
+     "on évapore l'eau"
+    ],
+    2
+   ],
+   [
+    "L'eau et l'huile sont :",
+    [
+     "miscibles",
+     "non miscibles",
+     "des corps identiques"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une eau limpide est forcément pure.",
+    false
+   ],
+   [
+    "L'air est un mélange de gaz.",
+    true
+   ]
+  ]
+ },
+ "4e-physique-chimie-4": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "⚛️",
+  "titre": "Atomes et molécules",
+  "video": "",
+  "cours": [
+   "La matière est constituée d'atomes, qui peuvent s'assembler en molécules.",
+   "Chaque élément a un symbole : H pour l'hydrogène, O pour l'oxygène, C pour le carbone, N pour l'azote.",
+   "La formule H₂O indique deux atomes d'hydrogène et un atome d'oxygène.",
+   "L'air contient environ 78 % de diazote et 21 % de dioxygène en volume."
+  ],
+  "cartes": [
+   [
+    "Formule du dioxyde de carbone ?",
+    "CO₂"
+   ],
+   [
+    "Formule du dioxygène ?",
+    "O₂"
+   ],
+   [
+    "Formule du méthane ?",
+    "CH₄"
+   ]
+  ],
+  "qcm": [
+   [
+    "Nombre total d'atomes dans CH₄ :",
+    [
+     "4",
+     "5",
+     "2"
+    ],
+    1
+   ],
+   [
+    "Le symbole du fer est :",
+    [
+     "Fe",
+     "F",
+     "Fr"
+    ],
+    0
+   ],
+   [
+    "Gaz le plus abondant dans l'air :",
+    [
+     "le dioxygène",
+     "le dioxyde de carbone",
+     "le diazote"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La molécule d'eau contient trois atomes.",
+    true
+   ],
+   [
+    "Co et CO désignent la même chose.",
+    false
+   ]
+  ]
+ },
+ "4e-physique-chimie-5": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🔥",
+  "titre": "Les transformations chimiques",
+  "video": "",
+  "cours": [
+   "Lors d'une transformation chimique, des réactifs disparaissent et des produits se forment.",
+   "Les atomes se conservent : ils se réarrangent, donc la masse totale se conserve.",
+   "La combustion complète du carbone s'écrit C + O₂ → CO₂.",
+   "Une équation chimique doit être équilibrée."
+  ],
+  "cartes": [
+   [
+    "Équation de la combustion complète du méthane ?",
+    "CH₄ + 2 O₂ → CO₂ + 2 H₂O"
+   ],
+   [
+    "Gaz qui trouble l'eau de chaux ?",
+    "Le dioxyde de carbone"
+   ],
+   [
+    "Substances présentes avant la réaction ?",
+    "Les réactifs"
+   ]
+  ],
+  "qcm": [
+   [
+    "Équation équilibrée :",
+    [
+     "H₂ + O₂ → H₂O",
+     "H₂ + O → H₂O₂",
+     "2 H₂ + O₂ → 2 H₂O"
+    ],
+    2
+   ],
+   [
+    "12 g de carbone réagissent entièrement avec 32 g de dioxygène. Masse de CO₂ :",
+    [
+     "20 g",
+     "44 g",
+     "32 g"
+    ],
+    1
+   ],
+   [
+    "Une combustion incomplète peut produire un gaz très toxique :",
+    [
+     "le monoxyde de carbone",
+     "le diazote",
+     "l'hélium"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'ébullition de l'eau est une transformation chimique.",
+    false
+   ],
+   [
+    "La masse se conserve lors d'une réaction en système fermé.",
+    true
+   ]
+  ]
+ },
+ "4e-physique-chimie-6": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🏎️",
+  "titre": "Mouvement et vitesse",
+  "video": "",
+  "cours": [
+   "Le mouvement d'un objet se décrit par rapport à un référentiel.",
+   "La trajectoire peut être rectiligne, circulaire ou quelconque.",
+   "La vitesse moyenne vaut v = d ÷ t.",
+   "Un mouvement est uniforme si la valeur de la vitesse est constante, accéléré si elle augmente."
+  ],
+  "cartes": [
+   [
+    "Unité SI de vitesse ?",
+    "Le mètre par seconde (m/s)"
+   ],
+   [
+    "Mouvement dont la vitesse diminue ?",
+    "Ralenti"
+   ],
+   [
+    "Vitesse : 100 m en 20 s ?",
+    "5 m/s"
+   ]
+  ],
+  "qcm": [
+   [
+    "72 km/h correspond à :",
+    [
+     "20 m/s",
+     "72 m/s",
+     "7,2 m/s"
+    ],
+    0
+   ],
+   [
+    "Un passager assis dans un train qui roule est immobile par rapport :",
+    [
+     "au quai",
+     "aux rails",
+     "au train"
+    ],
+    2
+   ],
+   [
+    "Une nacelle de grande roue a une trajectoire :",
+    [
+     "rectiligne",
+     "circulaire",
+     "nulle vue du sol"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mouvement dépend du référentiel.",
+    true
+   ],
+   [
+    "Un mouvement uniforme est forcément rectiligne.",
+    false
+   ]
+  ]
+ },
+ "4e-physique-chimie-7": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🧲",
+  "titre": "Interactions et forces",
+  "video": "",
+  "cours": [
+   "Une action mécanique peut mettre en mouvement, modifier un mouvement ou déformer.",
+   "Elle est de contact ou à distance.",
+   "Une force se représente par un segment fléché : point d'application, direction, sens et valeur en newtons.",
+   "Lorsque deux corps interagissent, chacun agit sur l'autre."
+  ],
+  "cartes": [
+   [
+    "Unité d'une force ?",
+    "Le newton (N)"
+   ],
+   [
+    "Appareil de mesure d'une force ?",
+    "Un dynamomètre"
+   ],
+   [
+    "Exemple d'action à distance ?",
+    "L'attraction d'un aimant"
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est une action à distance ?",
+    [
+     "Un pied frappant un ballon",
+     "L'action de la Terre sur une pomme qui tombe",
+     "Une main poussant une porte"
+    ],
+    1
+   ],
+   [
+    "Le poids est dirigé :",
+    [
+     "verticalement vers le bas",
+     "horizontalement",
+     "vers le haut"
+    ],
+    0
+   ],
+   [
+    "Une force n'est pas entièrement décrite par sa valeur, il faut aussi :",
+    [
+     "sa couleur",
+     "sa température",
+     "sa direction et son sens"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La Lune et la Terre s'attirent mutuellement.",
+    true
+   ],
+   [
+    "La force se mesure en kilogrammes.",
+    false
+   ]
+  ]
+ },
+ "4e-physique-chimie-8": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🔋",
+  "titre": "L'énergie et ses conversions",
+  "video": "",
+  "cours": [
+   "L'énergie existe sous différentes formes : cinétique, potentielle, thermique, chimique ou électrique.",
+   "Elle se conserve : elle est transférée ou convertie, pas créée.",
+   "Une partie est souvent dissipée sous forme thermique.",
+   "La puissance est l'énergie transférée par unité de temps : P = E ÷ t."
+  ],
+  "cartes": [
+   [
+    "Unité d'énergie du Système international ?",
+    "Le joule (J)"
+   ],
+   [
+    "Énergie liée au mouvement ?",
+    "Énergie cinétique"
+   ],
+   [
+    "Unité de puissance ?",
+    "Le watt (W)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un panneau photovoltaïque convertit l'énergie lumineuse en :",
+    [
+     "énergie nucléaire",
+     "énergie chimique du charbon",
+     "énergie électrique"
+    ],
+    2
+   ],
+   [
+    "Un appareil de 100 W fonctionnant 10 s reçoit :",
+    [
+     "10 J",
+     "1 000 J",
+     "110 J"
+    ],
+    1
+   ],
+   [
+    "Source d'énergie renouvelable :",
+    [
+     "le vent",
+     "le charbon",
+     "l'uranium"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une lampe convertit toute l'électricité en lumière.",
+    false
+   ],
+   [
+    "Une pile stocke de l'énergie chimique.",
+    true
+   ]
+  ]
+ },
+ "4e-physique-chimie-9": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "💡",
+  "titre": "Les circuits électriques",
+  "video": "",
+  "cours": [
+   "Le courant circule dans une boucle fermée contenant un générateur.",
+   "En série, l'intensité est la même partout ; en dérivation, elle se répartit entre les branches.",
+   "En série, la tension du générateur se partage entre les récepteurs ; en dérivation, les branches ont la même tension.",
+   "L'ampèremètre se branche en série et le voltmètre en dérivation."
+  ],
+  "cartes": [
+   [
+    "Unité de l'intensité ?",
+    "L'ampère (A)"
+   ],
+   [
+    "Unité de la tension ?",
+    "Le volt (V)"
+   ],
+   [
+    "Qu'est-ce qu'un court-circuit ?",
+    "La liaison directe des bornes d'un dipôle par un fil"
+   ]
+  ],
+  "qcm": [
+   [
+    "Circuit en série : 0,2 A sortent du générateur, intensité dans la 2e lampe :",
+    [
+     "0,2 A",
+     "0,1 A",
+     "0,4 A"
+    ],
+    0
+   ],
+   [
+    "Deux branches parcourues par 0,3 A et 0,5 A : intensité principale",
+    [
+     "0,2 A",
+     "0,15 A",
+     "0,8 A"
+    ],
+    2
+   ],
+   [
+    "Pour mesurer une tension, on branche le voltmètre :",
+    [
+     "en série",
+     "en dérivation",
+     "sans le relier"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un court-circuit du générateur peut provoquer un échauffement dangereux.",
+    true
+   ],
+   [
+    "En série, si une lampe grille, les autres restent allumées.",
+    false
+   ]
+  ]
+ },
+ "4e-physique-chimie-10": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🔌",
+  "titre": "La résistance et la loi d'Ohm",
+  "video": "",
+  "cours": [
+   "Une résistance limite l'intensité du courant.",
+   "La loi d'Ohm s'écrit U = R × I.",
+   "U est en volts, R en ohms et I en ampères.",
+   "La caractéristique d'un conducteur ohmique est une droite passant par l'origine."
+  ],
+  "cartes": [
+   [
+    "Unité de résistance ?",
+    "L'ohm (Ω)"
+   ],
+   [
+    "Calculer U si R = 100 Ω et I = 0,05 A",
+    "5 V"
+   ],
+   [
+    "Appareil mesurant une résistance ?",
+    "Un ohmmètre"
+   ]
+  ],
+  "qcm": [
+   [
+    "U = 12 V et I = 0,5 A : R =",
+    [
+     "6 Ω",
+     "24 Ω",
+     "12,5 Ω"
+    ],
+    1
+   ],
+   [
+    "U = 6 V et R = 30 Ω : I =",
+    [
+     "0,2 A",
+     "5 A",
+     "180 A"
+    ],
+    0
+   ],
+   [
+    "À tension fixe, si R augmente, I :",
+    [
+     "augmente",
+     "reste constante",
+     "diminue"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La loi d'Ohm s'écrit I = U × R.",
+    false
+   ],
+   [
+    "Un conducteur ohmique s'échauffe quand un courant le traverse.",
+    true
+   ]
+  ]
+ },
+ "4e-physique-chimie-11": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🔦",
+  "titre": "La lumière",
+  "video": "",
+  "cours": [
+   "La lumière se propage en ligne droite dans un milieu transparent et homogène.",
+   "Dans le vide, sa vitesse est d'environ 300 000 km/s.",
+   "Une source primaire produit de la lumière ; un objet diffusant renvoie celle qu'il reçoit.",
+   "On voit un objet quand de la lumière venant de lui entre dans l'œil."
+  ],
+  "cartes": [
+   [
+    "Vitesse de la lumière dans le vide ?",
+    "Environ 300 000 km/s"
+   ],
+   [
+    "La Lune est-elle une source primaire ?",
+    "Non, elle diffuse la lumière du Soleil"
+   ],
+   [
+    "Distance parcourue par la lumière en un an ?",
+    "Une année-lumière"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'année-lumière est une unité de :",
+    [
+     "durée",
+     "vitesse",
+     "distance"
+    ],
+    2
+   ],
+   [
+    "Une ombre s'explique par :",
+    [
+     "la dissolution",
+     "la propagation rectiligne",
+     "la loi d'Ohm"
+    ],
+    1
+   ],
+   [
+    "La lumière du Soleil met pour nous parvenir environ :",
+    [
+     "8 minutes",
+     "8 secondes",
+     "8 heures"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La lumière peut traverser le vide.",
+    true
+   ],
+   [
+    "Nos yeux envoient des rayons pour voir les objets.",
+    false
+   ]
+  ]
+ },
+ "4e-physique-chimie-12": {
+  "niveau": "4e",
+  "nom": "Physique-chimie",
+  "icone": "🔊",
+  "titre": "Signaux sonores et communication",
+  "video": "",
+  "cours": [
+   "Un son est produit par une vibration et a besoin d'un milieu matériel pour se propager.",
+   "Dans l'air, sa vitesse est d'environ 340 m/s.",
+   "La fréquence, en hertz, détermine la hauteur du son.",
+   "L'oreille humaine perçoit environ de 20 Hz à 20 000 Hz."
+  ],
+  "cartes": [
+   [
+    "Le son se propage-t-il dans le vide ?",
+    "Non"
+   ],
+   [
+    "Sons au-dessus de 20 000 Hz ?",
+    "Des ultrasons"
+   ],
+   [
+    "Unité du niveau sonore ?",
+    "Le décibel (dB)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un son aigu a une fréquence :",
+    [
+     "élevée",
+     "nulle",
+     "faible"
+    ],
+    0
+   ],
+   [
+    "Distance parcourue par le son dans l'air en 3 s :",
+    [
+     "environ 340 m",
+     "environ 900 km",
+     "environ 1 km"
+    ],
+    2
+   ],
+   [
+    "Les infrasons ont une fréquence :",
+    [
+     "supérieure à 20 kHz",
+     "inférieure à 20 Hz",
+     "égale à 340 Hz"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le son va plus vite dans l'eau que dans l'air.",
+    true
+   ],
+   [
+    "Un son très intense est sans danger s'il est agréable.",
+    false
+   ]
+  ]
+ }
+}

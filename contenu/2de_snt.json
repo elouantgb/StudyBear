@@ -1,0 +1,464 @@
+{
+ "2de-snt-1": {
+  "niveau": "2de",
+  "nom": "SNT",
+  "icone": "💻",
+  "titre": "Internet",
+  "video": "",
+  "cours": [
+   "Internet est un réseau mondial qui relie de nombreux réseaux.",
+   "Les données sont découpées en paquets acheminés par des routeurs.",
+   "Le protocole IP gère l'adressage et le protocole TCP assure la fiabilité du transport.",
+   "Le DNS associe les noms de domaine aux adresses IP."
+  ],
+  "cartes": [
+   [
+    "Que signifie IP ?",
+    "Internet Protocol."
+   ],
+   [
+    "Qu'est-ce qu'une adresse IPv4 ?",
+    "Une adresse sur 32 bits, écrite en quatre nombres de 0 à 255."
+   ],
+   [
+    "Qu'est-ce qu'un réseau pair-à-pair ?",
+    "Un réseau où chaque machine peut être à la fois cliente et serveuse."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel service traduit un nom de domaine en adresse IP ?",
+    [
+     "Le GPS",
+     "Le DNS",
+     "Le HTML"
+    ],
+    1
+   ],
+   [
+    "Quel protocole vérifie la bonne réception des paquets ?",
+    [
+     "HTML",
+     "CSS",
+     "TCP"
+    ],
+    2
+   ],
+   [
+    "Une adresse IPv6 est codée sur :",
+    [
+     "128 bits",
+     "8 bits",
+     "32 bits"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les paquets d'un même message peuvent emprunter des chemins différents.",
+    true
+   ],
+   [
+    "Internet et le Web désignent exactement la même chose.",
+    false
+   ]
+  ]
+ },
+ "2de-snt-2": {
+  "niveau": "2de",
+  "nom": "SNT",
+  "icone": "💻",
+  "titre": "Le Web",
+  "video": "",
+  "cours": [
+   "Le Web est un ensemble de pages reliées par des hyperliens, accessible par Internet.",
+   "Il a été inventé vers 1989 par Tim Berners-Lee au CERN.",
+   "HTML structure le contenu d'une page et CSS définit sa mise en forme.",
+   "Le navigateur envoie des requêtes HTTP ou HTTPS à un serveur."
+  ],
+  "cartes": [
+   [
+    "Que signifie URL ?",
+    "Uniform Resource Locator : l'adresse d'une ressource sur le Web."
+   ],
+   [
+    "À quoi sert le S de HTTPS ?",
+    "Il indique que les échanges sont chiffrés."
+   ],
+   [
+    "Qu'est-ce qu'un cookie ?",
+    "Un petit fichier ou enregistrement déposé par un site dans le navigateur."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel langage sert à la mise en forme d'une page ?",
+    [
+     "CSS",
+     "HTTP",
+     "SQL"
+    ],
+    0
+   ],
+   [
+    "Un moteur de recherche :",
+    [
+     "héberge tout le Web",
+     "indexe des pages et les classe",
+     "remplace le navigateur"
+    ],
+    1
+   ],
+   [
+    "La balise HTML d'un lien est :",
+    [
+     "p",
+     "img",
+     "a"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La navigation privée ne rend pas anonyme sur Internet.",
+    true
+   ],
+   [
+    "Le Web a été inventé dans les années 1950.",
+    false
+   ]
+  ]
+ },
+ "2de-snt-3": {
+  "niveau": "2de",
+  "nom": "SNT",
+  "icone": "💻",
+  "titre": "Les réseaux sociaux",
+  "video": "",
+  "cours": [
+   "Un réseau social permet de créer un profil, des liens et de partager des contenus.",
+   "Il peut être représenté par un graphe dont les sommets sont les personnes et les arêtes les relations.",
+   "Des algorithmes sélectionnent les contenus affichés à partir des traces des utilisateurs.",
+   "Le cyberharcèlement est un délit, et le numéro 3018 aide les victimes."
+  ],
+  "cartes": [
+   [
+    "Que signifie « petit monde » ?",
+    "Dans de grands réseaux, deux personnes sont souvent reliées par peu d'intermédiaires."
+   ],
+   [
+    "Comment les réseaux sociaux gratuits se financent-ils surtout ?",
+    "Par la publicité ciblée."
+   ],
+   [
+    "Quelle est la distance entre deux sommets d'un graphe ?",
+    "Le nombre d'arêtes du plus court chemin entre eux."
+   ]
+  ],
+  "qcm": [
+   [
+    "Le diamètre d'un graphe est :",
+    [
+     "la plus grande des distances entre deux sommets",
+     "la plus petite distance",
+     "le nombre de sommets"
+    ],
+    0
+   ],
+   [
+    "En France, l'âge en dessous duquel l'accord parental est requis pour consentir seul au traitement de ses données est :",
+    [
+     "21 ans",
+     "10 ans",
+     "15 ans"
+    ],
+    2
+   ],
+   [
+    "Le numéro contre les violences numériques est :",
+    [
+     "le 1014",
+     "le 3018",
+     "le 3615"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les « bulles de filtre » peuvent limiter la diversité des informations vues.",
+    true
+   ],
+   [
+    "Un contenu supprimé disparaît toujours de tous les appareils.",
+    false
+   ]
+  ]
+ },
+ "2de-snt-4": {
+  "niveau": "2de",
+  "nom": "SNT",
+  "icone": "💻",
+  "titre": "Les données structurées",
+  "video": "",
+  "cours": [
+   "Une donnée est une description élémentaire, souvent organisée en tables.",
+   "Une ligne décrit un objet et une colonne correspond à un descripteur.",
+   "Le format CSV enregistre des tables sous forme de texte avec des séparateurs.",
+   "Les métadonnées décrivent d'autres données, et le RGPD protège les données personnelles."
+  ],
+  "cartes": [
+   [
+    "Que signifie CSV ?",
+    "Comma-Separated Values."
+   ],
+   [
+    "Qu'est-ce qu'une donnée personnelle ?",
+    "Une information se rapportant à une personne identifiée ou identifiable."
+   ],
+   [
+    "Qu'est-ce que l'open data ?",
+    "La mise à disposition libre de données, notamment publiques."
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien d'octets contient 1 ko ?",
+    [
+     "1 000",
+     "8",
+     "100"
+    ],
+    0
+   ],
+   [
+    "Quel organisme français protège les données personnelles ?",
+    [
+     "L'Arcom",
+     "L'INSEE",
+     "La CNIL"
+    ],
+    2
+   ],
+   [
+    "Dans une table, un descripteur correspond à :",
+    [
+     "un fichier",
+     "une colonne",
+     "une ligne"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La date et le lieu d'une photo peuvent figurer dans ses métadonnées.",
+    true
+   ],
+   [
+    "Un octet contient 10 bits.",
+    false
+   ]
+  ]
+ },
+ "2de-snt-5": {
+  "niveau": "2de",
+  "nom": "SNT",
+  "icone": "💻",
+  "titre": "Localisation, cartographie et mobilité",
+  "video": "",
+  "cours": [
+   "Un système de navigation par satellites permet de calculer une position.",
+   "Le récepteur mesure les durées de trajet de signaux émis par au moins quatre satellites.",
+   "GPS est le système américain et Galileo le système européen.",
+   "Les cartes numériques superposent des couches d'informations."
+  ],
+  "cartes": [
+   [
+    "Quelles sont les deux coordonnées géographiques principales ?",
+    "La latitude et la longitude."
+   ],
+   [
+    "Quel format texte les récepteurs GPS utilisent-ils pour transmettre les positions ?",
+    "La norme NMEA 0183."
+   ],
+   [
+    "Qu'est-ce qu'OpenStreetMap ?",
+    "Une carte mondiale collaborative et libre."
+   ]
+  ],
+  "qcm": [
+   [
+    "Le système européen de navigation s'appelle :",
+    [
+     "BeiDou",
+     "GLONASS",
+     "Galileo"
+    ],
+    2
+   ],
+   [
+    "La position est obtenue par :",
+    [
+     "compression",
+     "trilatération",
+     "photosynthèse"
+    ],
+    1
+   ],
+   [
+    "Combien de satellites au moins pour une position précise en trois dimensions ?",
+    [
+     "4",
+     "2",
+     "1"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un récepteur GPS reçoit des signaux sans avoir besoin d'en envoyer aux satellites.",
+    true
+   ],
+   [
+    "La latitude mesure l'angle par rapport au méridien de Greenwich.",
+    false
+   ]
+  ]
+ },
+ "2de-snt-6": {
+  "niveau": "2de",
+  "nom": "SNT",
+  "icone": "💻",
+  "titre": "Informatique embarquée et objets connectés",
+  "video": "",
+  "cours": [
+   "Un système embarqué est un système informatique intégré à un appareil pour une tâche précise.",
+   "Des capteurs acquièrent des informations et des actionneurs agissent sur l'environnement.",
+   "Un programme traite les données et commande les actions.",
+   "Les objets connectés posent des questions de sécurité et de vie privée."
+  ],
+  "cartes": [
+   [
+    "Citez un capteur.",
+    "Un capteur de température, de lumière ou de distance."
+   ],
+   [
+    "Citez un actionneur.",
+    "Un moteur, une LED ou un haut-parleur."
+   ],
+   [
+    "Que signifie IHM ?",
+    "Interface homme-machine."
+   ]
+  ],
+  "qcm": [
+   [
+    "Un bouton poussoir est :",
+    [
+     "un capteur",
+     "un actionneur",
+     "un serveur"
+    ],
+    0
+   ],
+   [
+    "Lequel est un actionneur ?",
+    [
+     "Un thermomètre",
+     "Un microphone",
+     "Un moteur"
+    ],
+    2
+   ],
+   [
+    "Un système embarqué se trouve par exemple dans :",
+    [
+     "une feuille de papier",
+     "un lave-linge",
+     "un marteau simple"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une voiture moderne contient de nombreux systèmes embarqués.",
+    true
+   ],
+   [
+    "Un actionneur sert à mesurer une grandeur physique.",
+    false
+   ]
+  ]
+ },
+ "2de-snt-7": {
+  "niveau": "2de",
+  "nom": "SNT",
+  "icone": "💻",
+  "titre": "La photographie numérique",
+  "video": "",
+  "cours": [
+   "Une image numérique est une grille de pixels.",
+   "En représentation RVB, chaque pixel combine des intensités de rouge, vert et bleu.",
+   "La définition est le nombre total de pixels, la résolution le nombre de pixels par unité de longueur.",
+   "Le capteur convertit la lumière en signaux, puis des algorithmes construisent l'image."
+  ],
+  "cartes": [
+   [
+    "Combien de valeurs possède chaque composante RVB codée sur 8 bits ?",
+    "256, de 0 à 255."
+   ],
+   [
+    "Quelle est la définition d'une image de 1 920 × 1 080 pixels ?",
+    "2 073 600 pixels."
+   ],
+   [
+    "Que sont les données EXIF ?",
+    "Les métadonnées d'une photo : appareil, réglages, date, parfois lieu."
+   ]
+  ],
+  "qcm": [
+   [
+    "Le code RVB (255, 255, 255) donne :",
+    [
+     "du blanc",
+     "du noir",
+     "du rouge"
+    ],
+    0
+   ],
+   [
+    "Une image de 100 × 100 pixels sur 24 bits, sans compression, pèse :",
+    [
+     "10 000 octets",
+     "240 000 octets",
+     "30 000 octets"
+    ],
+    2
+   ],
+   [
+    "Le code (255, 0, 0) correspond au :",
+    [
+     "bleu",
+     "rouge",
+     "vert"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le format JPEG compresse généralement l'image avec perte.",
+    true
+   ],
+   [
+    "La définition d'une image est le nombre de couleurs de l'écran.",
+    false
+   ]
+  ]
+ }
+}

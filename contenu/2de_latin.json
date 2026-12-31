@@ -1,0 +1,530 @@
+{
+ "2de-latin-1": {
+  "niveau": "2de",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "Les cas et les deux premières déclinaisons",
+  "video": "",
+  "cours": [
+   "En latin, la terminaison d'un nom indique son cas, donc sa fonction.",
+   "Les six cas sont le nominatif, le vocatif, l'accusatif, le génitif, le datif et l'ablatif.",
+   "La première déclinaison suit le modèle rosa, rosae, surtout au féminin.",
+   "La deuxième déclinaison suit notamment dominus, domini et templum, templi."
+  ],
+  "cartes": [
+   [
+    "Quelle est la fonction principale du nominatif ?",
+    "Sujet et attribut du sujet."
+   ],
+   [
+    "Quelle est la fonction principale de l'accusatif ?",
+    "Complément d'objet direct."
+   ],
+   [
+    "Qu'indique le génitif ?",
+    "Le complément du nom."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel est l'accusatif singulier de « rosa » ?",
+    [
+     "rosae",
+     "rosam",
+     "rosas"
+    ],
+    1
+   ],
+   [
+    "Quel est le génitif singulier de « dominus » ?",
+    [
+     "domini",
+     "domino",
+     "dominum"
+    ],
+    0
+   ],
+   [
+    "Le datif sert principalement à exprimer :",
+    [
+     "le sujet",
+     "l'apostrophe",
+     "le complément d'attribution"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Au neutre, le nominatif et l'accusatif sont identiques.",
+    true
+   ],
+   [
+    "Le latin possède des articles définis.",
+    false
+   ]
+  ]
+ },
+ "2de-latin-2": {
+  "niveau": "2de",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "La troisième déclinaison et les adjectifs",
+  "video": "",
+  "cours": [
+   "La troisième déclinaison se reconnaît au génitif singulier en -is.",
+   "Elle contient des noms masculins, féminins et neutres.",
+   "On apprend chaque nom avec son nominatif et son génitif, comme rex, regis.",
+   "L'adjectif s'accorde avec le nom en genre, en nombre et en cas."
+  ],
+  "cartes": [
+   [
+    "Quel est le génitif de « rex » ?",
+    "regis"
+   ],
+   [
+    "Quel est le génitif de « corpus » ?",
+    "corporis"
+   ],
+   [
+    "Comment se déclinent les adjectifs de type bonus, bona, bonum ?",
+    "Sur les deux premières déclinaisons."
+   ]
+  ],
+  "qcm": [
+   [
+    "L'accusatif singulier de « rex » est :",
+    [
+     "regem",
+     "rexum",
+     "regis"
+    ],
+    0
+   ],
+   [
+    "« Magna » s'accorde avec :",
+    [
+     "templum au singulier",
+     "dominus",
+     "puella"
+    ],
+    2
+   ],
+   [
+    "Le nominatif pluriel de « rex » est :",
+    [
+     "regi",
+     "reges",
+     "regum"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Nomen, nominis » est un nom neutre.",
+    true
+   ],
+   [
+    "Les noms de la troisième déclinaison ont un génitif singulier en -ae.",
+    false
+   ]
+  ]
+ },
+ "2de-latin-3": {
+  "niveau": "2de",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "Le verbe : présent, imparfait et futur",
+  "video": "",
+  "cours": [
+   "Un verbe latin se présente par ses temps primitifs, comme amo, amas, amare, amavi, amatum.",
+   "Les terminaisons personnelles actives sont -o ou -m, -s, -t, -mus, -tis, -nt.",
+   "L'imparfait se reconnaît à -ba-, comme amabam.",
+   "Le pronom sujet n'est généralement pas exprimé."
+  ],
+  "cartes": [
+   [
+    "Que signifie « amamus » ?",
+    "Nous aimons."
+   ],
+   [
+    "Quel est l'infinitif de « sum » ?",
+    "esse"
+   ],
+   [
+    "Que signifie « erat » ?",
+    "Il ou elle était."
+   ]
+  ],
+  "qcm": [
+   [
+    "« Amabant » signifie :",
+    [
+     "ils aimeront",
+     "nous aimons",
+     "ils aimaient"
+    ],
+    2
+   ],
+   [
+    "La deuxième personne du pluriel de « sum » au présent est :",
+    [
+     "estis",
+     "sunt",
+     "sumus"
+    ],
+    0
+   ],
+   [
+    "« Amabo » est au :",
+    [
+     "parfait",
+     "futur",
+     "imparfait"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Videt » signifie « il voit ».",
+    true
+   ],
+   [
+    "La terminaison -mus désigne la troisième personne du pluriel.",
+    false
+   ]
+  ]
+ },
+ "2de-latin-4": {
+  "niveau": "2de",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "Le parfait et la traduction",
+  "video": "",
+  "cours": [
+   "Le parfait exprime une action achevée et se traduit souvent par un passé simple ou composé.",
+   "Ses terminaisons sont -i, -isti, -it, -imus, -istis, -erunt.",
+   "Il se forme sur le radical du parfait donné par les temps primitifs.",
+   "Pour traduire, on repère d'abord le verbe puis les cas des noms."
+  ],
+  "cartes": [
+   [
+    "Que signifie « Veni, vidi, vici » ?",
+    "Je suis venu, j'ai vu, j'ai vaincu."
+   ],
+   [
+    "Quel est le parfait de « sum » à la première personne ?",
+    "fui"
+   ],
+   [
+    "L'ordre des mots détermine-t-il seul la fonction en latin ?",
+    "Non, ce sont surtout les cas."
+   ]
+  ],
+  "qcm": [
+   [
+    "« Amaverunt » signifie :",
+    [
+     "ils ont aimé",
+     "ils aimeront",
+     "ils aimaient"
+    ],
+    0
+   ],
+   [
+    "Le parfait de « video » (je) est :",
+    [
+     "videbo",
+     "vidi",
+     "videbam"
+    ],
+    1
+   ],
+   [
+    "Dans « Puella rosam amat », le sujet est :",
+    [
+     "amat",
+     "rosam",
+     "puella"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La phrase « Dominus servum vocat » signifie « Le maître appelle l'esclave ».",
+    true
+   ],
+   [
+    "« Vici » est un présent.",
+    false
+   ]
+  ]
+ },
+ "2de-latin-5": {
+  "niveau": "2de",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "L'homme et le divin",
+  "video": "",
+  "cours": [
+   "La religion romaine est polythéiste et liée à la vie de la cité.",
+   "Les Romains ont rapproché leurs dieux de ceux des Grecs.",
+   "Les rites, prières et sacrifices visent à maintenir la paix avec les dieux, la pax deorum.",
+   "Les augures interprètent des signes, notamment le vol des oiseaux."
+  ],
+  "cartes": [
+   [
+    "Quel est le nom grec de Jupiter ?",
+    "Zeus."
+   ],
+   [
+    "Qui sont les Lares ?",
+    "Des divinités protectrices, notamment du foyer."
+   ],
+   [
+    "Que faisaient les Vestales ?",
+    "Elles entretenaient le feu sacré de Vesta."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle déesse romaine correspond à Athéna ?",
+    [
+     "Diane",
+     "Minerve",
+     "Junon"
+    ],
+    1
+   ],
+   [
+    "Le dieu de la guerre à Rome est :",
+    [
+     "Neptune",
+     "Mercure",
+     "Mars"
+    ],
+    2
+   ],
+   [
+    "Le chef de la religion publique romaine porte le titre de :",
+    [
+     "pontifex maximus",
+     "pater patratus",
+     "tribun de la plèbe"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Vénus correspond à la déesse grecque Aphrodite.",
+    true
+   ],
+   [
+    "La religion romaine traditionnelle était monothéiste.",
+    false
+   ]
+  ]
+ },
+ "2de-latin-6": {
+  "niveau": "2de",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "Soi-même et l'autre : société et altérité",
+  "video": "",
+  "cours": [
+   "La société romaine distingue les citoyens, les pérégrins, les affranchis et les esclaves.",
+   "Le paterfamilias détient une grande autorité sur sa famille.",
+   "Les Grecs puis les Romains appelaient « barbares » les peuples étrangers à leur culture.",
+   "Rome a progressivement intégré de nombreux peuples à la citoyenneté."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un affranchi ?",
+    "Un ancien esclave devenu libre."
+   ],
+   [
+    "Comment s'appelle en latin la famille au sens large sous l'autorité du père ?",
+    "La familia."
+   ],
+   [
+    "Quel vêtement est le signe du citoyen romain ?",
+    "La toge."
+   ]
+  ],
+  "qcm": [
+   [
+    "Un pérégrin est :",
+    [
+     "un esclave",
+     "un sénateur",
+     "un homme libre étranger à la citoyenneté romaine"
+    ],
+    2
+   ],
+   [
+    "Qui a mené la grande révolte d'esclaves de 73 à 71 av. J.-C. ?",
+    [
+     "Hannibal",
+     "Spartacus",
+     "Catilina"
+    ],
+    1
+   ],
+   [
+    "Le sigle SPQR désigne :",
+    [
+     "le Sénat et le peuple romain",
+     "les soldats de la garde",
+     "un temple"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les esclaves romains pouvaient être affranchis.",
+    true
+   ],
+   [
+    "Toutes les personnes vivant à Rome étaient citoyennes.",
+    false
+   ]
+  ]
+ },
+ "2de-latin-7": {
+  "niveau": "2de",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "La Méditerranée : conflits, influences et échanges",
+  "video": "",
+  "cours": [
+   "Selon la tradition, Rome est fondée en 753 av. J.-C. par Romulus.",
+   "Rome affronte Carthage au cours de trois guerres puniques.",
+   "La Méditerranée devient pour les Romains « mare nostrum », notre mer.",
+   "La culture grecque exerce une forte influence sur Rome."
+  ],
+  "cartes": [
+   [
+    "Quel général carthaginois a franchi les Alpes ?",
+    "Hannibal."
+   ],
+   [
+    "En quelle année Carthage est-elle détruite ?",
+    "146 av. J.-C."
+   ],
+   [
+    "Quel héros troyen Virgile présente-t-il comme ancêtre des Romains ?",
+    "Énée."
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a écrit « L'Énéide » ?",
+    [
+     "Virgile",
+     "Homère",
+     "Cicéron"
+    ],
+    0
+   ],
+   [
+    "Quel port sert de débouché maritime à Rome ?",
+    [
+     "Alexandrie",
+     "Athènes",
+     "Ostie"
+    ],
+    2
+   ],
+   [
+    "En 31 av. J.-C., la bataille d'Actium oppose Octave à :",
+    [
+     "Pompée",
+     "Antoine et Cléopâtre",
+     "Hannibal"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "César a mené la conquête des Gaules entre 58 et 51 av. J.-C.",
+    true
+   ],
+   [
+    "Les guerres puniques opposèrent Rome à la Perse.",
+    false
+   ]
+  ]
+ },
+ "2de-latin-8": {
+  "niveau": "2de",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "L'héritage du latin dans le français",
+  "video": "",
+  "cours": [
+   "Le français est une langue romane issue principalement du latin parlé.",
+   "L'italien, l'espagnol, le portugais et le roumain sont aussi des langues romanes.",
+   "Un même mot latin peut donner un mot populaire et un mot savant, appelés doublets.",
+   "De nombreuses expressions latines sont encore employées."
+  ],
+  "cartes": [
+   [
+    "De quel mot latin viennent « hôtel » et « hôpital » ?",
+    "hospitale"
+   ],
+   [
+    "Que signifie le radical latin « aqua » ?",
+    "L'eau."
+   ],
+   [
+    "Que signifie « carpe diem » ?",
+    "Cueille le jour, profite du présent."
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle n'est pas une langue romane ?",
+    [
+     "Le portugais",
+     "L'allemand",
+     "Le roumain"
+    ],
+    1
+   ],
+   [
+    "« Fragile » a pour doublet :",
+    [
+     "froid",
+     "frais",
+     "frêle"
+    ],
+    2
+   ],
+   [
+    "« A priori » signifie :",
+    [
+     "avant examen",
+     "après coup",
+     "mot pour mot"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mot « père » vient du latin « pater ».",
+    true
+   ],
+   [
+    "Le français est issu principalement du latin classique écrit de Cicéron.",
+    false
+   ]
+  ]
+ }
+}

@@ -1,0 +1,662 @@
+{
+ "3e-svt-1": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Chromosomes, gènes et ADN",
+  "video": "",
+  "cours": [
+   "L'information génétique est portée par les chromosomes, situés dans le noyau.",
+   "Un chromosome contient une molécule d'ADN, qui porte des gènes.",
+   "Chez l'être humain, les cellules du corps ont en général 23 paires de chromosomes.",
+   "Les différentes versions d'un gène sont des allèles."
+  ],
+  "cartes": [
+   [
+    "Nombre de chromosomes d'une cellule de peau humaine ?",
+    "46"
+   ],
+   [
+    "Qu'est-ce qu'un allèle ?",
+    "Une version d'un gène"
+   ],
+   [
+    "Chromosomes sexuels d'une femme (cas général) ?",
+    "XX"
+   ]
+  ],
+  "qcm": [
+   [
+    "La trisomie 21 correspond à :",
+    [
+     "trois chromosomes 21",
+     "21 paires de chromosomes",
+     "un chromosome 21 en moins"
+    ],
+    0
+   ],
+   [
+    "Un gène est :",
+    [
+     "une cellule entière",
+     "un organe",
+     "une portion d'ADN"
+    ],
+    2
+   ],
+   [
+    "Le caryotype montre :",
+    [
+     "les os du squelette",
+     "les chromosomes d'une cellule",
+     "le rythme cardiaque"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'ADN est présent dans le noyau des cellules.",
+    true
+   ],
+   [
+    "Les globules rouges humains possèdent un noyau.",
+    false
+   ]
+  ]
+ },
+ "3e-svt-2": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🔬",
+  "titre": "Divisions cellulaires et transmission",
+  "video": "",
+  "cours": [
+   "La mitose donne deux cellules ayant la même information génétique que la cellule de départ.",
+   "La méiose produit des cellules reproductrices à 23 chromosomes chez l'humain.",
+   "La fécondation rétablit 46 chromosomes.",
+   "Méiose et fécondation créent la diversité des individus."
+  ],
+  "cartes": [
+   [
+    "Nombre de chromosomes d'un spermatozoïde humain ?",
+    "23"
+   ],
+   [
+    "Nom de la cellule issue de la fécondation ?",
+    "La cellule-œuf"
+   ],
+   [
+    "Division qui permet la croissance ?",
+    "La mitose"
+   ]
+  ],
+  "qcm": [
+   [
+    "Après une mitose, chaque cellule fille a :",
+    [
+     "23 chromosomes",
+     "92 chromosomes",
+     "46 chromosomes"
+    ],
+    2
+   ],
+   [
+    "Avant la division, l'ADN est :",
+    [
+     "copié",
+     "détruit",
+     "expulsé"
+    ],
+    0
+   ],
+   [
+    "Une mutation est :",
+    [
+     "une division normale",
+     "une modification de l'ADN",
+     "une digestion"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux vrais jumeaux proviennent d'une même cellule-œuf.",
+    true
+   ],
+   [
+    "Toutes les mutations se transmettent à la descendance.",
+    false
+   ]
+  ]
+ },
+ "3e-svt-3": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🦕",
+  "titre": "Évolution et parenté des espèces",
+  "video": "",
+  "cours": [
+   "Les espèces ont changé au cours du temps et partagent des ancêtres communs.",
+   "Les fossiles témoignent d'espèces disparues.",
+   "La sélection naturelle favorise les individus les mieux adaptés à leur milieu, qui se reproduisent davantage.",
+   "La dérive génétique est une variation au hasard de la fréquence des allèles."
+  ],
+  "cartes": [
+   [
+    "Savant associé à la sélection naturelle (1859) ?",
+    "Charles Darwin"
+   ],
+   [
+    "Qu'est-ce qu'un fossile ?",
+    "Une trace ou un reste d'être vivant conservé dans une roche"
+   ],
+   [
+    "Que montre un arbre de parenté ?",
+    "Les liens entre espèces par leurs ancêtres communs"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'être humain et le chimpanzé :",
+    [
+     "ont un ancêtre commun",
+     "sont sans aucun lien",
+     "sont la même espèce"
+    ],
+    0
+   ],
+   [
+    "La sélection naturelle agit sur :",
+    [
+     "des désirs des individus",
+     "des variations héréditaires",
+     "des roches"
+    ],
+    1
+   ],
+   [
+    "La biodiversité désigne :",
+    [
+     "la température moyenne",
+     "le nombre de volcans",
+     "la diversité du vivant"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'être humain descend du chimpanzé actuel.",
+    false
+   ],
+   [
+    "Des extinctions massives ont eu lieu dans le passé.",
+    true
+   ]
+  ]
+ },
+ "3e-svt-4": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🌋",
+  "titre": "La Terre active et les risques",
+  "video": "",
+  "cours": [
+   "La surface de la Terre est découpée en plaques qui bougent de quelques centimètres par an.",
+   "Séismes et volcans se concentrent surtout aux limites de plaques.",
+   "Le risque dépend à la fois de l'aléa et de la vulnérabilité des populations et des biens.",
+   "La prévention repose sur les constructions adaptées, l'information et les plans d'alerte."
+  ],
+  "cartes": [
+   [
+    "Point de départ d'un séisme en profondeur ?",
+    "Le foyer"
+   ],
+   [
+    "Appareil qui enregistre les ondes sismiques ?",
+    "Le sismomètre"
+   ],
+   [
+    "Zone où une plaque plonge sous une autre ?",
+    "Une zone de subduction"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les nouvelles roches océaniques se forment :",
+    [
+     "aux dorsales",
+     "dans les fosses",
+     "au centre des continents"
+    ],
+    0
+   ],
+   [
+    "L'épicentre est :",
+    [
+     "le centre de la Terre",
+     "le cratère d'un volcan",
+     "le point de la surface à la verticale du foyer"
+    ],
+    2
+   ],
+   [
+    "Le risque sismique est élevé si :",
+    [
+     "personne n'habite la zone",
+     "un aléa fort touche une zone peuplée et fragile",
+     "il n'y a aucun aléa"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "On sait prévoir la date exacte d'un séisme.",
+    false
+   ],
+   [
+    "Le magma est de la roche en fusion contenant des gaz.",
+    true
+   ]
+  ]
+ },
+ "3e-svt-5": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🌦️",
+  "titre": "Météo, climats et changement climatique",
+  "video": "",
+  "cours": [
+   "La météo décrit le temps sur une courte durée, le climat des moyennes sur au moins une trentaine d'années.",
+   "L'effet de serre naturel réchauffe la surface de la Terre.",
+   "Les activités humaines augmentent les gaz à effet de serre et provoquent le réchauffement actuel.",
+   "Atténuation et adaptation sont les deux types de réponses."
+  ],
+  "cartes": [
+   [
+    "Gaz émis par la combustion du pétrole et du charbon ?",
+    "Le dioxyde de carbone"
+   ],
+   [
+    "Un autre gaz à effet de serre lié à l'élevage ?",
+    "Le méthane"
+   ],
+   [
+    "Groupe d'experts sur le climat ?",
+    "Le GIEC"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le climat se définit sur :",
+    [
+     "environ 30 ans ou plus",
+     "une journée",
+     "une semaine"
+    ],
+    0
+   ],
+   [
+    "Planter des arbres et réduire les émissions relèvent :",
+    [
+     "de l'aléa sismique",
+     "de la mitose",
+     "de l'atténuation"
+    ],
+    2
+   ],
+   [
+    "Une conséquence du réchauffement :",
+    [
+     "la disparition de la gravité",
+     "la hausse du niveau des mers",
+     "l'arrêt des marées"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un hiver froid suffit à réfuter le réchauffement climatique.",
+    false
+   ],
+   [
+    "L'effet de serre existe naturellement.",
+    true
+   ]
+  ]
+ },
+ "3e-svt-6": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🌳",
+  "titre": "Écosystèmes et ressources",
+  "video": "",
+  "cours": [
+   "Un écosystème réunit un milieu et les êtres vivants qui y interagissent.",
+   "Les végétaux produisent leur matière grâce à la photosynthèse.",
+   "Les décomposeurs recyclent la matière organique morte.",
+   "L'exploitation des ressources doit tenir compte de leur renouvellement."
+  ],
+  "cartes": [
+   [
+    "Que produit la photosynthèse avec la matière organique ?",
+    "Du dioxygène"
+   ],
+   [
+    "Ressource fossile non renouvelable ?",
+    "Le pétrole"
+   ],
+   [
+    "Êtres vivants qui recyclent la matière morte ?",
+    "Les décomposeurs"
+   ]
+  ],
+  "qcm": [
+   [
+    "La photosynthèse nécessite :",
+    [
+     "de l'obscurité totale",
+     "de la lumière, de l'eau et du CO₂",
+     "seulement du dioxygène"
+    ],
+    1
+   ],
+   [
+    "Au début d'une chaîne alimentaire, on trouve :",
+    [
+     "un prédateur",
+     "un parasite",
+     "un producteur"
+    ],
+    2
+   ],
+   [
+    "Une ressource renouvelable :",
+    [
+     "l'énergie solaire",
+     "le charbon",
+     "l'uranium"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les êtres humains modifient les écosystèmes.",
+    true
+   ],
+   [
+    "Les champignons sont des végétaux chlorophylliens.",
+    false
+   ]
+  ]
+ },
+ "3e-svt-7": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🍎",
+  "titre": "Nutrition et organisme à l'effort",
+  "video": "",
+  "cours": [
+   "La digestion transforme les aliments en nutriments qui passent dans le sang, surtout dans l'intestin grêle.",
+   "Les muscles consomment du glucose et du dioxygène et rejettent du dioxyde de carbone.",
+   "À l'effort, les rythmes cardiaque et respiratoire augmentent.",
+   "Le microbiote intestinal participe à la digestion et à la santé."
+  ],
+  "cartes": [
+   [
+    "Lieu des échanges gazeux dans les poumons ?",
+    "Les alvéoles"
+   ],
+   [
+    "Organe qui met le sang en mouvement ?",
+    "Le cœur"
+   ],
+   [
+    "Qu'est-ce que le microbiote ?",
+    "L'ensemble des micro-organismes vivant dans un milieu du corps"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les nutriments passent dans le sang surtout au niveau :",
+    [
+     "de l'intestin grêle",
+     "de l'œsophage",
+     "de la bouche"
+    ],
+    0
+   ],
+   [
+    "Pendant l'effort, le muscle consomme :",
+    [
+     "moins de glucose",
+     "aucun nutriment",
+     "plus de dioxygène"
+    ],
+    2
+   ],
+   [
+    "Les vaisseaux qui partent du cœur sont :",
+    [
+     "les veines",
+     "les artères",
+     "les bronches"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Toutes les bactéries sont dangereuses.",
+    false
+   ],
+   [
+    "Les reins éliminent des déchets du sang dans l'urine.",
+    true
+   ]
+  ]
+ },
+ "3e-svt-8": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🧠",
+  "titre": "Le système nerveux",
+  "video": "",
+  "cours": [
+   "Les organes des sens reçoivent des stimulations et envoient des messages nerveux aux centres nerveux.",
+   "Le cerveau traite l'information et commande les muscles par les nerfs.",
+   "Les neurones communiquent au niveau des synapses avec des messagers chimiques.",
+   "Sommeil insuffisant, alcool et drogues perturbent le fonctionnement nerveux."
+  ],
+  "cartes": [
+   [
+    "Cellule du système nerveux ?",
+    "Le neurone"
+   ],
+   [
+    "Zone de communication entre deux neurones ?",
+    "La synapse"
+   ],
+   [
+    "Les deux centres nerveux ?",
+    "L'encéphale et la moelle épinière"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un nerf moteur conduit le message vers :",
+    [
+     "les organes des sens",
+     "les muscles",
+     "l'estomac seulement"
+    ],
+    1
+   ],
+   [
+    "L'alcool :",
+    [
+     "augmente le temps de réaction",
+     "améliore les réflexes",
+     "n'a aucun effet"
+    ],
+    0
+   ],
+   [
+    "Une exposition prolongée à des sons intenses peut abîmer :",
+    [
+     "les os du bras",
+     "les reins",
+     "les cellules de l'oreille interne"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le sommeil favorise la mémorisation.",
+    true
+   ],
+   [
+    "Les neurones ne communiquent jamais entre eux.",
+    false
+   ]
+  ]
+ },
+ "3e-svt-9": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "🛡️",
+  "titre": "Microbes et défenses immunitaires",
+  "video": "",
+  "cours": [
+   "La peau et les muqueuses forment une première barrière contre les micro-organismes.",
+   "La phagocytose permet à certains globules blancs d'ingérer les microbes.",
+   "Les lymphocytes B produisent des anticorps ; les lymphocytes T tueurs détruisent des cellules infectées.",
+   "La vaccination prépare une mémoire immunitaire."
+  ],
+  "cartes": [
+   [
+    "Médicament contre les bactéries ?",
+    "L'antibiotique"
+   ],
+   [
+    "Protéines produites pour neutraliser un antigène ?",
+    "Les anticorps"
+   ],
+   [
+    "Virus responsable du sida ?",
+    "Le VIH"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les antibiotiques agissent contre :",
+    [
+     "les virus",
+     "les bactéries",
+     "les allergènes"
+    ],
+    1
+   ],
+   [
+    "Un vaccin sert à :",
+    [
+     "prévenir une maladie",
+     "réparer une fracture",
+     "remplacer le sang"
+    ],
+    0
+   ],
+   [
+    "Une règle d'hygiène qui limite la contamination :",
+    [
+     "partager ses couverts",
+     "éternuer dans ses mains sans les laver",
+     "se laver les mains"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Se vacciner protège aussi les autres lorsque beaucoup le font.",
+    true
+   ],
+   [
+    "Les antibiotiques soignent la grippe.",
+    false
+   ]
+  ]
+ },
+ "3e-svt-10": {
+  "niveau": "3e",
+  "nom": "SVT",
+  "icone": "👶",
+  "titre": "Reproduction et sexualité",
+  "video": "",
+  "cours": [
+   "À la puberté, les organes reproducteurs deviennent fonctionnels.",
+   "La fécondation a lieu dans une trompe et l'embryon s'implante dans l'utérus.",
+   "Des hormones contrôlent les cycles et le fonctionnement des organes reproducteurs.",
+   "Le préservatif est le moyen qui protège des infections sexuellement transmissibles."
+  ],
+  "cartes": [
+   [
+    "Gamète femelle ?",
+    "L'ovule"
+   ],
+   [
+    "Gamète mâle ?",
+    "Le spermatozoïde"
+   ],
+   [
+    "Organe des échanges entre la mère et le fœtus ?",
+    "Le placenta"
+   ]
+  ],
+  "qcm": [
+   [
+    "La nidation a lieu dans :",
+    [
+     "l'utérus",
+     "l'ovaire",
+     "le vagin"
+    ],
+    0
+   ],
+   [
+    "Contre les IST, on utilise :",
+    [
+     "la pilule seule",
+     "un antalgique",
+     "le préservatif"
+    ],
+    2
+   ],
+   [
+    "Les règles correspondent à l'élimination :",
+    [
+     "d'un ovaire",
+     "d'une partie de la muqueuse utérine",
+     "de l'embryon à chaque cycle"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La pilule protège des IST.",
+    false
+   ],
+   [
+    "Les testicules produisent des spermatozoïdes et une hormone.",
+    true
+   ]
+  ]
+ }
+}

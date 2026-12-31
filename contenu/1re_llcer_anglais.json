@@ -1,0 +1,530 @@
+{
+ "1re-llcer-anglais-1": {
+  "niveau": "1re",
+  "nom": "LLCER anglais",
+  "icone": "🔮",
+  "titre": "The creative and visionary imagination",
+  "video": "",
+  "cours": [
+   "This axis belongs to the theme « Imaginaires » and explores how artists invent worlds.",
+   "Romantic writers such as Blake, Wordsworth and Coleridge gave imagination a central role.",
+   "Science fiction anticipates futures and questions the present.",
+   "2001: A Space Odyssey, directed by Stanley Kubrick, was released in 1968."
+  ],
+  "cartes": [
+   [
+    "Director of 2001: A Space Odyssey ?",
+    "Stanley Kubrick"
+   ],
+   [
+    "Co-author of Lyrical Ballads with Coleridge ?",
+    "William Wordsworth"
+   ],
+   [
+    "What is science fiction ?",
+    "Fiction imagining scientific or technological futures"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lyrical Ballads was first published in",
+    [
+     "1798",
+     "1898",
+     "1968"
+    ],
+    0
+   ],
+   [
+    "HAL 9000 is",
+    [
+     "an astronaut",
+     "a planet",
+     "a computer"
+    ],
+    2
+   ],
+   [
+    "Frankenstein was written by",
+    [
+     "Jane Austen",
+     "Charles Dickens",
+     "Mary Shelley"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Romanticism values emotion and imagination.",
+    true
+   ],
+   [
+    "Kubrick's film was released after 2000.",
+    false
+   ]
+  ]
+ },
+ "1re-llcer-anglais-2": {
+  "niveau": "1re",
+  "nom": "LLCER anglais",
+  "icone": "👻",
+  "titre": "Frightening imaginations",
+  "video": "",
+  "cours": [
+   "Gothic literature uses castles, darkness, the supernatural and psychological terror.",
+   "Edgar Allan Poe, an American writer of the 19th century, mastered the short horror story.",
+   "Fear can reveal inner conflicts and social anxieties.",
+   "Stevenson's Strange Case of Dr Jekyll and Mr Hyde explores the double."
+  ],
+  "cartes": [
+   [
+    "Author of The Raven ?",
+    "Edgar Allan Poe"
+   ],
+   [
+    "Author of Dracula ?",
+    "Bram Stoker"
+   ],
+   [
+    "Theme of Jekyll and Hyde ?",
+    "The double nature of a person"
+   ]
+  ],
+  "qcm": [
+   [
+    "The first English Gothic novel is usually considered to be",
+    [
+     "The Castle of Otranto",
+     "Emma",
+     "Oliver Twist"
+    ],
+    0
+   ],
+   [
+    "« Suspense » is created by",
+    [
+     "delaying information",
+     "revealing everything at once",
+     "removing danger"
+    ],
+    0
+   ],
+   [
+    "« Uncanny » means",
+    [
+     "sans canne",
+     "amusant",
+     "étrangement inquiétant"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Poe was born in the United States.",
+    true
+   ],
+   [
+    "Gothic fiction avoids mystery.",
+    false
+   ]
+  ]
+ },
+ "1re-llcer-anglais-3": {
+  "niveau": "1re",
+  "nom": "LLCER anglais",
+  "icone": "🏙️",
+  "titre": "Utopias and dystopias",
+  "video": "",
+  "cours": [
+   "A utopia imagines an ideal society, a dystopia a nightmarish one.",
+   "Thomas More coined the word « utopia » in 1516.",
+   "Orwell's 1984 and Huxley's Brave New World are famous dystopias.",
+   "Bradbury's Fahrenheit 451 shows a society where books are burnt."
+  ],
+  "cartes": [
+   [
+    "Author of 1984 ?",
+    "George Orwell"
+   ],
+   [
+    "Author of Fahrenheit 451 ?",
+    "Ray Bradbury"
+   ],
+   [
+    "What do firemen do in Fahrenheit 451 ?",
+    "They burn books"
+   ]
+  ],
+  "qcm": [
+   [
+    "Brave New World was written by",
+    [
+     "Aldous Huxley",
+     "H. G. Wells",
+     "Mark Twain"
+    ],
+    0
+   ],
+   [
+    "The hero of Fahrenheit 451 is",
+    [
+     "Winston Smith",
+     "Bernard Marx",
+     "Guy Montag"
+    ],
+    2
+   ],
+   [
+    "In 1984, the omnipresent leader is",
+    [
+     "Napoleon the pig only",
+     "Big Brother",
+     "Mustapha Mond"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Dystopias often warn about present trends.",
+    true
+   ],
+   [
+    "Thomas More's Utopia was published in the 20th century.",
+    false
+   ]
+  ]
+ },
+ "1re-llcer-anglais-4": {
+  "niveau": "1re",
+  "nom": "LLCER anglais",
+  "icone": "💞",
+  "titre": "Love and friendship",
+  "video": "",
+  "cours": [
+   "This axis of the theme « Rencontres » studies how encounters create bonds and conflicts.",
+   "Shakespeare's Romeo and Juliet links love and fate.",
+   "West Side Story transposes this plot to rival gangs in New York.",
+   "McCullers's The Heart Is a Lonely Hunter explores loneliness and the need to be heard."
+  ],
+  "cartes": [
+   [
+    "Play that inspired West Side Story ?",
+    "Romeo and Juliet"
+   ],
+   [
+    "Composer of West Side Story ?",
+    "Leonard Bernstein"
+   ],
+   [
+    "Author of The Heart Is a Lonely Hunter ?",
+    "Carson McCullers"
+   ]
+  ],
+  "qcm": [
+   [
+    "The rival gangs in West Side Story are",
+    [
+     "the Montagues only",
+     "the Jets and the Sharks",
+     "the Lions and the Bears"
+    ],
+    1
+   ],
+   [
+    "John Singer, in McCullers's novel, is",
+    [
+     "deaf and mute",
+     "a sailor",
+     "a king"
+    ],
+    0
+   ],
+   [
+    "Romeo and Juliet takes place in",
+    [
+     "London",
+     "Verona",
+     "New York"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Friendship and love can be sources of conflict.",
+    true
+   ],
+   [
+    "West Side Story is set in medieval Italy.",
+    false
+   ]
+  ]
+ },
+ "1re-llcer-anglais-5": {
+  "niveau": "1re",
+  "nom": "LLCER anglais",
+  "icone": "👥",
+  "titre": "The individual and the group",
+  "video": "",
+  "cours": [
+   "Literature often shows the tension between personal conscience and collective pressure.",
+   "In Golding's Lord of the Flies, stranded boys drift into violence.",
+   "The novel questions civilisation and human nature.",
+   "Conformity, leadership and exclusion are key notions."
+  ],
+  "cartes": [
+   [
+    "Author of Lord of the Flies ?",
+    "William Golding"
+   ],
+   [
+    "Object that symbolises order in the novel ?",
+    "The conch"
+   ],
+   [
+    "Elected leader at the beginning ?",
+    "Ralph"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lord of the Flies was published in",
+    [
+     "1854",
+     "1954",
+     "2004"
+    ],
+    1
+   ],
+   [
+    "The boys are stranded on",
+    [
+     "an island",
+     "a mountain in Scotland",
+     "the moon"
+    ],
+    0
+   ],
+   [
+    "Jack mainly represents",
+    [
+     "reason and rules",
+     "the pull of violence and power",
+     "indifference to hunting"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Piggy stands for reason and intelligence.",
+    true
+   ],
+   [
+    "The novel shows a peaceful society until the end.",
+    false
+   ]
+  ]
+ },
+ "1re-llcer-anglais-6": {
+  "niveau": "1re",
+  "nom": "LLCER anglais",
+  "icone": "⚖️",
+  "titre": "Confronting difference",
+  "video": "",
+  "cours": [
+   "Encounters with difference may reveal prejudice or foster understanding.",
+   "Harper Lee's To Kill a Mockingbird (1960) is set in Alabama during the 1930s.",
+   "Atticus Finch defends Tom Robinson, a Black man falsely accused.",
+   "The story is told by Scout, who looks back on her childhood."
+  ],
+  "cartes": [
+   [
+    "Narrator of To Kill a Mockingbird ?",
+    "Scout Finch"
+   ],
+   [
+    "Atticus Finch's job ?",
+    "Lawyer"
+   ],
+   [
+    "Who is falsely accused ?",
+    "Tom Robinson"
+   ]
+  ],
+  "qcm": [
+   [
+    "The novel is set in",
+    [
+     "Maine",
+     "California",
+     "Alabama"
+    ],
+    2
+   ],
+   [
+    "« Prejudice » means",
+    [
+     "préjudice financier seulement",
+     "prière",
+     "préjugé"
+    ],
+    2
+   ],
+   [
+    "The mysterious neighbour is",
+    [
+     "Bob Ewell",
+     "Boo Radley",
+     "Calpurnia"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "The novel deals with racial segregation in the South.",
+    true
+   ],
+   [
+    "Tom Robinson is acquitted by the jury.",
+    false
+   ]
+  ]
+ },
+ "1re-llcer-anglais-7": {
+  "niveau": "1re",
+  "nom": "LLCER anglais",
+  "icone": "🎭",
+  "titre": "Wilde, The Importance of Being Earnest",
+  "video": "",
+  "cours": [
+   "This comedy by Oscar Wilde was first performed in 1895.",
+   "Jack and Algernon invent false identities to escape social duties.",
+   "The title puns on the name Ernest and the adjective earnest.",
+   "The play satirises Victorian upper-class manners."
+  ],
+  "cartes": [
+   [
+    "Meaning of « earnest » ?",
+    "Sincere and serious"
+   ],
+   [
+    "Invented friend of Algernon ?",
+    "Bunbury"
+   ],
+   [
+    "Period satirised ?",
+    "The Victorian era"
+   ]
+  ],
+  "qcm": [
+   [
+    "Jack calls himself Ernest",
+    [
+     "in town",
+     "in the army",
+     "at school in America"
+    ],
+    0
+   ],
+   [
+    "Lady Bracknell is",
+    [
+     "Jack's servant",
+     "Algernon's aunt",
+     "a governess"
+    ],
+    1
+   ],
+   [
+    "The play's main tool is",
+    [
+     "horror",
+     "epic battle",
+     "wit and irony"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "The play was written by Oscar Wilde.",
+    true
+   ],
+   [
+    "It is a tragedy ending in death.",
+    false
+   ]
+  ]
+ },
+ "1re-llcer-anglais-8": {
+  "niveau": "1re",
+  "nom": "LLCER anglais",
+  "icone": "🧰",
+  "titre": "Method: analysing a text or document",
+  "video": "",
+  "cours": [
+   "Identify the genre, narrator, context and main theme before interpreting.",
+   "Support every idea with a short reference to the document and explain its effect.",
+   "Distinguish the author, the narrator and the characters.",
+   "The written exam also includes a translation or transposition exercise."
+  ],
+  "cartes": [
+   [
+    "First-person narrator ?",
+    "A narrator who says « I » and takes part in or witnesses the story"
+   ],
+   [
+    "What is irony ?",
+    "A gap between what is said and what is meant"
+   ],
+   [
+    "What is a metaphor ?",
+    "An implicit comparison"
+   ]
+  ],
+  "qcm": [
+   [
+    "A « stage direction » belongs to",
+    [
+     "a graph",
+     "a sonnet rhyme",
+     "a play"
+    ],
+    2
+   ],
+   [
+    "An omniscient narrator",
+    [
+     "knows nothing",
+     "is always a child",
+     "knows characters' thoughts"
+    ],
+    2
+   ],
+   [
+    "« The setting » refers to",
+    [
+     "the rhyme scheme",
+     "the publisher",
+     "time and place"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Narrator and author are always the same.",
+    false
+   ],
+   [
+    "Quotations should be explained, not just listed.",
+    true
+   ]
+  ]
+ }
+}

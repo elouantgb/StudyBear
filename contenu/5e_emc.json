@@ -1,0 +1,396 @@
+{
+ "5e-emc-1": {
+  "niveau": "5e",
+  "nom": "EMC",
+  "icone": "♀️",
+  "titre": "Égalité entre les femmes et les hommes",
+  "video": "",
+  "cours": [
+   "L'égalité entre les femmes et les hommes est un principe inscrit dans la Constitution française.",
+   "La parité vise une représentation équilibrée, par exemple en politique.",
+   "Des écarts persistent dans les salaires, les responsabilités et le partage des tâches."
+  ],
+  "cartes": [
+   [
+    "Droit de vote des femmes en France",
+    "Ordonnance de 1944"
+   ],
+   [
+    "Représentation équilibrée femmes-hommes",
+    "La parité"
+   ],
+   [
+    "Journée internationale des droits des femmes",
+    "Le 8 mars"
+   ]
+  ],
+  "qcm": [
+   [
+    "En quelle année les Françaises votent-elles pour la première fois ?",
+    [
+     "1919",
+     "1945",
+     "1968"
+    ],
+    1
+   ],
+   [
+    "L'égalité en droits signifie que :",
+    [
+     "la loi s'applique de la même façon à tous",
+     "tout le monde est identique",
+     "seuls les hommes votent"
+    ],
+    0
+   ],
+   [
+    "Qui a porté la loi de 1975 sur l'IVG ?",
+    [
+     "Marie Curie",
+     "Olympe de Gouges",
+     "Simone Veil"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Olympe de Gouges a rédigé en 1791 une déclaration des droits de la femme.",
+    true
+   ],
+   [
+    "La loi autorise à moins payer une femme à travail égal.",
+    false
+   ]
+  ]
+ },
+ "5e-emc-2": {
+  "niveau": "5e",
+  "nom": "EMC",
+  "icone": "🚫",
+  "titre": "Lutter contre les discriminations",
+  "video": "",
+  "cours": [
+   "Un stéréotype est une idée toute faite sur un groupe ; un préjugé est un jugement formé à l'avance.",
+   "Une discrimination est un traitement inégal fondé sur un critère interdit, comme l'origine, le sexe ou le handicap.",
+   "C'est un délit puni par la loi.",
+   "La loi de 2005 favorise l'égalité des droits et la participation des personnes handicapées."
+  ],
+  "cartes": [
+   [
+    "Jugement porté sans connaître",
+    "Un préjugé"
+   ],
+   [
+    "Institution qui défend les droits des personnes discriminées",
+    "Le Défenseur des droits"
+   ],
+   [
+    "Année de la grande loi sur le handicap",
+    "2005"
+   ]
+  ],
+  "qcm": [
+   [
+    "Refuser un emploi à cause de l'origine est :",
+    [
+     "un droit de l'employeur",
+     "une simple opinion",
+     "une discrimination"
+    ],
+    2
+   ],
+   [
+    "« Les filles sont nulles en maths » est :",
+    [
+     "un fait scientifique",
+     "un stéréotype",
+     "une loi"
+    ],
+    1
+   ],
+   [
+    "L'inclusion à l'école consiste à :",
+    [
+     "donner une place à chacun, avec des aides adaptées",
+     "séparer les élèves différents",
+     "exclure les plus lents"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les propos racistes sont punis par la loi.",
+    true
+   ],
+   [
+    "Un préjugé est toujours vrai.",
+    false
+   ]
+  ]
+ },
+ "5e-emc-3": {
+  "niveau": "5e",
+  "nom": "EMC",
+  "icone": "🤝",
+  "titre": "Dire non au harcèlement",
+  "video": "",
+  "cours": [
+   "Le harcèlement est une violence répétée qui dégrade les conditions de vie de la victime.",
+   "Le cyberharcèlement passe par les écrans et peut se poursuivre à toute heure.",
+   "Les témoins doivent alerter un adulte.",
+   "Le harcèlement scolaire est un délit depuis 2022."
+  ],
+  "cartes": [
+   [
+    "Numéro national contre le harcèlement",
+    "3018"
+   ],
+   [
+    "Programme de lutte au collège",
+    "pHARe"
+   ],
+   [
+    "Que doit faire un témoin ?",
+    "Soutenir la victime et alerter un adulte"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ce qui caractérise le harcèlement :",
+    [
+     "la répétition",
+     "une dispute unique",
+     "un désaccord poli"
+    ],
+    0
+   ],
+   [
+    "Partager une moquerie en ligne, c'est :",
+    [
+     "rester neutre",
+     "protéger la victime",
+     "participer au harcèlement"
+    ],
+    2
+   ],
+   [
+    "Le numéro 3018 concerne :",
+    [
+     "la météo",
+     "le harcèlement et les violences numériques",
+     "les incendies"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Prévenir un adulte n'est pas « cafter ».",
+    true
+   ],
+   [
+    "Ce qui se passe en ligne n'est jamais puni.",
+    false
+   ]
+  ]
+ },
+ "5e-emc-4": {
+  "niveau": "5e",
+  "nom": "EMC",
+  "icone": "🛡️",
+  "titre": "La solidarité face aux risques sociaux",
+  "video": "",
+  "cours": [
+   "La solidarité consiste à aider et à partager pour protéger chacun.",
+   "La Sécurité sociale, créée en 1945, couvre notamment la maladie, la vieillesse, la famille et les accidents du travail.",
+   "Elle est financée surtout par des cotisations et des contributions.",
+   "L'assurance chômage protège en cas de perte d'emploi."
+  ],
+  "cartes": [
+   [
+    "Année de création de la Sécurité sociale",
+    "1945"
+   ],
+   [
+    "Carte utilisée chez le médecin",
+    "La carte Vitale"
+   ],
+   [
+    "Devise de la République",
+    "Liberté, Égalité, Fraternité"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un risque social est par exemple :",
+    [
+     "une éruption",
+     "la maladie",
+     "un orage"
+    ],
+    1
+   ],
+   [
+    "La Sécurité sociale repose sur le principe :",
+    [
+     "chacun contribue selon ses moyens et reçoit selon ses besoins",
+     "chacun paie seulement pour soi",
+     "seuls les malades paient"
+    ],
+    0
+   ],
+   [
+    "Une association est :",
+    [
+     "une entreprise cotée en bourse",
+     "un tribunal",
+     "un groupe de personnes réunies autour d'un but non lucratif"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le bénévolat est une forme de solidarité.",
+    true
+   ],
+   [
+    "La Sécurité sociale date de 1789.",
+    false
+   ]
+  ]
+ },
+ "5e-emc-5": {
+  "niveau": "5e",
+  "nom": "EMC",
+  "icone": "💶",
+  "titre": "L'impôt, une solidarité",
+  "video": "",
+  "cours": [
+   "L'impôt finance les dépenses publiques : écoles, hôpitaux, routes, sécurité.",
+   "L'impôt direct est payé par le contribuable à l'État ou à la collectivité, comme l'impôt sur le revenu.",
+   "L'impôt indirect est inclus dans le prix, comme la TVA."
+  ],
+  "cartes": [
+   [
+    "Signification de TVA",
+    "Taxe sur la valeur ajoutée"
+   ],
+   [
+    "Exemple d'impôt direct",
+    "L'impôt sur le revenu"
+   ],
+   [
+    "Qui vote les impôts de l'État ?",
+    "Le Parlement"
+   ]
+  ],
+  "qcm": [
+   [
+    "La TVA est un impôt :",
+    [
+     "direct",
+     "facultatif",
+     "indirect"
+    ],
+    2
+   ],
+   [
+    "L'impôt sur le revenu est progressif : cela signifie que le taux :",
+    [
+     "est le même pour tous",
+     "augmente par tranches avec le revenu",
+     "baisse quand le revenu monte"
+    ],
+    1
+   ],
+   [
+    "L'article 13 de la Déclaration de 1789 parle :",
+    [
+     "d'une contribution commune",
+     "du droit de grève",
+     "de l'école obligatoire"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'école publique est financée par les impôts.",
+    true
+   ],
+   [
+    "Un élève qui achète un cahier ne paie aucun impôt.",
+    false
+   ]
+  ]
+ },
+ "5e-emc-6": {
+  "niveau": "5e",
+  "nom": "EMC",
+  "icone": "🌍",
+  "titre": "La solidarité face aux risques environnementaux",
+  "video": "",
+  "cours": [
+   "Face aux inondations, incendies ou pollutions, l'État et les collectivités protègent la population.",
+   "Le maire joue un rôle important dans l'information et la sécurité de sa commune.",
+   "La Charte de l'environnement (2004) a valeur constitutionnelle.",
+   "L'Union européenne et des organisations internationales apportent aussi de l'aide."
+  ],
+  "cartes": [
+   [
+    "Numéro d'urgence européen",
+    "112"
+   ],
+   [
+    "Numéro des pompiers en France",
+    "18"
+   ],
+   [
+    "Texte de 2004 sur l'environnement",
+    "La Charte de l'environnement"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui dirige les secours de la commune en premier lieu ?",
+    [
+     "Le maire",
+     "Le principal du collège",
+     "Le député européen"
+    ],
+    0
+   ],
+   [
+    "Le régime des catastrophes naturelles repose sur :",
+    [
+     "le paiement par la seule victime",
+     "un tirage au sort",
+     "la solidarité entre assurés"
+    ],
+    2
+   ],
+   [
+    "La Sécurité civile a pour mission :",
+    [
+     "de juger les délits",
+     "de protéger les personnes et les biens",
+     "de voter les lois"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Chaque citoyen a un devoir de préserver l'environnement.",
+    true
+   ],
+   [
+    "Seul l'État peut agir en cas de catastrophe.",
+    false
+   ]
+  ]
+ }
+}

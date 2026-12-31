@@ -1,0 +1,398 @@
+{
+ "4e-education-musicale-1": {
+  "niveau": "4e",
+  "nom": "Éducation musicale",
+  "icone": "🎚️",
+  "titre": "Les paramètres du son",
+  "video": "",
+  "cours": [
+   "Un son se décrit par sa hauteur, sa durée, son intensité et son timbre.",
+   "La hauteur va du grave à l'aigu.",
+   "L'intensité correspond aux nuances, de piano à forte.",
+   "Le timbre permet de reconnaître une voix ou un instrument."
+  ],
+  "cartes": [
+   [
+    "Que signifie « forte » ?",
+    "Fort"
+   ],
+   [
+    "Que signifie « piano » comme nuance ?",
+    "Doux"
+   ],
+   [
+    "Qu'est-ce que le timbre ?",
+    "La couleur propre d'un son"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un crescendo est :",
+    [
+     "une accélération",
+     "une augmentation progressive de l'intensité",
+     "un silence"
+    ],
+    1
+   ],
+   [
+    "La voix féminine la plus aiguë est :",
+    [
+     "soprano",
+     "alto",
+     "basse"
+    ],
+    0
+   ],
+   [
+    "Deux instruments jouant la même note se distinguent par :",
+    [
+     "la hauteur",
+     "le nom de la note",
+     "le timbre"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un son grave a une fréquence plus basse qu'un son aigu.",
+    true
+   ],
+   [
+    "« Pianissimo » signifie très fort.",
+    false
+   ]
+  ]
+ },
+ "4e-education-musicale-2": {
+  "niveau": "4e",
+  "nom": "Éducation musicale",
+  "icone": "🥁",
+  "titre": "Temps, rythme et tempo",
+  "video": "",
+  "cours": [
+   "La pulsation est le battement régulier d'une musique.",
+   "Le tempo est la vitesse de la pulsation.",
+   "Le rythme est l'organisation des durées.",
+   "Une mesure à quatre temps regroupe les pulsations par quatre."
+  ],
+  "cartes": [
+   [
+    "Unité du tempo ?",
+    "Battements par minute (BPM)"
+   ],
+   [
+    "Indication italienne d'un tempo rapide ?",
+    "Allegro"
+   ],
+   [
+    "Motif répété avec insistance ?",
+    "Un ostinato"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Adagio » indique un tempo :",
+    [
+     "très rapide",
+     "sans pulsation",
+     "lent"
+    ],
+    2
+   ],
+   [
+    "Une valse est généralement à :",
+    [
+     "deux temps et demi",
+     "trois temps",
+     "cinq temps"
+    ],
+    1
+   ],
+   [
+    "Une blanche vaut, par rapport à une noire :",
+    [
+     "le double",
+     "la moitié",
+     "le quadruple"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Accelerando signifie en accélérant.",
+    true
+   ],
+   [
+    "Rythme et tempo sont exactement la même chose.",
+    false
+   ]
+  ]
+ },
+ "4e-education-musicale-3": {
+  "niveau": "4e",
+  "nom": "Éducation musicale",
+  "icone": "🧩",
+  "titre": "Formes et organisation",
+  "video": "",
+  "cours": [
+   "Une œuvre organise répétitions, contrastes et variations.",
+   "La forme couplet-refrain alterne un refrain identique et des couplets aux paroles nouvelles.",
+   "La forme ABA présente une partie, une autre, puis le retour de la première.",
+   "Le canon fait entrer en décalé plusieurs voix sur la même mélodie."
+  ],
+  "cartes": [
+   [
+    "Partie d'une chanson qui revient à l'identique ?",
+    "Le refrain"
+   ],
+   [
+    "Voix décalées sur la même mélodie ?",
+    "Un canon"
+   ],
+   [
+    "Reprendre un thème en le modifiant ?",
+    "Une variation"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le « Boléro » de Ravel repose sur :",
+    [
+     "la répétition et un crescendo",
+     "le silence permanent",
+     "l'improvisation libre"
+    ],
+    0
+   ],
+   [
+    "« Frère Jacques » se chante souvent :",
+    [
+     "sans mélodie",
+     "uniquement en solo instrumental",
+     "en canon"
+    ],
+    2
+   ],
+   [
+    "A cappella signifie :",
+    [
+     "avec orchestre",
+     "sans accompagnement instrumental",
+     "très vite"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La forme rondo fait revenir un refrain entre des épisodes.",
+    true
+   ],
+   [
+    "Un couplet reprend toujours exactement les mêmes paroles.",
+    false
+   ]
+  ]
+ },
+ "4e-education-musicale-4": {
+  "niveau": "4e",
+  "nom": "Éducation musicale",
+  "icone": "🎻",
+  "titre": "Instruments, voix et ensembles",
+  "video": "",
+  "cours": [
+   "On distingue notamment les cordes, les vents et les percussions.",
+   "L'orchestre symphonique réunit ces familles.",
+   "Le chef d'orchestre coordonne le jeu collectif.",
+   "Les instruments électroniques et le numérique élargissent les sonorités."
+  ],
+  "cartes": [
+   [
+    "Famille du violon ?",
+    "Les cordes"
+   ],
+   [
+    "Famille de la flûte traversière ?",
+    "Les bois"
+   ],
+   [
+    "Qui dirige l'orchestre ?",
+    "Le chef ou la cheffe d'orchestre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un cuivre ?",
+    [
+     "La clarinette",
+     "La trompette",
+     "La harpe"
+    ],
+    1
+   ],
+   [
+    "Les timbales sont des :",
+    [
+     "percussions",
+     "cordes",
+     "bois"
+    ],
+    0
+   ],
+   [
+    "Un quatuor à cordes comprend :",
+    [
+     "quatre guitares électriques",
+     "quatre flûtes",
+     "deux violons, un alto, un violoncelle"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le saxophone appartient à la famille des bois.",
+    true
+   ],
+   [
+    "Le piano n'a pas de cordes.",
+    false
+   ]
+  ]
+ },
+ "4e-education-musicale-5": {
+  "niveau": "4e",
+  "nom": "Éducation musicale",
+  "icone": "🕰️",
+  "titre": "Repères : époques et genres",
+  "video": "",
+  "cours": [
+   "Les grandes périodes savantes sont le Moyen Âge, la Renaissance, le baroque, le classique, le romantisme et les époques moderne et contemporaine.",
+   "Bach et Vivaldi sont baroques ; Mozart est classique ; Chopin est romantique.",
+   "Le jazz naît aux États-Unis au début du XXe siècle, nourri des musiques afro-américaines.",
+   "Les genres se métissent et circulent dans le monde."
+  ],
+  "cartes": [
+   [
+    "Compositeur des « Quatre Saisons » ?",
+    "Vivaldi"
+   ],
+   [
+    "Compositeur de « La Flûte enchantée » ?",
+    "Mozart"
+   ],
+   [
+    "Pays de naissance du jazz ?",
+    "Les États-Unis"
+   ]
+  ],
+  "qcm": [
+   [
+    "Chopin appartient à la période :",
+    [
+     "baroque",
+     "médiévale",
+     "romantique"
+    ],
+    2
+   ],
+   [
+    "Un opéra est :",
+    [
+     "un instrument",
+     "une œuvre théâtrale chantée",
+     "une danse sans musique"
+    ],
+    1
+   ],
+   [
+    "Louis Armstrong est une figure du :",
+    [
+     "jazz",
+     "chant grégorien",
+     "baroque"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Beethoven a composé des œuvres alors qu'il devenait sourd.",
+    true
+   ],
+   [
+    "Bach est un compositeur du XXe siècle.",
+    false
+   ]
+  ]
+ },
+ "4e-education-musicale-6": {
+  "niveau": "4e",
+  "nom": "Éducation musicale",
+  "icone": "🎧",
+  "titre": "Musique et image, santé auditive",
+  "video": "",
+  "cours": [
+   "Au cinéma, la musique crée une ambiance, accompagne l'action ou caractérise un personnage.",
+   "Un leitmotiv est un motif associé à une personne ou à une idée.",
+   "Une exposition sonore forte et prolongée peut abîmer définitivement l'audition.",
+   "Limiter le volume et faire des pauses protège les oreilles."
+  ],
+  "cartes": [
+   [
+    "Motif associé à un personnage ?",
+    "Un leitmotiv"
+   ],
+   [
+    "Musique d'un film ?",
+    "La bande originale"
+   ],
+   [
+    "Sifflement persistant dans l'oreille ?",
+    "Un acouphène"
+   ]
+  ],
+  "qcm": [
+   [
+    "Compositeur de la musique de « Star Wars » :",
+    [
+     "John Williams",
+     "Claude Debussy",
+     "Antonio Vivaldi"
+    ],
+    0
+   ],
+   [
+    "Seuil à partir duquel une exposition prolongée devient risquée :",
+    [
+     "environ 10 dB",
+     "environ 30 dB",
+     "environ 80 dB"
+    ],
+    2
+   ],
+   [
+    "Un bon réflexe en concert :",
+    [
+     "se coller aux enceintes",
+     "porter des bouchons d'oreilles",
+     "monter le casque après"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La musique peut changer la façon dont on perçoit une scène.",
+    true
+   ],
+   [
+    "Les lésions auditives dues au bruit guérissent toujours.",
+    false
+   ]
+  ]
+ }
+}

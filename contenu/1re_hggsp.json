@@ -1,0 +1,662 @@
+{
+ "1re-hggsp-1": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "🏛️",
+  "titre": "Penser la démocratie",
+  "video": "",
+  "cours": [
+   "La démocratie place la souveraineté dans le peuple, directement ou par des représentants.",
+   "À Athènes au Ve siècle av. J.-C., les citoyens participent directement, mais femmes, métèques et esclaves sont exclus.",
+   "Benjamin Constant oppose la liberté des Anciens (participer) à celle des Modernes (jouir de droits individuels).",
+   "La démocratie représentative se distingue des régimes autoritaires par le pluralisme, les libertés et la séparation des pouvoirs."
+  ],
+  "cartes": [
+   [
+    "Assemblée des citoyens à Athènes ?",
+    "L'Ecclésia"
+   ],
+   [
+    "Auteur de De l'esprit des lois ?",
+    "Montesquieu"
+   ],
+   [
+    "Qu'est-ce qu'un référendum ?",
+    "Une consultation directe des citoyens sur une question"
+   ]
+  ],
+  "qcm": [
+   [
+    "La séparation des pouvoirs distingue",
+    [
+     "législatif, exécutif et judiciaire",
+     "armée, police et presse",
+     "État, région et commune"
+    ],
+    0
+   ],
+   [
+    "À Athènes, la plupart des magistratures sont attribuées par",
+    [
+     "tirage au sort",
+     "héritage",
+     "concours écrit"
+    ],
+    0
+   ],
+   [
+    "Le métèque athénien est",
+    [
+     "un étranger résident",
+     "un esclave",
+     "un général élu"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les femmes d'Athènes votaient à l'Ecclésia.",
+    false
+   ],
+   [
+    "Tocqueville met en garde contre la tyrannie de la majorité.",
+    true
+   ]
+  ]
+ },
+ "1re-hggsp-2": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "🔄",
+  "titre": "Avancées et reculs des démocraties",
+  "video": "",
+  "cours": [
+   "Une démocratie peut naître, être fragilisée ou disparaître.",
+   "Au Chili, le coup d'État de 1973 installe la dictature de Pinochet jusqu'en 1990.",
+   "Le Portugal (1974) puis l'Espagne (après 1975) passent de la dictature à la démocratie.",
+   "L'Union européenne pose le respect de l'État de droit comme condition, et son fonctionnement fait débat sur le déficit démocratique."
+  ],
+  "cartes": [
+   [
+    "Nom de la révolution portugaise de 1974 ?",
+    "La révolution des Œillets"
+   ],
+   [
+    "Président chilien renversé en 1973 ?",
+    "Salvador Allende"
+   ],
+   [
+    "Année de la mort de Franco ?",
+    "1975"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le Parlement européen est élu au suffrage universel direct depuis",
+    [
+     "1957",
+     "1992",
+     "1979"
+    ],
+    2
+   ],
+   [
+    "La Constitution espagnole démocratique date de",
+    [
+     "1936",
+     "1992",
+     "1978"
+    ],
+    2
+   ],
+   [
+    "La citoyenneté européenne est créée par le traité de",
+    [
+     "Rome",
+     "Maastricht",
+     "Versailles"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La Commission européenne est élue directement par les citoyens.",
+    false
+   ],
+   [
+    "La démocratie n'est jamais définitivement acquise.",
+    true
+   ]
+  ]
+ },
+ "1re-hggsp-3": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "💪",
+  "titre": "Les formes de la puissance",
+  "video": "",
+  "cours": [
+   "La puissance est la capacité d'un acteur à influencer les autres.",
+   "Le hard power repose sur la contrainte militaire et économique, le soft power (Joseph Nye) sur l'attraction.",
+   "Les États, mais aussi les firmes, ONG et organisations internationales, exercent une influence.",
+   "La maîtrise des voies de communication et des technologies est un enjeu majeur."
+  ],
+  "cartes": [
+   [
+    "Auteur du concept de soft power ?",
+    "Joseph Nye"
+   ],
+   [
+    "Que sont les GAFAM ?",
+    "Google, Apple, Facebook (Meta), Amazon, Microsoft"
+   ],
+   [
+    "Qu'est-ce que le smart power ?",
+    "La combinaison du hard et du soft power"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le rayonnement culturel relève du",
+    [
+     "soft power",
+     "hard power",
+     "protectionnisme"
+    ],
+    0
+   ],
+   [
+    "Les membres permanents du Conseil de sécurité sont",
+    [
+     "cinq",
+     "dix",
+     "quinze"
+    ],
+    0
+   ],
+   [
+    "Parmi les membres permanents :",
+    [
+     "l'Allemagne",
+     "le Japon",
+     "la Chine"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le droit de veto appartient aux membres permanents.",
+    true
+   ],
+   [
+    "La puissance d'un État se réduit à sa superficie.",
+    false
+   ]
+  ]
+ },
+ "1re-hggsp-4": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "🦅",
+  "titre": "Puissances : empire ottoman, Russie, États-Unis, Chine",
+  "video": "",
+  "cours": [
+   "Les puissances se construisent et se défont, comme l'Empire ottoman, à son apogée au XVIe siècle et disparu après la Première Guerre mondiale.",
+   "La Russie, après la disparition de l'URSS en 1991, cherche à retrouver son influence.",
+   "Les États-Unis demeurent la première puissance militaire.",
+   "La Chine s'affirme avec les nouvelles routes de la soie, et la rivalité sino-américaine structure les relations internationales."
+  ],
+  "cartes": [
+   [
+    "Sultan de l'apogée ottoman ?",
+    "Soliman le Magnifique"
+   ],
+   [
+    "Année de disparition de l'URSS ?",
+    "1991"
+   ],
+   [
+    "Projet chinois d'infrastructures lancé en 2013 ?",
+    "Les nouvelles routes de la soie"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les Ottomans prennent Constantinople en",
+    [
+     "1453",
+     "1492",
+     "1789"
+    ],
+    0
+   ],
+   [
+    "La Turquie devient une république en",
+    [
+     "1453",
+     "1923",
+     "1991"
+    ],
+    1
+   ],
+   [
+    "L'OTAN est créée en",
+    [
+     "1949",
+     "1919",
+     "1991"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'Empire ottoman survit intact à la Première Guerre mondiale.",
+    false
+   ],
+   [
+    "La Russie a annexé la Crimée en 2014, annexion non reconnue par l'ONU.",
+    true
+   ]
+  ]
+ },
+ "1re-hggsp-5": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "📏",
+  "titre": "Tracer des frontières",
+  "video": "",
+  "cours": [
+   "Une frontière est une limite de souveraineté entre États.",
+   "Elle peut s'appuyer sur des éléments naturels ou être tracée artificiellement, mais c'est toujours une construction politique.",
+   "La conférence de Berlin (1884-1885) fixe des règles pour le partage colonial de l'Afrique.",
+   "La frontière entre les deux Corées, issue de la guerre de 1950-1953, reste fermée et militarisée."
+  ],
+  "cartes": [
+   [
+    "Conférence sur l'Afrique de 1884-1885 ?",
+    "La conférence de Berlin"
+   ],
+   [
+    "Que signifie DMZ ?",
+    "Zone démilitarisée"
+   ],
+   [
+    "Parallèle proche de la frontière coréenne ?",
+    "Le 38e parallèle"
+   ]
+  ],
+  "qcm": [
+   [
+    "La guerre de Corée s'achève en 1953 par",
+    [
+     "un armistice",
+     "un traité de paix définitif",
+     "une réunification"
+    ],
+    0
+   ],
+   [
+    "Le mur de Berlin tombe en",
+    [
+     "1961",
+     "1975",
+     "1989"
+    ],
+    2
+   ],
+   [
+    "Le droit de la mer de Montego Bay (1982) fixe la ZEE à",
+    [
+     "200 milles marins",
+     "12 milles marins",
+     "1 000 kilomètres"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les frontières dites naturelles sont aussi des choix politiques.",
+    true
+   ],
+   [
+    "La conférence de Berlin a réuni les peuples africains.",
+    false
+   ]
+  ]
+ },
+ "1re-hggsp-6": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "🛂",
+  "titre": "Les frontières en débat",
+  "video": "",
+  "cours": [
+   "Les frontières séparent mais peuvent aussi être des zones d'échanges.",
+   "L'espace Schengen supprime les contrôles aux frontières intérieures et renforce ceux aux frontières extérieures.",
+   "Des murs sont construits dans plusieurs régions pour contrôler les migrations ou pour des raisons de sécurité.",
+   "En mer, la délimitation des zones provoque des tensions, comme en mer de Chine méridionale."
+  ],
+  "cartes": [
+   [
+    "Agence de surveillance des frontières de l'UE ?",
+    "Frontex"
+   ],
+   [
+    "Que sont les travailleurs frontaliers ?",
+    "Des personnes qui travaillent de l'autre côté de la frontière"
+   ],
+   [
+    "Largeur des eaux territoriales ?",
+    "12 milles marins"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les accords de Schengen ont d'abord été signés en",
+    [
+     "1957",
+     "2004",
+     "1985"
+    ],
+    2
+   ],
+   [
+    "La mer de Chine méridionale est disputée notamment par",
+    [
+     "la Chine, le Vietnam et les Philippines",
+     "la France et l'Espagne",
+     "le Brésil et le Chili"
+    ],
+    0
+   ],
+   [
+    "La ligne Durand concerne",
+    [
+     "la France et l'Italie",
+     "l'Afghanistan et le Pakistan",
+     "le Canada et les États-Unis"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Tous les membres de l'UE font partie de l'espace Schengen.",
+    false
+   ],
+   [
+    "Certains États hors de l'UE, comme la Suisse, sont dans Schengen.",
+    true
+   ]
+  ]
+ },
+ "1re-hggsp-7": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "📰",
+  "titre": "Les grandes révolutions de l'information",
+  "video": "",
+  "cours": [
+   "L'imprimerie de Gutenberg, au XVe siècle, accélère la diffusion des écrits.",
+   "La presse à grand tirage se développe au XIXe siècle, puis la radio et la télévision au XXe.",
+   "Internet transforme les conditions de production et de circulation de l'information.",
+   "Chaque innovation élargit l'accès mais pose des questions de contrôle et de fiabilité."
+  ],
+  "cartes": [
+   [
+    "Inventeur de l'imprimerie à caractères mobiles en Europe ?",
+    "Gutenberg"
+   ],
+   [
+    "Année de la loi française sur la liberté de la presse ?",
+    "1881"
+   ],
+   [
+    "Qu'est-ce qu'une agence de presse ?",
+    "Un organisme qui fournit des informations aux médias"
+   ]
+  ],
+  "qcm": [
+   [
+    "La plus ancienne des agences citées, fondée par Charles-Louis Havas, est l'ancêtre de",
+    [
+     "l'AFP",
+     "la BBC",
+     "CNN"
+    ],
+    0
+   ],
+   [
+    "L'affaire Dreyfus illustre",
+    [
+     "la naissance d'Internet",
+     "l'invention de la radio",
+     "le rôle de la presse dans l'opinion"
+    ],
+    2
+   ],
+   [
+    "Le Web devient public au début des années",
+    [
+     "1990",
+     "1960",
+     "2010"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La radio a été un outil de propagande pendant la Seconde Guerre mondiale.",
+    true
+   ],
+   [
+    "La télévision est apparue avant l'imprimerie.",
+    false
+   ]
+  ]
+ },
+ "1re-hggsp-8": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "🔎",
+  "titre": "Liberté, contrôle et désinformation",
+  "video": "",
+  "cours": [
+   "La liberté de la presse est une composante essentielle de la démocratie.",
+   "Les régimes autoritaires contrôlent l'information par la censure et la propagande.",
+   "La désinformation diffuse volontairement de fausses informations, amplifiées par les réseaux sociaux.",
+   "Vérifier les sources et recouper les faits permet d'exercer son esprit critique."
+  ],
+  "cartes": [
+   [
+    "Différence entre mésinformation et désinformation ?",
+    "La désinformation est volontaire"
+   ],
+   [
+    "Que fait le fact-checking ?",
+    "Il vérifie les faits"
+   ],
+   [
+    "Qu'est-ce qu'une bulle de filtres ?",
+    "Un enfermement dans des contenus conformes à ses goûts"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un lanceur d'alerte",
+    [
+     "diffuse des publicités",
+     "révèle des faits graves d'intérêt général",
+     "censure la presse"
+    ],
+    1
+   ],
+   [
+    "Une source fiable se reconnaît notamment à",
+    [
+     "son nombre de partages",
+     "son auteur identifiable et ses preuves",
+     "son titre accrocheur"
+    ],
+    1
+   ],
+   [
+    "Le scandale du Watergate conduit à la démission de",
+    [
+     "Kennedy",
+     "Nixon",
+     "Reagan"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une information très partagée est forcément vraie.",
+    false
+   ],
+   [
+    "Le journalisme d'investigation a révélé le Watergate.",
+    true
+   ]
+  ]
+ },
+ "1re-hggsp-9": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "⛪",
+  "titre": "Pouvoir et religion : des liens historiques",
+  "video": "",
+  "cours": [
+   "Les relations entre pouvoir politique et religion varient fortement selon les sociétés.",
+   "Le sacre confère au roi de France une légitimité religieuse, tandis que le pape et l'empereur se disputent la primauté.",
+   "Dans l'Empire byzantin, l'empereur intervient fortement dans les affaires religieuses.",
+   "Le califat abbasside associe autorité politique et religieuse, avec une grande diversité de pouvoirs au fil du temps."
+  ],
+  "cartes": [
+   [
+    "Lieu traditionnel du sacre des rois de France ?",
+    "Reims"
+   ],
+   [
+    "Date du couronnement de Charlemagne comme empereur ?",
+    "800"
+   ],
+   [
+    "Capitale fondée par les Abbassides ?",
+    "Bagdad"
+   ]
+  ],
+  "qcm": [
+   [
+    "Charlemagne est couronné à",
+    [
+     "Rome",
+     "Aix-la-Chapelle",
+     "Reims"
+    ],
+    0
+   ],
+   [
+    "Byzance a pour capitale",
+    [
+     "Rome",
+     "Damas",
+     "Constantinople"
+    ],
+    2
+   ],
+   [
+    "Une théocratie est un régime où",
+    [
+     "le pouvoir est exercé au nom de Dieu par des autorités religieuses",
+     "les religions sont interdites",
+     "le peuple tire au sort les prêtres"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le calife est un titre signifiant successeur du Prophète.",
+    true
+   ],
+   [
+    "Le sacre n'avait aucune portée politique.",
+    false
+   ]
+  ]
+ },
+ "1re-hggsp-10": {
+  "niveau": "1re",
+  "nom": "HGGSP",
+  "icone": "🕊️",
+  "titre": "États et religions aujourd'hui",
+  "video": "",
+  "cours": [
+   "La laïcité sépare les institutions publiques des organisations religieuses et garantit la liberté de conscience.",
+   "En Turquie, Mustafa Kemal impose une laïcité où l'État contrôle la religion.",
+   "Aux États-Unis, le premier amendement interdit une religion d'État, mais la religion reste présente dans la vie publique.",
+   "En Inde, la Constitution affirme un État séculier, mis à l'épreuve par les tensions religieuses."
+  ],
+  "cartes": [
+   [
+    "Loi française de 1905 ?",
+    "Séparation des Églises et de l'État"
+   ],
+   [
+    "Année d'abolition du califat par la Turquie ?",
+    "1924"
+   ],
+   [
+    "Amendement américain sur la religion ?",
+    "Le premier"
+   ]
+  ],
+  "qcm": [
+   [
+    "En Alsace-Moselle, le régime des cultes",
+    [
+     "est identique au reste de la France",
+     "interdit les cultes",
+     "reste concordataire"
+    ],
+    2
+   ],
+   [
+    "La devise officielle américaine depuis 1956 est",
+    [
+     "Liberté, Égalité, Fraternité",
+     "In God We Trust",
+     "Dieu et mon droit"
+    ],
+    1
+   ],
+   [
+    "L'Inde devient indépendante en",
+    [
+     "1924",
+     "1962",
+     "1947"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La laïcité française interdit aux citoyens d'avoir une religion.",
+    false
+   ],
+   [
+    "Certains États, comme l'Iran, fondent leur régime sur la religion.",
+    true
+   ]
+  ]
+ }
+}

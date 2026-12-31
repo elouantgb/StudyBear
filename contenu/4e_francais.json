@@ -1,0 +1,791 @@
+{
+ "4e-francais-1": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "💌",
+  "titre": "Dire l'amour",
+  "video": "",
+  "cours": [
+   "En 4e, « Se chercher, se construire » invite à étudier l'expression de l'amour, surtout en poésie.",
+   "Le lyrisme exprime des sentiments personnels, souvent à la première personne.",
+   "Le sonnet compte quatorze vers : deux quatrains puis deux tercets.",
+   "La métaphore rapproche deux éléments sans outil de comparaison."
+  ],
+  "cartes": [
+   [
+    "Nombre de vers d'un sonnet ?",
+    "14"
+   ],
+   [
+    "Comment s'appelle un vers de 12 syllabes ?",
+    "Un alexandrin"
+   ],
+   [
+    "Différence entre comparaison et métaphore ?",
+    "La comparaison emploie un outil comme « comme »"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une strophe de quatre vers est un…",
+    [
+     "tercet",
+     "quatrain",
+     "distique"
+    ],
+    1
+   ],
+   [
+    "« Ses yeux sont des étoiles » est une :",
+    [
+     "métaphore",
+     "comparaison",
+     "périphrase"
+    ],
+    0
+   ],
+   [
+    "Des rimes de schéma ABAB sont :",
+    [
+     "embrassées",
+     "suivies",
+     "croisées"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le registre lyrique exprime des émotions.",
+    true
+   ],
+   [
+    "Un tercet compte quatre vers.",
+    false
+   ]
+  ]
+ },
+ "4e-francais-2": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "🎭",
+  "titre": "Individu et société : la confrontation des valeurs",
+  "video": "",
+  "cours": [
+   "Le théâtre met en scène des conflits entre désirs personnels et règles sociales ou familiales.",
+   "Le texte de théâtre comprend des répliques et des didascalies.",
+   "Au XVIIe siècle, Corneille et Molière portent ces conflits sur scène, l'un dans la tragédie ou la tragi-comédie, l'autre surtout dans la comédie.",
+   "Un dilemme oblige un personnage à choisir entre deux voies également douloureuses."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une didascalie ?",
+    "Une indication de mise en scène"
+   ],
+   [
+    "Longue réplique adressée à d'autres personnages ?",
+    "Une tirade"
+   ],
+   [
+    "Personnage seul qui parle : ?",
+    "Un monologue"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a écrit « Le Cid » ?",
+    [
+     "Molière",
+     "Victor Hugo",
+     "Corneille"
+    ],
+    2
+   ],
+   [
+    "Un aparté est une réplique…",
+    [
+     "chantée par le chœur",
+     "que les autres personnages sont censés ne pas entendre",
+     "lue par le metteur en scène"
+    ],
+    1
+   ],
+   [
+    "Une comédie vise surtout à…",
+    [
+     "faire rire et réfléchir",
+     "inspirer la terreur",
+     "raconter des exploits en vers"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les didascalies sont prononcées par les acteurs comme des répliques.",
+    false
+   ],
+   [
+    "Molière a écrit « L'Avare ».",
+    true
+   ]
+  ]
+ },
+ "4e-francais-3": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "🔎",
+  "titre": "Fiction réaliste : regarder le monde",
+  "video": "",
+  "cours": [
+   "Au XIXe siècle, le réalisme cherche à représenter la société telle qu'elle est.",
+   "Les romanciers décrivent précisément les lieux, les milieux sociaux et les personnages.",
+   "Balzac, Flaubert et Maupassant sont des auteurs majeurs ; Zola prolonge ce mouvement avec le naturalisme.",
+   "La nouvelle est un récit bref, resserré autour de peu de personnages, souvent terminé par une chute."
+  ],
+  "cartes": [
+   [
+    "Auteur de « La Parure » ?",
+    "Maupassant"
+   ],
+   [
+    "Chef de file du naturalisme ?",
+    "Zola"
+   ],
+   [
+    "Qu'est-ce qu'une chute ?",
+    "Une fin surprenante"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a écrit « La Comédie humaine » ?",
+    [
+     "Balzac",
+     "Zola",
+     "Maupassant"
+    ],
+    0
+   ],
+   [
+    "Dans un récit au passé, la description utilise surtout :",
+    [
+     "le futur",
+     "l'impératif",
+     "l'imparfait"
+    ],
+    2
+   ],
+   [
+    "Un narrateur omniscient…",
+    [
+     "ne voit que l'extérieur",
+     "connaît les pensées des personnages",
+     "est toujours le héros"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le réalisme est surtout un mouvement du XVIe siècle.",
+    false
+   ],
+   [
+    "Une nouvelle est généralement plus courte qu'un roman.",
+    true
+   ]
+  ]
+ },
+ "4e-francais-4": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "👻",
+  "titre": "Le fantastique",
+  "video": "",
+  "cours": [
+   "Le récit fantastique fait surgir un événement étrange dans un cadre réaliste.",
+   "Le lecteur hésite entre une explication rationnelle et une explication surnaturelle.",
+   "Les modalisateurs, comme « il me semblait » ou « peut-être », entretiennent le doute.",
+   "Le narrateur à la première personne renforce cette incertitude."
+  ],
+  "cartes": [
+   [
+    "Auteur de la nouvelle « Le Horla » ?",
+    "Maupassant"
+   ],
+   [
+    "Que fait le lecteur d'un récit fantastique ?",
+    "Il hésite entre deux explications"
+   ],
+   [
+    "Donner un modalisateur",
+    "peut-être"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un auteur de récits fantastiques ?",
+    [
+     "Jean de La Fontaine",
+     "Théophile Gautier",
+     "Jean Racine"
+    ],
+    1
+   ],
+   [
+    "Dans un conte merveilleux, le surnaturel est…",
+    [
+     "accepté comme normal",
+     "source de doute permanent",
+     "absent"
+    ],
+    0
+   ],
+   [
+    "Le champ lexical de la peur contient :",
+    [
+     "joie, rire, fête",
+     "calcul, mesure, somme",
+     "effroi, frisson, angoisse"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le fantastique part souvent d'un cadre ordinaire.",
+    true
+   ],
+   [
+    "Un modalisateur exprime une certitude absolue dans tous les cas.",
+    false
+   ]
+  ]
+ },
+ "4e-francais-5": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "📰",
+  "titre": "Informer, s'informer, déformer",
+  "video": "",
+  "cours": [
+   "La presse transmet des informations que le journaliste doit vérifier en croisant les sources.",
+   "Un article informatif répond aux questions qui, quoi, où, quand, comment et pourquoi.",
+   "Une fausse information diffusée pour tromper relève de la désinformation.",
+   "Titre, image et choix des mots peuvent orienter l'interprétation."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la « une » ?",
+    "La première page d'un journal"
+   ],
+   [
+    "Pourquoi croiser les sources ?",
+    "Pour vérifier une information"
+   ],
+   [
+    "Texte court placé sous le titre pour résumer ?",
+    "Le chapeau"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un éditorial exprime surtout :",
+    [
+     "un horaire",
+     "une recette",
+     "une prise de position"
+    ],
+    2
+   ],
+   [
+    "Devant une information surprenante, on doit d'abord :",
+    [
+     "la partager vite",
+     "vérifier son origine",
+     "se fier au nombre de vues"
+    ],
+    1
+   ],
+   [
+    "La légende accompagne :",
+    [
+     "une image",
+     "un dictionnaire",
+     "une bibliographie"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une photo recadrée peut changer le sens perçu.",
+    true
+   ],
+   [
+    "Une information très partagée est forcément vraie.",
+    false
+   ]
+  ]
+ },
+ "4e-francais-6": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "🏙️",
+  "titre": "La ville, lieu de tous les possibles",
+  "video": "",
+  "cours": [
+   "La ville inspire poètes et romanciers, entre fascination et inquiétude.",
+   "Au XIXe siècle, Paris transformé devient un décor majeur du roman et de la poésie.",
+   "La personnification prête à la ville des traits ou des actions humaines.",
+   "L'énumération peut traduire l'agitation et la profusion urbaines."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une personnification ?",
+    "Attribuer des traits humains à une chose"
+   ],
+   [
+    "Recueil de Baudelaire contenant « Tableaux parisiens » ?",
+    "Les Fleurs du mal"
+   ],
+   [
+    "Champ lexical : définition ?",
+    "Ensemble de mots liés à un même thème"
+   ]
+  ],
+  "qcm": [
+   [
+    "« La ville s'éveille en bâillant » est une :",
+    [
+     "personnification",
+     "antithèse",
+     "rime"
+    ],
+    0
+   ],
+   [
+    "Une énumération est :",
+    [
+     "un silence",
+     "une opposition de deux mots",
+     "une suite d'éléments"
+    ],
+    2
+   ],
+   [
+    "Qui a écrit « Au Bonheur des Dames » ?",
+    [
+     "Alexandre Dumas",
+     "Émile Zola",
+     "George Sand"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Au Bonheur des Dames » a pour cadre un grand magasin.",
+    true
+   ],
+   [
+    "La ville n'est jamais un thème poétique.",
+    false
+   ]
+  ]
+ },
+ "4e-francais-7": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "⏳",
+  "titre": "Les temps du récit",
+  "video": "",
+  "cours": [
+   "Dans un récit au passé, l'imparfait décrit le décor et les habitudes.",
+   "Le passé simple présente les actions principales, achevées et successives.",
+   "Le plus-que-parfait évoque une action antérieure à une autre action passée."
+  ],
+  "cartes": [
+   [
+    "« Il chanta » : quel temps ?",
+    "Passé simple"
+   ],
+   [
+    "Plus-que-parfait de « finir », 3e personne ?",
+    "Il avait fini"
+   ],
+   [
+    "Passé simple de « être », il ?",
+    "Il fut"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Il dormait quand on frappa » : « dormait » est à :",
+    [
+     "au passé simple",
+     "l'imparfait",
+     "au plus-que-parfait"
+    ],
+    1
+   ],
+   [
+    "Passé simple de « venir », ils :",
+    [
+     "ils vinrent",
+     "ils venèrent",
+     "ils venirent"
+    ],
+    0
+   ],
+   [
+    "« Nous avions mangé » est au :",
+    [
+     "passé antérieur",
+     "passé composé",
+     "plus-que-parfait"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'imparfait sert souvent à la description.",
+    true
+   ],
+   [
+    "« Ils prirent » est un imparfait.",
+    false
+   ]
+  ]
+ },
+ "4e-francais-8": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "🌀",
+  "titre": "Modes : subjonctif et conditionnel",
+  "video": "",
+  "cours": [
+   "Le subjonctif s'emploie après des expressions de volonté, de souhait ou de doute, comme « il faut que ».",
+   "Le conditionnel présent se forme avec le radical du futur et les terminaisons de l'imparfait.",
+   "Après « si » exprimant une hypothèse à l'imparfait, la principale est au conditionnel."
+  ],
+  "cartes": [
+   [
+    "Subjonctif présent : « il faut que tu (être) »",
+    "que tu sois"
+   ],
+   [
+    "Conditionnel présent : « je (pouvoir) »",
+    "je pourrais"
+   ],
+   [
+    "« Si j'avais le temps, je (lire) »",
+    "je lirais"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Il faut que je le… »",
+    [
+     "fais",
+     "ferai",
+     "fasse"
+    ],
+    2
+   ],
+   [
+    "Choisir la phrase correcte :",
+    [
+     "Si tu viendrais, je serais content.",
+     "Si tu venais, je serais content.",
+     "Si tu venais, je serai content hier."
+    ],
+    1
+   ],
+   [
+    "« Nous aimerions » est au :",
+    [
+     "conditionnel présent",
+     "futur simple",
+     "subjonctif présent"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "On écrit correctement « bien qu'il est là ».",
+    false
+   ],
+   [
+    "Le conditionnel peut présenter une information non confirmée.",
+    true
+   ]
+  ]
+ },
+ "4e-francais-9": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "🔗",
+  "titre": "Phrase complexe et subordonnées",
+  "video": "",
+  "cours": [
+   "Une phrase complexe contient plusieurs verbes conjugués, donc plusieurs propositions.",
+   "Les propositions peuvent être juxtaposées, coordonnées ou subordonnées.",
+   "La relative complète un nom et commence par un pronom relatif.",
+   "La circonstancielle exprime par exemple le temps, la cause, le but ou la conséquence."
+  ],
+  "cartes": [
+   [
+    "Pronoms relatifs : en citer trois",
+    "qui, que, dont"
+   ],
+   [
+    "« parce que » exprime…",
+    "la cause"
+   ],
+   [
+    "« pour que » exprime…",
+    "le but"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Le livre que je lis est long » : « que je lis » est :",
+    [
+     "une relative",
+     "une complétive",
+     "une indépendante"
+    ],
+    0
+   ],
+   [
+    "« Je pense qu'il viendra » : la subordonnée est :",
+    [
+     "relative",
+     "de temps",
+     "complétive"
+    ],
+    2
+   ],
+   [
+    "« Il pleut, je reste » : les propositions sont :",
+    [
+     "subordonnées",
+     "juxtaposées",
+     "coordonnées par « et »"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une subordonnée relative peut commencer par « dont ».",
+    true
+   ],
+   [
+    "« Mais » est une conjonction de subordination.",
+    false
+   ]
+  ]
+ },
+ "4e-francais-10": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "✅",
+  "titre": "Accords : participe passé et sujet",
+  "video": "",
+  "cours": [
+   "Le verbe s'accorde avec son sujet, même lorsqu'il en est éloigné ou placé après lui.",
+   "Avec être, le participe passé s'accorde avec le sujet.",
+   "Avec avoir, il s'accorde avec le complément d'objet direct seulement si celui-ci est placé avant le verbe."
+  ],
+  "cartes": [
+   [
+    "Accorder : « Elles sont (parti) »",
+    "parties"
+   ],
+   [
+    "Accorder : « La lettre que j'ai (écrit) »",
+    "écrite"
+   ],
+   [
+    "Accorder : « Ils ont (mangé) des pommes »",
+    "mangé"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Les fleurs qu'il a… »",
+    [
+     "cueilli",
+     "cueillies",
+     "cueillir"
+    ],
+    1
+   ],
+   [
+    "« Dans la cour … les enfants. »",
+    [
+     "jouent",
+     "joue",
+     "joues"
+    ],
+    0
+   ],
+   [
+    "« Marie et Léa sont… »",
+    [
+     "arrivé",
+     "arrivés",
+     "arrivées"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Avec avoir, le participe passé s'accorde toujours avec le sujet.",
+    false
+   ],
+   [
+    "« Les clés que j'ai perdues » est correct.",
+    true
+   ]
+  ]
+ },
+ "4e-francais-11": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "💬",
+  "titre": "Discours direct et indirect",
+  "video": "",
+  "cours": [
+   "Le discours direct rapporte les paroles telles quelles, avec des guillemets ou des tirets.",
+   "Le discours indirect les intègre dans une subordonnée.",
+   "Avec un verbe introducteur au passé, le présent devient imparfait et le futur devient conditionnel.",
+   "Les pronoms et les indications de temps sont adaptés."
+  ],
+  "cartes": [
+   [
+    "Indirect : Il dit : « Je viens. »",
+    "Il dit qu'il vient."
+   ],
+   [
+    "Après « il déclara que », le futur devient…",
+    "le conditionnel"
+   ],
+   [
+    "Ponctuation du discours direct ?",
+    "Guillemets, deux-points, tirets"
+   ]
+  ],
+  "qcm": [
+   [
+    "Il a dit : « Je partirai. » devient :",
+    [
+     "Il a dit qu'il partira hier.",
+     "Il a dit : qu'il partait.",
+     "Il a dit qu'il partirait."
+    ],
+    2
+   ],
+   [
+    "« Demain » devient souvent, dans un récit au passé :",
+    [
+     "la veille",
+     "le lendemain",
+     "hier"
+    ],
+    1
+   ],
+   [
+    "« Elle demanda s'il venait » est au discours :",
+    [
+     "indirect",
+     "direct",
+     "direct libre avec guillemets"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le discours indirect garde les guillemets.",
+    false
+   ],
+   [
+    "Une question indirecte peut être introduite par « si ».",
+    true
+   ]
+  ]
+ },
+ "4e-francais-12": {
+  "niveau": "4e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Vocabulaire : formation et sens des mots",
+  "video": "",
+  "cours": [
+   "Un mot dérivé se forme avec un radical et un préfixe ou un suffixe.",
+   "Un mot composé réunit plusieurs mots ou éléments.",
+   "De nombreux mots français viennent du latin ou du grec.",
+   "Les synonymes ont des sens proches, les antonymes des sens contraires."
+  ],
+  "cartes": [
+   [
+    "Préfixe de « illisible » ?",
+    "il- (qui exprime la négation)"
+   ],
+   [
+    "Sens de la racine grecque « bio » ?",
+    "La vie"
+   ],
+   [
+    "Antonyme de « généreux » ?",
+    "Avare"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le mot « chronomètre » contient une racine qui signifie :",
+    [
+     "le temps",
+     "la couleur",
+     "l'eau"
+    ],
+    0
+   ],
+   [
+    "Lequel est un mot composé ?",
+    [
+     "maisonnette",
+     "refaire",
+     "porte-monnaie"
+    ],
+    2
+   ],
+   [
+    "Le suffixe de « fillette » indique :",
+    [
+     "la négation",
+     "la petitesse",
+     "la répétition"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Des homonymes peuvent se prononcer pareil et avoir des sens différents.",
+    true
+   ],
+   [
+    "Un suffixe se place avant le radical.",
+    false
+   ]
+  ]
+ }
+}

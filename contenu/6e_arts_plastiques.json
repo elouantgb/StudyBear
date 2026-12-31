@@ -1,0 +1,264 @@
+{
+ "6e-arts-plastiques-1": {
+  "niveau": "6e",
+  "nom": "Arts plastiques",
+  "icone": "🎨",
+  "titre": "Représenter le réel ou s'en écarter",
+  "video": "",
+  "cours": [
+   "Représenter, c'est donner à voir quelque chose par le dessin, la peinture, la photographie, la sculpture ou la vidéo.",
+   "Une représentation peut chercher la ressemblance ou au contraire transformer, simplifier ou déformer.",
+   "Le point de vue, le cadrage et l'échelle changent la façon dont on perçoit un sujet."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un autoportrait ?",
+    "La représentation d'un artiste par lui-même"
+   ],
+   [
+    "Qu'est-ce qu'une nature morte ?",
+    "La représentation d'objets, de fruits ou d'éléments inanimés"
+   ],
+   [
+    "Qu'est-ce qu'un art abstrait ?",
+    "Un art qui ne cherche pas à représenter le réel de façon reconnaissable"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une vue « en plongée » est prise :",
+    [
+     "d'en bas",
+     "d'en haut",
+     "de dos uniquement"
+    ],
+    1
+   ],
+   [
+    "Qu'est-ce qu'un cadrage serré ?",
+    [
+     "Un tableau sans cadre",
+     "Une sculpture géante",
+     "Une image qui montre le sujet de très près"
+    ],
+    2
+   ],
+   [
+    "Qui a peint La Joconde ?",
+    [
+     "Léonard de Vinci",
+     "Claude Monet",
+     "Pablo Picasso"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Toute œuvre d'art doit ressembler à la réalité.",
+    false
+   ],
+   [
+    "La photographie peut aussi transformer le réel.",
+    true
+   ]
+  ]
+ },
+ "6e-arts-plastiques-2": {
+  "niveau": "6e",
+  "nom": "Arts plastiques",
+  "icone": "🎨",
+  "titre": "La présentation des œuvres",
+  "video": "",
+  "cours": [
+   "La manière de présenter une production influence le regard du spectateur.",
+   "Le socle, le cadre, la vitrine ou l'accrochage sont des dispositifs de présentation.",
+   "Une installation est une œuvre qui organise des éléments dans un espace que le spectateur peut parcourir."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un accrochage ?",
+    "La disposition des œuvres sur les murs d'une exposition"
+   ],
+   [
+    "À quoi sert un socle ?",
+    "À porter et mettre en valeur une sculpture"
+   ],
+   [
+    "Comment appelle-t-on le lieu qui conserve et expose des œuvres ?",
+    "Un musée"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qu'est-ce qu'une installation ?",
+    [
+     "Un simple cadre vide vendu en magasin",
+     "Un logiciel",
+     "Une œuvre qui occupe et organise un espace"
+    ],
+    2
+   ],
+   [
+    "Qui organise une exposition et choisit les œuvres ?",
+    [
+     "Le commissaire d'exposition",
+     "Le gardien de but",
+     "L'imprimeur"
+    ],
+    0
+   ],
+   [
+    "Où peut-on voir La Joconde ?",
+    [
+     "Au musée d'Orsay",
+     "Au musée du Louvre",
+     "Au Centre Pompidou"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une œuvre peut être présentée en plein air.",
+    true
+   ],
+   [
+    "La place du spectateur n'a aucune importance.",
+    false
+   ]
+  ]
+ },
+ "6e-arts-plastiques-3": {
+  "niveau": "6e",
+  "nom": "Arts plastiques",
+  "icone": "🎨",
+  "titre": "Fabrication, objet et espace",
+  "video": "",
+  "cours": [
+   "En volume, on peut modeler, assembler, sculpter (enlever de la matière) ou mouler.",
+   "La sculpture se regarde souvent sous plusieurs angles.",
+   "Des artistes détournent des objets du quotidien pour leur donner un nouveau sens.",
+   "Une œuvre peut être conçue pour un lieu précis : on parle d'œuvre in situ."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un assemblage ?",
+    "Une œuvre réunissant plusieurs éléments ou objets"
+   ],
+   [
+    "Que signifie « in situ » ?",
+    "Créé pour un lieu précis"
+   ],
+   [
+    "Qu'est-ce qu'un détournement ?",
+    "Donner à un objet un usage ou un sens nouveau"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle technique consiste à façonner une matière molle avec les mains ?",
+    [
+     "La taille",
+     "Le modelage",
+     "La gravure"
+    ],
+    1
+   ],
+   [
+    "Quel artiste a exposé un urinoir sous le titre « Fontaine » ?",
+    [
+     "Auguste Rodin",
+     "Vincent van Gogh",
+     "Marcel Duchamp"
+    ],
+    2
+   ],
+   [
+    "Qui a sculpté « Le Penseur » ?",
+    [
+     "Auguste Rodin",
+     "Henri Matisse",
+     "Marcel Duchamp"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Sculpter par taille consiste à enlever de la matière.",
+    true
+   ],
+   [
+    "Un objet du quotidien ne peut jamais entrer dans une œuvre.",
+    false
+   ]
+  ]
+ },
+ "6e-arts-plastiques-4": {
+  "niveau": "6e",
+  "nom": "Arts plastiques",
+  "icone": "🎨",
+  "titre": "Matériaux, couleurs et gestes",
+  "video": "",
+  "cours": [
+   "La matérialité d'une œuvre désigne ses matériaux, ses textures et les traces des gestes de l'artiste.",
+   "Les couleurs primaires en peinture sont traditionnellement le cyan, le magenta et le jaune.",
+   "En mélangeant deux primaires, on obtient une couleur secondaire : vert, orangé ou violet.",
+   "Le collage associe des papiers, des images ou des matières sur un support."
+  ],
+  "cartes": [
+   [
+    "Quelle couleur obtient-on avec du jaune et du cyan ?",
+    "Le vert"
+   ],
+   [
+    "Qu'est-ce que la gouache ?",
+    "Une peinture à l'eau opaque"
+   ],
+   [
+    "Qu'est-ce qu'une texture ?",
+    "L'aspect d'une surface, visuel ou tactile"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle couleur est secondaire ?",
+    [
+     "Le jaune",
+     "Le magenta",
+     "Le violet"
+    ],
+    2
+   ],
+   [
+    "Pour éclaircir une gouache, on ajoute surtout :",
+    [
+     "du blanc",
+     "du noir",
+     "du sable"
+    ],
+    0
+   ],
+   [
+    "Quel artiste est célèbre pour ses gouaches découpées ?",
+    [
+     "Léonard de Vinci",
+     "Henri Matisse",
+     "Auguste Rodin"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le collage est une technique artistique.",
+    true
+   ],
+   [
+    "Le jaune et le magenta donnent du vert.",
+    false
+   ]
+  ]
+ }
+}

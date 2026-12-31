@@ -1,0 +1,523 @@
+{
+ "4e-espagnol-1": {
+  "niveau": "4e",
+  "nom": "Espagnol",
+  "icone": "🔁",
+  "titre": "Le présent et les verbes à diphtongue",
+  "video": "",
+  "cours": [
+   "Au présent, les verbes en -ar, -er et -ir ont des terminaisons propres.",
+   "Certains verbes diphtonguent : e devient ie (querer → quiero) et o devient ue (poder → puedo).",
+   "La diphtongue n'apparaît pas avec nosotros et vosotros."
+  ],
+  "cartes": [
+   [
+    "« je peux » ?",
+    "puedo"
+   ],
+   [
+    "« nous voulons » ?",
+    "queremos"
+   ],
+   [
+    "« je vais » ?",
+    "voy"
+   ]
+  ],
+  "qcm": [
+   [
+    "Yo ___ dormir. (querer)",
+    [
+     "quiero",
+     "quero",
+     "quere"
+    ],
+    0
+   ],
+   [
+    "Nosotros ___ salir. (poder)",
+    [
+     "puedemos",
+     "pueden",
+     "podemos"
+    ],
+    2
+   ],
+   [
+    "Ella ___ en Madrid. (vivir)",
+    [
+     "viva",
+     "vive",
+     "vivimos"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Tengo trece años » signifie « J'ai treize ans ».",
+    true
+   ],
+   [
+    "« Poder » donne « podo » à la première personne.",
+    false
+   ]
+  ]
+ },
+ "4e-espagnol-2": {
+  "niveau": "4e",
+  "nom": "Espagnol",
+  "icone": "📍",
+  "titre": "Ser, estar et hay",
+  "video": "",
+  "cours": [
+   "Ser exprime l'identité, la profession, l'origine ou une caractéristique.",
+   "Estar exprime la localisation et un état passager.",
+   "Hay signifie « il y a » et ne change pas au pluriel."
+  ],
+  "cartes": [
+   [
+    "« Je suis français » ?",
+    "Soy francés (ou francesa)"
+   ],
+   [
+    "« Je suis fatigué » ?",
+    "Estoy cansado (ou cansada)"
+   ],
+   [
+    "« Il y a deux chats » ?",
+    "Hay dos gatos"
+   ]
+  ],
+  "qcm": [
+   [
+    "Madrid ___ en España.",
+    [
+     "es",
+     "está",
+     "hay"
+    ],
+    1
+   ],
+   [
+    "Mi madre ___ profesora.",
+    [
+     "es",
+     "está",
+     "hay"
+    ],
+    0
+   ],
+   [
+    "En mi pueblo ___ un cine.",
+    [
+     "está",
+     "es",
+     "hay"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "On dit « estoy en casa ».",
+    true
+   ],
+   [
+    "« Hay » devient « han » devant un pluriel.",
+    false
+   ]
+  ]
+ },
+ "4e-espagnol-3": {
+  "niveau": "4e",
+  "nom": "Espagnol",
+  "icone": "❤️",
+  "titre": "Gustar et exprimer ses goûts",
+  "video": "",
+  "cours": [
+   "Avec gustar, la chose aimée est le sujet grammatical.",
+   "On emploie gusta devant un singulier ou un infinitif et gustan devant un pluriel.",
+   "Les pronoms sont me, te, le, nos, os, les."
+  ],
+  "cartes": [
+   [
+    "« J'aime le football » ?",
+    "Me gusta el fútbol"
+   ],
+   [
+    "« Moi aussi » (j'aime aussi) ?",
+    "A mí también"
+   ],
+   [
+    "« Je préfère » ?",
+    "Prefiero"
+   ]
+  ],
+  "qcm": [
+   [
+    "Me ___ los perros.",
+    [
+     "gusta",
+     "gusto",
+     "gustan"
+    ],
+    2
+   ],
+   [
+    "A Juan ___ gusta leer.",
+    [
+     "me",
+     "le",
+     "se"
+    ],
+    1
+   ],
+   [
+    "Nos ___ bailar.",
+    [
+     "gusta",
+     "gustan",
+     "gustamos"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« A mí tampoco » exprime un accord avec une négation.",
+    true
+   ],
+   [
+    "« Yo gusto la música » veut dire correctement « j'aime la musique ».",
+    false
+   ]
+  ]
+ },
+ "4e-espagnol-4": {
+  "niveau": "4e",
+  "nom": "Espagnol",
+  "icone": "✅",
+  "titre": "Le passé composé (pretérito perfecto)",
+  "video": "",
+  "cours": [
+   "Il se forme avec haber au présent suivi du participe passé.",
+   "Les participes réguliers se terminent en -ado ou -ido.",
+   "Le participe reste invariable avec haber.",
+   "Il s'emploie souvent avec hoy, esta semana, ya ou todavía no."
+  ],
+  "cartes": [
+   [
+    "Participe de « hablar » ?",
+    "hablado"
+   ],
+   [
+    "Participe de « hacer » ?",
+    "hecho"
+   ],
+   [
+    "« J'ai mangé » ?",
+    "He comido"
+   ]
+  ],
+  "qcm": [
+   [
+    "Hoy ___ estudiado mucho. (yo)",
+    [
+     "he",
+     "ha",
+     "has"
+    ],
+    0
+   ],
+   [
+    "Participe de « ver » :",
+    [
+     "veído",
+     "vido",
+     "visto"
+    ],
+    2
+   ],
+   [
+    "Ellas han ___ .",
+    [
+     "llegadas",
+     "llegado",
+     "llegando"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Todavía no » signifie « pas encore ».",
+    true
+   ],
+   [
+    "Avec haber, le participe s'accorde avec le sujet.",
+    false
+   ]
+  ]
+ },
+ "4e-espagnol-5": {
+  "niveau": "4e",
+  "nom": "Espagnol",
+  "icone": "⏮️",
+  "titre": "Le prétérit (pretérito indefinido)",
+  "video": "",
+  "cours": [
+   "Le prétérit raconte des actions passées et terminées.",
+   "Avec ayer ou el año pasado, on l'emploie naturellement.",
+   "Ser et ir ont les mêmes formes : fui, fuiste, fue, fuimos, fuisteis, fueron."
+  ],
+  "cartes": [
+   [
+    "« hier » ?",
+    "ayer"
+   ],
+   [
+    "« je parlai » ?",
+    "hablé"
+   ],
+   [
+    "« il alla » ?",
+    "fue"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ayer yo ___ una pizza. (comer)",
+    [
+     "como",
+     "comí",
+     "comeré"
+    ],
+    1
+   ],
+   [
+    "El año pasado ellos ___ a México. (ir)",
+    [
+     "fueron",
+     "van",
+     "iban a"
+    ],
+    0
+   ],
+   [
+    "Él ___ con Ana. (hablar)",
+    [
+     "hablo",
+     "hable",
+     "habló"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Fui » peut venir de « ser » ou de « ir ».",
+    true
+   ],
+   [
+    "« Comimos » est un futur.",
+    false
+   ]
+  ]
+ },
+ "4e-espagnol-6": {
+  "niveau": "4e",
+  "nom": "Espagnol",
+  "icone": "🗓️",
+  "titre": "Obligation et projets",
+  "video": "",
+  "cours": [
+   "Tener que + infinitif et hay que + infinitif expriment l'obligation.",
+   "Ir a + infinitif exprime un projet proche.",
+   "Deber + infinitif exprime un devoir."
+  ],
+  "cartes": [
+   [
+    "« Je dois travailler » ?",
+    "Tengo que trabajar"
+   ],
+   [
+    "« Il faut étudier » ?",
+    "Hay que estudiar"
+   ],
+   [
+    "« Je vais sortir » ?",
+    "Voy a salir"
+   ]
+  ],
+  "qcm": [
+   [
+    "___ que respetar las reglas. (forme impersonnelle)",
+    [
+     "Tiene",
+     "Es",
+     "Hay"
+    ],
+    2
+   ],
+   [
+    "Mañana vamos ___ visitar el museo.",
+    [
+     "de",
+     "a",
+     "en"
+    ],
+    1
+   ],
+   [
+    "Tú ___ que descansar.",
+    [
+     "tienes",
+     "eres",
+     "estás"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Voy a comer » parle d'un futur proche.",
+    true
+   ],
+   [
+    "« Hay que » se conjugue à toutes les personnes.",
+    false
+   ]
+  ]
+ },
+ "4e-espagnol-7": {
+  "niveau": "4e",
+  "nom": "Espagnol",
+  "icone": "🌎",
+  "titre": "Voyages : Espagne et Amérique latine",
+  "video": "",
+  "cours": [
+   "L'espagnol est parlé en Espagne et dans la plupart des pays d'Amérique latine.",
+   "La cordillère des Andes longe l'ouest de l'Amérique du Sud.",
+   "Vocabulaire utile : el viaje, la maleta, el tren, el aeropuerto."
+  ],
+  "cartes": [
+   [
+    "Capitale de l'Argentine ?",
+    "Buenos Aires"
+   ],
+   [
+    "« la valise » ?",
+    "la maleta"
+   ],
+   [
+    "Capitale du Pérou ?",
+    "Lima"
+   ]
+  ],
+  "qcm": [
+   [
+    "Langue officielle principale du Brésil :",
+    [
+     "le portugais",
+     "l'espagnol",
+     "le français"
+    ],
+    0
+   ],
+   [
+    "Le Machu Picchu se trouve :",
+    [
+     "au Mexique",
+     "en Espagne",
+     "au Pérou"
+    ],
+    2
+   ],
+   [
+    "« el aeropuerto » signifie :",
+    [
+     "la gare",
+     "l'aéroport",
+     "le port"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Mexico est la capitale du Mexique.",
+    true
+   ],
+   [
+    "Les Andes se trouvent en Europe.",
+    false
+   ]
+  ]
+ },
+ "4e-espagnol-8": {
+  "niveau": "4e",
+  "nom": "Espagnol",
+  "icone": "💃",
+  "titre": "Traditions et ouverture culturelle",
+  "video": "",
+  "cours": [
+   "Les rencontres avec d'autres cultures passent par les fêtes et les arts hispaniques.",
+   "Le Día de los Muertos est célébré au Mexique début novembre.",
+   "Frida Kahlo est une peintre mexicaine célèbre pour ses autoportraits."
+  ],
+  "cartes": [
+   [
+    "Pays de Frida Kahlo ?",
+    "Le Mexique"
+   ],
+   [
+    "Fête des fallas : quelle ville ?",
+    "Valence"
+   ],
+   [
+    "« la fête » ?",
+    "la fiesta"
+   ]
+  ],
+  "qcm": [
+   [
+    "Las Fallas se célèbrent à :",
+    [
+     "Lima",
+     "Valencia",
+     "Bogotá"
+    ],
+    1
+   ],
+   [
+    "Antoni Gaudí a conçu à Barcelone :",
+    [
+     "la Sagrada Família",
+     "l'Alhambra",
+     "le Prado"
+    ],
+    0
+   ],
+   [
+    "Le musée du Prado se trouve à :",
+    [
+     "Séville",
+     "Bilbao",
+     "Madrid"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Picasso est un peintre né en Espagne.",
+    true
+   ],
+   [
+    "Le Día de los Muertos est une fête d'origine norvégienne.",
+    false
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1123 @@
+{
+ "1re-physique-chimie-1": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "⚖️",
+  "titre": "Quantité de matière et solutions",
+  "video": "",
+  "cours": [
+   "La mole contient environ 6,02 × 10²³ entités, valeur donnée par la constante d'Avogadro.",
+   "La quantité de matière d'un solide vaut n = m/M, et celle d'un gaz n = V/Vm, où Vm est le volume molaire.",
+   "La concentration en quantité de matière d'un soluté est c = n/V, en mol/L.",
+   "Lors d'une dilution, la quantité de soluté se conserve : c1V1 = c2V2."
+  ],
+  "cartes": [
+   [
+    "Formule reliant n, m et M ?",
+    "n = m / M"
+   ],
+   [
+    "Quantité de matière dans 36 g d'eau (M = 18 g/mol) ?",
+    "2,0 mol"
+   ],
+   [
+    "0,50 mol dans 2,0 L : concentration ?",
+    "0,25 mol/L"
+   ]
+  ],
+  "qcm": [
+   [
+    "On dilue 10 fois une solution à 1,0 mol/L. Nouvelle concentration :",
+    [
+     "0,10 mol/L",
+     "10 mol/L",
+     "0,010 mol/L"
+    ],
+    0
+   ],
+   [
+    "La constante d'Avogadro s'exprime en",
+    [
+     "g/mol",
+     "L/mol",
+     "mol⁻¹"
+    ],
+    2
+   ],
+   [
+    "Vm = 24 L/mol : quantité de matière dans 12 L de gaz",
+    [
+     "0,50 mol",
+     "2,0 mol",
+     "288 mol"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Diluer une solution change la quantité de soluté prélevée.",
+    false
+   ],
+   [
+    "La masse molaire s'exprime en g/mol.",
+    true
+   ]
+  ]
+ },
+ "1re-physique-chimie-2": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🌈",
+  "titre": "Absorbance et loi de Beer-Lambert",
+  "video": "",
+  "cours": [
+   "Une espèce colorée absorbe une partie de la lumière visible, et sa couleur est la complémentaire de la couleur la plus absorbée.",
+   "La loi de Beer-Lambert relie l'absorbance à la concentration : A = k × c pour des solutions diluées.",
+   "Une courbe d'étalonnage permet de déterminer une concentration inconnue.",
+   "On mesure généralement à la longueur d'onde du maximum d'absorption."
+  ],
+  "cartes": [
+   [
+    "Loi de Beer-Lambert ?",
+    "A = k × c"
+   ],
+   [
+    "Couleur d'une solution absorbant surtout le rouge ?",
+    "Cyan"
+   ],
+   [
+    "À quoi sert une gamme étalon ?",
+    "À trouver une concentration inconnue par comparaison"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si c double (solution diluée), A",
+    [
+     "double",
+     "est divisée par deux",
+     "ne change pas"
+    ],
+    0
+   ],
+   [
+    "L'absorbance est une grandeur",
+    [
+     "en mol/L",
+     "en nm",
+     "sans unité"
+    ],
+    2
+   ],
+   [
+    "Une solution absorbant le bleu apparaît",
+    [
+     "jaune",
+     "bleue",
+     "verte"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La loi de Beer-Lambert reste valable à toute concentration.",
+    false
+   ],
+   [
+    "Le spectrophotomètre mesure l'absorbance.",
+    true
+   ]
+  ]
+ },
+ "1re-physique-chimie-3": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "📋",
+  "titre": "Avancement d'une réaction",
+  "video": "",
+  "cours": [
+   "Une équation de réaction respecte la conservation des éléments et de la charge.",
+   "Le tableau d'avancement suit les quantités de matière en fonction de l'avancement x, en mol.",
+   "Le réactif limitant est celui qui est entièrement consommé et qui fixe l'avancement maximal.",
+   "Si les réactifs sont tous consommés, le mélange initial est dit stœchiométrique."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le réactif limitant ?",
+    "Le réactif épuisé en premier"
+   ],
+   [
+    "Unité de l'avancement ?",
+    "La mole"
+   ],
+   [
+    "Équilibrer : H2 + O2 → H2O",
+    "2 H2 + O2 → 2 H2O"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour 2 H2 + O2 → 2 H2O avec 4 mol de H2 et 3 mol de O2, le réactif limitant est",
+    [
+     "O2",
+     "H2O",
+     "H2"
+    ],
+    2
+   ],
+   [
+    "Dans ce cas, la quantité d'eau formée est",
+    [
+     "6 mol",
+     "4 mol",
+     "3 mol"
+    ],
+    1
+   ],
+   [
+    "Le taux d'avancement final d'une réaction totale vaut",
+    [
+     "0",
+     "1",
+     "0,5"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le réactif en excès est entièrement consommé.",
+    false
+   ],
+   [
+    "Une réaction doit conserver la charge électrique.",
+    true
+   ]
+  ]
+ },
+ "1re-physique-chimie-4": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🔋",
+  "titre": "Réactions d'oxydoréduction",
+  "video": "",
+  "cours": [
+   "Un oxydant est une espèce capable de gagner des électrons, un réducteur est capable d'en céder.",
+   "Un couple oxydant/réducteur est associé à une demi-équation électronique.",
+   "Une réaction d'oxydoréduction est un transfert d'électrons du réducteur d'un couple à l'oxydant d'un autre.",
+   "On équilibre les demi-équations en milieu acide avec H2O et H+."
+  ],
+  "cartes": [
+   [
+    "Définition d'un réducteur ?",
+    "Une espèce qui cède des électrons"
+   ],
+   [
+    "Demi-équation du couple Cu2+/Cu ?",
+    "Cu2+ + 2 e⁻ = Cu"
+   ],
+   [
+    "Que subit le réducteur ?",
+    "Une oxydation"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans Zn + Cu2+ → Zn2+ + Cu, l'oxydant est",
+    [
+     "Zn",
+     "Zn2+",
+     "Cu2+"
+    ],
+    2
+   ],
+   [
+    "Une réduction est",
+    [
+     "une perte d'électrons",
+     "un gain d'électrons",
+     "un gain de protons seulement"
+    ],
+    1
+   ],
+   [
+    "La demi-équation Fe3+ + e⁻ = Fe2+ concerne le couple",
+    [
+     "Fe3+/Fe2+",
+     "Fe2+/Fe",
+     "Fe3+/Fe"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les électrons apparaissent dans l'équation-bilan finale.",
+    false
+   ],
+   [
+    "Un métal comme le zinc peut jouer le rôle de réducteur.",
+    true
+   ]
+  ]
+ },
+ "1re-physique-chimie-5": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🧪",
+  "titre": "Titrage colorimétrique",
+  "video": "",
+  "cours": [
+   "Un titrage détermine une quantité de matière grâce à une réaction rapide, totale et unique avec une solution de concentration connue.",
+   "La solution titrante est placée dans la burette, la solution à titrer dans le bécher ou l'erlenmeyer.",
+   "À l'équivalence, les réactifs ont été introduits dans les proportions stœchiométriques.",
+   "Un changement de couleur repère l'équivalence et le réactif limitant change à ce moment."
+  ],
+  "cartes": [
+   [
+    "Où place-t-on la solution titrante ?",
+    "Dans la burette"
+   ],
+   [
+    "Relation à l'équivalence pour a A + b B → produits ?",
+    "n(A)/a = n(B)/b"
+   ],
+   [
+    "Comment repère-t-on l'équivalence ?",
+    "Par un changement de couleur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une réaction support de titrage doit être",
+    [
+     "lente et limitée",
+     "sans produit",
+     "totale et rapide"
+    ],
+    2
+   ],
+   [
+    "Titrage 1:1 : 10,0 mL de A, équivalence pour 8,0 mL de B à 0,10 mol/L. Concentration de A :",
+    [
+     "0,125 mol/L",
+     "0,080 mol/L",
+     "0,80 mol/L"
+    ],
+    1
+   ],
+   [
+    "Avant l'équivalence, le réactif limitant est",
+    [
+     "le réactif titré",
+     "le réactif titrant",
+     "le solvant"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "À l'équivalence, les volumes des deux solutions sont forcément égaux.",
+    false
+   ],
+   [
+    "Le titrage est une méthode de dosage destructive.",
+    true
+   ]
+  ]
+ },
+ "1re-physique-chimie-6": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🧬",
+  "titre": "Structure et polarité des molécules",
+  "video": "",
+  "cours": [
+   "Le schéma de Lewis représente les doublets liants et non liants autour des atomes.",
+   "La géométrie d'une molécule résulte de la répulsion entre les doublets d'électrons.",
+   "Une liaison est polarisée si les deux atomes ont des électronégativités différentes.",
+   "Une molécule est polaire si les centres des charges partielles positives et négatives ne coïncident pas."
+  ],
+  "cartes": [
+   [
+    "Géométrie de CH4 ?",
+    "Tétraédrique"
+   ],
+   [
+    "Géométrie de H2O ?",
+    "Coudée"
+   ],
+   [
+    "CO2 est-il polaire ?",
+    "Non, sa géométrie linéaire compense les polarités"
+   ]
+  ],
+  "qcm": [
+   [
+    "La molécule d'ammoniac NH3 est",
+    [
+     "plane carrée",
+     "linéaire",
+     "pyramidale"
+    ],
+    2
+   ],
+   [
+    "L'élément le plus électronégatif parmi ceux-ci est",
+    [
+     "le carbone",
+     "le fluor",
+     "l'hydrogène"
+    ],
+    1
+   ],
+   [
+    "Une molécule polaire parmi ces trois :",
+    [
+     "CO2",
+     "CH4",
+     "H2O"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une liaison entre deux atomes identiques est polarisée.",
+    false
+   ],
+   [
+    "Les doublets non liants influencent la géométrie.",
+    true
+   ]
+  ]
+ },
+ "1re-physique-chimie-7": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🧲",
+  "titre": "Cohésion de la matière et solubilité",
+  "video": "",
+  "cours": [
+   "La cohésion d'un solide ionique est assurée par l'interaction électrostatique entre cations et anions.",
+   "La cohésion des solides moléculaires est due aux interactions de Van der Waals et aux ponts hydrogène.",
+   "La dissolution d'un solide ionique dans l'eau comprend la dissociation, la solvatation et la dispersion des ions.",
+   "Un soluté se dissout bien dans un solvant de polarité voisine, ce qui guide l'extraction liquide-liquide."
+  ],
+  "cartes": [
+   [
+    "Équation de dissolution de NaCl ?",
+    "NaCl(s) → Na+(aq) + Cl⁻(aq)"
+   ],
+   [
+    "Qu'est-ce qu'une espèce amphiphile ?",
+    "Une espèce ayant une partie hydrophile et une partie lipophile"
+   ],
+   [
+    "Deux liquides non miscibles forment ?",
+    "Deux phases"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un pont hydrogène implique un H lié à",
+    [
+     "C seulement",
+     "O, N ou F",
+     "un métal"
+    ],
+    1
+   ],
+   [
+    "Dissoudre 0,1 mol/L de CaCl2 donne [Cl⁻] égale à",
+    [
+     "0,1 mol/L",
+     "0,2 mol/L",
+     "0,05 mol/L"
+    ],
+    1
+   ],
+   [
+    "Pour une extraction, le solvant extracteur doit être",
+    [
+     "miscible à l'eau",
+     "réactif avec le soluté",
+     "non miscible à l'eau (solvant initial)"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les savons contiennent des espèces amphiphiles.",
+    true
+   ],
+   [
+    "Une solution ionique porte globalement une charge positive.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-8": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🧫",
+  "titre": "Chimie organique : familles et synthèses",
+  "video": "",
+  "cours": [
+   "Le nom d'une molécule organique indique la chaîne carbonée et le groupe caractéristique.",
+   "On reconnaît les alcools (hydroxyle), les aldéhydes et cétones (carbonyle) et les acides carboxyliques (carboxyle).",
+   "La spectroscopie infrarouge permet d'identifier des groupes grâce à leurs bandes d'absorption.",
+   "Une synthèse comporte la transformation, le traitement, la purification et l'analyse, et son rendement compare la quantité obtenue à la quantité maximale."
+  ],
+  "cartes": [
+   [
+    "Groupe d'un alcool ?",
+    "Hydroxyle -OH"
+   ],
+   [
+    "Nom de CH3-CH2-OH ?",
+    "Éthanol"
+   ],
+   [
+    "Formule du rendement ?",
+    "quantité obtenue / quantité maximale théorique"
+   ]
+  ],
+  "qcm": [
+   [
+    "La propanone est une",
+    [
+     "cétone",
+     "aldéhyde",
+     "alcool"
+    ],
+    0
+   ],
+   [
+    "CH3-COOH est",
+    [
+     "l'éthanal",
+     "l'éthanol",
+     "l'acide éthanoïque"
+    ],
+    2
+   ],
+   [
+    "Le chauffage à reflux permet de",
+    [
+     "séparer deux solides",
+     "chauffer sans perdre de matière",
+     "refroidir le milieu"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un rendement peut normalement dépasser 100 % avec un produit pur.",
+    false
+   ],
+   [
+    "La spectroscopie IR aide à identifier des groupes caractéristiques.",
+    true
+   ]
+  ]
+ },
+ "1re-physique-chimie-9": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🔥",
+  "titre": "Combustions",
+  "video": "",
+  "cours": [
+   "Une combustion est une réaction entre un combustible et un comburant, souvent le dioxygène, qui libère de l'énergie.",
+   "La combustion complète d'un hydrocarbure ou d'un alcool produit du dioxyde de carbone et de l'eau.",
+   "L'énergie libérée peut être estimée à partir des énergies de liaison rompues et formées.",
+   "Le pouvoir calorifique est l'énergie libérée par unité de masse de combustible."
+  ],
+  "cartes": [
+   [
+    "Produits d'une combustion complète d'alcane ?",
+    "CO2 et H2O"
+   ],
+   [
+    "Équilibrer la combustion du méthane.",
+    "CH4 + 2 O2 → CO2 + 2 H2O"
+   ],
+   [
+    "Que peut produire une combustion incomplète ?",
+    "Du monoxyde de carbone et du carbone"
+   ]
+  ],
+  "qcm": [
+   [
+    "Rompre une liaison chimique",
+    [
+     "nécessite de l'énergie",
+     "libère de l'énergie",
+     "ne coûte aucune énergie"
+    ],
+    0
+   ],
+   [
+    "Une combustion est une réaction",
+    [
+     "endothermique",
+     "exothermique",
+     "athermique"
+    ],
+    1
+   ],
+   [
+    "Le comburant le plus courant est",
+    [
+     "le diazote",
+     "le dioxyde de carbone",
+     "le dioxygène"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le monoxyde de carbone est un gaz toxique.",
+    true
+   ],
+   [
+    "Le pouvoir calorifique s'exprime en mol/L.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-10": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🪐",
+  "titre": "Interactions fondamentales et champs",
+  "video": "",
+  "cours": [
+   "La loi de Coulomb donne la force entre deux charges : F = k |qA qB| / d².",
+   "La loi de la gravitation donne la force entre deux masses : F = G mA mB / d².",
+   "Un champ électrostatique E exerce sur une charge q la force F = qE.",
+   "Le champ de gravitation créé par un astre est dirigé vers son centre."
+  ],
+  "cartes": [
+   [
+    "Deux charges de même signe ?",
+    "Elles se repoussent"
+   ],
+   [
+    "Comment évolue la force de Coulomb si la distance double ?",
+    "Elle est divisée par 4"
+   ],
+   [
+    "Unité du champ électrostatique ?",
+    "V/m ou N/C"
+   ]
+  ],
+  "qcm": [
+   [
+    "La force de gravitation est toujours",
+    [
+     "répulsive",
+     "nulle entre astres",
+     "attractive"
+    ],
+    2
+   ],
+   [
+    "Si q < 0, la force électrique est",
+    [
+     "de même sens que E",
+     "de sens opposé à E",
+     "perpendiculaire à E"
+    ],
+    1
+   ],
+   [
+    "L'unité de la charge électrique est",
+    [
+     "le coulomb",
+     "l'ampère",
+     "le volt"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La force de gravitation est inversement proportionnelle à d².",
+    true
+   ],
+   [
+    "Les lignes d'un champ créé par une charge positive convergent vers elle.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-11": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "💧",
+  "titre": "Statique des fluides",
+  "video": "",
+  "cours": [
+   "La pression est la force pressante par unité de surface : P = F/S, en pascals.",
+   "À température constante, la loi de Mariotte indique que PV est constant pour une quantité de gaz donnée.",
+   "Dans un liquide au repos, la différence de pression vaut ρ g h entre deux points séparés d'une hauteur h."
+  ],
+  "cartes": [
+   [
+    "Loi de Mariotte ?",
+    "P × V = constante (à température constante)"
+   ],
+   [
+    "Unité SI de la pression ?",
+    "Le pascal"
+   ],
+   [
+    "Surpression à 10 m sous l'eau (ρ = 1000, g = 9,8) ?",
+    "98 000 Pa"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un gaz à 2 L et 100 kPa comprimé à 1 L (T constante) a une pression de",
+    [
+     "50 kPa",
+     "100 kPa",
+     "200 kPa"
+    ],
+    2
+   ],
+   [
+    "Dans l'eau, quand la profondeur augmente, la pression",
+    [
+     "diminue",
+     "augmente",
+     "reste constante"
+    ],
+    1
+   ],
+   [
+    "Une force de 100 N sur 2 m² exerce une pression de",
+    [
+     "200 Pa",
+     "102 Pa",
+     "50 Pa"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La pression exercée par un gaz vient des chocs de ses molécules sur les parois.",
+    true
+   ],
+   [
+    "La différence de pression dans un liquide dépend de la forme du récipient.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-12": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🏃",
+  "titre": "Mouvement et forces",
+  "video": "",
+  "cours": [
+   "Le mouvement d'un système est décrit dans un référentiel par sa position et son vecteur vitesse.",
+   "La variation du vecteur vitesse pendant une durée brève a la direction et le sens de la somme des forces.",
+   "Pour une durée Δt, on a approximativement m Δv/Δt = somme des forces.",
+   "Plus la masse est grande, plus il est difficile de modifier la vitesse."
+  ],
+  "cartes": [
+   [
+    "Relation approchée entre forces et vitesse ?",
+    "m Δv / Δt = ΣF"
+   ],
+   [
+    "Que dire de Δv si la somme des forces est nulle ?",
+    "Il est nul"
+   ],
+   [
+    "Mouvement d'un objet en chute libre ?",
+    "Seul le poids agit"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une force de 10 N sur 2 kg pendant 1 s fait varier la vitesse de",
+    [
+     "20 m/s",
+     "5 m/s",
+     "0,2 m/s"
+    ],
+    1
+   ],
+   [
+    "Le poids d'une masse de 5,0 kg (g = 9,8 N/kg) est",
+    [
+     "5,0 N",
+     "49 N",
+     "0,51 N"
+    ],
+    1
+   ],
+   [
+    "Dans un mouvement circulaire uniforme, la somme des forces est",
+    [
+     "nulle",
+     "non nulle",
+     "parallèle à la vitesse"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La vitesse dépend du référentiel choisi.",
+    true
+   ],
+   [
+    "Un objet sur lequel les forces se compensent est forcément immobile.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-13": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "⚡",
+  "titre": "Énergie électrique et circuits",
+  "video": "",
+  "cours": [
+   "L'intensité correspond au débit de charges : I = Q/Δt.",
+   "Une source réelle de tension se modélise par U = E - rI.",
+   "La puissance électrique est P = U × I, et l'énergie transférée E = P × Δt.",
+   "Une résistance dissipe par effet Joule la puissance P = R I², ce qui limite le rendement des convertisseurs."
+  ],
+  "cartes": [
+   [
+    "Relation puissance, tension, intensité ?",
+    "P = U × I"
+   ],
+   [
+    "Loi d'Ohm ?",
+    "U = R × I"
+   ],
+   [
+    "Puissance dissipée par 10 Ω traversés par 2 A ?",
+    "40 W"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une source E = 9 V, r = 1 Ω débite 2 A : U vaut",
+    [
+     "11 V",
+     "7 V",
+     "9 V"
+    ],
+    1
+   ],
+   [
+    "Un appareil de 100 W pendant 10 h consomme",
+    [
+     "10 kWh",
+     "0,1 kWh",
+     "1 kWh"
+    ],
+    2
+   ],
+   [
+    "Le rendement est le rapport",
+    [
+     "énergie reçue / énergie utile",
+     "puissance perdue / tension",
+     "énergie utile / énergie reçue"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'effet Joule correspond à un échauffement des conducteurs.",
+    true
+   ],
+   [
+    "Un rendement peut être supérieur à 1 pour un moteur électrique.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-14": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🎢",
+  "titre": "Énergie mécanique",
+  "video": "",
+  "cours": [
+   "L'énergie cinétique vaut Ec = ½ m v².",
+   "Le travail d'une force constante vaut W = F × AB × cos α.",
+   "Le théorème de l'énergie cinétique dit que la variation de Ec égale la somme des travaux des forces.",
+   "L'énergie mécanique Ec + Epp se conserve si seules des forces conservatives travaillent."
+  ],
+  "cartes": [
+   [
+    "Énergie cinétique de 2 kg à 3 m/s ?",
+    "9 J"
+   ],
+   [
+    "Énergie potentielle de pesanteur ?",
+    "Epp = m g z (axe vers le haut)"
+   ],
+   [
+    "Travail d'une force perpendiculaire au déplacement ?",
+    "Nul"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si la vitesse double, l'énergie cinétique est multipliée par",
+    [
+     "2",
+     "4",
+     "8"
+    ],
+    1
+   ],
+   [
+    "Les frottements font que l'énergie mécanique",
+    [
+     "diminue",
+     "augmente",
+     "reste constante"
+    ],
+    0
+   ],
+   [
+    "L'unité de travail est",
+    [
+     "le watt",
+     "le newton",
+     "le joule"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le poids est une force conservative.",
+    true
+   ],
+   [
+    "Le travail des frottements est généralement moteur.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-15": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🌊",
+  "titre": "Ondes mécaniques",
+  "video": "",
+  "cours": [
+   "Une onde mécanique progressive propage une perturbation et de l'énergie sans transport de matière.",
+   "Le retard entre deux points distants de d est τ = d/v.",
+   "Une onde périodique se caractérise par sa période T et sa longueur d'onde λ, avec λ = v × T = v/f.",
+   "Le son est une onde mécanique longitudinale qui ne se propage pas dans le vide."
+  ],
+  "cartes": [
+   [
+    "Relation entre λ, v et f ?",
+    "λ = v / f"
+   ],
+   [
+    "Son à 340 Hz à 340 m/s : longueur d'onde ?",
+    "1,0 m"
+   ],
+   [
+    "Que transporte une onde ?",
+    "De l'énergie, pas de matière"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une onde parcourt 30 m en 2 s. Sa célérité est",
+    [
+     "60 m/s",
+     "0,067 m/s",
+     "15 m/s"
+    ],
+    2
+   ],
+   [
+    "La période d'un signal de 50 Hz est",
+    [
+     "50 ms",
+     "2 ms",
+     "20 ms"
+    ],
+    2
+   ],
+   [
+    "Dans le vide, le son",
+    [
+     "va à la vitesse de la lumière",
+     "ne se propage pas",
+     "va à 340 m/s"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une vague à la surface de l'eau est une onde mécanique.",
+    true
+   ],
+   [
+    "La longueur d'onde est une durée.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-16": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "🔍",
+  "titre": "Images, lentilles et couleurs",
+  "video": "",
+  "cours": [
+   "Une lentille mince convergente forme une image dont la position suit la relation 1/OA' - 1/OA = 1/OF'.",
+   "Le grandissement vaut γ = A'B'/AB = OA'/OA, en valeurs algébriques.",
+   "La synthèse additive combine des lumières rouge, verte et bleue.",
+   "La synthèse soustractive utilise des filtres ou pigments cyan, magenta et jaune."
+  ],
+  "cartes": [
+   [
+    "Unité de la vergence ?",
+    "La dioptrie"
+   ],
+   [
+    "Vergence d'une lentille de distance focale 0,20 m ?",
+    "5,0 δ"
+   ],
+   [
+    "Lumière rouge + lumière verte ?",
+    "Jaune"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un grandissement négatif signifie que l'image est",
+    [
+     "renversée",
+     "droite",
+     "absente"
+    ],
+    0
+   ],
+   [
+    "Un objet placé au foyer objet donne une image",
+    [
+     "au centre optique",
+     "à l'infini",
+     "virtuelle et droite au foyer image"
+    ],
+    1
+   ],
+   [
+    "Un filtre jaune absorbe principalement",
+    [
+     "le bleu",
+     "le rouge",
+     "le vert"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une loupe donne une image virtuelle droite d'un objet placé entre F et O.",
+    true
+   ],
+   [
+    "La synthèse des trois lumières primaires donne du noir.",
+    false
+   ]
+  ]
+ },
+ "1re-physique-chimie-17": {
+  "niveau": "1re",
+  "nom": "Physique-chimie",
+  "icone": "💡",
+  "titre": "La lumière : ondes et photons",
+  "video": "",
+  "cours": [
+   "La lumière est une onde électromagnétique se propageant à environ 3,0 × 10⁸ m/s dans le vide, avec λ = c/ν.",
+   "Elle est aussi composée de photons d'énergie E = hν.",
+   "Un atome possède des niveaux d'énergie quantifiés.",
+   "Il émet ou absorbe un photon dont l'énergie égale l'écart entre deux niveaux."
+  ],
+  "cartes": [
+   [
+    "Énergie d'un photon ?",
+    "E = h × ν"
+   ],
+   [
+    "Domaine visible en longueur d'onde ?",
+    "Environ 400 à 800 nm"
+   ],
+   [
+    "Que produit une désexcitation d'atome ?",
+    "L'émission d'un photon"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le photon le plus énergétique est",
+    [
+     "infrarouge",
+     "radio",
+     "ultraviolet"
+    ],
+    2
+   ],
+   [
+    "Quand la fréquence augmente, la longueur d'onde dans le vide",
+    [
+     "diminue",
+     "augmente",
+     "ne change pas"
+    ],
+    0
+   ],
+   [
+    "La lumière dans le vide va à environ",
+    [
+     "340 m/s",
+     "300 000 km/s",
+     "3 000 km/s"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les niveaux d'énergie d'un atome sont quantifiés.",
+    true
+   ],
+   [
+    "Les ondes électromagnétiques ont besoin d'un milieu matériel.",
+    false
+   ]
+  ]
+ }
+}

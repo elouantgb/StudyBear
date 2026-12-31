@@ -1,0 +1,396 @@
+{
+ "1re-maths-es-1": {
+  "niveau": "1re",
+  "nom": "Maths (enseignement scientifique)",
+  "icone": "🧮",
+  "titre": "Information chiffrée et automatismes",
+  "video": "",
+  "cours": [
+   "Une proportion compare l'effectif d'une partie à l'effectif total et s'exprime souvent en pourcentage.",
+   "Augmenter de t % revient à multiplier par 1 + t/100, et diminuer de t % par 1 - t/100.",
+   "Des évolutions successives se composent en multipliant les coefficients multiplicateurs.",
+   "Le taux d'évolution de V1 à V2 est (V2 - V1)/V1."
+  ],
+  "cartes": [
+   [
+    "Coefficient multiplicateur d'une baisse de 20 % ?",
+    "0,8"
+   ],
+   [
+    "Taux d'évolution de 50 à 65 ?",
+    "+30 %"
+   ],
+   [
+    "Que vaut 30 % de 40 % ?",
+    "12 %"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une hausse de 10 % suivie d'une baisse de 10 % donne",
+    [
+     "aucun changement",
+     "une baisse de 1 %",
+     "une hausse de 1 %"
+    ],
+    1
+   ],
+   [
+    "Après une hausse de 25 %, le prix est 100 €. Prix initial :",
+    [
+     "80 €",
+     "75 €",
+     "125 €"
+    ],
+    0
+   ],
+   [
+    "Le taux réciproque d'une hausse de 100 % est",
+    [
+     "-100 %",
+     "-50 %",
+     "+50 %"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux hausses de 10 % successives font une hausse de 20 %.",
+    false
+   ],
+   [
+    "Un coefficient multiplicateur inférieur à 1 traduit une baisse.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-es-2": {
+  "niveau": "1re",
+  "nom": "Maths (enseignement scientifique)",
+  "icone": "🔗",
+  "titre": "Statistiques à deux caractères",
+  "video": "",
+  "cours": [
+   "On peut représenter deux caractères quantitatifs par un nuage de points.",
+   "Le point moyen a pour coordonnées la moyenne des x et la moyenne des y.",
+   "Un ajustement affine permet d'estimer des valeurs quand les points sont presque alignés.",
+   "Une corrélation entre deux grandeurs n'implique pas un lien de cause à effet."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le point moyen d'un nuage ?",
+    "Le point de coordonnées (moyenne des x ; moyenne des y)"
+   ],
+   [
+    "Interpolation ou extrapolation hors de la plage des données ?",
+    "Extrapolation"
+   ],
+   [
+    "Corrélation implique-t-elle causalité ?",
+    "Non"
+   ]
+  ],
+  "qcm": [
+   [
+    "Point moyen de (1 ; 2), (3 ; 4), (5 ; 9) :",
+    [
+     "(3 ; 4)",
+     "(3 ; 5)",
+     "(5 ; 3)"
+    ],
+    1
+   ],
+   [
+    "Avec y = 2x + 1, l'estimation pour x = 6 est",
+    [
+     "12",
+     "7",
+     "13"
+    ],
+    2
+   ],
+   [
+    "Un ajustement affine est pertinent si les points sont",
+    [
+     "disposés en cercle",
+     "presque alignés",
+     "sans aucune tendance"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une extrapolation lointaine est toujours fiable.",
+    false
+   ],
+   [
+    "Un nuage de points permet de visualiser une tendance.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-es-3": {
+  "niveau": "1re",
+  "nom": "Maths (enseignement scientifique)",
+  "icone": "🎯",
+  "titre": "Phénomènes aléatoires et indépendance",
+  "video": "",
+  "cours": [
+   "Deux événements sont indépendants quand la réalisation de l'un ne change pas la probabilité de l'autre.",
+   "Une épreuve de Bernoulli a deux issues, succès de probabilité p et échec de probabilité 1 - p.",
+   "On représente des épreuves identiques et indépendantes, jusqu'à quatre, par un arbre.",
+   "La probabilité d'au moins un succès vaut 1 moins la probabilité de n'obtenir aucun succès."
+  ],
+  "cartes": [
+   [
+    "Probabilité de l'échec dans une épreuve de Bernoulli ?",
+    "1 - p"
+   ],
+   [
+    "Critère d'indépendance de A et B ?",
+    "P(A ∩ B) = P(A) × P(B)"
+   ],
+   [
+    "On lance trois fois une pièce : P(trois piles) ?",
+    "1/8"
+   ]
+  ],
+  "qcm": [
+   [
+    "p = 0,2, deux épreuves indépendantes : P(deux succès) =",
+    [
+     "0,4",
+     "0,2",
+     "0,04"
+    ],
+    2
+   ],
+   [
+    "p = 0,5, deux épreuves : P(au moins un succès) =",
+    [
+     "0,5",
+     "1",
+     "0,75"
+    ],
+    2
+   ],
+   [
+    "p = 0,3, deux épreuves : P(exactement un succès) =",
+    [
+     "0,21",
+     "0,6",
+     "0,42"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Après cinq piles de suite avec une pièce équilibrée, face devient plus probable.",
+    false
+   ],
+   [
+    "Dans un arbre, on multiplie les probabilités le long d'un chemin.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-es-4": {
+  "niveau": "1re",
+  "nom": "Maths (enseignement scientifique)",
+  "icone": "📏",
+  "titre": "Croissance linéaire",
+  "video": "",
+  "cours": [
+   "Un phénomène suit une évolution linéaire lorsque sa variation absolue est constante à chaque étape.",
+   "On le modélise par une suite arithmétique u(n) = u(0) + nr ou par une fonction affine.",
+   "Les points représentant ce phénomène sont alignés."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qui est constant dans une croissance linéaire ?",
+    "La variation absolue"
+   ],
+   [
+    "u(0) = 100 et r = 15 : u(4) ?",
+    "160"
+   ],
+   [
+    "Quel est le signe de r en cas de décroissance ?",
+    "Négatif"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une épargne de 200 € augmente de 30 € par mois. Après 6 mois :",
+    [
+     "380 €",
+     "350 €",
+     "1200 €"
+    ],
+    0
+   ],
+   [
+    "Une fonction affine s'écrit",
+    [
+     "a × b^x",
+     "ax²",
+     "ax + b"
+    ],
+    2
+   ],
+   [
+    "500, 470, 440 : la raison est",
+    [
+     "30",
+     "0,94",
+     "-30"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une hausse de 3 % par an est une croissance linéaire.",
+    false
+   ],
+   [
+    "La représentation d'une suite arithmétique est formée de points alignés.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-es-5": {
+  "niveau": "1re",
+  "nom": "Maths (enseignement scientifique)",
+  "icone": "🏀",
+  "titre": "Variations quadratiques",
+  "video": "",
+  "cours": [
+   "La courbe d'une fonction du second degré est une parabole.",
+   "Sous forme factorisée a(x - x1)(x - x2), on lit directement les racines x1 et x2.",
+   "L'axe de symétrie passe au milieu des racines, et le sommet donne le maximum ou le minimum.",
+   "Ces fonctions modélisent par exemple certaines trajectoires ou des recettes."
+  ],
+  "cartes": [
+   [
+    "Racines de 2(x - 1)(x - 5) ?",
+    "1 et 5"
+   ],
+   [
+    "Abscisse du sommet si les racines sont 1 et 5 ?",
+    "3"
+   ],
+   [
+    "Si a < 0, le sommet est-il un maximum ou un minimum ?",
+    "Un maximum"
+   ]
+  ],
+  "qcm": [
+   [
+    "La valeur maximale de -(x - 1)(x - 5) est",
+    [
+     "3",
+     "-4",
+     "4"
+    ],
+    2
+   ],
+   [
+    "La parabole de 3(x + 2)(x - 2) coupe l'axe des abscisses en",
+    [
+     "-2 et 2",
+     "3 et 2",
+     "0 et 4"
+    ],
+    0
+   ],
+   [
+    "La courbe de ax² + bx + c avec a > 0 est tournée vers",
+    [
+     "le haut",
+     "le bas",
+     "la gauche"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le sommet d'une parabole est situé sur son axe de symétrie.",
+    true
+   ],
+   [
+    "La forme factorisée donne directement les racines.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-es-6": {
+  "niveau": "1re",
+  "nom": "Maths (enseignement scientifique)",
+  "icone": "🌱",
+  "titre": "Croissance exponentielle",
+  "video": "",
+  "cours": [
+   "Une évolution est exponentielle lorsque sa variation relative est constante.",
+   "On la modélise par une suite géométrique u(n) = u(0) × q^n ou par une fonction x ↦ k × a^x.",
+   "La grandeur croît si a > 1 et décroît si 0 < a < 1, avec k positif."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qui est constant dans une évolution exponentielle ?",
+    "Le taux d'évolution"
+   ],
+   [
+    "Une population double chaque heure à partir de 10 : après 3 h ?",
+    "80"
+   ],
+   [
+    "Base associée à une baisse de 15 % par an ?",
+    "0,85"
+   ]
+  ],
+  "qcm": [
+   [
+    "1000 € placés à 2 % par an deviennent après 2 ans",
+    [
+     "1040,40 €",
+     "1040 €",
+     "1020 €"
+    ],
+    0
+   ],
+   [
+    "La fonction 5 × 0,7^x est",
+    [
+     "décroissante",
+     "croissante",
+     "constante"
+    ],
+    0
+   ],
+   [
+    "a^x × a^y est égal à",
+    [
+     "a^(x+y)",
+     "a^(xy)",
+     "a^(x-y)"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une décroissance radioactive se modélise par une fonction exponentielle décroissante.",
+    true
+   ],
+   [
+    "Une croissance exponentielle de base 2 finit par être dépassée par toute croissance linéaire.",
+    false
+   ]
+  ]
+ }
+}

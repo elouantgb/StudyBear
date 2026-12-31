@@ -1,0 +1,398 @@
+{
+ "Terminale-emc-1": {
+  "niveau": "Terminale",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "La culture du débat et l'éthique de la discussion",
+  "video": "",
+  "cours": [
+   "En démocratie, le débat permet de confronter des opinions de manière pacifique avant de décider.",
+   "Une discussion honnête suppose d'écouter, d'argumenter, de vérifier les faits et de respecter les personnes.",
+   "Les partis politiques, les syndicats et les associations organisent l'expression des idées.",
+   "La liberté d'expression est garantie mais limitée par la loi, notamment pour l'injure, la diffamation et l'incitation à la haine."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un argument ?",
+    "Une raison avancée pour défendre ou contester une thèse"
+   ],
+   [
+    "Quel article de la Constitution reconnaît le rôle des partis ?",
+    "L'article 4"
+   ],
+   [
+    "Qu'est-ce que la société civile organisée ?",
+    "L'ensemble des associations, syndicats et groupes indépendants de l'État"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle loi de 1901 encadre la liberté d'association ?",
+    [
+     "La loi du 9 décembre 1905",
+     "La loi Veil",
+     "La loi du 1er juillet 1901"
+    ],
+    2
+   ],
+   [
+    "Une attaque contre la personne au lieu de son argument est :",
+    [
+     "un argument ad hominem",
+     "une délibération",
+     "une preuve statistique"
+    ],
+    0
+   ],
+   [
+    "La liberté d'expression :",
+    [
+     "autorise toute injure",
+     "a des limites fixées par la loi",
+     "n'existe qu'en période électorale"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La diffamation est punie par la loi.",
+    true
+   ],
+   [
+    "Débattre démocratiquement oblige à finir par être tous d'accord.",
+    false
+   ]
+  ]
+ },
+ "Terminale-emc-2": {
+  "niveau": "Terminale",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "L'opinion publique et la société numérique",
+  "video": "",
+  "cours": [
+   "L'opinion publique désigne les jugements partagés ou dominants dans une société sur des questions collectives.",
+   "Les sondages la mesurent avec des marges d'incertitude et peuvent aussi l'influencer.",
+   "Les réseaux sociaux élargissent la prise de parole mais favorisent parfois désinformation, manipulation et enfermement dans des bulles.",
+   "La liberté et le pluralisme des médias sont des conditions de la démocratie."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une bulle de filtres ?",
+    "L'exposition privilégiée à des contenus proches de ses préférences"
+   ],
+   [
+    "Quelle autorité régule l'audiovisuel et le numérique en France ?",
+    "L'Arcom"
+   ],
+   [
+    "Que protège le RGPD ?",
+    "Les données personnelles"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un sondage repose généralement sur :",
+    [
+     "un échantillon représentatif",
+     "les seuls élus",
+     "l'ensemble de la population"
+    ],
+    0
+   ],
+   [
+    "Le règlement européen sur les services numériques est le :",
+    [
+     "GATT",
+     "CECA",
+     "DSA"
+    ],
+    2
+   ],
+   [
+    "Vérifier une information consiste d'abord à :",
+    [
+     "se fier au titre",
+     "identifier et recouper les sources",
+     "compter les partages"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La loi du 29 juillet 1881 protège la liberté de la presse.",
+    true
+   ],
+   [
+    "Le nombre de « j'aime » prouve la véracité d'une information.",
+    false
+   ]
+  ]
+ },
+ "Terminale-emc-3": {
+  "niveau": "Terminale",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "La démocratie participative et la citoyenneté active",
+  "video": "",
+  "cours": [
+   "La démocratie participative associe les citoyens à la préparation de décisions, en complément de la démocratie représentative.",
+   "Elle prend la forme de consultations, de budgets participatifs, de débats publics ou de conventions citoyennes.",
+   "La Convention citoyenne pour le climat (2019-2020) a réuni 150 personnes tirées au sort.",
+   "S'engager passe aussi par le vote, le service civique, le bénévolat ou les associations."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un budget participatif ?",
+    "Une part du budget dont les habitants choisissent les projets"
+   ],
+   [
+    "Qu'est-ce que la CNDP ?",
+    "La Commission nationale du débat public"
+   ],
+   [
+    "À quel âge peut-on voter en France ?",
+    "18 ans"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Convention citoyenne pour le climat réunit des membres :",
+    [
+     "élus au suffrage universel",
+     "tirés au sort",
+     "nommés par les partis"
+    ],
+    1
+   ],
+   [
+    "Le service civique s'adresse aux jeunes de :",
+    [
+     "plus de 40 ans seulement",
+     "10 à 15 ans",
+     "16 à 25 ans (30 ans en cas de handicap)"
+    ],
+    2
+   ],
+   [
+    "La démocratie représentative repose sur :",
+    [
+     "l'élection de représentants",
+     "le tirage au sort exclusif",
+     "le vote direct de chaque loi"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les avis d'une convention citoyenne ne s'imposent pas automatiquement au Parlement.",
+    true
+   ],
+   [
+    "La démocratie participative remplace l'élection en France.",
+    false
+   ]
+  ]
+ },
+ "Terminale-emc-4": {
+  "niveau": "Terminale",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "La délibération dans les institutions nationales",
+  "video": "",
+  "cours": [
+   "Délibérer, c'est examiner des arguments avant de prendre une décision collective.",
+   "Le Parlement, composé de l'Assemblée nationale et du Sénat, discute, amende et vote la loi.",
+   "La décision majoritaire est légitime si les droits fondamentaux et ceux de l'opposition sont respectés.",
+   "Le Conseil constitutionnel contrôle la conformité des lois à la Constitution."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un amendement ?",
+    "Une proposition de modification d'un texte"
+   ],
+   [
+    "Qu'est-ce que la navette parlementaire ?",
+    "Les allers-retours d'un texte entre les deux chambres"
+   ],
+   [
+    "Différence entre consensus et majorité ?",
+    "Le consensus recherche l'absence d'opposition, la majorité compte les voix"
+   ]
+  ],
+  "qcm": [
+   [
+    "En cas de désaccord persistant entre les chambres, qui peut avoir le dernier mot ?",
+    [
+     "Le Conseil d'État",
+     "Le Sénat",
+     "L'Assemblée nationale"
+    ],
+    2
+   ],
+   [
+    "Le 49 alinéa 3 permet au gouvernement :",
+    [
+     "d'engager sa responsabilité sur un texte",
+     "de dissoudre le Sénat",
+     "de réviser seul la Constitution"
+    ],
+    0
+   ],
+   [
+    "Les députés sont élus :",
+    [
+     "par tirage au sort",
+     "au suffrage universel direct",
+     "par les maires uniquement"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les sénateurs sont élus au suffrage universel indirect.",
+    true
+   ],
+   [
+    "La majorité peut légalement supprimer tous les droits de la minorité.",
+    false
+   ]
+  ]
+ },
+ "Terminale-emc-5": {
+  "niveau": "Terminale",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "La délibération européenne et le droit de l'Union",
+  "video": "",
+  "cours": [
+   "La Commission européenne propose en général les textes, que le Parlement européen et le Conseil de l'UE adoptent.",
+   "Un règlement s'applique directement, alors qu'une directive fixe des objectifs à transposer.",
+   "Au Conseil, de nombreuses décisions se prennent à la majorité qualifiée et d'autres à l'unanimité.",
+   "La Cour de justice de l'UE veille à l'application uniforme du droit européen."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la transposition ?",
+    "L'intégration d'une directive dans le droit national"
+   ],
+   [
+    "Où siège la Cour de justice de l'UE ?",
+    "À Luxembourg"
+   ],
+   [
+    "Qu'est-ce que l'initiative citoyenne européenne ?",
+    "La possibilité, avec un million de signatures, d'inviter la Commission à agir"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a le monopole principal de l'initiative législative dans l'UE ?",
+    [
+     "La Commission",
+     "La Cour de justice",
+     "La BCE"
+    ],
+    0
+   ],
+   [
+    "La majorité qualifiée au Conseil exige au moins :",
+    [
+     "l'unanimité moins un",
+     "50 % des députés",
+     "55 % des États et 65 % de la population"
+    ],
+    2
+   ],
+   [
+    "Un règlement européen :",
+    [
+     "doit toujours être transposé",
+     "est directement applicable",
+     "n'est qu'un avis"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Conseil européen réunit les chefs d'État ou de gouvernement.",
+    true
+   ],
+   [
+    "La Cour européenne des droits de l'homme est une institution de l'UE.",
+    false
+   ]
+  ]
+ },
+ "Terminale-emc-6": {
+  "niveau": "Terminale",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "La délibération internationale et le droit international",
+  "video": "",
+  "cours": [
+   "Le droit international repose principalement sur les traités, la coutume et les principes généraux.",
+   "À l'Assemblée générale de l'ONU, chaque État dispose d'une voix.",
+   "Au Conseil de sécurité, les cinq membres permanents disposent d'un droit de veto.",
+   "La Cour internationale de justice règle des différends entre États, et la CPI juge des individus."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le droit de veto ?",
+    "Le pouvoir d'un membre permanent de bloquer une résolution"
+   ],
+   [
+    "Où siège la CIJ ?",
+    "À La Haye"
+   ],
+   [
+    "Qu'est-ce que la ratification ?",
+    "L'acte par lequel un État s'engage définitivement à respecter un traité"
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien de membres compte le Conseil de sécurité ?",
+    [
+     "27",
+     "15",
+     "5"
+    ],
+    1
+   ],
+   [
+    "Qui peut être poursuivi devant la CPI ?",
+    [
+     "Seulement des entreprises",
+     "Seulement des villes",
+     "Des individus"
+    ],
+    2
+   ],
+   [
+    "L'accord de Paris sur le climat date de :",
+    [
+     "2015",
+     "2001",
+     "1997"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les conventions de Genève relèvent du droit international humanitaire.",
+    true
+   ],
+   [
+    "Tous les États du monde ont reconnu la compétence de la CPI.",
+    false
+   ]
+  ]
+ }
+}

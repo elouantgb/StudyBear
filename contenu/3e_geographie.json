@@ -1,0 +1,397 @@
+{
+ "3e-geographie-1": {
+  "niveau": "3e",
+  "nom": "Géographie",
+  "icone": "🏙️",
+  "titre": "Les aires urbaines, une nouvelle géographie",
+  "video": "",
+  "cours": [
+   "La grande majorité des Français vit dans des villes et leur zone d'influence.",
+   "L'Insee parle d'aire d'attraction d'une ville : un pôle et sa couronne liée par les trajets domicile-travail.",
+   "La métropolisation concentre population et activités dans les grandes villes.",
+   "La périurbanisation étend l'habitat autour des villes."
+  ],
+  "cartes": [
+   [
+    "Trajets quotidiens entre domicile et travail ?",
+    "Les migrations pendulaires"
+   ],
+   [
+    "Plus grande aire urbaine de France ?",
+    "Celle de Paris"
+   ],
+   [
+    "Qu'est-ce que l'étalement urbain ?",
+    "L'extension de la ville sur les espaces ruraux voisins"
+   ]
+  ],
+  "qcm": [
+   [
+    "La périurbanisation désigne :",
+    [
+     "l'urbanisation autour des villes",
+     "l'abandon des villes",
+     "la construction du centre ancien"
+    ],
+    0
+   ],
+   [
+    "Une métropole est une grande ville qui :",
+    [
+     "n'a que des activités agricoles",
+     "concentre des fonctions de commandement",
+     "compte moins de 10 000 habitants"
+    ],
+    1
+   ],
+   [
+    "La couronne périurbaine dépend du pôle surtout pour :",
+    [
+     "la pêche",
+     "l'exploitation minière",
+     "l'emploi"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Paris est la métropole française de rang mondial.",
+    true
+   ],
+   [
+    "La majorité des Français vit dans des espaces ruraux isolés.",
+    false
+   ]
+  ]
+ },
+ "3e-geographie-2": {
+  "niveau": "3e",
+  "nom": "Géographie",
+  "icone": "🏭",
+  "titre": "Les espaces productifs",
+  "video": "",
+  "cours": [
+   "Un espace productif est un lieu qui produit des richesses : agriculture, industrie, services ou tourisme.",
+   "La mondialisation met les territoires en concurrence.",
+   "L'industrie se concentre près des grands axes, des métropoles et des ports.",
+   "Les technopôles associent recherche, formation et entreprises innovantes."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un technopôle ?",
+    "Un parc réunissant recherche et entreprises de pointe"
+   ],
+   [
+    "Secteur qui emploie le plus d'actifs ?",
+    "Le secteur tertiaire (services)"
+   ],
+   [
+    "Qu'est-ce que la délocalisation ?",
+    "Le transfert d'une activité vers un autre pays"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le secteur primaire comprend :",
+    [
+     "les banques",
+     "l'automobile",
+     "l'agriculture et la pêche"
+    ],
+    2
+   ],
+   [
+    "Une ville célèbre pour l'aéronautique :",
+    [
+     "Limoges",
+     "Toulouse",
+     "Dijon"
+    ],
+    1
+   ],
+   [
+    "Une interface très active pour l'industrie :",
+    [
+     "les zones portuaires",
+     "les sommets alpins",
+     "les forêts isolées"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La France est l'une des premières destinations touristiques mondiales.",
+    true
+   ],
+   [
+    "L'agriculture emploie la majorité des actifs français.",
+    false
+   ]
+  ]
+ },
+ "3e-geographie-3": {
+  "niveau": "3e",
+  "nom": "Géographie",
+  "icone": "🌾",
+  "titre": "Les espaces de faible densité",
+  "video": "",
+  "cours": [
+   "Ce sont des espaces peu peuplés : hautes montagnes, campagnes isolées, forêts.",
+   "Certains perdent des habitants et des services.",
+   "D'autres gagnent en attractivité grâce au tourisme, au cadre de vie ou au télétravail."
+  ],
+  "cartes": [
+   [
+    "Bande peu peuplée traversant la France ?",
+    "La « diagonale des faibles densités »"
+   ],
+   [
+    "Qu'est-ce que la désertification médicale ?",
+    "Le manque de médecins dans un territoire"
+   ],
+   [
+    "Un atout de ces espaces ?",
+    "Le patrimoine naturel et le cadre de vie"
+   ]
+  ],
+  "qcm": [
+   [
+    "La diagonale des faibles densités va approximativement :",
+    [
+     "de la Meuse aux Landes",
+     "de Brest à Nice",
+     "de Lille à Lyon"
+    ],
+    0
+   ],
+   [
+    "Un espace de faible densité a :",
+    [
+     "beaucoup de gratte-ciel",
+     "un port mondial",
+     "peu d'habitants au km²"
+    ],
+    2
+   ],
+   [
+    "Ce qui peut attirer de nouveaux habitants :",
+    [
+     "la fermeture des écoles",
+     "la fibre et le télétravail",
+     "la disparition des commerces"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Tous les espaces ruraux perdent des habitants.",
+    false
+   ],
+   [
+    "L'agriculture et le tourisme y jouent un rôle important.",
+    true
+   ]
+  ]
+ },
+ "3e-geographie-4": {
+  "niveau": "3e",
+  "nom": "Géographie",
+  "icone": "🚄",
+  "titre": "Aménager le territoire",
+  "video": "",
+  "cours": [
+   "Aménager, c'est organiser un territoire pour répondre aux besoins et réduire les inégalités.",
+   "L'État, les régions, les départements, les intercommunalités, les communes et l'Union européenne interviennent.",
+   "Transports et numérique sont essentiels pour relier les territoires.",
+   "Les projets peuvent provoquer des conflits d'usage."
+  ],
+  "cartes": [
+   [
+    "Signification de LGV ?",
+    "Ligne à grande vitesse"
+   ],
+   [
+    "Qu'est-ce qu'un conflit d'usage ?",
+    "Un désaccord sur l'utilisation d'un espace"
+   ],
+   [
+    "Nombre de régions en France métropolitaine ?",
+    "13"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un acteur local de l'aménagement :",
+    [
+     "l'ONU",
+     "l'OTAN",
+     "la commune"
+    ],
+    2
+   ],
+   [
+    "L'enclavement désigne :",
+    [
+     "un territoire difficile d'accès",
+     "un centre-ville dense",
+     "une frontière ouverte"
+    ],
+    0
+   ],
+   [
+    "Depuis 2016, le nombre de régions métropolitaines est :",
+    [
+     "22",
+     "13",
+     "18"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les habitants peuvent participer à une enquête publique.",
+    true
+   ],
+   [
+    "Un aménagement ne provoque jamais de débat.",
+    false
+   ]
+  ]
+ },
+ "3e-geographie-5": {
+  "niveau": "3e",
+  "nom": "Géographie",
+  "icone": "🏝️",
+  "titre": "Les territoires ultramarins",
+  "video": "",
+  "cours": [
+   "La France possède des territoires dans les océans Atlantique, Indien et Pacifique.",
+   "Les cinq départements et régions d'outre-mer sont la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte.",
+   "Éloignement, risques naturels et dépendance économique sont des contraintes.",
+   "Ces territoires donnent à la France une très vaste zone économique exclusive."
+  ],
+  "cartes": [
+   [
+    "DROM situé en Amérique du Sud ?",
+    "La Guyane"
+   ],
+   [
+    "Océan de La Réunion ?",
+    "L'océan Indien"
+   ],
+   [
+    "Que signifie ZEE ?",
+    "Zone économique exclusive"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un DROM ?",
+    [
+     "la Polynésie française",
+     "la Nouvelle-Calédonie",
+     "Mayotte"
+    ],
+    2
+   ],
+   [
+    "La base spatiale européenne se trouve à :",
+    [
+     "Kourou",
+     "Nouméa",
+     "Fort-de-France"
+    ],
+    0
+   ],
+   [
+    "La ZEE française est :",
+    [
+     "inexistante",
+     "l'une des plus vastes du monde",
+     "limitée à la Méditerranée"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La Martinique est une île des Antilles.",
+    true
+   ],
+   [
+    "La Guyane est une île.",
+    false
+   ]
+  ]
+ },
+ "3e-geographie-6": {
+  "niveau": "3e",
+  "nom": "Géographie",
+  "icone": "🇫🇷",
+  "titre": "La France et l'Union européenne",
+  "video": "",
+  "cours": [
+   "La France est un État fondateur de l'Union européenne.",
+   "L'espace Schengen permet la libre circulation entre les pays participants.",
+   "La politique de cohésion aide les régions les moins développées.",
+   "La politique agricole commune (PAC) soutient l'agriculture."
+  ],
+  "cartes": [
+   [
+    "Signification de PAC ?",
+    "Politique agricole commune"
+   ],
+   [
+    "Ville française siège du Parlement européen ?",
+    "Strasbourg"
+   ],
+   [
+    "Fonds qui finance le développement régional ?",
+    "Le FEDER"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'espace Schengen facilite :",
+    [
+     "le vote des lois françaises",
+     "la création de monnaies nationales",
+     "la circulation des personnes"
+    ],
+    2
+   ],
+   [
+    "La Commission européenne siège principalement à :",
+    [
+     "Paris",
+     "Bruxelles",
+     "Rome"
+    ],
+    1
+   ],
+   [
+    "Une région frontalière française profite souvent :",
+    [
+     "du travail transfrontalier",
+     "de l'isolement total",
+     "de l'absence d'échanges"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Tous les pays de l'Union européenne font partie de l'espace Schengen.",
+    false
+   ],
+   [
+    "La France reçoit des fonds européens.",
+    true
+   ]
+  ]
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "6e-emc-1": {
+  "niveau": "6e",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "Représenter les autres : élire ses délégués",
+  "video": "",
+  "cours": [
+   "Les délégués de classe sont élus par les élèves pour les représenter, notamment au conseil de classe.",
+   "En démocratie représentative, des personnes élues parlent et décident au nom de celles qui les ont choisies.",
+   "Le vote à bulletin secret permet à chacun de choisir librement.",
+   "Un représentant doit écouter, rendre compte et agir pour l'ensemble du groupe, pas seulement pour ses amis."
+  ],
+  "cartes": [
+   [
+    "Pourquoi le vote est-il secret ?",
+    "Pour que chacun choisisse sans pression"
+   ],
+   [
+    "Citer un passage obligé dans l'isoloir et l'urne lors d'une élection.",
+    "On se cache dans l'isoloir puis on glisse son bulletin dans l'urne"
+   ],
+   [
+    "Qu'est-ce qu'un éco-délégué ?",
+    "Un élève élu ou volontaire qui porte des actions pour l'environnement"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui élit les délégués de classe ?",
+    [
+     "Le principal seul",
+     "Les élèves de la classe",
+     "Les parents"
+    ],
+    1
+   ],
+   [
+    "Quel est le rôle d'un délégué ?",
+    [
+     "Punir ses camarades",
+     "Faire cours",
+     "Représenter ses camarades"
+    ],
+    2
+   ],
+   [
+    "Qu'est-ce qu'un programme ou une profession de foi ?",
+    [
+     "Ce que le candidat s'engage à faire",
+     "La liste des absents",
+     "Le règlement du collège"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un délégué doit défendre uniquement ses propres intérêts.",
+    false
+   ],
+   [
+    "Dans une démocratie, on peut choisir entre plusieurs candidats.",
+    true
+   ]
+  ]
+ },
+ "6e-emc-2": {
+  "niveau": "6e",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "L'intérêt général et la vie de la commune",
+  "video": "",
+  "cours": [
+   "L'intérêt général est ce qui est bon pour l'ensemble de la société, au-delà des intérêts particuliers.",
+   "La commune est dirigée par un conseil municipal élu, qui choisit le maire.",
+   "Elle s'occupe notamment des écoles primaires, de l'état civil et de nombreux équipements locaux.",
+   "Chacun peut contribuer au bien commun, par exemple en s'engageant dans une association."
+  ],
+  "cartes": [
+   [
+    "Qui élit le maire ?",
+    "Le conseil municipal"
+   ],
+   [
+    "Qu'est-ce qu'un bien commun ?",
+    "Une ressource ou un espace qui profite à tous et dont chacun doit prendre soin"
+   ],
+   [
+    "Quel niveau de collectivité gère les collèges ?",
+    "Le département"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui élit les conseillers municipaux ?",
+    [
+     "Le préfet",
+     "Les enseignants",
+     "Les électeurs de la commune"
+    ],
+    2
+   ],
+   [
+    "Lequel relève de l'intérêt général ?",
+    [
+     "Entretenir un parc public",
+     "Réserver le parc à une seule famille",
+     "Fermer la bibliothèque à tous sauf un"
+    ],
+    0
+   ],
+   [
+    "Quelle est la durée habituelle du mandat municipal ?",
+    [
+     "1 an",
+     "6 ans",
+     "10 ans"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'intérêt général est la simple somme des envies de chacun.",
+    false
+   ],
+   [
+    "Une association peut servir l'intérêt général.",
+    true
+   ]
+  ]
+ },
+ "6e-emc-3": {
+  "niveau": "6e",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "La règle et la laïcité à l'École",
+  "video": "",
+  "cours": [
+   "Les règles organisent la vie collective et protègent les droits de chacun.",
+   "La loi de 1905 sépare les Églises et l'État et garantit la liberté de conscience.",
+   "La laïcité permet de croire ou de ne pas croire, et impose à l'École publique la neutralité de ses personnels.",
+   "La loi du 15 mars 2004 interdit aux élèves des écoles, collèges et lycées publics de porter des signes manifestant ostensiblement une appartenance religieuse."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la liberté de conscience ?",
+    "La liberté de croire, de ne pas croire ou de changer de croyance"
+   ],
+   [
+    "Quel document affiché dans les établissements explique la laïcité à l'École ?",
+    "La Charte de la laïcité à l'École"
+   ],
+   [
+    "Quelle est la date de la loi de séparation des Églises et de l'État ?",
+    "1905"
+   ]
+  ],
+  "qcm": [
+   [
+    "Que garantit la laïcité ?",
+    [
+     "L'obligation d'avoir une religion",
+     "La liberté de conscience de chacun",
+     "L'interdiction de toute croyance privée"
+    ],
+    1
+   ],
+   [
+    "Au collège public, un professeur doit :",
+    [
+     "imposer ses croyances",
+     "choisir les élèves selon leur religion",
+     "rester neutre sur la religion"
+    ],
+    2
+   ],
+   [
+    "À quoi sert le règlement intérieur ?",
+    [
+     "À fixer les droits et les devoirs de chacun",
+     "À noter les devoirs de maths",
+     "À élire le maire"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La laïcité interdit d'avoir une religion.",
+    false
+   ],
+   [
+    "Une règle peut protéger les plus faibles.",
+    true
+   ]
+  ]
+ },
+ "6e-emc-4": {
+  "niveau": "6e",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "Le droit à la vie privée",
+  "video": "",
+  "cours": [
+   "Toute personne, enfant compris, a droit au respect de sa vie privée ; la Convention internationale des droits de l'enfant le reconnaît.",
+   "Le droit à l'image interdit de diffuser la photo de quelqu'un sans son accord (et celui de ses parents s'il est mineur).",
+   "Les données personnelles, comme le nom, l'adresse ou le mot de passe, doivent être protégées.",
+   "Sur Internet, on reste responsable de ce que l'on publie ou partage."
+  ],
+  "cartes": [
+   [
+    "En quelle année l'ONU a-t-elle adopté la Convention des droits de l'enfant ?",
+    "1989"
+   ],
+   [
+    "Quel organisme français veille à la protection des données personnelles ?",
+    "La CNIL"
+   ],
+   [
+    "Citer un exemple de donnée personnelle.",
+    "L'adresse (ou le nom, le numéro de téléphone, une photo)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Avant de publier la photo d'un camarade, il faut :",
+    [
+     "seulement l'envie de le faire",
+     "attendre une heure",
+     "son accord et celui de ses parents"
+    ],
+    2
+   ],
+   [
+    "Un bon mot de passe est :",
+    [
+     "long et difficile à deviner",
+     "son prénom",
+     "1234"
+    ],
+    0
+   ],
+   [
+    "Que faire en cas de cyberharcèlement ?",
+    [
+     "Répondre par des insultes",
+     "En parler à un adulte et garder les preuves",
+     "Ne rien dire à personne"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Ce qu'on publie sur Internet disparaît toujours dès qu'on le supprime.",
+    false
+   ],
+   [
+    "Le numéro 3018 aide les jeunes victimes de violences numériques.",
+    true
+   ]
+  ]
+ },
+ "6e-emc-5": {
+  "niveau": "6e",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "La responsabilité",
+  "video": "",
+  "cours": [
+   "Être responsable, c'est répondre de ses actes et de leurs conséquences.",
+   "La responsabilité peut être morale (ce que l'on juge bien ou mal) ou juridique (ce que dit la loi).",
+   "Elle est individuelle, mais aussi collective quand un groupe agit ensemble.",
+   "Être témoin d'une injustice invite à agir, au moins en alertant un adulte."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le harcèlement ?",
+    "Des violences répétées contre une personne, qui l'isolent et la font souffrir"
+   ],
+   [
+    "Quel numéro appeler pour signaler une situation de harcèlement ?",
+    "Le 3018"
+   ],
+   [
+    "Que doit faire un témoin de harcèlement ?",
+    "Soutenir la victime et alerter un adulte"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui peut avoir une responsabilité quand un harcèlement a lieu ?",
+    [
+     "L'auteur, mais aussi ceux qui encouragent",
+     "Seulement la victime",
+     "Personne"
+    ],
+    0
+   ],
+   [
+    "La responsabilité juridique concerne :",
+    [
+     "les goûts musicaux",
+     "le respect de la loi",
+     "la météo"
+    ],
+    1
+   ],
+   [
+    "Lequel est un geste responsable ?",
+    [
+     "Accuser un autre",
+     "Cacher les dégâts",
+     "Réparer ou signaler ce qu'on a abîmé"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un mineur n'a jamais aucune responsabilité.",
+    false
+   ],
+   [
+    "Partager un message humiliant peut blesser autant que l'avoir écrit.",
+    true
+   ]
+  ]
+ }
+}

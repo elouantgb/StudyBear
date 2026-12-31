@@ -1,0 +1,525 @@
+{
+ "5e-anglais-1": {
+  "niveau": "5e",
+  "nom": "Anglais",
+  "icone": "🪞",
+  "titre": "Portraits : describing people",
+  "video": "",
+  "cours": [
+   "Pour décrire le physique, on utilise « to be » ou « to have got » : She is tall. He has got blue eyes.",
+   "Les adjectifs sont invariables et se placent avant le nom : a nice girl, nice girls.",
+   "Pour le caractère : kind, shy, funny, brave."
+  ],
+  "cartes": [
+   [
+    "« Timide » en anglais",
+    "shy"
+   ],
+   [
+    "Traduire « Il a les cheveux bruns »",
+    "He has got brown hair."
+   ],
+   [
+    "Contraire de « tall »",
+    "short"
+   ]
+  ],
+  "qcm": [
+   [
+    "Choisis la phrase correcte :",
+    [
+     "She have got green eyes.",
+     "She has got green eyes.",
+     "She is got green eyes."
+    ],
+    1
+   ],
+   [
+    "« Gentil » se dit :",
+    [
+     "kind",
+     "shy",
+     "lazy"
+    ],
+    0
+   ],
+   [
+    "Choisis l'ordre correct :",
+    [
+     "a dog big red",
+     "a red dog big",
+     "a big red dog"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Funny » veut dire « drôle ».",
+    true
+   ],
+   [
+    "Les adjectifs anglais prennent un « s » au pluriel.",
+    false
+   ]
+  ]
+ },
+ "5e-anglais-2": {
+  "niveau": "5e",
+  "nom": "Anglais",
+  "icone": "⏰",
+  "titre": "Daily life : routines",
+  "video": "",
+  "cours": [
+   "Le présent simple exprime les habitudes : I get up at seven.",
+   "À la 3e personne du singulier, on ajoute -s ou -es : he plays, she watches.",
+   "La négation et la question utilisent do ou does : Does he play? He doesn't play.",
+   "Les adverbes de fréquence (always, often, never) se placent avant le verbe principal."
+  ],
+  "cartes": [
+   [
+    "« Je me lève » en anglais",
+    "I get up."
+   ],
+   [
+    "3e personne de « go »",
+    "goes"
+   ],
+   [
+    "« Jamais » en anglais",
+    "never"
+   ]
+  ],
+  "qcm": [
+   [
+    "My brother … football on Saturdays.",
+    [
+     "play",
+     "playing",
+     "plays"
+    ],
+    2
+   ],
+   [
+    "… she like music?",
+    [
+     "Do",
+     "Does",
+     "Is"
+    ],
+    1
+   ],
+   [
+    "« It's half past eight » signifie :",
+    [
+     "8 h 30",
+     "7 h 30",
+     "8 h 15"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "On dit « I often read ».",
+    true
+   ],
+   [
+    "On dit « He don't work ».",
+    false
+   ]
+  ]
+ },
+ "5e-anglais-3": {
+  "niveau": "5e",
+  "nom": "Anglais",
+  "icone": "🏫",
+  "titre": "School and hobbies",
+  "video": "",
+  "cours": [
+   "« Like, love, enjoy, hate » sont souvent suivis de V-ing : I like swimming.",
+   "« Can » exprime une capacité et ne prend pas de -s.",
+   "Au Royaume-Uni, beaucoup d'élèves portent un uniforme."
+  ],
+  "cartes": [
+   [
+    "« Emploi du temps »",
+    "timetable"
+   ],
+   [
+    "« Je sais nager »",
+    "I can swim."
+   ],
+   [
+    "« Récréation » (anglais britannique)",
+    "break"
+   ]
+  ],
+  "qcm": [
+   [
+    "I enjoy … comics.",
+    [
+     "reading",
+     "read",
+     "reads"
+    ],
+    0
+   ],
+   [
+    "He can … the guitar.",
+    [
+     "plays",
+     "to play",
+     "play"
+    ],
+    2
+   ],
+   [
+    "« A library » est :",
+    [
+     "une librairie",
+     "une bibliothèque",
+     "une cantine"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Can » garde la même forme à toutes les personnes.",
+    true
+   ],
+   [
+    "« Canteen » signifie « gymnase ».",
+    false
+   ]
+  ]
+ },
+ "5e-anglais-4": {
+  "niveau": "5e",
+  "nom": "Anglais",
+  "icone": "▶️",
+  "titre": "Present continuous",
+  "video": "",
+  "cours": [
+   "Le présent en be + V-ing décrit une action en cours : I am reading now.",
+   "La négation se forme avec « not » : She isn't sleeping.",
+   "On l'oppose au présent simple, réservé aux habitudes."
+  ],
+  "cartes": [
+   [
+    "Forme : « ils jouent (maintenant) »",
+    "They are playing."
+   ],
+   [
+    "V-ing de « run »",
+    "running"
+   ],
+   [
+    "V-ing de « make »",
+    "making"
+   ]
+  ],
+  "qcm": [
+   [
+    "Look! It … .",
+    [
+     "rains",
+     "is raining",
+     "rain"
+    ],
+    1
+   ],
+   [
+    "Every day I … to school.",
+    [
+     "walk",
+     "am walking",
+     "walking"
+    ],
+    0
+   ],
+   [
+    "What … you doing?",
+    [
+     "do",
+     "is",
+     "are"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Now » s'emploie souvent avec be + V-ing.",
+    true
+   ],
+   [
+    "On dit « She is swim ».",
+    false
+   ]
+  ]
+ },
+ "5e-anglais-5": {
+  "niveau": "5e",
+  "nom": "Anglais",
+  "icone": "⏪",
+  "titre": "Past simple",
+  "video": "",
+  "cours": [
+   "Le prétérit raconte une action terminée dans le passé.",
+   "Les verbes réguliers prennent -ed ; les irréguliers ont une forme propre : go, went.",
+   "La négation et la question utilisent « did » suivi de la base verbale.",
+   "« Be » donne was ou were."
+  ],
+  "cartes": [
+   [
+    "Prétérit de « see »",
+    "saw"
+   ],
+   [
+    "Prétérit de « have »",
+    "had"
+   ],
+   [
+    "Prétérit de « visit »",
+    "visited"
+   ]
+  ],
+  "qcm": [
+   [
+    "Yesterday, we … to the museum.",
+    [
+     "go",
+     "gone",
+     "went"
+    ],
+    2
+   ],
+   [
+    "Did you … the film?",
+    [
+     "watched",
+     "watch",
+     "watching"
+    ],
+    1
+   ],
+   [
+    "They … happy.",
+    [
+     "were",
+     "was",
+     "did"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« I didn't went » est incorrect.",
+    true
+   ],
+   [
+    "Le prétérit de « take » est « taked ».",
+    false
+   ]
+  ]
+ },
+ "5e-anglais-6": {
+  "niveau": "5e",
+  "nom": "Anglais",
+  "icone": "⚖️",
+  "titre": "Comparing",
+  "video": "",
+  "cours": [
+   "Pour un adjectif court : comparatif en -er + than : taller than.",
+   "Pour un adjectif long : more + adjectif + than.",
+   "Le superlatif se forme avec the … -est ou the most …",
+   "Good et bad sont irréguliers : better, best ; worse, worst."
+  ],
+  "cartes": [
+   [
+    "Comparatif de « big »",
+    "bigger"
+   ],
+   [
+    "Superlatif de « good »",
+    "the best"
+   ],
+   [
+    "« Plus intéressant que »",
+    "more interesting than"
+   ]
+  ],
+  "qcm": [
+   [
+    "London is … than Oxford.",
+    [
+     "bigger",
+     "more big",
+     "biggest"
+    ],
+    0
+   ],
+   [
+    "This is the … mountain in the UK.",
+    [
+     "higher",
+     "most high",
+     "highest"
+    ],
+    2
+   ],
+   [
+    "Comparatif de « bad » :",
+    [
+     "badder",
+     "worse",
+     "more bad"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« As tall as » exprime l'égalité.",
+    true
+   ],
+   [
+    "On dit « more cheaper ».",
+    false
+   ]
+  ]
+ },
+ "5e-anglais-7": {
+  "niveau": "5e",
+  "nom": "Anglais",
+  "icone": "🐉",
+  "titre": "Real and imaginary : legends",
+  "video": "",
+  "cours": [
+   "Les légendes britanniques mettent en scène le roi Arthur, Robin des Bois ou le monstre du Loch Ness.",
+   "Les récits commencent souvent par « Once upon a time ».",
+   "On raconte au prétérit, avec des mots de liaison : first, then, finally."
+  ],
+  "cartes": [
+   [
+    "« Il était une fois »",
+    "Once upon a time"
+   ],
+   [
+    "« Château »",
+    "castle"
+   ],
+   [
+    "Épée légendaire d'Arthur",
+    "Excalibur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Où vivrait le monstre Nessie ?",
+    [
+     "En Irlande du Sud",
+     "En Écosse",
+     "En Australie"
+    ],
+    1
+   ],
+   [
+    "Robin Hood vit dans la forêt de :",
+    [
+     "Sherwood",
+     "Brocéliande",
+     "Windsor"
+    ],
+    0
+   ],
+   [
+    "« Then » signifie :",
+    [
+     "jamais",
+     "peut-être",
+     "puis"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« A witch » est une sorcière.",
+    true
+   ],
+   [
+    "« A knight » est un dragon.",
+    false
+   ]
+  ]
+ },
+ "5e-anglais-8": {
+  "niveau": "5e",
+  "nom": "Anglais",
+  "icone": "🗺️",
+  "titre": "Places in the English-speaking world",
+  "video": "",
+  "cours": [
+   "L'anglais est parlé notamment au Royaume-Uni, aux États-Unis, en Irlande, en Australie et au Canada.",
+   "Le Royaume-Uni réunit l'Angleterre, l'Écosse, le pays de Galles et l'Irlande du Nord.",
+   "Pour situer, on utilise there is / there are et les prépositions in, on, under, next to."
+  ],
+  "cartes": [
+   [
+    "Capitale de l'Australie",
+    "Canberra"
+   ],
+   [
+    "Capitale de l'Écosse",
+    "Edinburgh"
+   ],
+   [
+    "« À côté de »",
+    "next to"
+   ]
+  ],
+  "qcm": [
+   [
+    "… two parks in my town.",
+    [
+     "There is",
+     "It is",
+     "There are"
+    ],
+    2
+   ],
+   [
+    "La capitale des États-Unis est :",
+    [
+     "New York",
+     "Washington, D.C.",
+     "Los Angeles"
+    ],
+    1
+   ],
+   [
+    "The cat is … the table (sous).",
+    [
+     "under",
+     "on",
+     "between"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'Irlande du Nord fait partie du Royaume-Uni.",
+    true
+   ],
+   [
+    "Sydney est la capitale de l'Australie.",
+    false
+   ]
+  ]
+ }
+}

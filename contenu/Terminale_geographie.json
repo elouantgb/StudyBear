@@ -1,0 +1,530 @@
+{
+ "Terminale-geographie-1": {
+  "niveau": "Terminale",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Mers et océans : vecteurs essentiels de la mondialisation",
+  "video": "",
+  "cours": [
+   "Plus de 80 % du commerce mondial de marchandises en volume passe par la mer.",
+   "La conteneurisation a fortement réduit le coût du transport et relie de grandes façades maritimes, surtout en Asie, en Europe et en Amérique du Nord.",
+   "Les détroits et canaux (Malacca, Ormuz, Suez, Panama) sont des passages stratégiques.",
+   "Les câbles sous-marins transportent l'essentiel des données numériques intercontinentales."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un hub portuaire ?",
+    "Un port qui concentre et redistribue les flux"
+   ],
+   [
+    "Qu'est-ce qu'une façade maritime ?",
+    "Un littoral qui aligne des ports connectés à un arrière-pays"
+   ],
+   [
+    "Que relie le canal de Suez ?",
+    "La Méditerranée et la mer Rouge"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel détroit sépare la Malaisie de Sumatra ?",
+    [
+     "Gibraltar",
+     "Ormuz",
+     "Malacca"
+    ],
+    2
+   ],
+   [
+    "Quel est l'un des premiers ports mondiaux à conteneurs ?",
+    [
+     "Shanghai",
+     "Marseille",
+     "Hambourg"
+    ],
+    0
+   ],
+   [
+    "Les données intercontinentales passent surtout par :",
+    [
+     "les oléoducs",
+     "les satellites",
+     "des câbles sous-marins"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le détroit d'Ormuz est un passage majeur du pétrole du Golfe.",
+    true
+   ],
+   [
+    "Le transport aérien assure l'essentiel du commerce mondial en volume.",
+    false
+   ]
+  ]
+ },
+ "Terminale-geographie-2": {
+  "niveau": "Terminale",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Mers et océans : entre appropriation, protection et liberté de circulation",
+  "video": "",
+  "cours": [
+   "La convention de Montego Bay (1982) définit les espaces maritimes et garantit la liberté de navigation en haute mer.",
+   "La zone économique exclusive s'étend jusqu'à 200 milles marins et donne des droits sur les ressources.",
+   "Les rivalités se multiplient, comme en mer de Chine méridionale.",
+   "La surpêche et la pollution appellent une protection, renforcée par l'accord sur la haute mer adopté en 2023."
+  ],
+  "cartes": [
+   [
+    "Que signifie ZEE ?",
+    "Zone économique exclusive"
+   ],
+   [
+    "Jusqu'où s'étend la mer territoriale ?",
+    "12 milles marins"
+   ],
+   [
+    "Que désigne l'extension du plateau continental ?",
+    "La possibilité de réclamer des droits sur le sous-sol au-delà de 200 milles"
+   ]
+  ],
+  "qcm": [
+   [
+    "La largeur maximale d'une ZEE est de :",
+    [
+     "200 milles marins",
+     "12 milles marins",
+     "500 kilomètres"
+    ],
+    0
+   ],
+   [
+    "La convention de Montego Bay date de :",
+    [
+     "2015",
+     "1982",
+     "1945"
+    ],
+    1
+   ],
+   [
+    "Quel pays possède la plus vaste ZEE ou l'une des deux premières, grâce à ses outre-mer ?",
+    [
+     "La France",
+     "La Suisse",
+     "La Mongolie"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "En haute mer, la navigation est libre.",
+    true
+   ],
+   [
+    "La ZEE est un territoire où l'État côtier peut interdire toute navigation étrangère.",
+    false
+   ]
+  ]
+ },
+ "Terminale-geographie-3": {
+  "niveau": "Terminale",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Des territoires inégalement intégrés à la mondialisation",
+  "video": "",
+  "cours": [
+   "La mondialisation met en réseau des territoires de manière très inégale.",
+   "Les métropoles, les littoraux et les grands pôles de la Triade et d'Asie concentrent flux et décisions.",
+   "Les firmes transnationales organisent des chaînes de valeur à l'échelle mondiale.",
+   "Des périphéries et des pays les moins avancés restent marginalisés ou dépendants."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une FTN ?",
+    "Une firme transnationale implantée dans plusieurs pays"
+   ],
+   [
+    "Qu'est-ce qu'un PMA ?",
+    "Un pays parmi les moins avancés"
+   ],
+   [
+    "Qu'est-ce qu'une ZES ?",
+    "Une zone économique spéciale offrant des avantages aux investisseurs"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Triade désigne :",
+    [
+     "Afrique, Océanie, Amérique du Sud",
+     "Chine, Inde, Russie",
+     "Amérique du Nord, Europe occidentale, Japon"
+    ],
+    2
+   ],
+   [
+    "La première ZES chinoise emblématique est :",
+    [
+     "Lhassa",
+     "Shenzhen",
+     "Harbin"
+    ],
+    1
+   ],
+   [
+    "Un IDE est :",
+    [
+     "un indice de développement écologique",
+     "un investissement direct à l'étranger",
+     "un impôt sur les exportations"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les métropoles sont des centres de commandement de la mondialisation.",
+    true
+   ],
+   [
+    "Tous les pays profitent de la mondialisation de la même manière.",
+    false
+   ]
+  ]
+ },
+ "Terminale-geographie-4": {
+  "niveau": "Terminale",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Coopérations, tensions et régulations à toutes les échelles",
+  "video": "",
+  "cours": [
+   "La mondialisation suscite des coopérations régionales et mondiales comme l'UE, l'ASEAN ou l'ACEUM.",
+   "L'OMC encadre le commerce mondial mais son fonctionnement est en crise.",
+   "Les tensions commerciales et technologiques, notamment entre États-Unis et Chine, favorisent le protectionnisme.",
+   "Des acteurs non étatiques (ONG, FTN, réseaux criminels) influencent aussi les territoires."
+  ],
+  "cartes": [
+   [
+    "Que signifie ASEAN ?",
+    "Association des nations de l'Asie du Sud-Est"
+   ],
+   [
+    "Qu'est-ce que l'altermondialisme ?",
+    "Un mouvement qui défend une autre mondialisation"
+   ],
+   [
+    "Qu'est-ce que le Mercosur ?",
+    "Un marché commun d'Amérique du Sud"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'ACEUM remplace :",
+    [
+     "le Mercosur",
+     "l'AELE",
+     "l'ALENA"
+    ],
+    2
+   ],
+   [
+    "L'OMC a été créée en :",
+    [
+     "1995",
+     "2008",
+     "1947"
+    ],
+    0
+   ],
+   [
+    "Les nouvelles routes de la soie sont un projet porté par :",
+    [
+     "l'Inde",
+     "le Brésil",
+     "la Chine"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les droits de douane sont un instrument de protectionnisme.",
+    true
+   ],
+   [
+    "Les ONG sont des institutions rattachées aux gouvernements.",
+    false
+   ]
+  ]
+ },
+ "Terminale-geographie-5": {
+  "niveau": "Terminale",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "L'Union européenne dans la mondialisation",
+  "video": "",
+  "cours": [
+   "L'UE est l'une des premières puissances commerciales du monde grâce à son vaste marché unique.",
+   "Son économie est polarisée par un axe majeur allant du sud de l'Angleterre à l'Italie du Nord, et par de grandes métropoles.",
+   "La façade de la mer du Nord, dont Rotterdam, est une porte d'entrée majeure.",
+   "La politique de cohésion vise à réduire les inégalités entre régions."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le marché unique ?",
+    "La libre circulation des biens, services, capitaux et personnes"
+   ],
+   [
+    "Qu'est-ce que le FEDER ?",
+    "Le Fonds européen de développement régional"
+   ],
+   [
+    "Quel est le premier port de l'UE ?",
+    "Rotterdam"
+   ]
+  ],
+  "qcm": [
+   [
+    "La politique de cohésion vise surtout à :",
+    [
+     "réduire les écarts entre régions",
+     "fusionner les armées",
+     "supprimer les frontières extérieures"
+    ],
+    0
+   ],
+   [
+    "Quelle métropole est une place financière majeure de l'UE continentale ?",
+    [
+     "Oslo",
+     "Francfort",
+     "Genève"
+    ],
+    1
+   ],
+   [
+    "La Banque centrale européenne siège à :",
+    [
+     "Francfort",
+     "Strasbourg",
+     "Bruxelles"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Parlement européen a son siège officiel à Strasbourg.",
+    true
+   ],
+   [
+    "La Suisse est membre de l'Union européenne.",
+    false
+   ]
+  ]
+ },
+ "Terminale-geographie-6": {
+  "niveau": "Terminale",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "L'UE : des dynamiques territoriales complexes",
+  "video": "",
+  "cours": [
+   "Les élargissements ont accru la diversité des niveaux de richesse au sein de l'Union.",
+   "Les régions métropolitaines attirent activités et habitants, tandis que des espaces ruraux ou industriels sont en difficulté.",
+   "Les coopérations transfrontalières, soutenues par Interreg, créent des espaces intégrés.",
+   "La PAC et les réseaux de transport européens structurent aussi les territoires."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'Interreg ?",
+    "Un programme de coopération entre régions de pays différents"
+   ],
+   [
+    "Que signifie PAC ?",
+    "Politique agricole commune"
+   ],
+   [
+    "Qu'est-ce que la dorsale européenne ?",
+    "L'axe fortement urbanisé et productif de Londres à Milan"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un travailleur frontalier :",
+    [
+     "contrôle les douanes",
+     "vit sur la frontière sans emploi",
+     "réside dans un pays et travaille dans un autre"
+    ],
+    2
+   ],
+   [
+    "Luxembourg est au cœur d'une région marquée par :",
+    [
+     "l'isolement total",
+     "d'importants flux de travailleurs frontaliers",
+     "l'absence d'activité financière"
+    ],
+    1
+   ],
+   [
+    "La PAC soutient surtout :",
+    [
+     "le spatial",
+     "l'agriculture",
+     "l'industrie automobile"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les fonds de cohésion bénéficient en priorité aux régions moins développées.",
+    true
+   ],
+   [
+    "Les élargissements de 2004 et 2007 ont surtout intégré des pays plus riches que la moyenne.",
+    false
+   ]
+  ]
+ },
+ "Terminale-geographie-7": {
+  "niveau": "Terminale",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "La France et ses régions dans l'UE et la mondialisation",
+  "video": "",
+  "cours": [
+   "La France s'insère dans la mondialisation par ses métropoles, ses ports, son tourisme et ses grandes entreprises.",
+   "Paris est une ville mondiale qui concentre sièges sociaux et fonctions de commandement.",
+   "La réforme de 2016 a ramené la métropole à 13 régions, et la France compte aussi 5 départements et régions d'outre-mer.",
+   "Les territoires sont inégalement attractifs, avec un fort dynamisme des métropoles et de nombreux littoraux de l'ouest et du sud."
+  ],
+  "cartes": [
+   [
+    "Quelles sont les 5 DROM ?",
+    "Guadeloupe, Martinique, Guyane, La Réunion, Mayotte"
+   ],
+   [
+    "Qu'est-ce que l'attractivité d'un territoire ?",
+    "Sa capacité à attirer habitants, entreprises et capitaux"
+   ],
+   [
+    "Quelle ville est le siège d'Airbus en France ?",
+    "Toulouse"
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien de régions compte la France métropolitaine (Corse incluse) ?",
+    [
+     "18",
+     "22",
+     "13"
+    ],
+    2
+   ],
+   [
+    "Quel port français est le premier pour les conteneurs ?",
+    [
+     "Le Havre",
+     "Brest",
+     "Nantes"
+    ],
+    0
+   ],
+   [
+    "Les régions ultramarines françaises sont pour l'UE des :",
+    [
+     "territoires hors droit",
+     "pays candidats",
+     "régions ultrapériphériques"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La France est l'une des premières destinations touristiques mondiales.",
+    true
+   ],
+   [
+    "La Guyane est située en Afrique.",
+    false
+   ]
+  ]
+ },
+ "Terminale-geographie-8": {
+  "niveau": "Terminale",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "La France : aménager les territoires dans l'UE et la mondialisation",
+  "video": "",
+  "cours": [
+   "L'aménagement vise à renforcer l'attractivité tout en réduisant les inégalités entre territoires.",
+   "L'État, les régions, les intercommunalités et l'UE financent et pilotent les projets.",
+   "Les réseaux LGV, les pôles de compétitivité et le numérique sont des leviers importants.",
+   "Les enjeux environnementaux imposent de limiter l'artificialisation des sols et de préparer l'adaptation climatique."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un pôle de compétitivité ?",
+    "Un réseau d'entreprises, de laboratoires et de formations sur un territoire"
+   ],
+   [
+    "Que signifie LGV ?",
+    "Ligne à grande vitesse"
+   ],
+   [
+    "Que vise le « zéro artificialisation nette » ?",
+    "Compenser ou éviter toute nouvelle consommation nette de sols naturels, à l'horizon 2050"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle technopole se situe près de Grenoble et de la microélectronique ?",
+    [
+     "Inovallée",
+     "Sophia Antipolis",
+     "Futuroscope"
+    ],
+    0
+   ],
+   [
+    "Sophia Antipolis se trouve près de :",
+    [
+     "Rennes",
+     "Nice",
+     "Lille"
+    ],
+    1
+   ],
+   [
+    "La France dite « des faibles densités » correspond souvent à :",
+    [
+     "la diagonale allant du Nord-Est au Sud-Ouest",
+     "la vallée du Rhône",
+     "la région parisienne"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La LGV rapproche en temps les métropoles qu'elle dessert.",
+    true
+   ],
+   [
+    "L'aménagement du territoire relève exclusivement de l'UE.",
+    false
+   ]
+  ]
+ }
+}

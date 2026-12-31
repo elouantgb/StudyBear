@@ -1,0 +1,596 @@
+{
+ "1re-anglais-1": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "🪪",
+  "titre": "Identities and exchanges",
+  "video": "",
+  "cours": [
+   "This theme explores how identities are shaped by languages, travel, migration and contact between cultures.",
+   "Useful words: background, roots, heritage, to settle, to belong.",
+   "The present perfect links the past to the present: She has lived in Boston since 2015.",
+   "« Since » introduces a starting point and « for » a duration."
+  ],
+  "cartes": [
+   [
+    "« Se sentir chez soi » en anglais ?",
+    "To feel at home"
+   ],
+   [
+    "« Patrimoine, héritage » ?",
+    "Heritage"
+   ],
+   [
+    "Since ou for devant « three years » ?",
+    "For"
+   ]
+  ],
+  "qcm": [
+   [
+    "Choose: I ___ here since 2020.",
+    [
+     "have lived",
+     "live",
+     "am living"
+    ],
+    0
+   ],
+   [
+    "« Roots » signifie",
+    [
+     "les routes",
+     "les toits",
+     "les racines"
+    ],
+    2
+   ],
+   [
+    "Ellis Island was a major entry point for",
+    [
+     "astronauts",
+     "immigrants to the USA",
+     "Roman soldiers"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« I have seen him yesterday » is correct English.",
+    false
+   ],
+   [
+    "« For » expresses a duration.",
+    true
+   ]
+  ]
+ },
+ "1re-anglais-2": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "🌈",
+  "titre": "Diversity and inclusion",
+  "video": "",
+  "cours": [
+   "This theme deals with equality, civil rights, discrimination and the place of everyone in society.",
+   "Key words: bias, rights, to fight for, equal opportunities, disabled people.",
+   "Modals express obligation or advice: must, should, have to.",
+   "The passive voice highlights the action: The law was passed in 1964."
+  ],
+  "cartes": [
+   [
+    "« L'égalité des chances » ?",
+    "Equal opportunities"
+   ],
+   [
+    "Year of the US Civil Rights Act ?",
+    "1964"
+   ],
+   [
+    "Passive of « They passed the law » ?",
+    "The law was passed"
+   ]
+  ],
+  "qcm": [
+   [
+    "You ___ respect other people (advice).",
+    [
+     "would to",
+     "are should",
+     "should"
+    ],
+    2
+   ],
+   [
+    "Rosa Parks refused to give up her bus seat in",
+    [
+     "London",
+     "Montgomery",
+     "Sydney"
+    ],
+    1
+   ],
+   [
+    "« Bias » means",
+    [
+     "une base militaire",
+     "un préjugé, un parti pris",
+     "un bus"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Mustn't » means it is forbidden.",
+    true
+   ],
+   [
+    "« Don't have to » means it is forbidden.",
+    false
+   ]
+  ]
+ },
+ "1re-anglais-3": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "🎨",
+  "titre": "Art and power",
+  "video": "",
+  "cours": [
+   "Art can celebrate, question or resist power.",
+   "Examples include protest songs, street art, political cartoons and monuments.",
+   "Comparatives and superlatives help compare works: more powerful than, the most famous.",
+   "To analyse a picture: in the foreground, in the background, it conveys, it denounces."
+  ],
+  "cartes": [
+   [
+    "« Au premier plan » ?",
+    "In the foreground"
+   ],
+   [
+    "Superlative of « good » ?",
+    "The best"
+   ],
+   [
+    "« Un dessin de presse » politique ?",
+    "A political cartoon"
+   ]
+  ],
+  "qcm": [
+   [
+    "This mural is ___ than that one.",
+    [
+     "more striking",
+     "strikinger",
+     "most striking"
+    ],
+    0
+   ],
+   [
+    "Banksy is famous for",
+    [
+     "opera",
+     "sculpting presidents on Mount Rushmore",
+     "street art"
+    ],
+    2
+   ],
+   [
+    "« To convey a message » means",
+    [
+     "cacher un message",
+     "transmettre un message",
+     "détruire un message"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "The comparative of « bad » is « worse ».",
+    true
+   ],
+   [
+    "« In the background » means au premier plan.",
+    false
+   ]
+  ]
+ },
+ "1re-anglais-4": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "🔬",
+  "titre": "Scientific innovation and responsibility",
+  "video": "",
+  "cours": [
+   "This theme covers technological progress, artificial intelligence, bioethics and their consequences.",
+   "Useful words: breakthrough, research, to harm, privacy, ethical issues.",
+   "The first conditional describes a real possibility: If we act now, we will limit the damage.",
+   "The second conditional imagines a situation: If I were a scientist, I would study genes."
+  ],
+  "cartes": [
+   [
+    "« Une avancée majeure » ?",
+    "A breakthrough"
+   ],
+   [
+    "« La vie privée » ?",
+    "Privacy"
+   ],
+   [
+    "Form of the second conditional ?",
+    "If + preterit, would + base verb"
+   ]
+  ],
+  "qcm": [
+   [
+    "If it rains, we ___ inside.",
+    [
+     "will stay",
+     "would stayed",
+     "stayed"
+    ],
+    0
+   ],
+   [
+    "If I ___ rich, I would fund research.",
+    [
+     "am",
+     "were",
+     "will be"
+    ],
+    1
+   ],
+   [
+    "« Research » is",
+    [
+     "a verb only",
+     "always plural with s",
+     "uncountable"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "We say « researches » for several pieces of research in standard English.",
+    false
+   ],
+   [
+    "« Ethical » means conforme à l'éthique.",
+    true
+   ]
+  ]
+ },
+ "1re-anglais-5": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "🌿",
+  "titre": "Humans and nature",
+  "video": "",
+  "cours": [
+   "This theme examines our relationship with the environment, wilderness and climate change.",
+   "Vocabulary: global warming, endangered species, renewable energy, to pollute.",
+   "The gerund can be a subject: Recycling helps reduce waste.",
+   "« Used to » describes a past habit that has stopped."
+  ],
+  "cartes": [
+   [
+    "« Espèce menacée » ?",
+    "Endangered species"
+   ],
+   [
+    "« Énergie renouvelable » ?",
+    "Renewable energy"
+   ],
+   [
+    "Sens de « I used to fish here » ?",
+    "J'avais l'habitude de pêcher ici"
+   ]
+  ],
+  "qcm": [
+   [
+    "___ trees is important for the climate.",
+    [
+     "Plant of",
+     "To planting",
+     "Planting"
+    ],
+    2
+   ],
+   [
+    "Yellowstone, the first US national park, was created in",
+    [
+     "1945",
+     "1872",
+     "2001"
+    ],
+    1
+   ],
+   [
+    "« Waste » means",
+    [
+     "la taille",
+     "l'ouest",
+     "les déchets, le gaspillage"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Global warming » désigne le réchauffement climatique.",
+    true
+   ],
+   [
+    "« I am used to fish » means « I fished in the past ».",
+    false
+   ]
+  ]
+ },
+ "1re-anglais-6": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "🌎",
+  "titre": "The English-speaking Americas",
+  "video": "",
+  "cours": [
+   "This geographical theme focuses on English-speaking areas of the Americas, such as the USA, Canada and the Caribbean.",
+   "The USA is a federal republic of 50 states.",
+   "Canada has two official languages, English and French.",
+   "Jamaica, Barbados and Guyana are English-speaking countries of the region."
+  ],
+  "cartes": [
+   [
+    "Capital of Canada ?",
+    "Ottawa"
+   ],
+   [
+    "Number of US states ?",
+    "50"
+   ],
+   [
+    "Only English-speaking country of South America ?",
+    "Guyana"
+   ]
+  ],
+  "qcm": [
+   [
+    "The capital of the USA is",
+    [
+     "Washington, D.C.",
+     "New York",
+     "Los Angeles"
+    ],
+    0
+   ],
+   [
+    "Jamaica is in",
+    [
+     "the Caribbean",
+     "the Pacific",
+     "the Mediterranean"
+    ],
+    0
+   ],
+   [
+    "The US Congress is made up of",
+    [
+     "the Senate and the House of Representatives",
+     "the Lords and the Commons",
+     "one single chamber"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Canada is a constitutional monarchy.",
+    true
+   ],
+   [
+    "Spanish is the only language spoken in the Caribbean.",
+    false
+   ]
+  ]
+ },
+ "1re-anglais-7": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "⏳",
+  "titre": "Grammar: past tenses",
+  "video": "",
+  "cours": [
+   "The preterit refers to a finished action at a definite time: I met her last year.",
+   "The past continuous describes an action in progress: I was reading when he called.",
+   "The past perfect expresses an earlier past: She had left before we arrived.",
+   "Irregular verbs must be learnt: go, went, gone."
+  ],
+  "cartes": [
+   [
+    "Preterit of « think » ?",
+    "Thought"
+   ],
+   [
+    "Past participle of « write » ?",
+    "Written"
+   ],
+   [
+    "Form of the past perfect ?",
+    "Had + past participle"
+   ]
+  ],
+  "qcm": [
+   [
+    "I was sleeping when the phone ___.",
+    [
+     "was ring",
+     "rang",
+     "has rung"
+    ],
+    1
+   ],
+   [
+    "When we arrived, the film ___ already started.",
+    [
+     "has",
+     "had",
+     "was"
+    ],
+    1
+   ],
+   [
+    "Preterit of « take » :",
+    [
+     "taken",
+     "taked",
+     "took"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Yesterday » is normally used with the preterit.",
+    true
+   ],
+   [
+    "The past perfect is formed with « has ».",
+    false
+   ]
+  ]
+ },
+ "1re-anglais-8": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "🗣️",
+  "titre": "Grammar: reported speech and relative clauses",
+  "video": "",
+  "cours": [
+   "In reported speech after a past verb, tenses usually shift back: « I am tired » becomes He said he was tired.",
+   "Reported questions keep the statement word order: She asked where I lived.",
+   "« Who » refers to people, « which » to things and « whose » expresses possession.",
+   "The relative pronoun can be omitted when it is the object."
+  ],
+  "cartes": [
+   [
+    "Report: « I will come », she said.",
+    "She said she would come"
+   ],
+   [
+    "Relative pronoun for possession ?",
+    "Whose"
+   ],
+   [
+    "« La femme dont le fils est médecin » ?",
+    "The woman whose son is a doctor"
+   ]
+  ],
+  "qcm": [
+   [
+    "He asked me where ___.",
+    [
+     "I worked",
+     "did I work",
+     "worked I"
+    ],
+    0
+   ],
+   [
+    "The book ___ I read was great.",
+    [
+     "which",
+     "who",
+     "whose"
+    ],
+    0
+   ],
+   [
+    "« He said he had finished » reports",
+    [
+     "I will finish",
+     "I am finishing",
+     "I have finished"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Who » can refer to people.",
+    true
+   ],
+   [
+    "Reported questions keep the auxiliary « do » and inversion.",
+    false
+   ]
+  ]
+ },
+ "1re-anglais-9": {
+  "niveau": "1re",
+  "nom": "Anglais",
+  "icone": "🗨️",
+  "titre": "Speaking and writing: giving an opinion",
+  "video": "",
+  "cours": [
+   "To give an opinion, use: In my view, As far as I am concerned, I would argue that.",
+   "Linking words organise ideas: moreover, however, therefore, whereas.",
+   "A good answer presents arguments, examples and a short conclusion.",
+   "Level B1-B2 is the target for this year."
+  ],
+  "cartes": [
+   [
+    "« Cependant » ?",
+    "However"
+   ],
+   [
+    "« Par conséquent » ?",
+    "Therefore"
+   ],
+   [
+    "« Alors que, tandis que » ?",
+    "Whereas"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Moreover » means",
+    [
+     "pourtant",
+     "de plus",
+     "enfin"
+    ],
+    1
+   ],
+   [
+    "Which expresses contrast?",
+    [
+     "furthermore",
+     "so",
+     "although"
+    ],
+    2
+   ],
+   [
+    "« I agree with you » means",
+    [
+     "je doute de toi",
+     "je te remercie",
+     "je suis d'accord avec toi"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "We say « I am agree ».",
+    false
+   ],
+   [
+    "« On the other hand » introduces a contrasting point.",
+    true
+   ]
+  ]
+ }
+}

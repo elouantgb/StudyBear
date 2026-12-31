@@ -1,0 +1,991 @@
+{
+ "1re-maths-1": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "🔢",
+  "titre": "Suites : modes de génération",
+  "video": "",
+  "cours": [
+   "Une suite numérique associe à chaque entier naturel n (à partir d'un certain rang) un nombre noté u(n).",
+   "Elle peut être définie explicitement, u(n) = f(n), ce qui permet de calculer directement n'importe quel terme.",
+   "Elle peut aussi être définie par récurrence, avec un premier terme et une relation u(n+1) = f(u(n)).",
+   "On étudie son sens de variation avec le signe de u(n+1) - u(n)."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une définition explicite d'une suite ?",
+    "Une formule qui donne u(n) directement en fonction de n"
+   ],
+   [
+    "u(n) = 2n² - 1 : que vaut u(3) ?",
+    "17"
+   ],
+   [
+    "u(0) = 1 et u(n+1) = 3u(n) + 1 : que vaut u(2) ?",
+    "13"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si u(n+1) - u(n) > 0 pour tout n, la suite est",
+    [
+     "strictement décroissante",
+     "constante",
+     "strictement croissante"
+    ],
+    2
+   ],
+   [
+    "u(n) = 5 - 2n. Que vaut u(4) ?",
+    [
+     "-3",
+     "3",
+     "13"
+    ],
+    0
+   ],
+   [
+    "u(0) = 2 et u(n+1) = u(n)² - 1 : u(2) vaut",
+    [
+     "3",
+     "8",
+     "15"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une suite définie par récurrence nécessite un premier terme.",
+    true
+   ],
+   [
+    "La suite u(n) = (-1)^n est croissante.",
+    false
+   ]
+  ]
+ },
+ "1re-maths-2": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "➕",
+  "titre": "Suites arithmétiques et géométriques",
+  "video": "",
+  "cours": [
+   "Une suite arithmétique de raison r vérifie u(n+1) = u(n) + r, d'où u(n) = u(0) + nr.",
+   "Une suite géométrique de raison q vérifie u(n+1) = q × u(n), d'où u(n) = u(0) × q^n.",
+   "La somme 1 + 2 + … + n vaut n(n+1)/2.",
+   "Pour q différent de 1, 1 + q + … + q^n vaut (1 - q^(n+1))/(1 - q)."
+  ],
+  "cartes": [
+   [
+    "Terme général d'une suite arithmétique ?",
+    "u(n) = u(0) + nr"
+   ],
+   [
+    "Que vaut 1 + 2 + … + 100 ?",
+    "5050"
+   ],
+   [
+    "Une hausse de 5 % par an correspond à une suite de quelle raison ?",
+    "Géométrique de raison 1,05"
+   ]
+  ],
+  "qcm": [
+   [
+    "Suite arithmétique : u(0) = 4, r = 3. u(10) vaut",
+    [
+     "34",
+     "43",
+     "30"
+    ],
+    0
+   ],
+   [
+    "Suite géométrique : u(0) = 3, q = 2. u(4) vaut",
+    [
+     "24",
+     "48",
+     "96"
+    ],
+    1
+   ],
+   [
+    "1 + 2 + 4 + 8 + 16 + 32 vaut",
+    [
+     "64",
+     "62",
+     "63"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une suite géométrique de raison 0,8 et de premier terme positif est décroissante.",
+    true
+   ],
+   [
+    "La suite 2 ; 4 ; 8 ; 16 est arithmétique.",
+    false
+   ]
+  ]
+ },
+ "1re-maths-3": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "♾️",
+  "titre": "Notion de limite d'une suite",
+  "video": "",
+  "cours": [
+   "La limite d'une suite décrit le comportement de ses termes quand n devient très grand.",
+   "Une suite converge vers un réel L si ses termes se rapprochent autant que l'on veut de L.",
+   "Si q est strictement compris entre 0 et 1, q^n tend vers 0 ; si q > 1, q^n tend vers +∞.",
+   "Certaines suites, comme (-1)^n, n'ont pas de limite."
+  ],
+  "cartes": [
+   [
+    "Limite de 1/n quand n tend vers +∞ ?",
+    "0"
+   ],
+   [
+    "Limite de 2^n ?",
+    "+∞"
+   ],
+   [
+    "Donner une suite bornée sans limite.",
+    "u(n) = (-1)^n"
+   ]
+  ],
+  "qcm": [
+   [
+    "La limite de 0,5^n est",
+    [
+     "0,5",
+     "0",
+     "+∞"
+    ],
+    1
+   ],
+   [
+    "La limite de 3 + 1/n est",
+    [
+     "0",
+     "+∞",
+     "3"
+    ],
+    2
+   ],
+   [
+    "La limite de n² est",
+    [
+     "+∞",
+     "0",
+     "1"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Toute suite possède une limite.",
+    false
+   ],
+   [
+    "Un algorithme de seuil permet de trouver le premier rang où la suite dépasse une valeur donnée.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-4": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "📈",
+  "titre": "Second degré : formes et équations",
+  "video": "",
+  "cours": [
+   "Un polynôme du second degré s'écrit ax² + bx + c avec a non nul, et sa forme canonique est a(x - α)² + β avec α = -b/(2a).",
+   "Le discriminant Δ = b² - 4ac détermine le nombre de racines réelles : deux si Δ > 0, une si Δ = 0, aucune si Δ < 0.",
+   "Quand elles existent, les racines sont (-b ± √Δ)/(2a) et l'on a la forme factorisée a(x - x1)(x - x2).",
+   "La somme des racines vaut -b/a et leur produit c/a."
+  ],
+  "cartes": [
+   [
+    "Formule du discriminant ?",
+    "Δ = b² - 4ac"
+   ],
+   [
+    "Abscisse du sommet de la parabole ?",
+    "-b/(2a)"
+   ],
+   [
+    "Racines de x² - 5x + 6 = 0 ?",
+    "2 et 3"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le discriminant de x² + 2x + 5 vaut",
+    [
+     "-16",
+     "24",
+     "16"
+    ],
+    0
+   ],
+   [
+    "Les solutions de x² - 9 = 0 sont",
+    [
+     "3 seulement",
+     "9 et -9",
+     "-3 et 3"
+    ],
+    2
+   ],
+   [
+    "La forme canonique de x² - 4x + 7 est",
+    [
+     "(x - 4)² + 7",
+     "(x - 2)² + 3",
+     "(x + 2)² + 3"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Si Δ < 0, l'équation ax² + bx + c = 0 n'a pas de solution réelle.",
+    true
+   ],
+   [
+    "Le produit des racines vaut -b/a.",
+    false
+   ]
+  ]
+ },
+ "1re-maths-5": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "➗",
+  "titre": "Second degré : signe et inéquations",
+  "video": "",
+  "cours": [
+   "Un trinôme ax² + bx + c est du signe de a à l'extérieur des racines et du signe contraire entre elles.",
+   "S'il n'a pas de racine réelle, il garde le signe de a sur ℝ.",
+   "La parabole représentative est tournée vers le haut si a > 0 et vers le bas si a < 0."
+  ],
+  "cartes": [
+   [
+    "Signe de ax² + bx + c entre les racines ?",
+    "Le signe opposé à celui de a"
+   ],
+   [
+    "Quand x² + x + 1 est-il positif ?",
+    "Pour tout réel x"
+   ],
+   [
+    "Quel est l'extremum de -(x - 1)² + 4 ?",
+    "Un maximum égal à 4, atteint en x = 1"
+   ]
+  ],
+  "qcm": [
+   [
+    "Solutions de (x - 1)(x - 4) < 0 :",
+    [
+     "]1 ; 4[",
+     "]-∞ ; 1[ ∪ ]4 ; +∞[",
+     "[-4 ; -1]"
+    ],
+    0
+   ],
+   [
+    "La parabole de -2x² + 3x + 1 est tournée vers",
+    [
+     "le haut",
+     "le bas",
+     "la droite"
+    ],
+    1
+   ],
+   [
+    "La fonction (x + 2)² - 5 admet un minimum égal à",
+    [
+     "2",
+     "-5",
+     "-2"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "x² - 4 est négatif entre -2 et 2.",
+    true
+   ],
+   [
+    "Un trinôme sans racine est toujours positif.",
+    false
+   ]
+  ]
+ },
+ "1re-maths-6": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "📐",
+  "titre": "Nombre dérivé et tangente",
+  "video": "",
+  "cours": [
+   "Le taux de variation de f entre a et a + h est (f(a+h) - f(a))/h.",
+   "Si ce taux a une limite finie quand h tend vers 0, f est dérivable en a et cette limite est le nombre dérivé f'(a).",
+   "La tangente au point d'abscisse a a pour équation y = f'(a)(x - a) + f(a).",
+   "Pour h petit, on a l'approximation linéaire f(a+h) ≈ f(a) + h f'(a)."
+  ],
+  "cartes": [
+   [
+    "Que représente graphiquement f'(a) ?",
+    "Le coefficient directeur de la tangente en a"
+   ],
+   [
+    "Équation de la tangente en a ?",
+    "y = f'(a)(x - a) + f(a)"
+   ],
+   [
+    "Si f(x) = x², que vaut f'(3) ?",
+    "6"
+   ]
+  ],
+  "qcm": [
+   [
+    "Tangente à y = x² au point d'abscisse 1 :",
+    [
+     "y = 2x + 1",
+     "y = x",
+     "y = 2x - 1"
+    ],
+    2
+   ],
+   [
+    "La fonction valeur absolue en 0 est",
+    [
+     "non dérivable",
+     "dérivable de dérivée 0",
+     "dérivable de dérivée 1"
+    ],
+    0
+   ],
+   [
+    "Approximation linéaire de 1,01² près de 1 :",
+    [
+     "1,02",
+     "1,01",
+     "1,2"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La racine carrée est dérivable en 0.",
+    false
+   ],
+   [
+    "Une tangente horizontale correspond à un nombre dérivé nul.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-7": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "✏️",
+  "titre": "Fonctions dérivées",
+  "video": "",
+  "cours": [
+   "La dérivée de x^n est n x^(n-1), celle de 1/x est -1/x² et celle de √x est 1/(2√x) sur ]0 ; +∞[.",
+   "On a (u + v)' = u' + v', (ku)' = k u' et (uv)' = u'v + uv'.",
+   "Pour un quotient, (u/v)' = (u'v - uv')/v², là où v ne s'annule pas.",
+   "La dérivée de x ↦ g(ax + b) est x ↦ a g'(ax + b)."
+  ],
+  "cartes": [
+   [
+    "Dérivée de x³ ?",
+    "3x²"
+   ],
+   [
+    "Formule de (uv)' ?",
+    "u'v + uv'"
+   ],
+   [
+    "Dérivée de (2x + 1)² ?",
+    "4(2x + 1)"
+   ]
+  ],
+  "qcm": [
+   [
+    "La dérivée de 5x² - 3x + 7 est",
+    [
+     "10x + 7",
+     "5x - 3",
+     "10x - 3"
+    ],
+    2
+   ],
+   [
+    "La dérivée de 1/x est",
+    [
+     "-1/x²",
+     "1/x²",
+     "-1/x"
+    ],
+    0
+   ],
+   [
+    "La dérivée de x/(x + 1) est",
+    [
+     "1",
+     "1/(x + 1)²",
+     "-1/(x + 1)²"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La dérivée d'un produit est le produit des dérivées.",
+    false
+   ],
+   [
+    "La dérivée d'une fonction constante est nulle.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-8": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "📉",
+  "titre": "Variations et courbes",
+  "video": "",
+  "cours": [
+   "Sur un intervalle, si f' est positive, f est croissante ; si f' est négative, f est décroissante.",
+   "Un extremum local d'une fonction dérivable à l'intérieur d'un intervalle annule la dérivée.",
+   "Une fonction paire vérifie f(-x) = f(x), une fonction impaire f(-x) = -f(x).",
+   "L'étude des variations permet de résoudre des problèmes d'optimisation."
+  ],
+  "cartes": [
+   [
+    "Lien entre signe de f' et variations ?",
+    "f' positive : f croissante ; f' négative : f décroissante"
+   ],
+   [
+    "Symétrie de la courbe d'une fonction paire ?",
+    "Par rapport à l'axe des ordonnées"
+   ],
+   [
+    "Minimum de x² - 6x + 10 ?",
+    "1, atteint en x = 3"
+   ]
+  ],
+  "qcm": [
+   [
+    "f(x) = x³ - 3x est décroissante sur",
+    [
+     "[1 ; +∞[",
+     "]-∞ ; -1]",
+     "[-1 ; 1]"
+    ],
+    2
+   ],
+   [
+    "La fonction x³ est",
+    [
+     "paire",
+     "impaire",
+     "ni paire ni impaire"
+    ],
+    1
+   ],
+   [
+    "Si f' s'annule en a en changeant du négatif au positif, f admet en a",
+    [
+     "un maximum local",
+     "une asymptote",
+     "un minimum local"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "f'(a) = 0 suffit toujours à garantir un extremum en a.",
+    false
+   ],
+   [
+    "Un rectangle de périmètre fixé a une aire maximale lorsque c'est un carré.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-9": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "🚀",
+  "titre": "Fonction exponentielle",
+  "video": "",
+  "cours": [
+   "La fonction exponentielle est l'unique fonction dérivable sur ℝ égale à sa dérivée et valant 1 en 0.",
+   "Elle vérifie exp(a + b) = exp(a) × exp(b), et l'on note exp(x) = e^x avec e ≈ 2,718.",
+   "Elle est strictement positive et strictement croissante sur ℝ.",
+   "La dérivée de t ↦ e^(kt) est k e^(kt), ce qui modélise une croissance si k > 0 et une décroissance si k < 0."
+  ],
+  "cartes": [
+   [
+    "Valeur de e⁰ ?",
+    "1"
+   ],
+   [
+    "Dérivée de e^(3x) ?",
+    "3e^(3x)"
+   ],
+   [
+    "Simplifier e^5 / e^2.",
+    "e^3"
+   ]
+  ],
+  "qcm": [
+   [
+    "(e^x)² est égal à",
+    [
+     "e^(2x)",
+     "e^(x²)",
+     "2e^x"
+    ],
+    0
+   ],
+   [
+    "L'équation e^x = e^4 a pour solution",
+    [
+     "e^4",
+     "0",
+     "4"
+    ],
+    2
+   ],
+   [
+    "La fonction e^(-2t) est",
+    [
+     "strictement croissante",
+     "strictement décroissante",
+     "constante"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "e^x peut être négatif quand x est négatif.",
+    false
+   ],
+   [
+    "La suite de terme général e^(na) est géométrique.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-10": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "🔄",
+  "titre": "Trigonométrie",
+  "video": "",
+  "cours": [
+   "Sur le cercle trigonométrique de rayon 1, un réel x repère un point de coordonnées (cos x ; sin x).",
+   "Un tour complet mesure 2π radians, et 180° correspondent à π radians.",
+   "On a cos²x + sin²x = 1, le cosinus est pair et le sinus est impair.",
+   "Les fonctions cosinus et sinus sont périodiques de période 2π."
+  ],
+  "cartes": [
+   [
+    "Combien de radians font 90° ?",
+    "π/2"
+   ],
+   [
+    "cos(π/3) ?",
+    "1/2"
+   ],
+   [
+    "sin(π/6) ?",
+    "1/2"
+   ]
+  ],
+  "qcm": [
+   [
+    "cos(π) vaut",
+    [
+     "-1",
+     "0",
+     "1"
+    ],
+    0
+   ],
+   [
+    "45° correspondent à",
+    [
+     "π/3 rad",
+     "π/6 rad",
+     "π/4 rad"
+    ],
+    2
+   ],
+   [
+    "sin(-x) est égal à",
+    [
+     "sin x",
+     "cos x",
+     "-sin x"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La fonction cosinus est paire.",
+    true
+   ],
+   [
+    "La période de la fonction sinus est π.",
+    false
+   ]
+  ]
+ },
+ "1re-maths-11": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "↗️",
+  "titre": "Produit scalaire",
+  "video": "",
+  "cours": [
+   "Le produit scalaire de deux vecteurs non nuls vaut ‖u‖ × ‖v‖ × cos(u, v).",
+   "En base orthonormée, u(x ; y) et v(x' ; y') ont pour produit scalaire xx' + yy'.",
+   "Deux vecteurs sont orthogonaux si et seulement si leur produit scalaire est nul.",
+   "Dans un triangle ABC, la formule d'Al-Kashi s'écrit BC² = AB² + AC² - 2 AB × AC × cos A."
+  ],
+  "cartes": [
+   [
+    "Produit scalaire de (2 ; 3) et (4 ; -1) ?",
+    "5"
+   ],
+   [
+    "Condition d'orthogonalité ?",
+    "Produit scalaire nul"
+   ],
+   [
+    "Que devient Al-Kashi si l'angle A est droit ?",
+    "Le théorème de Pythagore"
+   ]
+  ],
+  "qcm": [
+   [
+    "Deux vecteurs de normes 3 et 4 formant un angle de 60° ont pour produit scalaire",
+    [
+     "12",
+     "0",
+     "6"
+    ],
+    2
+   ],
+   [
+    "Les vecteurs (1 ; 2) et (-2 ; 1) sont",
+    [
+     "colinéaires",
+     "orthogonaux",
+     "égaux"
+    ],
+    1
+   ],
+   [
+    "Triangle avec AB = 3, AC = 5, angle A = 60° : BC² vaut",
+    [
+     "34",
+     "49",
+     "19"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le produit scalaire de deux vecteurs est un vecteur.",
+    false
+   ],
+   [
+    "u scalaire u est égal au carré de la norme de u.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-12": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "🧭",
+  "titre": "Géométrie repérée",
+  "video": "",
+  "cours": [
+   "Une droite de vecteur normal n(a ; b) a une équation de la forme ax + by + c = 0.",
+   "Le cercle de centre Ω(a ; b) et de rayon r a pour équation (x - a)² + (y - b)² = r².",
+   "Le projeté orthogonal d'un point sur une droite est le point de la droite le plus proche.",
+   "La courbe d'une fonction du second degré est une parabole admettant un axe de symétrie x = -b/(2a)."
+  ],
+  "cartes": [
+   [
+    "Vecteur normal à 2x - 5y + 1 = 0 ?",
+    "(2 ; -5)"
+   ],
+   [
+    "Équation du cercle de centre O et de rayon 3 ?",
+    "x² + y² = 9"
+   ],
+   [
+    "Vecteur directeur de ax + by + c = 0 ?",
+    "(-b ; a)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le cercle (x - 1)² + (y + 2)² = 16 a pour centre et rayon",
+    [
+     "(-1 ; 2) et 4",
+     "(1 ; -2) et 4",
+     "(1 ; -2) et 16"
+    ],
+    1
+   ],
+   [
+    "La droite de vecteur normal (1 ; 3) passant par O est",
+    [
+     "3x + y = 0",
+     "x + 3y = 0",
+     "x - 3y = 0"
+    ],
+    1
+   ],
+   [
+    "L'axe de symétrie de y = x² - 8x + 1 est",
+    [
+     "x = -4",
+     "x = 4",
+     "x = 8"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le point (3 ; 4) appartient au cercle de centre O et de rayon 5.",
+    true
+   ],
+   [
+    "Deux droites de vecteurs normaux orthogonaux sont parallèles.",
+    false
+   ]
+  ]
+ },
+ "1re-maths-13": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "🎲",
+  "titre": "Probabilités conditionnelles et indépendance",
+  "video": "",
+  "cours": [
+   "La probabilité de B sachant A est P(A ∩ B)/P(A), avec P(A) non nul.",
+   "Dans un arbre pondéré, la probabilité d'un chemin est le produit des probabilités de ses branches.",
+   "La formule des probabilités totales additionne les chemins menant à un même événement.",
+   "A et B sont indépendants si P(A ∩ B) = P(A) × P(B)."
+  ],
+  "cartes": [
+   [
+    "Définition de P_A(B) ?",
+    "P(A ∩ B) / P(A)"
+   ],
+   [
+    "Somme des probabilités des branches issues d'un nœud ?",
+    "1"
+   ],
+   [
+    "P(A) = 0,5 et P_A(B) = 0,4 : P(A ∩ B) ?",
+    "0,2"
+   ]
+  ],
+  "qcm": [
+   [
+    "P(A) = 0,3, P(B) = 0,5 et A, B indépendants : P(A ∩ B) =",
+    [
+     "0,8",
+     "0,2",
+     "0,15"
+    ],
+    2
+   ],
+   [
+    "P(A) = 0,4, P_A(B) = 0,5, P(non A et B) = 0,1 : P(B) =",
+    [
+     "0,6",
+     "0,3",
+     "0,5"
+    ],
+    1
+   ],
+   [
+    "On lance deux fois une pièce équilibrée. P(deux faces) =",
+    [
+     "1/2",
+     "1/3",
+     "1/4"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux événements incompatibles de probabilités non nulles sont indépendants.",
+    false
+   ],
+   [
+    "P_A(B) et P_B(A) peuvent être différentes.",
+    true
+   ]
+  ]
+ },
+ "1re-maths-14": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "📊",
+  "titre": "Variables aléatoires réelles",
+  "video": "",
+  "cours": [
+   "Une variable aléatoire associe un nombre à chaque issue, et sa loi donne la probabilité de chaque valeur.",
+   "L'espérance est la moyenne des valeurs pondérées par leurs probabilités.",
+   "La variance vaut E(X²) - E(X)² (formule de König-Huygens) et l'écart type en est la racine carrée.",
+   "On a E(aX + b) = aE(X) + b et V(aX + b) = a²V(X)."
+  ],
+  "cartes": [
+   [
+    "Que mesure l'écart type ?",
+    "La dispersion des valeurs autour de l'espérance"
+   ],
+   [
+    "Quand un jeu est-il équitable ?",
+    "Quand l'espérance du gain algébrique est nulle"
+   ],
+   [
+    "E(X) = 4 : que vaut E(2X + 1) ?",
+    "9"
+   ]
+  ],
+  "qcm": [
+   [
+    "X vaut 0 ou 10 avec probabilité 1/2 chacun. E(X) =",
+    [
+     "10",
+     "5",
+     "2,5"
+    ],
+    1
+   ],
+   [
+    "Pour cette même variable, V(X) =",
+    [
+     "50",
+     "5",
+     "25"
+    ],
+    2
+   ],
+   [
+    "V(X) = 4. L'écart type de 3X est",
+    [
+     "6",
+     "12",
+     "36"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La somme des probabilités d'une loi est égale à 1.",
+    true
+   ],
+   [
+    "V(X + 5) = V(X) + 5.",
+    false
+   ]
+  ]
+ },
+ "1re-maths-15": {
+  "niveau": "1re",
+  "nom": "Maths (spécialité)",
+  "icone": "🐍",
+  "titre": "Algorithmique, listes et logique",
+  "video": "",
+  "cours": [
+   "En Python, une liste se crée en extension, comme [1, 4, 9], ou en compréhension, comme [k**2 for k in range(1, 4)].",
+   "Une boucle for parcourt les éléments d'une liste, et une boucle while répète tant qu'une condition est vraie.",
+   "La contraposée de « si P alors Q » est « si non Q alors non P », et elle lui est équivalente.",
+   "Un contre-exemple suffit à prouver qu'une affirmation universelle est fausse."
+  ],
+  "cartes": [
+   [
+    "Que renvoie [2*k for k in range(4)] ?",
+    "[0, 2, 4, 6]"
+   ],
+   [
+    "Contraposée de « si n est pair, alors n² est pair » ?",
+    "Si n² est impair, alors n est impair"
+   ],
+   [
+    "Négation de « pour tout x, P(x) » ?",
+    "Il existe x tel que non P(x)"
+   ]
+  ],
+  "qcm": [
+   [
+    "len([5, 7, 9]) renvoie",
+    [
+     "9",
+     "3",
+     "21"
+    ],
+    1
+   ],
+   [
+    "La réunion de {1 ; 2} et {2 ; 3} est",
+    [
+     "{2}",
+     "{1 ; 2 ; 3}",
+     "{1 ; 3}"
+    ],
+    1
+   ],
+   [
+    "Si L = [4, 8, 15], alors L[0] vaut",
+    [
+     "8",
+     "15",
+     "4"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La réciproque d'une implication vraie est toujours vraie.",
+    false
+   ],
+   [
+    "range(3) parcourt les entiers 0, 1 et 2.",
+    true
+   ]
+  ]
+ }
+}

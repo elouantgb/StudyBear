@@ -1,0 +1,328 @@
+{
+ "3e-arts_plastiques-1": {
+  "niveau": "3e",
+  "nom": "Arts plastiques",
+  "icone": "🖼️",
+  "titre": "La représentation : images, réalité et fiction",
+  "video": "",
+  "cours": [
+   "Représenter, c'est donner à voir un sujet, sans forcément l'imiter fidèlement.",
+   "La ressemblance n'est pas le seul but de l'art : déformation, stylisation et abstraction sont possibles.",
+   "Le cadrage, le point de vue et la lumière orientent le regard."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'abstraction ?",
+    "Un art qui ne cherche pas à représenter le réel visible"
+   ],
+   [
+    "Vue prise d'en haut ?",
+    "La plongée"
+   ],
+   [
+    "Qu'est-ce qu'un photomontage ?",
+    "Un assemblage d'images en une nouvelle image"
+   ]
+  ],
+  "qcm": [
+   [
+    "La contre-plongée regarde le sujet :",
+    [
+     "d'en haut",
+     "à hauteur des yeux",
+     "d'en bas"
+    ],
+    2
+   ],
+   [
+    "La perspective linéaire est théorisée à :",
+    [
+     "la Préhistoire",
+     "la Renaissance",
+     "les années 2000"
+    ],
+    1
+   ],
+   [
+    "Un courant associé aux images du rêve :",
+    [
+     "le surréalisme",
+     "l'impressionnisme",
+     "le réalisme"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une photographie peut mettre en scène une fiction.",
+    true
+   ],
+   [
+    "Une œuvre doit toujours imiter la réalité.",
+    false
+   ]
+  ]
+ },
+ "3e-arts_plastiques-2": {
+  "niveau": "3e",
+  "nom": "Arts plastiques",
+  "icone": "🧱",
+  "titre": "La matérialité de l'œuvre",
+  "video": "",
+  "cours": [
+   "La matérialité concerne les matériaux, les outils, les gestes et leurs effets.",
+   "Un artiste peut laisser visibles les traces de son geste.",
+   "Des objets du quotidien peuvent devenir des matériaux artistiques."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un collage ?",
+    "L'assemblage d'éléments collés sur un support"
+   ],
+   [
+    "Qu'est-ce qu'un ready-made ?",
+    "Un objet fabriqué que l'artiste désigne comme œuvre"
+   ],
+   [
+    "Inventeur du ready-made ?",
+    "Marcel Duchamp"
+   ]
+  ],
+  "qcm": [
+   [
+    "Jackson Pollock est connu pour :",
+    [
+     "sculpter le marbre antique",
+     "peindre des miniatures médiévales",
+     "projeter et faire couler la peinture"
+    ],
+    2
+   ],
+   [
+    "L'assemblage consiste à :",
+    [
+     "réunir des objets en volume",
+     "dessiner au seul crayon",
+     "photocopier un texte"
+    ],
+    0
+   ],
+   [
+    "Les couleurs primaires en peinture (synthèse soustractive) :",
+    [
+     "rouge, vert, bleu",
+     "cyan, magenta, jaune",
+     "noir, blanc, gris"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le numérique peut aussi produire des œuvres.",
+    true
+   ],
+   [
+    "Le choix du matériau n'a aucun effet sur le sens.",
+    false
+   ]
+  ]
+ },
+ "3e-arts_plastiques-3": {
+  "niveau": "3e",
+  "nom": "Arts plastiques",
+  "icone": "🏛️",
+  "titre": "L'œuvre, l'espace et le spectateur",
+  "video": "",
+  "cours": [
+   "Une installation organise des éléments dans un espace que le spectateur parcourt.",
+   "Une œuvre in situ est conçue pour un lieu précis.",
+   "La performance est une action artistique réalisée devant un public ou enregistrée.",
+   "L'accrochage et la mise en scène influencent la perception."
+  ],
+  "cartes": [
+   [
+    "Que signifie « in situ » ?",
+    "Conçue pour le lieu où elle se trouve"
+   ],
+   [
+    "Art réalisé dans et avec le paysage ?",
+    "Le land art"
+   ],
+   [
+    "Personne qui organise une exposition ?",
+    "Le commissaire d'exposition"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les « Colonnes » du Palais-Royal à Paris sont de :",
+    [
+     "Auguste Rodin",
+     "Claude Monet",
+     "Daniel Buren"
+    ],
+    2
+   ],
+   [
+    "Une performance est surtout :",
+    [
+     "un tableau à l'huile",
+     "une action",
+     "une gravure"
+    ],
+    1
+   ],
+   [
+    "La sculpture en ronde-bosse :",
+    [
+     "se regarde de tous les côtés",
+     "est plate",
+     "n'existe qu'en photo"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le spectateur peut participer à certaines œuvres.",
+    true
+   ],
+   [
+    "Une œuvre n'est jamais présentée hors d'un musée.",
+    false
+   ]
+  ]
+ },
+ "3e-arts_plastiques-4": {
+  "niveau": "3e",
+  "nom": "Arts plastiques",
+  "icone": "✒️",
+  "titre": "L'artiste, l'auteur et le droit",
+  "video": "",
+  "cours": [
+   "L'auteur d'une œuvre dispose d'un droit moral et de droits d'exploitation.",
+   "Reprendre une œuvre existante peut être une citation, un détournement ou une appropriation.",
+   "La signature identifie l'auteur mais n'est pas obligatoire."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un détournement ?",
+    "La transformation d'une œuvre ou d'un objet pour changer son sens"
+   ],
+   [
+    "Qu'est-ce que le droit à l'image ?",
+    "Le droit de contrôler la diffusion de son image"
+   ],
+   [
+    "Artiste du pop art célèbre pour ses boîtes de soupe ?",
+    "Andy Warhol"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le pop art s'inspire :",
+    [
+     "des fresques préhistoriques seulement",
+     "de l'art roman",
+     "de la culture de consommation"
+    ],
+    2
+   ],
+   [
+    "Publier la photo d'une personne reconnaissable demande en principe :",
+    [
+     "rien du tout",
+     "son autorisation",
+     "un diplôme"
+    ],
+    1
+   ],
+   [
+    "Le droit d'auteur protège :",
+    [
+     "les créations originales",
+     "les idées seules",
+     "les couleurs"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un artiste peut travailler en collectif.",
+    true
+   ],
+   [
+    "Tout ce qui est sur Internet est libre de droits.",
+    false
+   ]
+  ]
+ },
+ "3e-arts_plastiques-5": {
+  "niveau": "3e",
+  "nom": "Arts plastiques",
+  "icone": "📱",
+  "titre": "Arts, numérique et arts de l'image",
+  "video": "",
+  "cours": [
+   "Le numérique permet de créer, retoucher, animer et diffuser des images.",
+   "Une image matricielle est formée de pixels.",
+   "La photographie, le cinéma et la vidéo sont des arts de l'image."
+  ],
+  "cartes": [
+   [
+    "Plus petit élément d'une image numérique ?",
+    "Le pixel"
+   ],
+   [
+    "Frères pionniers de la projection de cinéma en 1895 ?",
+    "Les frères Lumière"
+   ],
+   [
+    "Qu'est-ce qu'un plan en cinéma ?",
+    "Une prise de vue continue entre deux coupes"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un gros plan montre surtout :",
+    [
+     "un visage ou un détail",
+     "un paysage entier",
+     "toute une foule"
+    ],
+    0
+   ],
+   [
+    "Agrandir fortement une image matricielle :",
+    [
+     "augmente ses détails réels",
+     "la transforme en sculpture",
+     "fait apparaître les pixels"
+    ],
+    2
+   ],
+   [
+    "Une animation image par image d'objets :",
+    [
+     "la fresque",
+     "le stop motion",
+     "l'estampe"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La retouche peut changer le sens d'une photo.",
+    true
+   ],
+   [
+    "La photographie a été inventée au XXIe siècle.",
+    false
+   ]
+  ]
+ }
+}

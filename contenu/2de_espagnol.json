@@ -1,0 +1,464 @@
+{
+ "2de-espagnol-1": {
+  "niveau": "2de",
+  "nom": "Espagnol",
+  "icone": "🇪🇸",
+  "titre": "La representación de sí mismo : ser, estar et la description",
+  "video": "",
+  "cours": [
+   "Ser exprime l'identité et les caractéristiques essentielles : soy francés.",
+   "Estar exprime la localisation et l'état : estoy cansado.",
+   "L'adjectif s'accorde en genre et en nombre avec le nom.",
+   "Llamarse est un verbe pronominal : me llamo Ana."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « J'ai quinze ans » ?",
+    "Tengo quince años."
+   ],
+   [
+    "Comment conjugue-t-on « ser » avec « nosotros » ?",
+    "somos"
+   ],
+   [
+    "Que signifie « simpático » ?",
+    "Sympathique."
+   ]
+  ],
+  "qcm": [
+   [
+    "Madrid … en el centro de España.",
+    [
+     "está",
+     "hay",
+     "es"
+    ],
+    0
+   ],
+   [
+    "Mi hermana … alta.",
+    [
+     "tiene",
+     "es",
+     "está"
+    ],
+    1
+   ],
+   [
+    "Que signifie « estoy enfermo » ?",
+    [
+     "Je suis enfermé",
+     "Je suis infirmier",
+     "Je suis malade"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Soy » est la première personne de « ser » au présent.",
+    true
+   ],
+   [
+    "On dit « soy quince años » pour donner son âge.",
+    false
+   ]
+  ]
+ },
+ "2de-espagnol-2": {
+  "niveau": "2de",
+  "nom": "Espagnol",
+  "icone": "🇪🇸",
+  "titre": "Vivir entre generaciones : le présent de l'indicatif",
+  "video": "",
+  "cours": [
+   "Les verbes réguliers se terminent en -ar, -er ou -ir.",
+   "Certains verbes diphtonguent : poder donne puedo, querer donne quiero.",
+   "Tener, venir et hacer sont irréguliers à la première personne : tengo, vengo, hago.",
+   "Gustar s'accorde avec ce qui plaît : me gustan los libros."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « les grands-parents » ?",
+    "los abuelos"
+   ],
+   [
+    "Conjuguez « poder » à la première personne.",
+    "puedo"
+   ],
+   [
+    "Comment dit-on « J'aime la musique » ?",
+    "Me gusta la música."
+   ]
+  ],
+  "qcm": [
+   [
+    "A mis padres les … las series.",
+    [
+     "gusta",
+     "gustan",
+     "gustamos"
+    ],
+    1
+   ],
+   [
+    "Yo … los deberes por la tarde.",
+    [
+     "hago",
+     "hace",
+     "haco"
+    ],
+    0
+   ],
+   [
+    "Que signifie « el sobrino » ?",
+    [
+     "Le petit-fils",
+     "Le beau-frère",
+     "Le neveu"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Quiero » vient du verbe « querer ».",
+    true
+   ],
+   [
+    "« Nosotros puedemos » est correct.",
+    false
+   ]
+  ]
+ },
+ "2de-espagnol-3": {
+  "niveau": "2de",
+  "nom": "Espagnol",
+  "icone": "🇪🇸",
+  "titre": "El pasado en el presente : les temps du passé",
+  "video": "",
+  "cours": [
+   "Le passé simple (pretérito indefinido) raconte des faits terminés : ayer hablé.",
+   "L'imparfait décrit une habitude ou un cadre : de niño jugaba.",
+   "Le passé composé se forme avec haber suivi du participe passé invariable.",
+   "Ser et ir ont le même passé simple : fui, fuiste, fue."
+  ],
+  "cartes": [
+   [
+    "Quel est le participe passé de « hacer » ?",
+    "hecho"
+   ],
+   [
+    "Comment dit-on « j'ai mangé » ?",
+    "he comido"
+   ],
+   [
+    "Quel est l'imparfait de « ser » à la première personne ?",
+    "era"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ayer … al cine.",
+    [
+     "voy",
+     "iré",
+     "fui"
+    ],
+    2
+   ],
+   [
+    "De pequeño, … en Sevilla.",
+    [
+     "vivía",
+     "vivo",
+     "viviré"
+    ],
+    0
+   ],
+   [
+    "Le participe passé de « escribir » est :",
+    [
+     "escribido",
+     "escrito",
+     "escripto"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La civilisation inca s'est développée dans les Andes.",
+    true
+   ],
+   [
+    "Le participe passé s'accorde avec le sujet après « haber ».",
+    false
+   ]
+  ]
+ },
+ "2de-espagnol-4": {
+  "niveau": "2de",
+  "nom": "Espagnol",
+  "icone": "🇪🇸",
+  "titre": "Desafíos y transiciones : futur et obligation",
+  "video": "",
+  "cours": [
+   "Le futur simple s'obtient en ajoutant les terminaisons à l'infinitif : hablaré.",
+   "Ir a + infinitif exprime le futur proche.",
+   "Tener que et deber expriment une obligation personnelle, hay que une obligation générale.",
+   "Après cuando à valeur de futur, l'espagnol emploie le subjonctif."
+  ],
+  "cartes": [
+   [
+    "Que signifie « el medio ambiente » ?",
+    "L'environnement."
+   ],
+   [
+    "Quel est le futur de « hacer » à la première personne ?",
+    "haré"
+   ],
+   [
+    "Comment dit-on « il faut protéger la nature » ?",
+    "Hay que proteger la naturaleza."
+   ]
+  ],
+  "qcm": [
+   [
+    "Mañana voy … estudiar.",
+    [
+     "a",
+     "que",
+     "de"
+    ],
+    0
+   ],
+   [
+    "Cuando … mayor, viajaré.",
+    [
+     "seré",
+     "soy",
+     "sea"
+    ],
+    2
+   ],
+   [
+    "Le futur de « tener » (yo) est :",
+    [
+     "teneré",
+     "tendré",
+     "tengaré"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Debemos reciclar » signifie « nous devons recycler ».",
+    true
+   ],
+   [
+    "« Hay que » se conjugue à toutes les personnes.",
+    false
+   ]
+  ]
+ },
+ "2de-espagnol-5": {
+  "niveau": "2de",
+  "nom": "Espagnol",
+  "icone": "🇪🇸",
+  "titre": "Crear y recrear : l'impératif et les arts",
+  "video": "",
+  "cours": [
+   "L'impératif sert à donner un ordre ou un conseil : mira, escucha.",
+   "La défense s'exprime avec no suivi du subjonctif présent : no hables.",
+   "L'Espagne et l'Amérique latine offrent un riche patrimoine artistique.",
+   "Pablo Picasso a peint Guernica en 1937, après le bombardement de la ville."
+  ],
+  "cartes": [
+   [
+    "Qui a peint « Las Meninas » ?",
+    "Velázquez."
+   ],
+   [
+    "Comment dit-on « un tableau » (œuvre peinte) ?",
+    "un cuadro"
+   ],
+   [
+    "Qui a écrit « Don Quichotte » ?",
+    "Miguel de Cervantes."
+   ]
+  ],
+  "qcm": [
+   [
+    "« Ne parle pas » se dit :",
+    [
+     "No habla",
+     "No hablar",
+     "No hables"
+    ],
+    2
+   ],
+   [
+    "Frida Kahlo était une artiste :",
+    [
+     "argentine",
+     "mexicaine",
+     "espagnole"
+    ],
+    1
+   ],
+   [
+    "L'architecte de la Sagrada Família est :",
+    [
+     "Antoni Gaudí",
+     "Joan Miró",
+     "Salvador Dalí"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le musée du Prado se trouve à Madrid.",
+    true
+   ],
+   [
+    "Picasso a peint « Las Meninas » originales.",
+    false
+   ]
+  ]
+ },
+ "2de-espagnol-6": {
+  "niveau": "2de",
+  "nom": "Espagnol",
+  "icone": "🇪🇸",
+  "titre": "Comparer et exprimer une opinion",
+  "video": "",
+  "cours": [
+   "La supériorité s'exprime avec más… que et l'infériorité avec menos… que.",
+   "L'égalité s'exprime avec tan… como devant un adjectif.",
+   "Pour donner son avis, on dit creo que ou me parece que.",
+   "Le superlatif relatif se construit avec el más ou la más."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « à mon avis » ?",
+    "En mi opinión."
+   ],
+   [
+    "Quel est le comparatif de « bueno » ?",
+    "mejor"
+   ],
+   [
+    "Comment dit-on « je suis d'accord » ?",
+    "Estoy de acuerdo."
+   ]
+  ],
+  "qcm": [
+   [
+    "Juan es … alto como Pedro.",
+    [
+     "tan",
+     "tanto",
+     "más"
+    ],
+    0
+   ],
+   [
+    "« Pire » se dit :",
+    [
+     "menor",
+     "peor",
+     "mayor"
+    ],
+    1
+   ],
+   [
+    "Estoy … acuerdo contigo.",
+    [
+     "con",
+     "en",
+     "de"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Más grande que » exprime la supériorité.",
+    true
+   ],
+   [
+    "« Más mejor » est correct.",
+    false
+   ]
+  ]
+ },
+ "2de-espagnol-7": {
+  "niveau": "2de",
+  "nom": "Espagnol",
+  "icone": "🇪🇸",
+  "titre": "España más allá de los clichés",
+  "video": "",
+  "cours": [
+   "L'Espagne est divisée en 17 communautés autonomes et 2 villes autonomes.",
+   "Le castillan est la langue officielle de l'État.",
+   "Le catalan, le galicien et le basque sont aussi officiels dans certaines communautés.",
+   "La démocratie est rétablie après la mort de Franco en 1975, avec la Constitution de 1978."
+  ],
+  "cartes": [
+   [
+    "Quelle est la capitale de la Catalogne ?",
+    "Barcelone."
+   ],
+   [
+    "Quel est le régime politique de l'Espagne actuelle ?",
+    "Une monarchie parlementaire."
+   ],
+   [
+    "Où le flamenco est-il particulièrement enraciné ?",
+    "En Andalousie."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle langue n'est pas issue du latin ?",
+    [
+     "Le catalan",
+     "Le basque",
+     "Le galicien"
+    ],
+    1
+   ],
+   [
+    "La guerre civile espagnole commence en :",
+    [
+     "1975",
+     "1914",
+     "1936"
+    ],
+    2
+   ],
+   [
+    "Le roi d'Espagne depuis 2014 est :",
+    [
+     "Felipe VI",
+     "Juan Carlos Ier",
+     "Alfonso XIII"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Ceuta et Melilla sont des villes autonomes espagnoles.",
+    true
+   ],
+   [
+    "Le flamenco est la seule tradition culturelle de toute l'Espagne.",
+    false
+   ]
+  ]
+ }
+}

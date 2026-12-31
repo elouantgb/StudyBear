@@ -1,0 +1,527 @@
+{
+ "4e-anglais-1": {
+  "niveau": "4e",
+  "nom": "Anglais",
+  "icone": "⏮️",
+  "titre": "Le prétérit simple",
+  "video": "",
+  "cours": [
+   "Le prétérit simple raconte une action passée et terminée, souvent datée.",
+   "Les verbes réguliers prennent -ed.",
+   "La négation et la question utilisent did avec la base verbale.",
+   "De nombreux verbes sont irréguliers, comme go → went."
+  ],
+  "cartes": [
+   [
+    "Prétérit de « go » ?",
+    "went"
+   ],
+   [
+    "Prétérit de « play » ?",
+    "played"
+   ],
+   [
+    "Comment dit-on « hier » ?",
+    "yesterday"
+   ]
+  ],
+  "qcm": [
+   [
+    "She … to London last year.",
+    [
+     "goes",
+     "has go",
+     "went"
+    ],
+    2
+   ],
+   [
+    "Did you … the film?",
+    [
+     "saw",
+     "see",
+     "seen"
+    ],
+    1
+   ],
+   [
+    "Négation correcte :",
+    [
+     "He didn't come.",
+     "He didn't came.",
+     "He not came."
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« I watched TV yesterday » est correct.",
+    true
+   ],
+   [
+    "Le prétérit de « take » est « taked ».",
+    false
+   ]
+  ]
+ },
+ "4e-anglais-2": {
+  "niveau": "4e",
+  "nom": "Anglais",
+  "icone": "🎬",
+  "titre": "Le prétérit en be + -ing",
+  "video": "",
+  "cours": [
+   "Le prétérit en be + -ing décrit une action en cours à un moment du passé.",
+   "Il se forme avec was ou were et le verbe en -ing.",
+   "Il s'emploie souvent avec when ou while face à une action soudaine au prétérit simple."
+  ],
+  "cartes": [
+   [
+    "Traduire : « Je lisais. »",
+    "I was reading."
+   ],
+   [
+    "Auxiliaire avec « they » ?",
+    "were"
+   ],
+   [
+    "« pendant que » ?",
+    "while"
+   ]
+  ],
+  "qcm": [
+   [
+    "I … when you called.",
+    [
+     "was sleeping",
+     "were sleeping",
+     "am slept"
+    ],
+    0
+   ],
+   [
+    "What … you doing at 8?",
+    [
+     "was",
+     "did",
+     "were"
+    ],
+    2
+   ],
+   [
+    "While she was cooking, the phone …",
+    [
+     "was rang",
+     "rang",
+     "ring"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« We was playing » est correct.",
+    false
+   ],
+   [
+    "« He was running » décrit une action en cours dans le passé.",
+    true
+   ]
+  ]
+ },
+ "4e-anglais-3": {
+  "niveau": "4e",
+  "nom": "Anglais",
+  "icone": "✅",
+  "titre": "Le present perfect",
+  "video": "",
+  "cours": [
+   "Le present perfect relie le passé au présent.",
+   "Il se forme avec have ou has suivi du participe passé.",
+   "Il exprime une expérience avec ever ou never, ou un résultat avec just ou already.",
+   "Avec une date passée précise, on emploie le prétérit."
+  ],
+  "cartes": [
+   [
+    "Participe passé de « see » ?",
+    "seen"
+   ],
+   [
+    "« Je ne suis jamais allé en Espagne. »",
+    "I have never been to Spain."
+   ],
+   [
+    "Différence : for / since ?",
+    "for : durée ; since : point de départ"
+   ]
+  ],
+  "qcm": [
+   [
+    "She has … her homework.",
+    [
+     "did",
+     "done",
+     "do"
+    ],
+    1
+   ],
+   [
+    "Have you ever … sushi?",
+    [
+     "eaten",
+     "ate",
+     "eat"
+    ],
+    0
+   ],
+   [
+    "I have lived here … 2020.",
+    [
+     "for",
+     "during",
+     "since"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« I have seen him yesterday » est correct.",
+    false
+   ],
+   [
+    "« He has just arrived » signifie qu'il vient d'arriver.",
+    true
+   ]
+  ]
+ },
+ "4e-anglais-4": {
+  "niveau": "4e",
+  "nom": "Anglais",
+  "icone": "🔮",
+  "titre": "Parler de l'avenir",
+  "video": "",
+  "cours": [
+   "Will exprime une prédiction ou une décision prise sur le moment.",
+   "Be going to exprime une intention ou un événement annoncé par des indices.",
+   "Le présent en be + -ing annonce un projet déjà organisé.",
+   "Après if et when à sens futur, on emploie le présent."
+  ],
+  "cartes": [
+   [
+    "Forme contractée de « will not » ?",
+    "won't"
+   ],
+   [
+    "« Je vais étudier » (intention)",
+    "I am going to study."
+   ],
+   [
+    "« la semaine prochaine » ?",
+    "next week"
+   ]
+  ],
+  "qcm": [
+   [
+    "Look at those clouds! It … rain.",
+    [
+     "does",
+     "has",
+     "is going to"
+    ],
+    2
+   ],
+   [
+    "If it rains, we … at home.",
+    [
+     "stayed",
+     "will stay",
+     "would stayed"
+    ],
+    1
+   ],
+   [
+    "When I … 18, I will travel.",
+    [
+     "am",
+     "will be",
+     "would be"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Après « will », on met la base verbale.",
+    true
+   ],
+   [
+    "« She will to come » est correct.",
+    false
+   ]
+  ]
+ },
+ "4e-anglais-5": {
+  "niveau": "4e",
+  "nom": "Anglais",
+  "icone": "📊",
+  "titre": "Comparatifs et superlatifs",
+  "video": "",
+  "cours": [
+   "Un adjectif court prend -er than pour le comparatif et the -est pour le superlatif.",
+   "Un adjectif long se construit avec more … than et the most.",
+   "Good donne better et the best ; bad donne worse et the worst.",
+   "L'égalité s'exprime avec as … as."
+  ],
+  "cartes": [
+   [
+    "Comparatif de « big » ?",
+    "bigger"
+   ],
+   [
+    "Superlatif de « good » ?",
+    "the best"
+   ],
+   [
+    "« aussi grand que » ?",
+    "as tall as"
+   ]
+  ],
+  "qcm": [
+   [
+    "Paris is … than Saumur.",
+    [
+     "bigger",
+     "more big",
+     "the biggest"
+    ],
+    0
+   ],
+   [
+    "It's the … film of the year.",
+    [
+     "more interesting",
+     "interestingest",
+     "most interesting"
+    ],
+    2
+   ],
+   [
+    "My mark is … than yours.",
+    [
+     "badder",
+     "worse",
+     "worst"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le comparatif de « happy » est « happier ».",
+    true
+   ],
+   [
+    "« more cheaper » est correct.",
+    false
+   ]
+  ]
+ },
+ "4e-anglais-6": {
+  "niveau": "4e",
+  "nom": "Anglais",
+  "icone": "🚦",
+  "titre": "Les modaux",
+  "video": "",
+  "cours": [
+   "Can exprime la capacité ou la permission, could son passé.",
+   "Must exprime une obligation et mustn't une interdiction.",
+   "Should exprime un conseil.",
+   "Un modal est suivi de la base verbale et ne prend pas de -s."
+  ],
+  "cartes": [
+   [
+    "« Tu devrais dormir. »",
+    "You should sleep."
+   ],
+   [
+    "« interdiction » : quel modal ?",
+    "mustn't"
+   ],
+   [
+    "Passé de « can » ?",
+    "could"
+   ]
+  ],
+  "qcm": [
+   [
+    "You … smoke here: it's forbidden.",
+    [
+     "needn't",
+     "mustn't",
+     "should"
+    ],
+    1
+   ],
+   [
+    "She can … very well.",
+    [
+     "swim",
+     "to swim",
+     "swims"
+    ],
+    0
+   ],
+   [
+    "You look tired. You … rest.",
+    [
+     "mustn't",
+     "wouldn't to",
+     "should"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« He cans drive » est correct.",
+    false
+   ],
+   [
+    "« You don't have to come » signifie que ce n'est pas obligatoire.",
+    true
+   ]
+  ]
+ },
+ "4e-anglais-7": {
+  "niveau": "4e",
+  "nom": "Anglais",
+  "icone": "✈️",
+  "titre": "Voyages et migrations",
+  "video": "",
+  "cours": [
+   "Ce thème culturel explore les voyages et les migrations dans le monde anglophone.",
+   "Ellis Island, près de New York, a été la principale porte d'entrée des immigrants aux États-Unis à partir de 1892.",
+   "Vocabulaire utile : a journey, a passport, to leave, to settle."
+  ],
+  "cartes": [
+   [
+    "« s'installer » ?",
+    "to settle"
+   ],
+   [
+    "Monument près d'Ellis Island ?",
+    "The Statue of Liberty"
+   ],
+   [
+    "« un étranger » (d'un autre pays) ?",
+    "a foreigner"
+   ]
+  ],
+  "qcm": [
+   [
+    "« journey » signifie :",
+    [
+     "un journal",
+     "une journée",
+     "un trajet"
+    ],
+    2
+   ],
+   [
+    "Capitale de l'Australie :",
+    [
+     "Sydney",
+     "Canberra",
+     "Melbourne"
+    ],
+    1
+   ],
+   [
+    "« luggage » désigne :",
+    [
+     "les bagages",
+     "la langue",
+     "la gare"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Ellis Island se trouve dans la baie de New York.",
+    true
+   ],
+   [
+    "« Library » signifie « librairie ».",
+    false
+   ]
+  ]
+ },
+ "4e-anglais-8": {
+  "niveau": "4e",
+  "nom": "Anglais",
+  "icone": "📱",
+  "titre": "Le monde anglophone : langages et médias",
+  "video": "",
+  "cours": [
+   "L'anglais est langue officielle de nombreux pays sur tous les continents.",
+   "Les médias et la publicité sont des supports pour étudier les langages.",
+   "Pour donner son avis : I think…, In my opinion…, I agree."
+  ],
+  "cartes": [
+   [
+    "« À mon avis » ?",
+    "In my opinion"
+   ],
+   [
+    "« une publicité » ?",
+    "an advertisement"
+   ],
+   [
+    "« les actualités » ?",
+    "the news"
+   ]
+  ],
+  "qcm": [
+   [
+    "« I agree » signifie :",
+    [
+     "je suis d'accord",
+     "j'ai faim",
+     "je suis désolé"
+    ],
+    0
+   ],
+   [
+    "Un « headline » est :",
+    [
+     "un casque",
+     "un abonné",
+     "un gros titre"
+    ],
+    2
+   ],
+   [
+    "Pays où l'anglais est langue officielle :",
+    [
+     "le Brésil",
+     "le Kenya",
+     "le Japon"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« News » se construit avec un verbe au singulier.",
+    true
+   ],
+   [
+    "L'anglais n'est parlé qu'en Angleterre et aux États-Unis.",
+    false
+   ]
+  ]
+ }
+}

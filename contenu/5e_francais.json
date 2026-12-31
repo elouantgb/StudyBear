@@ -1,0 +1,658 @@
+{
+ "5e-francais-1": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "🦸",
+  "titre": "Héroïnes et héros : destins romanesques",
+  "video": "",
+  "cours": [
+   "Un roman raconte une histoire inventée, menée par un ou plusieurs personnages.",
+   "Le héros ou l'héroïne traverse des épreuves qui révèlent ses qualités et ses faiblesses.",
+   "Le schéma narratif comprend la situation initiale, l'élément perturbateur, les péripéties, le dénouement et la situation finale.",
+   "Le narrateur, qui raconte, n'est pas l'auteur, qui écrit."
+  ],
+  "cartes": [
+   [
+    "Qui raconte l'histoire dans un récit ?",
+    "Le narrateur"
+   ],
+   [
+    "Événement qui déclenche l'action",
+    "L'élément perturbateur"
+   ],
+   [
+    "Récit écrit à la première personne : le narrateur est souvent",
+    "un personnage de l'histoire"
+   ]
+  ],
+  "qcm": [
+   [
+    "Que sont les péripéties ?",
+    [
+     "Les actions et rebondissements",
+     "Le titre des chapitres",
+     "La description du décor"
+    ],
+    0
+   ],
+   [
+    "Au Moyen Âge, un « roman » désignait d'abord un récit écrit :",
+    [
+     "en latin classique",
+     "en grec",
+     "en langue romane"
+    ],
+    2
+   ],
+   [
+    "Qui est le héros associé à Chrétien de Troyes ?",
+    [
+     "Harry Potter",
+     "Lancelot",
+     "Ulysse"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un héros peut avoir des défauts.",
+    true
+   ],
+   [
+    "Le narrateur et l'auteur sont toujours la même personne.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-2": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "🌍",
+  "titre": "Voyager en poésie",
+  "video": "",
+  "cours": [
+   "Un poème joue sur les sons, le rythme et les images.",
+   "Une strophe est un groupe de vers ; un quatrain en compte quatre et un tercet trois.",
+   "La comparaison utilise un outil comme « comme », la métaphore n'en utilise pas.",
+   "La poésie du voyage invite à découvrir le monde et soi-même."
+  ],
+  "cartes": [
+   [
+    "Strophe de 4 vers",
+    "Un quatrain"
+   ],
+   [
+    "Vers de 12 syllabes",
+    "L'alexandrin"
+   ],
+   [
+    "Répétition d'un son consonne",
+    "L'allitération"
+   ]
+  ],
+  "qcm": [
+   [
+    "« La mer est un miroir » est :",
+    [
+     "une comparaison",
+     "une métaphore",
+     "une personnification"
+    ],
+    1
+   ],
+   [
+    "Combien de vers compte un sonnet ?",
+    [
+     "14",
+     "12",
+     "16"
+    ],
+    0
+   ],
+   [
+    "« Le vent gémit » est :",
+    [
+     "une comparaison",
+     "une rime",
+     "une personnification"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'assonance est la répétition d'un son voyelle.",
+    true
+   ],
+   [
+    "Tout poème doit rimer.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-3": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "🎭",
+  "titre": "Théâtre : la société sens dessus dessous",
+  "video": "",
+  "cours": [
+   "Un texte de théâtre est fait de répliques et de didascalies.",
+   "La comédie cherche à faire rire et critique souvent les défauts des personnes et de la société.",
+   "Molière, auteur du XVIIe siècle, joue sur l'inversion des rôles entre maîtres et valets.",
+   "On distingue le comique de mots, de gestes, de situation et de caractère."
+  ],
+  "cartes": [
+   [
+    "Indications de mise en scène",
+    "Les didascalies"
+   ],
+   [
+    "Longue réplique adressée à d'autres",
+    "Une tirade"
+   ],
+   [
+    "Personnage seul qui parle",
+    "Un monologue"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un aparté est une réplique :",
+    [
+     "chantée par tous",
+     "écrite après la pièce",
+     "que les autres personnages ne sont pas censés entendre"
+    ],
+    2
+   ],
+   [
+    "Qui a écrit « L'Avare » ?",
+    [
+     "Victor Hugo",
+     "Molière",
+     "Jean de La Fontaine"
+    ],
+    1
+   ],
+   [
+    "Un coup de bâton relève du comique :",
+    [
+     "de gestes",
+     "de mots",
+     "de caractère"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les didascalies ne sont pas prononcées par les acteurs.",
+    true
+   ],
+   [
+    "Une comédie se termine toujours par la mort du héros.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-4": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "🦊",
+  "titre": "Des histoires pour plaire et instruire",
+  "video": "",
+  "cours": [
+   "La fable est un court récit, souvent en vers, qui met en scène des animaux et porte une morale.",
+   "La Fontaine, au XVIIe siècle, s'inspire notamment d'Ésope.",
+   "Le conte et la fable divertissent tout en invitant à réfléchir.",
+   "La morale peut être explicite ou à deviner."
+  ],
+  "cartes": [
+   [
+    "Auteur grec de fables",
+    "Ésope"
+   ],
+   [
+    "Leçon d'une fable",
+    "La morale"
+   ],
+   [
+    "Donner la parole à un animal",
+    "La personnification"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel fabuliste a écrit « Le Corbeau et le Renard » en français ?",
+    [
+     "La Fontaine",
+     "Perrault",
+     "Molière"
+    ],
+    0
+   ],
+   [
+    "La formule « Il était une fois » ouvre souvent :",
+    [
+     "un article",
+     "une recette",
+     "un conte"
+    ],
+    2
+   ],
+   [
+    "Une morale implicite est :",
+    [
+     "écrite en gras",
+     "à deviner par le lecteur",
+     "absente du sens"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les fables de La Fontaine parlent des humains à travers des animaux.",
+    true
+   ],
+   [
+    "La fable est toujours un roman très long.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-5": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "🕰️",
+  "titre": "Les temps du récit",
+  "video": "",
+  "cours": [
+   "Dans un récit au passé, l'imparfait décrit et exprime l'habitude ou la durée.",
+   "Le passé simple raconte les actions principales et brèves.",
+   "Le plus-que-parfait exprime une action antérieure à une autre action passée."
+  ],
+  "cartes": [
+   [
+    "Passé simple de « il (venir) »",
+    "il vint"
+   ],
+   [
+    "Imparfait de « nous (finir) »",
+    "nous finissions"
+   ],
+   [
+    "Passé simple de « ils (être) »",
+    "ils furent"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Il dormait quand le bruit éclata. » « dormait » est à :",
+    [
+     "au passé simple",
+     "l'imparfait",
+     "au présent"
+    ],
+    1
+   ],
+   [
+    "Passé simple de « elle (prendre) » :",
+    [
+     "elle prit",
+     "elle prenait",
+     "elle prena"
+    ],
+    0
+   ],
+   [
+    "« J'avais mangé » est au :",
+    [
+     "passé composé",
+     "futur antérieur",
+     "plus-que-parfait"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le passé simple est surtout employé à l'écrit.",
+    true
+   ],
+   [
+    "L'imparfait sert à exprimer une action soudaine et unique.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-6": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "🧱",
+  "titre": "Phrase simple et phrase complexe",
+  "video": "",
+  "cours": [
+   "Une phrase simple contient un seul verbe conjugué.",
+   "Une phrase complexe contient plusieurs propositions.",
+   "Les propositions peuvent être juxtaposées, coordonnées ou subordonnées."
+  ],
+  "cartes": [
+   [
+    "Conjonctions de coordination",
+    "mais, ou, et, donc, or, ni, car"
+   ],
+   [
+    "Propositions séparées par une virgule",
+    "Juxtaposées"
+   ],
+   [
+    "Proposition introduite par « qui » complétant un nom",
+    "Subordonnée relative"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Je lis et tu dors. » Les propositions sont :",
+    [
+     "juxtaposées",
+     "subordonnées",
+     "coordonnées"
+    ],
+    2
+   ],
+   [
+    "Combien de propositions : « Il pleut, je reste. » ?",
+    [
+     "1",
+     "2",
+     "3"
+    ],
+    1
+   ],
+   [
+    "Dans « Je sais que tu viens », « que tu viens » est :",
+    [
+     "subordonnée",
+     "juxtaposée",
+     "principale"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "On compte les propositions grâce aux verbes conjugués.",
+    true
+   ],
+   [
+    "Une phrase simple a au moins deux verbes conjugués.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-7": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "🎯",
+  "titre": "Les fonctions dans la phrase",
+  "video": "",
+  "cours": [
+   "Le sujet commande l'accord du verbe.",
+   "Le COD complète le verbe directement, le COI avec une préposition.",
+   "L'attribut du sujet suit un verbe d'état comme être, sembler ou devenir.",
+   "Le complément circonstanciel précise le lieu, le temps, la manière ou la cause."
+  ],
+  "cartes": [
+   [
+    "Fonction de « une pomme » dans « Je mange une pomme »",
+    "COD"
+   ],
+   [
+    "Fonction de « heureux » dans « Il semble heureux »",
+    "Attribut du sujet"
+   ],
+   [
+    "Fonction de « hier » dans « Il est venu hier »",
+    "Complément circonstanciel de temps"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « Elle parle à son frère », « à son frère » est :",
+    [
+     "COI",
+     "COD",
+     "sujet"
+    ],
+    0
+   ],
+   [
+    "Quel verbe est un verbe d'état ?",
+    [
+     "courir",
+     "manger",
+     "devenir"
+    ],
+    2
+   ],
+   [
+    "Dans « Au loin passe un navire », le sujet est :",
+    [
+     "au loin",
+     "un navire",
+     "passe"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un complément circonstanciel est souvent déplaçable.",
+    true
+   ],
+   [
+    "Le sujet est toujours placé avant le verbe.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-8": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "🔗",
+  "titre": "Le groupe nominal et ses expansions",
+  "video": "",
+  "cours": [
+   "Le groupe nominal s'organise autour d'un nom noyau.",
+   "Ses expansions sont l'adjectif épithète, le complément du nom et la proposition relative.",
+   "Les déterminants et adjectifs s'accordent en genre et en nombre avec le nom."
+  ],
+  "cartes": [
+   [
+    "Nom noyau de « le chien du voisin »",
+    "chien"
+   ],
+   [
+    "Fonction de « du voisin » dans ce groupe",
+    "Complément du nom"
+   ],
+   [
+    "Fonction de « noir » dans « un chat noir »",
+    "Épithète"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « la maison qui brûle », « qui brûle » est :",
+    [
+     "un complément du verbe",
+     "une proposition relative",
+     "un déterminant"
+    ],
+    1
+   ],
+   [
+    "Accord correct :",
+    [
+     "des fleurs blanches",
+     "des fleurs blancs",
+     "des fleur blanches"
+    ],
+    0
+   ],
+   [
+    "Quel mot est un déterminant ?",
+    [
+     "souvent",
+     "joli",
+     "plusieurs"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une expansion peut souvent être supprimée.",
+    true
+   ],
+   [
+    "L'adjectif ne s'accorde jamais.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-9": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "✍️",
+  "titre": "Accords et participe passé",
+  "video": "",
+  "cours": [
+   "Le verbe s'accorde avec son sujet en nombre et en personne.",
+   "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet.",
+   "Avec avoir, il ne s'accorde pas avec le sujet, mais avec le COD s'il est placé avant."
+  ],
+  "cartes": [
+   [
+    "Elles sont (partir)",
+    "parties"
+   ],
+   [
+    "Ils ont (chanter)",
+    "chanté"
+   ],
+   [
+    "La lettre que j'ai (écrire)",
+    "écrite"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle phrase est correcte ?",
+    [
+     "Elles sont arrivé.",
+     "Elles sont arrivés.",
+     "Elles sont arrivées."
+    ],
+    2
+   ],
+   [
+    "Les enfants … dans le jardin.",
+    [
+     "joue",
+     "jouent",
+     "joues"
+    ],
+    1
+   ],
+   [
+    "Quelle phrase est correcte ?",
+    [
+     "Nous avons mangé.",
+     "Nous avons mangés.",
+     "Nous avons manger."
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Avec être, on accorde le participe passé avec le sujet.",
+    true
+   ],
+   [
+    "« Elles ont dansées » est correct.",
+    false
+   ]
+  ]
+ },
+ "5e-francais-10": {
+  "niveau": "5e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Vocabulaire et formation des mots",
+  "video": "",
+  "cours": [
+   "Un mot peut être formé d'un radical, d'un préfixe et d'un suffixe.",
+   "Les synonymes ont un sens proche, les antonymes un sens contraire.",
+   "Un mot polysémique a plusieurs sens.",
+   "L'étymologie étudie l'origine des mots, souvent latine ou grecque."
+  ],
+  "cartes": [
+   [
+    "Préfixe de « impossible »",
+    "im-"
+   ],
+   [
+    "Contraire de « courageux »",
+    "lâche"
+   ],
+   [
+    "Sens de la racine grecque « bio »",
+    "vie"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel mot est un synonyme de « heureux » ?",
+    [
+     "joyeux",
+     "triste",
+     "furieux"
+    ],
+    0
+   ],
+   [
+    "Dans « chanteur », « -eur » est :",
+    [
+     "un préfixe",
+     "le radical",
+     "un suffixe"
+    ],
+    2
+   ],
+   [
+    "Quel mot n'est pas de la famille de « terre » ?",
+    [
+     "terrain",
+     "terrible",
+     "enterrer"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Glace » est un mot polysémique.",
+    true
+   ],
+   [
+    "Deux homonymes ont forcément le même sens.",
+    false
+   ]
+  ]
+ }
+}

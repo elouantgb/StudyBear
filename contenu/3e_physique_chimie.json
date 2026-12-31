@@ -1,0 +1,728 @@
+{
+ "3e-physique_chimie-1": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "⚛️",
+  "titre": "Atomes, molécules et ions",
+  "video": "",
+  "cours": [
+   "Un atome est formé d'un noyau (protons et neutrons) entouré d'électrons.",
+   "Un atome est électriquement neutre : autant de protons que d'électrons.",
+   "Un ion est un atome ou un groupe d'atomes ayant gagné ou perdu des électrons.",
+   "Le numéro atomique Z est le nombre de protons."
+  ],
+  "cartes": [
+   [
+    "Charge d'un électron ?",
+    "Négative"
+   ],
+   [
+    "Formule de l'ion chlorure ?",
+    "Cl⁻"
+   ],
+   [
+    "Formule de la molécule d'eau ?",
+    "H₂O"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un atome de Z = 8 possède :",
+    [
+     "8 protons",
+     "8 neutrons obligatoirement",
+     "16 protons"
+    ],
+    0
+   ],
+   [
+    "L'ion Cu²⁺ a :",
+    [
+     "gagné 2 électrons",
+     "perdu 2 électrons",
+     "perdu 2 protons"
+    ],
+    1
+   ],
+   [
+    "La masse de l'atome est surtout concentrée :",
+    [
+     "dans les électrons",
+     "dans le vide autour",
+     "dans le noyau"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le neutron est électriquement neutre.",
+    true
+   ],
+   [
+    "Un anion est chargé positivement.",
+    false
+   ]
+  ]
+ },
+ "3e-physique_chimie-2": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "🧪",
+  "titre": "Solutions acides et basiques",
+  "video": "",
+  "cours": [
+   "Le pH d'une solution aqueuse est compris le plus souvent entre 0 et 14.",
+   "À 25 °C, pH < 7 : acide ; pH = 7 : neutre ; pH > 7 : basique.",
+   "Les ions H⁺ sont majoritaires devant les ions HO⁻ dans une solution acide.",
+   "Diluer une solution acide fait remonter son pH vers 7."
+  ],
+  "cartes": [
+   [
+    "pH de l'eau pure à 25 °C ?",
+    "7"
+   ],
+   [
+    "Ion caractéristique des solutions basiques ?",
+    "L'ion hydroxyde HO⁻"
+   ],
+   [
+    "Outil précis pour mesurer le pH ?",
+    "Le pH-mètre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une solution de pH 2 est :",
+    [
+     "basique",
+     "neutre",
+     "acide"
+    ],
+    2
+   ],
+   [
+    "En diluant un acide avec de l'eau, le pH :",
+    [
+     "descend vers 0",
+     "augmente vers 7",
+     "dépasse 10"
+    ],
+    1
+   ],
+   [
+    "Précaution indispensable avec un acide concentré :",
+    [
+     "porter des lunettes de protection",
+     "le goûter",
+     "le chauffer sans surveillance"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La soude est une solution basique.",
+    true
+   ],
+   [
+    "Le jus de citron est basique.",
+    false
+   ]
+  ]
+ },
+ "3e-physique_chimie-3": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "💥",
+  "titre": "Transformations chimiques",
+  "video": "",
+  "cours": [
+   "Lors d'une transformation chimique, des réactifs disparaissent et des produits se forment.",
+   "La masse totale se conserve.",
+   "Les atomes se conservent : une équation de réaction doit être équilibrée.",
+   "L'acide chlorhydrique réagit avec le fer en donnant du dihydrogène et des ions fer II."
+  ],
+  "cartes": [
+   [
+    "Équation de la combustion complète du carbone ?",
+    "C + O₂ → CO₂"
+   ],
+   [
+    "Test du dioxyde de carbone ?",
+    "Il trouble l'eau de chaux"
+   ],
+   [
+    "Test du dihydrogène ?",
+    "Une détonation à l'approche d'une flamme"
+   ]
+  ],
+  "qcm": [
+   [
+    "Équation correcte de la combustion du méthane :",
+    [
+     "CH₄ + O₂ → CO₂ + H₂O",
+     "CH₄ + 2 O₂ → CO₂ + H₂",
+     "CH₄ + 2 O₂ → CO₂ + 2 H₂O"
+    ],
+    2
+   ],
+   [
+    "12 g de carbone réagissent avec 32 g de dioxygène. Masse de CO₂ formée :",
+    [
+     "20 g",
+     "44 g",
+     "32 g"
+    ],
+    1
+   ],
+   [
+    "Une combustion incomplète peut produire un gaz mortel :",
+    [
+     "le monoxyde de carbone",
+     "le diazote",
+     "l'hélium"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La fusion de la glace est une transformation chimique.",
+    false
+   ],
+   [
+    "Les atomes se conservent au cours d'une réaction chimique.",
+    true
+   ]
+  ]
+ },
+ "3e-physique_chimie-4": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "⚖️",
+  "titre": "Masse volumique",
+  "video": "",
+  "cours": [
+   "La masse volumique est ρ = m / V.",
+   "Elle s'exprime en kg/m³ ou en g/cm³.",
+   "L'eau liquide a une masse volumique d'environ 1 g/cm³.",
+   "Un solide plongé dans un liquide coule s'il est plus dense que ce liquide."
+  ],
+  "cartes": [
+   [
+    "Masse volumique de l'eau en kg/m³ ?",
+    "Environ 1000 kg/m³"
+   ],
+   [
+    "Objet de 54 g et 20 cm³ : ρ ?",
+    "2,7 g/cm³"
+   ],
+   [
+    "1 mL correspond à ?",
+    "1 cm³"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un liquide de 80 g occupe 100 cm³ : ρ =",
+    [
+     "1,25 g/cm³",
+     "8 g/cm³",
+     "0,8 g/cm³"
+    ],
+    2
+   ],
+   [
+    "La glace flotte sur l'eau car elle est :",
+    [
+     "moins dense",
+     "plus dense",
+     "de même masse volumique"
+    ],
+    0
+   ],
+   [
+    "Masse de 50 cm³ de fer (7,8 g/cm³) :",
+    [
+     "6,4 g",
+     "390 g",
+     "57,8 g"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La masse volumique permet d'identifier une substance.",
+    true
+   ],
+   [
+    "1 L d'eau a une masse d'environ 100 g.",
+    false
+   ]
+  ]
+ },
+ "3e-physique_chimie-5": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "🪐",
+  "titre": "L'organisation de l'Univers",
+  "video": "",
+  "cours": [
+   "Le Système solaire comprend le Soleil, huit planètes et de petits corps.",
+   "Le Soleil est une étoile de la Voie lactée.",
+   "Les distances astronomiques peuvent s'exprimer en années-lumière.",
+   "Les éléments chimiques lourds se sont formés dans les étoiles."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une année-lumière ?",
+    "La distance parcourue par la lumière en un an"
+   ],
+   [
+    "Planète la plus proche du Soleil ?",
+    "Mercure"
+   ],
+   [
+    "Vitesse de la lumière dans le vide ?",
+    "Environ 300 000 km/s"
+   ]
+  ],
+  "qcm": [
+   [
+    "La plus grande planète du Système solaire :",
+    [
+     "Saturne",
+     "Jupiter",
+     "la Terre"
+    ],
+    1
+   ],
+   [
+    "Une année-lumière est une unité de :",
+    [
+     "distance",
+     "temps",
+     "luminosité"
+    ],
+    0
+   ],
+   [
+    "Notre galaxie est :",
+    [
+     "Andromède",
+     "le Système solaire",
+     "la Voie lactée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Soleil tourne autour de la Terre.",
+    false
+   ],
+   [
+    "La Lune est un satellite naturel de la Terre.",
+    true
+   ]
+  ]
+ },
+ "3e-physique_chimie-6": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "🏃",
+  "titre": "Mouvement et vitesse",
+  "video": "",
+  "cours": [
+   "Un mouvement se décrit par rapport à un référentiel.",
+   "La trajectoire peut être rectiligne, circulaire ou curviligne.",
+   "La vitesse moyenne est v = d / t.",
+   "Un mouvement est uniforme si la valeur de la vitesse reste constante."
+  ],
+  "cartes": [
+   [
+    "Convertir 36 km/h en m/s",
+    "10 m/s"
+   ],
+   [
+    "150 km en 2 h : vitesse moyenne ?",
+    "75 km/h"
+   ],
+   [
+    "Si la vitesse augmente, le mouvement est ?",
+    "Accéléré"
+   ]
+  ],
+  "qcm": [
+   [
+    "20 m/s correspondent à :",
+    [
+     "72 km/h",
+     "20 km/h",
+     "5,6 km/h"
+    ],
+    0
+   ],
+   [
+    "À 90 km/h pendant 40 min, on parcourt :",
+    [
+     "36 km",
+     "90 km",
+     "60 km"
+    ],
+    2
+   ],
+   [
+    "Un passager assis dans un train qui roule est :",
+    [
+     "immobile par rapport au quai",
+     "immobile par rapport au train",
+     "immobile dans tous les référentiels"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un mouvement dépend du référentiel choisi.",
+    true
+   ],
+   [
+    "Dans un mouvement circulaire uniforme, la direction de la vitesse reste la même.",
+    false
+   ]
+  ]
+ },
+ "3e-physique_chimie-7": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "🍏",
+  "titre": "Forces, poids et gravitation",
+  "video": "",
+  "cours": [
+   "Une force se représente par une flèche : point d'application, direction, sens et valeur en newtons.",
+   "La gravitation est une attraction entre deux corps qui ont une masse.",
+   "Le poids se calcule par P = m × g.",
+   "La masse ne change pas avec le lieu, le poids oui."
+  ],
+  "cartes": [
+   [
+    "Unité d'une force ?",
+    "Le newton (N)"
+   ],
+   [
+    "Valeur approchée de g sur Terre ?",
+    "9,8 N/kg"
+   ],
+   [
+    "Appareil pour mesurer une force ?",
+    "Le dynamomètre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Poids d'un objet de 5 kg avec g = 9,8 N/kg :",
+    [
+     "5 N",
+     "49 N",
+     "1,96 N"
+    ],
+    1
+   ],
+   [
+    "Sur la Lune, la masse d'un astronaute :",
+    [
+     "diminue",
+     "devient nulle",
+     "reste la même"
+    ],
+    2
+   ],
+   [
+    "La force de gravitation quand la distance augmente :",
+    [
+     "diminue",
+     "augmente",
+     "ne change pas"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le poids se mesure en kilogrammes.",
+    false
+   ],
+   [
+    "Une force peut modifier la trajectoire d'un objet.",
+    true
+   ]
+  ]
+ },
+ "3e-physique_chimie-8": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "🔋",
+  "titre": "L'énergie et ses conversions",
+  "video": "",
+  "cours": [
+   "L'énergie se stocke, se transfère et se convertit ; elle se conserve.",
+   "Un objet en mouvement possède une énergie cinétique Ec = ½ × m × v² (m en kg, v en m/s).",
+   "L'énergie potentielle de position dépend de l'altitude.",
+   "L'unité d'énergie est le joule."
+  ],
+  "cartes": [
+   [
+    "Énergie liée au mouvement ?",
+    "L'énergie cinétique"
+   ],
+   [
+    "Conversion réalisée par un panneau photovoltaïque ?",
+    "Lumière en électricité"
+   ],
+   [
+    "Ec de 2 kg à 3 m/s ?",
+    "9 J"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si la vitesse double, l'énergie cinétique est :",
+    [
+     "multipliée par 2",
+     "multipliée par 4",
+     "inchangée"
+    ],
+    1
+   ],
+   [
+    "Une source d'énergie renouvelable :",
+    [
+     "le gaz naturel",
+     "le charbon",
+     "le vent"
+    ],
+    2
+   ],
+   [
+    "Lors d'une chute, l'énergie potentielle se transforme surtout en :",
+    [
+     "énergie cinétique",
+     "énergie nucléaire",
+     "énergie chimique"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'énergie peut être créée à partir de rien.",
+    false
+   ],
+   [
+    "Un moteur électrique dissipe une partie de l'énergie en chaleur.",
+    true
+   ]
+  ]
+ },
+ "3e-physique_chimie-9": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "⚡",
+  "titre": "Lois de l'électricité",
+  "video": "",
+  "cours": [
+   "Dans un circuit en série, l'intensité est la même partout.",
+   "En dérivation, l'intensité de la branche principale est la somme des intensités des branches dérivées.",
+   "Loi d'Ohm pour une résistance : U = R × I.",
+   "L'intensité se mesure en ampères avec un ampèremètre branché en série."
+  ],
+  "cartes": [
+   [
+    "Unité de la résistance ?",
+    "L'ohm (Ω)"
+   ],
+   [
+    "Comment brancher un voltmètre ?",
+    "En dérivation"
+   ],
+   [
+    "R = 100 Ω, I = 0,2 A : U ?",
+    "20 V"
+   ]
+  ],
+  "qcm": [
+   [
+    "U = 12 V, R = 60 Ω : I =",
+    [
+     "5 A",
+     "0,2 A",
+     "720 A"
+    ],
+    1
+   ],
+   [
+    "En série, une pile de 9 V alimente deux dipôles ; l'un a 4 V, l'autre a :",
+    [
+     "5 V",
+     "9 V",
+     "13 V"
+    ],
+    0
+   ],
+   [
+    "Branches dérivées de 0,3 A et 0,5 A : intensité principale",
+    [
+     "0,2 A",
+     "0,4 A",
+     "0,8 A"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un fusible protège un circuit contre les surintensités.",
+    true
+   ],
+   [
+    "Un ampèremètre se branche en dérivation.",
+    false
+   ]
+  ]
+ },
+ "3e-physique_chimie-10": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "💡",
+  "titre": "Puissance et énergie électriques",
+  "video": "",
+  "cours": [
+   "La puissance électrique est P = U × I, en watts.",
+   "L'énergie transférée est E = P × t.",
+   "E est en joules si t est en secondes, en wattheures si t est en heures.",
+   "La somme des puissances des appareils d'une multiprise ne doit pas dépasser la puissance maximale autorisée."
+  ],
+  "cartes": [
+   [
+    "230 V et 2 A : puissance ?",
+    "460 W"
+   ],
+   [
+    "Unité d'énergie sur une facture d'électricité ?",
+    "Le kilowattheure"
+   ],
+   [
+    "1 kWh en joules ?",
+    "3 600 000 J"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un appareil de 2000 W pendant 3 h consomme :",
+    [
+     "6 kWh",
+     "6000 kWh",
+     "666 Wh"
+    ],
+    0
+   ],
+   [
+    "Une lampe de 10 W pendant 60 s transfère :",
+    [
+     "6 J",
+     "10 J",
+     "600 J"
+    ],
+    2
+   ],
+   [
+    "Un court-circuit risque de provoquer :",
+    [
+     "une baisse de la facture",
+     "un incendie",
+     "un refroidissement"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le watt est une unité de puissance.",
+    true
+   ],
+   [
+    "Un appareil en veille ne consomme jamais d'énergie.",
+    false
+   ]
+  ]
+ },
+ "3e-physique_chimie-11": {
+  "niveau": "3e",
+  "nom": "Physique-chimie",
+  "icone": "📡",
+  "titre": "Signaux lumineux et sonores",
+  "video": "",
+  "cours": [
+   "La lumière se propage en ligne droite dans un milieu transparent homogène, et aussi dans le vide.",
+   "Le son a besoin d'un milieu matériel pour se propager.",
+   "Dans l'air, le son va à environ 340 m/s.",
+   "La fréquence se mesure en hertz."
+  ],
+  "cartes": [
+   [
+    "Domaine des sons audibles par l'humain ?",
+    "Environ 20 Hz à 20 000 Hz"
+   ],
+   [
+    "Sons de fréquence supérieure à 20 000 Hz ?",
+    "Les ultrasons"
+   ],
+   [
+    "Unité du niveau sonore ?",
+    "Le décibel"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un éclair est vu avant le tonnerre car :",
+    [
+     "le son part plus tard",
+     "la lumière est bien plus rapide que le son",
+     "l'œil est plus près que l'oreille"
+    ],
+    1
+   ],
+   [
+    "Le son ne se propage pas :",
+    [
+     "dans le vide",
+     "dans l'eau",
+     "dans l'acier"
+    ],
+    0
+   ],
+   [
+    "Le tonnerre arrive 3 s après l'éclair : l'orage est à environ",
+    [
+     "3 km",
+     "900 km",
+     "1 km"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les infrarouges sont invisibles à l'œil humain.",
+    true
+   ],
+   [
+    "Plus la fréquence est élevée, plus le son est grave.",
+    false
+   ]
+  ]
+ }
+}

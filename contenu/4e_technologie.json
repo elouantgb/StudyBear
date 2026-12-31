@@ -1,0 +1,530 @@
+{
+ "4e-technologie-1": {
+  "niveau": "4e",
+  "nom": "Technologie",
+  "icone": "🎯",
+  "titre": "Besoin, fonctions et contraintes",
+  "video": "",
+  "cours": [
+   "Un objet technique répond à un besoin.",
+   "La fonction d'usage dit à quoi il sert ; l'estime concerne le goût et l'apparence.",
+   "Le cahier des charges liste les fonctions attendues et les contraintes avec des critères.",
+   "Coût, sécurité, environnement et ergonomie sont des contraintes fréquentes."
+  ],
+  "cartes": [
+   [
+    "Document listant fonctions et contraintes ?",
+    "Le cahier des charges"
+   ],
+   [
+    "Fonction d'usage d'un vélo ?",
+    "Se déplacer"
+   ],
+   [
+    "Adaptation d'un objet à son utilisateur ?",
+    "L'ergonomie"
+   ]
+  ],
+  "qcm": [
+   [
+    "La couleur choisie pour plaire relève de :",
+    [
+     "la fonction d'usage",
+     "la fonction d'estime",
+     "la source d'énergie"
+    ],
+    1
+   ],
+   [
+    "« Coûter moins de 30 € » est :",
+    [
+     "une contrainte",
+     "un capteur",
+     "un matériau"
+    ],
+    0
+   ],
+   [
+    "Un critère d'appréciation doit être accompagné :",
+    [
+     "d'un slogan",
+     "d'un nom de marque",
+     "d'un niveau attendu"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux objets différents peuvent répondre au même besoin.",
+    true
+   ],
+   [
+    "Le cahier des charges est rédigé une fois l'objet jeté.",
+    false
+   ]
+  ]
+ },
+ "4e-technologie-2": {
+  "niveau": "4e",
+  "nom": "Technologie",
+  "icone": "♻️",
+  "titre": "Évolution et cycle de vie des objets",
+  "video": "",
+  "cours": [
+   "Les objets évoluent avec les besoins, les inventions et les matériaux.",
+   "Le cycle de vie va de l'extraction des matières à la fin de vie, en passant par la fabrication, le transport et l'usage.",
+   "L'écoconception réduit les impacts dès la conception.",
+   "Réparer et réemployer prolongent la durée de vie."
+  ],
+  "cartes": [
+   [
+    "Première étape du cycle de vie ?",
+    "L'extraction des matières premières"
+   ],
+   [
+    "Concevoir en limitant l'impact environnemental ?",
+    "L'écoconception"
+   ],
+   [
+    "Sigle des déchets électroniques ?",
+    "DEEE"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le meilleur choix pour réduire les déchets est d'abord de :",
+    [
+     "le remplacer chaque année",
+     "le jeter avec les ordures",
+     "prolonger l'usage de l'objet"
+    ],
+    2
+   ],
+   [
+    "Un smartphone en fin de vie doit être :",
+    [
+     "enterré",
+     "rapporté dans une filière de collecte",
+     "brûlé"
+    ],
+    1
+   ],
+   [
+    "L'obsolescence programmée consiste à :",
+    [
+     "réduire volontairement la durée de vie",
+     "garantir une réparation gratuite",
+     "recycler entièrement"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un objet a un impact avant même sa première utilisation.",
+    true
+   ],
+   [
+    "Tous les matériaux se recyclent à l'infini sans énergie.",
+    false
+   ]
+  ]
+ },
+ "4e-technologie-3": {
+  "niveau": "4e",
+  "nom": "Technologie",
+  "icone": "🧱",
+  "titre": "Matériaux et structure",
+  "video": "",
+  "cours": [
+   "Les grandes familles de matériaux sont les métaux, les plastiques, les céramiques, les matériaux organiques et les composites.",
+   "On choisit un matériau selon ses propriétés : résistance, masse, conduction, coût, recyclabilité.",
+   "La structure d'un objet supporte les efforts et maintient les éléments.",
+   "La triangulation rigidifie une structure."
+  ],
+  "cartes": [
+   [
+    "Matériau associant plusieurs matériaux ?",
+    "Un composite"
+   ],
+   [
+    "Métal conducteur courant dans les fils ?",
+    "Le cuivre"
+   ],
+   [
+    "Forme qui rigidifie une structure ?",
+    "Le triangle"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un isolant électrique ?",
+    [
+     "Le plastique PVC",
+     "Le cuivre",
+     "L'aluminium"
+    ],
+    0
+   ],
+   [
+    "Le béton armé est :",
+    [
+     "un métal pur",
+     "un matériau organique",
+     "un composite"
+    ],
+    2
+   ],
+   [
+    "Le bois est un matériau :",
+    [
+     "céramique",
+     "organique",
+     "métallique"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'aluminium est plus léger que l'acier à volume égal.",
+    true
+   ],
+   [
+    "Tous les métaux sont attirés par un aimant.",
+    false
+   ]
+  ]
+ },
+ "4e-technologie-4": {
+  "niveau": "4e",
+  "nom": "Technologie",
+  "icone": "⚙️",
+  "titre": "Chaîne d'énergie et chaîne d'information",
+  "video": "",
+  "cours": [
+   "La chaîne d'énergie alimente, distribue, convertit et transmet l'énergie pour réaliser une action.",
+   "La chaîne d'information acquiert, traite et communique des informations.",
+   "Un capteur détecte une grandeur ; un actionneur, comme un moteur, agit.",
+   "La carte programmable traite les informations et donne des ordres."
+  ],
+  "cartes": [
+   [
+    "Composant qui acquiert une information ?",
+    "Un capteur"
+   ],
+   [
+    "Exemple d'actionneur ?",
+    "Un moteur"
+   ],
+   [
+    "Les trois fonctions de la chaîne d'information ?",
+    "Acquérir, traiter, communiquer"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un capteur de luminosité :",
+    [
+     "stocke toute l'énergie",
+     "acquiert une information",
+     "fait tourner une roue"
+    ],
+    1
+   ],
+   [
+    "Un moteur électrique convertit l'énergie électrique en :",
+    [
+     "énergie mécanique",
+     "énergie nucléaire",
+     "information"
+    ],
+    0
+   ],
+   [
+    "Dans un système automatisé, le traitement est assuré par :",
+    [
+     "le châssis",
+     "la roue",
+     "le microcontrôleur"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une batterie peut alimenter la chaîne d'énergie.",
+    true
+   ],
+   [
+    "Un bouton-poussoir est un actionneur.",
+    false
+   ]
+  ]
+ },
+ "4e-technologie-5": {
+  "niveau": "4e",
+  "nom": "Technologie",
+  "icone": "🌐",
+  "titre": "Réseaux informatiques et Internet",
+  "video": "",
+  "cours": [
+   "Un réseau relie des appareils pour échanger des données.",
+   "Sur Internet, les données sont découpées en paquets et acheminées par des routeurs.",
+   "Chaque appareil connecté est repéré par une adresse IP.",
+   "Le Web est un service qui utilise Internet."
+  ],
+  "cartes": [
+   [
+    "Appareil acheminant les paquets entre réseaux ?",
+    "Le routeur"
+   ],
+   [
+    "Que traduit le DNS ?",
+    "Un nom de domaine en adresse IP"
+   ],
+   [
+    "Ordinateur fournissant un service ?",
+    "Un serveur"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'adresse IP sert à :",
+    [
+     "mesurer l'énergie",
+     "chiffrer une batterie",
+     "identifier un appareil sur le réseau"
+    ],
+    2
+   ],
+   [
+    "Internet et le Web sont :",
+    [
+     "strictement identiques",
+     "différents : le Web utilise Internet",
+     "deux navigateurs"
+    ],
+    1
+   ],
+   [
+    "Dans « HTTPS », le S indique :",
+    [
+     "une communication sécurisée par chiffrement",
+     "une page gratuite",
+     "un serveur scolaire"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Des câbles sous-marins transportent une grande partie des données d'Internet.",
+    true
+   ],
+   [
+    "Le Wi-Fi est une connexion par câble.",
+    false
+   ]
+  ]
+ },
+ "4e-technologie-6": {
+  "niveau": "4e",
+  "nom": "Technologie",
+  "icone": "🔐",
+  "titre": "Cybersécurité et données",
+  "video": "",
+  "cours": [
+   "Un mot de passe robuste est long et différent pour chaque service.",
+   "La double authentification ajoute une preuve d'identité.",
+   "Les mises à jour corrigent des failles de sécurité.",
+   "Le RGPD protège les données personnelles dans l'Union européenne."
+  ],
+  "cartes": [
+   [
+    "Autorité française de protection des données ?",
+    "La CNIL"
+   ],
+   [
+    "Copie de secours des fichiers ?",
+    "Une sauvegarde"
+   ],
+   [
+    "Message piégé imitant un organisme ?",
+    "Hameçonnage"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel mot de passe est le plus robuste ?",
+    [
+     "Une longue phrase de passe unique",
+     "123456",
+     "Sa date de naissance"
+    ],
+    0
+   ],
+   [
+    "Un courriel urgent demandant un mot de passe doit être :",
+    [
+     "suivi immédiatement",
+     "transféré à tous",
+     "considéré comme suspect"
+    ],
+    2
+   ],
+   [
+    "Une donnée personnelle permet :",
+    [
+     "de refroidir un processeur",
+     "d'identifier une personne",
+     "de mesurer une tension"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Utiliser le même mot de passe partout est prudent.",
+    false
+   ],
+   [
+    "Les mises à jour peuvent améliorer la sécurité.",
+    true
+   ]
+  ]
+ },
+ "4e-technologie-7": {
+  "niveau": "4e",
+  "nom": "Technologie",
+  "icone": "🤖",
+  "titre": "Algorithmes et programmation d'objets",
+  "video": "",
+  "cours": [
+   "Un programme traduit un algorithme en instructions exécutables.",
+   "Il utilise des séquences, des boucles, des conditions et des variables.",
+   "Dans un objet connecté, il lit des capteurs et commande des actionneurs.",
+   "On teste et corrige le programme pour vérifier qu'il respecte le cahier des charges."
+  ],
+  "cartes": [
+   [
+    "Corriger les erreurs d'un programme ?",
+    "Déboguer"
+   ],
+   [
+    "Structure qui teste une situation ?",
+    "Une condition (si… alors)"
+   ],
+   [
+    "Carte programmable souvent utilisée au collège ?",
+    "micro:bit ou Arduino"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Si la luminosité est faible, allumer » est :",
+    [
+     "un matériau",
+     "une instruction conditionnelle",
+     "une adresse IP"
+    ],
+    1
+   ],
+   [
+    "Une boucle « répéter indéfiniment » sert à :",
+    [
+     "surveiller un capteur en continu",
+     "éteindre définitivement la carte",
+     "supprimer le programme"
+    ],
+    0
+   ],
+   [
+    "Pour compter les passages, on utilise :",
+    [
+     "un routeur",
+     "un châssis",
+     "une variable"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un programme peut ne pas faire ce qu'on voulait même s'il se lance.",
+    true
+   ],
+   [
+    "Un ordinateur devine les intentions sans instructions précises.",
+    false
+   ]
+  ]
+ },
+ "4e-technologie-8": {
+  "niveau": "4e",
+  "nom": "Technologie",
+  "icone": "🛠️",
+  "titre": "Concevoir, prototyper, valider",
+  "video": "",
+  "cours": [
+   "La démarche de projet part d'un besoin et d'un cahier des charges.",
+   "On cherche des idées, on choisit une solution et on la représente par croquis ou modèle 3D.",
+   "Un prototype permet de tester la solution.",
+   "On compare les résultats aux critères puis on améliore."
+  ],
+  "cartes": [
+   [
+    "Sigle de conception assistée par ordinateur ?",
+    "CAO"
+   ],
+   [
+    "Premier exemplaire destiné aux essais ?",
+    "Un prototype"
+   ],
+   [
+    "Machine fabriquant couche par couche ?",
+    "Une imprimante 3D"
+   ]
+  ],
+  "qcm": [
+   [
+    "Après un test non concluant, on :",
+    [
+     "cache le résultat",
+     "change le besoin sans le dire",
+     "analyse l'écart et améliore"
+    ],
+    2
+   ],
+   [
+    "Un diagramme de Gantt sert à :",
+    [
+     "mesurer une masse",
+     "planifier les tâches",
+     "programmer un moteur"
+    ],
+    1
+   ],
+   [
+    "La fabrication additive :",
+    [
+     "ajoute de la matière",
+     "ne fait qu'enlever de la matière",
+     "assemble uniquement du bois"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un projet technique se mène souvent en équipe avec des rôles.",
+    true
+   ],
+   [
+    "Un prototype ne doit jamais être testé.",
+    false
+   ]
+  ]
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "Terminale-histoire-1": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La crise de 1929 et ses conséquences",
+  "video": "",
+  "cours": [
+   "En octobre 1929, le krach de Wall Street déclenche une crise économique qui se diffuse au monde.",
+   "La déflation, les faillites et le chômage de masse fragilisent les sociétés et les démocraties.",
+   "Aux États-Unis, Roosevelt lance le New Deal à partir de 1933.",
+   "En France, le Front populaire, élu en 1936, instaure les congés payés et la semaine de 40 heures."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le New Deal ?",
+    "La politique d'intervention de l'État menée par Roosevelt"
+   ],
+   [
+    "Que sont les accords Matignon (1936) ?",
+    "Des accords sur les salaires et les droits syndicaux"
+   ],
+   [
+    "Qu'est-ce que le protectionnisme ?",
+    "La protection du marché national par des droits de douane ou des quotas"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quand a lieu le krach de Wall Street ?",
+    [
+     "1945",
+     "1929",
+     "1918"
+    ],
+    1
+   ],
+   [
+    "Qui dirige le gouvernement du Front populaire en 1936 ?",
+    [
+     "Philippe Pétain",
+     "Léon Blum",
+     "Raymond Poincaré"
+    ],
+    1
+   ],
+   [
+    "Qui est élu président des États-Unis en 1932 ?",
+    [
+     "Woodrow Wilson",
+     "Harry Truman",
+     "Franklin D. Roosevelt"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La crise de 1929 entraîne une forte hausse du chômage en Allemagne.",
+    true
+   ],
+   [
+    "Le Front populaire instaure la semaine de 35 heures.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-2": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Les régimes totalitaires",
+  "video": "",
+  "cours": [
+   "L'URSS de Staline, l'Italie fasciste et l'Allemagne nazie cherchent à encadrer toute la société.",
+   "Ils reposent sur un parti unique, le culte du chef, la propagande et la terreur.",
+   "Leurs idéologies diffèrent : communisme en URSS, nationalisme fasciste en Italie, racisme et antisémitisme au cœur du nazisme.",
+   "En URSS, la collectivisation forcée, la famine de 1932-1933 et la Grande Terreur font des millions de victimes."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le Goulag ?",
+    "L'administration des camps de travail forcé soviétiques"
+   ],
+   [
+    "Que sont les lois de Nuremberg (1935) ?",
+    "Des lois antisémites privant les Juifs de la citoyenneté allemande"
+   ],
+   [
+    "Que désigne la Grande Terreur (1937-1938) ?",
+    "La vague de répression massive organisée par Staline"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quand Hitler devient-il chancelier ?",
+    [
+     "1933",
+     "1929",
+     "1939"
+    ],
+    0
+   ],
+   [
+    "La marche sur Rome date de :",
+    [
+     "1917",
+     "1933",
+     "1922"
+    ],
+    2
+   ],
+   [
+    "La Nuit de cristal a lieu en :",
+    [
+     "novembre 1938",
+     "septembre 1939",
+     "juin 1934"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La collectivisation soviétique contribue à la famine qui frappe l'Ukraine en 1932-1933.",
+    true
+   ],
+   [
+    "Le parti nazi tolère une opposition parlementaire après 1933.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-3": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La Seconde Guerre mondiale",
+  "video": "",
+  "cours": [
+   "La guerre commence en septembre 1939 avec l'invasion de la Pologne et devient mondiale en 1941.",
+   "C'est une guerre d'anéantissement, marquée par les massacres de civils et le génocide des Juifs et des Tsiganes.",
+   "En France, le régime de Vichy collabore tandis que la Résistance s'organise, notamment autour du général de Gaulle.",
+   "La guerre s'achève en 1945 en Europe le 8 mai et en Asie avec la capitulation japonaise signée le 2 septembre."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la Shoah ?",
+    "Le génocide d'environ six millions de Juifs par les nazis et leurs complices"
+   ],
+   [
+    "Qui unifie la Résistance dans le CNR en 1943 ?",
+    "Jean Moulin"
+   ],
+   [
+    "Que signifie l'opération Barbarossa ?",
+    "L'invasion de l'URSS par l'Allemagne en juin 1941"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'attaque de Pearl Harbor date de :",
+    [
+     "juin 1944",
+     "décembre 1941",
+     "juin 1940"
+    ],
+    1
+   ],
+   [
+    "Le débarquement de Normandie a lieu le :",
+    [
+     "6 juin 1944",
+     "8 mai 1945",
+     "18 juin 1940"
+    ],
+    0
+   ],
+   [
+    "La bataille de Stalingrad s'achève en :",
+    [
+     "1945",
+     "1941",
+     "1943"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le régime de Vichy participe à la déportation des Juifs de France.",
+    true
+   ],
+   [
+    "La première bombe atomique est lancée sur Berlin.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-4": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La fin de la guerre et les débuts d'un nouvel ordre mondial",
+  "video": "",
+  "cours": [
+   "En 1945, les Alliés cherchent à construire une paix durable et à juger les responsables de crimes.",
+   "La charte signée à San Francisco fonde l'ONU, dotée d'un Conseil de sécurité.",
+   "Le procès de Nuremberg définit et sanctionne notamment les crimes contre l'humanité.",
+   "Les accords de Bretton Woods (1944) organisent le système monétaire avec le FMI et la BIRD."
+  ],
+  "cartes": [
+   [
+    "Quels sont les membres permanents du Conseil de sécurité ?",
+    "États-Unis, URSS (puis Russie), Royaume-Uni, France, Chine"
+   ],
+   [
+    "Que se passe-t-il à Yalta en février 1945 ?",
+    "Roosevelt, Churchill et Staline préparent l'après-guerre"
+   ],
+   [
+    "Qu'est-ce que le GPRF ?",
+    "Le Gouvernement provisoire de la République française"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'ONU est fondée en :",
+    [
+     "1919",
+     "1945",
+     "1957"
+    ],
+    1
+   ],
+   [
+    "La Déclaration universelle des droits de l'homme date de :",
+    [
+     "1950",
+     "1948",
+     "1789"
+    ],
+    1
+   ],
+   [
+    "Les Françaises obtiennent le droit de vote par une ordonnance de :",
+    [
+     "1936",
+     "1958",
+     "1944"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La Sécurité sociale est créée en France en 1945.",
+    true
+   ],
+   [
+    "La Société des Nations succède à l'ONU.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-5": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La bipolarisation et l'émergence du tiers-monde",
+  "video": "",
+  "cours": [
+   "À partir de 1947, les États-Unis et l'URSS s'affrontent dans la guerre froide sans guerre directe entre eux.",
+   "Les crises de Berlin, de Corée et de Cuba montrent les risques de cet affrontement nucléaire.",
+   "La décolonisation fait naître de nombreux États en Asie puis en Afrique.",
+   "Le tiers-monde s'affirme à Bandung en 1955 et le non-alignement à Belgrade en 1961."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la doctrine Truman ?",
+    "L'endiguement du communisme, annoncé en 1947"
+   ],
+   [
+    "Qu'est-ce que le plan Marshall ?",
+    "Une aide américaine à la reconstruction de l'Europe"
+   ],
+   [
+    "Que désigne l'indépendance de l'Inde ?",
+    "La fin de la domination britannique en 1947, avec la partition Inde-Pakistan"
+   ]
+  ],
+  "qcm": [
+   [
+    "La crise des fusées de Cuba a lieu en :",
+    [
+     "1962",
+     "1973",
+     "1956"
+    ],
+    0
+   ],
+   [
+    "Le mur de Berlin est construit en :",
+    [
+     "1948",
+     "1953",
+     "1961"
+    ],
+    2
+   ],
+   [
+    "La conférence de Bandung se tient en :",
+    [
+     "1955",
+     "1968",
+     "1945"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'OTAN est créée en 1949.",
+    true
+   ],
+   [
+    "Le pacte de Varsovie est une alliance dirigée par les États-Unis.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-6": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La France, une nouvelle place dans le monde",
+  "video": "",
+  "cours": [
+   "La IVe République reconstruit le pays et s'engage dans la construction européenne, mais bute sur les guerres coloniales.",
+   "La guerre d'Algérie (1954-1962) provoque sa chute en 1958.",
+   "La Ve République renforce le pouvoir exécutif, et le président est élu au suffrage universel direct à partir de la réforme de 1962.",
+   "De Gaulle cherche l'indépendance nationale avec la dissuasion nucléaire et le retrait du commandement intégré de l'OTAN."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que les accords d'Évian ?",
+    "Les accords de mars 1962 mettant fin à la guerre d'Algérie"
+   ],
+   [
+    "Que marque Diên Biên Phu (1954) ?",
+    "La défaite française en Indochine"
+   ],
+   [
+    "Qu'est-ce que le traité de Rome (1957) ?",
+    "La création de la CEE (avec Euratom)"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Constitution de la Ve République est adoptée en :",
+    [
+     "1946",
+     "1958",
+     "1962"
+    ],
+    1
+   ],
+   [
+    "La France quitte le commandement intégré de l'OTAN en :",
+    [
+     "1966",
+     "2009",
+     "1949"
+    ],
+    0
+   ],
+   [
+    "La première bombe atomique française est testée en :",
+    [
+     "1945",
+     "1974",
+     "1960"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La France revient dans le commandement intégré de l'OTAN en 2009.",
+    true
+   ],
+   [
+    "En 1958, le président est directement élu au suffrage universel.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-7": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Les grands équilibres économiques et politiques (1970-1991)",
+  "video": "",
+  "cours": [
+   "Les chocs pétroliers de 1973 et 1979 mettent fin aux Trente Glorieuses.",
+   "Les politiques néolibérales, notamment de Thatcher et Reagan, réduisent le rôle économique de l'État.",
+   "La Chine s'ouvre sous Deng Xiaoping à partir de 1978, tandis que la révolution iranienne de 1979 installe une république islamique.",
+   "Les réformes de Gorbatchev précèdent la chute du mur en 1989 et la disparition de l'URSS en 1991."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la stagflation ?",
+    "La coexistence d'une faible croissance et d'une forte inflation"
+   ],
+   [
+    "Que signifient perestroïka et glasnost ?",
+    "Restructuration et transparence"
+   ],
+   [
+    "Quand l'URSS intervient-elle en Afghanistan ?",
+    "En 1979"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le premier choc pétrolier a lieu en :",
+    [
+     "1986",
+     "1973",
+     "1968"
+    ],
+    1
+   ],
+   [
+    "Le mur de Berlin tombe en :",
+    [
+     "1991",
+     "1989",
+     "1985"
+    ],
+    1
+   ],
+   [
+    "Qui lance les réformes économiques chinoises après Mao ?",
+    [
+     "Tchang Kaï-chek",
+     "Zhou Enlai",
+     "Deng Xiaoping"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'URSS disparaît en décembre 1991.",
+    true
+   ],
+   [
+    "Margaret Thatcher mène une politique de nationalisations massives.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-8": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La France de 1974 à 1988 : un tournant social, politique et culturel",
+  "video": "",
+  "cours": [
+   "La montée du chômage et la désindustrialisation transforment la société française.",
+   "La majorité passe à 18 ans en 1974 et la loi Veil autorise l'IVG en 1975.",
+   "En 1981, l'élection de François Mitterrand permet la première alternance de gauche de la Ve République.",
+   "La peine de mort est abolie en 1981 et la cohabitation apparaît en 1986."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la cohabitation ?",
+    "Un président et un Premier ministre de bords politiques opposés"
+   ],
+   [
+    "Qui porte l'abolition de la peine de mort ?",
+    "Robert Badinter"
+   ],
+   [
+    "Que prévoient les lois Defferre (1982) ?",
+    "La décentralisation"
+   ]
+  ],
+  "qcm": [
+   [
+    "La loi Veil date de :",
+    [
+     "1975",
+     "1967",
+     "1981"
+    ],
+    0
+   ],
+   [
+    "Qui est élu président en 1974 ?",
+    [
+     "Jacques Chirac",
+     "Georges Pompidou",
+     "Valéry Giscard d'Estaing"
+    ],
+    2
+   ],
+   [
+    "Qui est Premier ministre lors de la première cohabitation ?",
+    [
+     "Jacques Chirac",
+     "Pierre Mauroy",
+     "Laurent Fabius"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La cinquième semaine de congés payés est instaurée en 1982.",
+    true
+   ],
+   [
+    "La majorité civile est passée à 18 ans en 1981.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-9": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Nouveaux rapports de puissance et enjeux mondiaux depuis les années 1990",
+  "video": "",
+  "cours": [
+   "Après 1991, les États-Unis apparaissent comme la seule superpuissance, puis un monde plus multipolaire s'affirme.",
+   "Les génocides (Rwanda, 1994) et les guerres en ex-Yougoslavie interrogent l'action internationale.",
+   "Les attentats du 11 septembre 2001 ouvrent une période de lutte contre le terrorisme.",
+   "La montée de la Chine et des pays émergents, la crise de 2008 et les enjeux climatiques redessinent les rapports de force."
+  ],
+  "cartes": [
+   [
+    "Que sont les BRICS ?",
+    "Un groupe d'États émergents, au départ Brésil, Russie, Inde, Chine puis Afrique du Sud"
+   ],
+   [
+    "Qu'est-ce que la CPI ?",
+    "La Cour pénale internationale, qui juge des individus pour les crimes les plus graves"
+   ],
+   [
+    "Que se passe-t-il en 2022 en Europe ?",
+    "La Russie lance une invasion à grande échelle de l'Ukraine"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le génocide des Tutsi au Rwanda a lieu en :",
+    [
+     "2001",
+     "1994",
+     "1989"
+    ],
+    1
+   ],
+   [
+    "La Chine entre à l'OMC en :",
+    [
+     "2001",
+     "1989",
+     "2014"
+    ],
+    0
+   ],
+   [
+    "L'intervention américaine en Irak sans mandat explicite de l'ONU date de :",
+    [
+     "2011",
+     "1991",
+     "2003"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La guerre du Golfe de 1991 est autorisée par l'ONU.",
+    true
+   ],
+   [
+    "La crise financière de 2008 reste limitée aux États-Unis.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-10": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La construction européenne depuis les années 1990",
+  "video": "",
+  "cours": [
+   "Le traité de Maastricht (1992) crée l'Union européenne et prépare la monnaie unique.",
+   "L'UE s'élargit notamment vers l'est à partir de 2004.",
+   "Le traité de Lisbonne réforme les institutions après l'échec du traité constitutionnel rejeté en 2005 par la France et les Pays-Bas.",
+   "Le Brexit, effectif en 2020, est le premier retrait d'un État membre."
+  ],
+  "cartes": [
+   [
+    "Que met en place l'espace Schengen ?",
+    "La suppression des contrôles aux frontières intérieures"
+   ],
+   [
+    "Quand l'euro circule-t-il en pièces et billets ?",
+    "En 2002"
+   ],
+   [
+    "Combien d'États compte l'UE après le Brexit ?",
+    "27"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le traité de Maastricht est signé en :",
+    [
+     "1957",
+     "1992",
+     "2007"
+    ],
+    1
+   ],
+   [
+    "Combien d'États rejoignent l'UE en 2004 ?",
+    [
+     "15",
+     "10",
+     "3"
+    ],
+    1
+   ],
+   [
+    "Quel est le dernier État entré dans l'UE (2013) ?",
+    [
+     "La Serbie",
+     "La Norvège",
+     "La Croatie"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Parlement européen est élu au suffrage universel direct depuis 1979.",
+    true
+   ],
+   [
+    "Tous les États de l'UE utilisent l'euro.",
+    false
+   ]
+  ]
+ },
+ "Terminale-histoire-11": {
+  "niveau": "Terminale",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La République française depuis les années 1990",
+  "video": "",
+  "cours": [
+   "La Ve République évolue par des révisions constitutionnelles, comme le passage au quinquennat en 2000.",
+   "La loi sur la parité (2000) et celle sur le mariage pour les couples de même sexe (2013) élargissent l'égalité des droits.",
+   "La décentralisation se poursuit et la laïcité fait l'objet de débats et de lois, dont celle de 2004 sur les signes religieux à l'école.",
+   "La vie politique est marquée par les recompositions partisanes et l'abstention."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le quinquennat ?",
+    "Un mandat présidentiel de cinq ans"
+   ],
+   [
+    "Que permet la QPC ?",
+    "À un justiciable de contester la constitutionnalité d'une loi déjà en vigueur"
+   ],
+   [
+    "Qu'est-ce que le PACS (1999) ?",
+    "Un contrat civil d'union entre deux personnes"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le référendum sur le quinquennat a lieu en :",
+    [
+     "2000",
+     "2008",
+     "1992"
+    ],
+    0
+   ],
+   [
+    "La loi interdisant les signes religieux ostensibles à l'école publique date de :",
+    [
+     "1905",
+     "2015",
+     "2004"
+    ],
+    2
+   ],
+   [
+    "La QPC est issue de la révision de :",
+    [
+     "2008",
+     "2000",
+     "1962"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "En 2024, la liberté de recourir à l'IVG est inscrite dans la Constitution.",
+    true
+   ],
+   [
+    "Le mandat présidentiel est aujourd'hui de sept ans.",
+    false
+   ]
+  ]
+ }
+}

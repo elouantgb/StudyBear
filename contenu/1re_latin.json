@@ -1,0 +1,530 @@
+{
+ "1re-latin-1": {
+  "niveau": "1re",
+  "nom": "Latin",
+  "icone": "🏛️",
+  "titre": "Vivre dans la cité",
+  "video": "",
+  "cours": [
+   "À Rome, la res publica est la « chose publique », gouvernée sous la République par des magistrats, le Sénat et les assemblées.",
+   "Les consuls, élus pour un an et par deux, détiennent le pouvoir exécutif.",
+   "La société distingue citoyens, affranchis, pérégrins et esclaves.",
+   "Le forum est le cœur de la vie politique, judiciaire et économique."
+  ],
+  "cartes": [
+   [
+    "Que signifie SPQR ?",
+    "Senatus Populusque Romanus"
+   ],
+   [
+    "Combien de consuls chaque année ?",
+    "Deux"
+   ],
+   [
+    "Sens de civis ?",
+    "Le citoyen"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le cursus honorum est",
+    [
+     "un jeu du cirque",
+     "la carrière des magistratures",
+     "un repas"
+    ],
+    1
+   ],
+   [
+    "Un affranchi est",
+    [
+     "un ancien esclave",
+     "un sénateur de naissance",
+     "un étranger de passage"
+    ],
+    0
+   ],
+   [
+    "Les tribuns de la plèbe peuvent",
+    [
+     "nommer des empereurs",
+     "opposer leur veto",
+     "lever seuls les impôts"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La première magistrature du cursus est généralement la questure.",
+    true
+   ],
+   [
+    "Les femmes romaines votaient aux comices.",
+    false
+   ]
+  ]
+ },
+ "1re-latin-2": {
+  "niveau": "1re",
+  "nom": "Latin",
+  "icone": "⚡",
+  "titre": "Les dieux dans la cité",
+  "video": "",
+  "cours": [
+   "La religion romaine est civique : les rites assurent la paix avec les dieux (pax deorum).",
+   "Les prêtres et les augures jouent un rôle public.",
+   "Chaque foyer honore aussi les Lares et les Pénates.",
+   "Rome accueille des cultes étrangers, et le culte impérial se développe sous l'Empire."
+  ],
+  "cartes": [
+   [
+    "Équivalent romain de Zeus ?",
+    "Jupiter"
+   ],
+   [
+    "Que font les augures ?",
+    "Ils interprètent les signes, notamment le vol des oiseaux"
+   ],
+   [
+    "Divinités protectrices du foyer ?",
+    "Les Lares et les Pénates"
+   ]
+  ],
+  "qcm": [
+   [
+    "Minerve correspond à",
+    [
+     "Héra",
+     "Artémis",
+     "Athéna"
+    ],
+    2
+   ],
+   [
+    "Les Vestales entretiennent",
+    [
+     "le feu sacré",
+     "les aqueducs",
+     "les légions"
+    ],
+    0
+   ],
+   [
+    "Le pontifex maximus est",
+    [
+     "un général",
+     "un gladiateur",
+     "le chef des pontifes"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le respect exact du rite était essentiel.",
+    true
+   ],
+   [
+    "La religion romaine reposait sur un livre sacré unique.",
+    false
+   ]
+  ]
+ },
+ "1re-latin-3": {
+  "niveau": "1re",
+  "nom": "Latin",
+  "icone": "👩‍👩‍👦",
+  "titre": "Masculin, féminin",
+  "video": "",
+  "cours": [
+   "Le pater familias détient l'autorité sur la famille et la maisonnée.",
+   "La matrone est valorisée pour sa pudeur et la gestion de la maison.",
+   "Des figures comme Lucrèce ou Cornélie incarnent des modèles féminins.",
+   "La littérature présente aussi des femmes puissantes ou passionnées qui troublent les normes, comme Médée ou Didon."
+  ],
+  "cartes": [
+   [
+    "Sens de vir ?",
+    "L'homme (masculin)"
+   ],
+   [
+    "Sens de femina et mulier ?",
+    "La femme"
+   ],
+   [
+    "Reine abandonnée par Énée ?",
+    "Didon"
+   ]
+  ],
+  "qcm": [
+   [
+    "La virtus désigne d'abord",
+    [
+     "la beauté féminine",
+     "la richesse",
+     "les qualités de courage de l'homme"
+    ],
+    2
+   ],
+   [
+    "Cornélie est la mère",
+    [
+     "de Néron",
+     "des Gracques",
+     "de Romulus"
+    ],
+    1
+   ],
+   [
+    "Domina signifie",
+    [
+     "servante",
+     "prêtre",
+     "maîtresse de maison"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La femme romaine pouvait exercer le consulat.",
+    false
+   ],
+   [
+    "Le mot virtus vient de vir.",
+    true
+   ]
+  ]
+ },
+ "1re-latin-4": {
+  "niveau": "1re",
+  "nom": "Latin",
+  "icone": "🌊",
+  "titre": "Méditerranée : conflits, influences et échanges",
+  "video": "",
+  "cours": [
+   "Les Romains appellent la Méditerranée mare nostrum.",
+   "Les guerres puniques opposent Rome à Carthage entre 264 et 146 av. J.-C.",
+   "La conquête du monde grec s'accompagne d'une forte influence culturelle grecque.",
+   "Commerce, voyages et mythes, comme celui d'Énée, relient les rives."
+  ],
+  "cartes": [
+   [
+    "Que signifie mare nostrum ?",
+    "Notre mer"
+   ],
+   [
+    "Général carthaginois qui franchit les Alpes ?",
+    "Hannibal"
+   ],
+   [
+    "Année de destruction de Carthage ?",
+    "146 av. J.-C."
+   ]
+  ],
+  "qcm": [
+   [
+    "La bataille de Zama (202 av. J.-C.) est remportée par",
+    [
+     "Hannibal",
+     "Pyrrhus",
+     "Scipion"
+    ],
+    2
+   ],
+   [
+    "Horace écrit que la Grèce conquise",
+    [
+     "a disparu",
+     "a conquis son farouche vainqueur",
+     "a brûlé Rome"
+    ],
+    1
+   ],
+   [
+    "Énée fuit la ville de",
+    [
+     "Athènes",
+     "Sparte",
+     "Troie"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les Romains ont beaucoup emprunté à la culture grecque.",
+    true
+   ],
+   [
+    "La première guerre punique a lieu après la chute de Carthage.",
+    false
+   ]
+  ]
+ },
+ "1re-latin-5": {
+  "niveau": "1re",
+  "nom": "Latin",
+  "icone": "🔤",
+  "titre": "Les déclinaisons",
+  "video": "",
+  "cours": [
+   "Le latin marque la fonction des noms par des désinences.",
+   "Les six cas sont le nominatif, le vocatif, l'accusatif, le génitif, le datif et l'ablatif.",
+   "Il existe cinq déclinaisons, reconnaissables au génitif singulier.",
+   "Le genre peut être masculin, féminin ou neutre."
+  ],
+  "cartes": [
+   [
+    "Cas du sujet ?",
+    "Le nominatif"
+   ],
+   [
+    "Cas du complément du nom ?",
+    "Le génitif"
+   ],
+   [
+    "Accusatif singulier de rosa ?",
+    "Rosam"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le génitif singulier de dominus est",
+    [
+     "domino",
+     "domini",
+     "dominum"
+    ],
+    1
+   ],
+   [
+    "Le datif exprime surtout",
+    [
+     "l'attribution (COI)",
+     "le sujet",
+     "l'interpellation"
+    ],
+    0
+   ],
+   [
+    "Rex, regis appartient à la déclinaison",
+    [
+     "1re",
+     "2e",
+     "3e"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Au neutre, nominatif et accusatif sont identiques.",
+    true
+   ],
+   [
+    "L'ordre des mots indique seul la fonction en latin.",
+    false
+   ]
+  ]
+ },
+ "1re-latin-6": {
+  "niveau": "1re",
+  "nom": "Latin",
+  "icone": "⏱️",
+  "titre": "Le système verbal",
+  "video": "",
+  "cours": [
+   "Le verbe latin varie selon la personne, le temps, le mode et la voix.",
+   "L'infectum regroupe présent, imparfait et futur ; le perfectum parfait, plus-que-parfait et futur antérieur.",
+   "Les terminaisons personnelles actives sont généralement -o ou -m, -s, -t, -mus, -tis, -nt.",
+   "Les temps primitifs permettent de former toutes les conjugaisons."
+  ],
+  "cartes": [
+   [
+    "3e personne du pluriel du présent d'amare ?",
+    "Amant"
+   ],
+   [
+    "« Il était » en latin ?",
+    "Erat"
+   ],
+   [
+    "Infinitif présent de « être » ?",
+    "Esse"
+   ]
+  ],
+  "qcm": [
+   [
+    "Amabam signifie",
+    [
+     "j'aimerai",
+     "j'ai aimé",
+     "j'aimais"
+    ],
+    2
+   ],
+   [
+    "Amabo signifie",
+    [
+     "j'aimerai",
+     "j'aimais",
+     "aime"
+    ],
+    0
+   ],
+   [
+    "Le parfait de sum à la 1re personne est",
+    [
+     "fui",
+     "eram",
+     "ero"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La désinence -mus indique la première personne du pluriel.",
+    true
+   ],
+   [
+    "Amatur est une forme active.",
+    false
+   ]
+  ]
+ },
+ "1re-latin-7": {
+  "niveau": "1re",
+  "nom": "Latin",
+  "icone": "🔗",
+  "titre": "Syntaxe : infinitive et ablatif absolu",
+  "video": "",
+  "cours": [
+   "La proposition infinitive a son sujet à l'accusatif et son verbe à l'infinitif.",
+   "Elle suit souvent des verbes comme dire, savoir ou penser.",
+   "L'ablatif absolu associe un nom et un participe à l'ablatif, indépendamment du reste de la phrase.",
+   "Ut suivi du subjonctif peut exprimer le but ou la conséquence."
+  ],
+  "cartes": [
+   [
+    "Cas du sujet de l'infinitive ?",
+    "L'accusatif"
+   ],
+   [
+    "Traduire « urbe capta ».",
+    "La ville ayant été prise"
+   ],
+   [
+    "Sens de ut + subjonctif ?",
+    "Pour que, ou de sorte que"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « Dico Marcum venire », Marcum est",
+    [
+     "COI",
+     "sujet de l'infinitive",
+     "vocatif"
+    ],
+    1
+   ],
+   [
+    "L'ablatif absolu a souvent une valeur",
+    [
+     "d'apostrophe",
+     "de complément du nom",
+     "circonstancielle"
+    ],
+    2
+   ],
+   [
+    "« Ne » + subjonctif exprime notamment",
+    [
+     "la cause certaine",
+     "le lieu",
+     "la défense ou le but négatif"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'infinitive latine est introduite par « quod » obligatoirement.",
+    false
+   ],
+   [
+    "L'ablatif absolu peut exprimer le temps ou la cause.",
+    true
+   ]
+  ]
+ },
+ "1re-latin-8": {
+  "niveau": "1re",
+  "nom": "Latin",
+  "icone": "📜",
+  "titre": "Étymologie et héritage",
+  "video": "",
+  "cours": [
+   "De nombreux mots français viennent du latin, par évolution populaire ou emprunt savant.",
+   "Ces deux voies produisent des doublets comme « hôtel » et « hôpital ».",
+   "Des racines et préfixes latins aident à comprendre le vocabulaire.",
+   "Des expressions latines restent en usage en droit et dans la vie courante."
+  ],
+  "cartes": [
+   [
+    "Sens de aqua ?",
+    "L'eau"
+   ],
+   [
+    "Sens de « carpe diem » ?",
+    "Cueille le jour"
+   ],
+   [
+    "Latin à l'origine de « hôtel » et « hôpital » ?",
+    "Hospitalis"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Équestre » vient d'equus qui signifie",
+    [
+     "égal",
+     "eau",
+     "cheval"
+    ],
+    2
+   ],
+   [
+    "« A priori » signifie",
+    [
+     "à la fin",
+     "avant toute expérience ou examen",
+     "en secret"
+    ],
+    1
+   ],
+   [
+    "L'auteur de l'Énéide est",
+    [
+     "Cicéron",
+     "Virgile",
+     "César"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le français est une langue romane.",
+    true
+   ],
+   [
+    "« Frêle » et « fragile » ont des origines latines différentes.",
+    false
+   ]
+  ]
+ }
+}

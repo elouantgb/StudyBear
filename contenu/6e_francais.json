@@ -1,0 +1,857 @@
+{
+ "6e-francais-1": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Récits des origines : créer, recréer le monde",
+  "video": "",
+  "cours": [
+   "Les récits des origines cherchent à expliquer la naissance du monde, des êtres humains ou d'un phénomène naturel.",
+   "On les trouve dans de nombreuses cultures : mythes grecs, récits bibliques, récits mésopotamiens, africains ou amérindiens.",
+   "Au début, le monde est souvent présenté comme un chaos ou un vide que des forces ou des divinités organisent."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un mythe ?",
+    "Un récit ancien qui met en scène des dieux ou des héros pour expliquer le monde"
+   ],
+   [
+    "Dans la mythologie grecque, qui vole le feu aux dieux pour le donner aux hommes ?",
+    "Prométhée"
+   ],
+   [
+    "Comment appelle-t-on le désordre qui précède la création ?",
+    "Le chaos"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans la mythologie grecque, qui est le roi des dieux ?",
+    [
+     "Hadès",
+     "Zeus",
+     "Apollon"
+    ],
+    1
+   ],
+   [
+    "Quelle femme de la mythologie grecque ouvre une jarre d'où s'échappent les maux ?",
+    [
+     "Pénélope",
+     "Ariane",
+     "Pandore"
+    ],
+    2
+   ],
+   [
+    "Qu'est-ce qu'un récit étiologique ?",
+    [
+     "Un récit qui explique l'origine de quelque chose",
+     "Un récit qui raconte une enquête policière",
+     "Un journal intime"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les récits des origines n'existent que dans la Grèce antique.",
+    false
+   ],
+   [
+    "Un mythe peut expliquer un phénomène naturel.",
+    true
+   ]
+  ]
+ },
+ "6e-francais-2": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Chanter et enchanter le monde : la poésie",
+  "video": "",
+  "cours": [
+   "La poésie joue avec les sonorités, le rythme et les images pour faire voir le monde autrement.",
+   "Un poème en vers est souvent organisé en strophes, et les vers peuvent rimer entre eux.",
+   "La comparaison rapproche deux éléments avec un mot-outil (comme, tel), la métaphore le fait sans mot-outil.",
+   "La personnification prête des traits humains à un animal, un objet ou une idée."
+  ],
+  "cartes": [
+   [
+    "Comment appelle-t-on un groupe de vers séparé des autres par un blanc ?",
+    "Une strophe"
+   ],
+   [
+    "Combien de syllabes compte un alexandrin ?",
+    "Douze"
+   ],
+   [
+    "Que sont les rimes croisées ?",
+    "Des rimes qui alternent selon le schéma ABAB"
+   ]
+  ],
+  "qcm": [
+   [
+    "« La lune est une faucille » est :",
+    [
+     "une comparaison",
+     "une onomatopée",
+     "une métaphore"
+    ],
+    2
+   ],
+   [
+    "Comment nomme-t-on une strophe de quatre vers ?",
+    [
+     "Un quatrain",
+     "Un tercet",
+     "Un distique"
+    ],
+    0
+   ],
+   [
+    "La répétition d'un même son consonne s'appelle :",
+    [
+     "une assonance",
+     "une allitération",
+     "une personnification"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un poème doit obligatoirement rimer.",
+    false
+   ],
+   [
+    "« Le vent gémit » est une personnification.",
+    true
+   ]
+  ]
+ },
+ "6e-francais-3": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Ruses en action : le théâtre",
+  "video": "",
+  "cours": [
+   "Une pièce de théâtre est écrite pour être jouée : le texte comprend les répliques et les didascalies.",
+   "Les didascalies, souvent en italique, indiquent les gestes, le ton, les décors ; elles ne sont pas prononcées.",
+   "La ruse, le masque et le mensonge sont des ressorts fréquents de la comédie, qui cherche à faire rire.",
+   "On distingue le comique de mots, de gestes, de situation et de caractère."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une réplique ?",
+    "Les paroles qu'un personnage dit à un autre au cours du dialogue"
+   ],
+   [
+    "Qu'est-ce qu'un monologue ?",
+    "Un long discours d'un personnage qui parle seul"
+   ],
+   [
+    "Qu'est-ce qu'un aparté ?",
+    "Des paroles que le public entend mais que les autres personnages sont censés ne pas entendre"
+   ]
+  ],
+  "qcm": [
+   [
+    "À quoi servent les didascalies ?",
+    [
+     "À raconter la fin de la pièce",
+     "À donner des indications de jeu et de mise en scène",
+     "À présenter la biographie de l'auteur"
+    ],
+    1
+   ],
+   [
+    "Un coup de bâton qui fait rire relève du comique :",
+    [
+     "de mots",
+     "de caractère",
+     "de gestes"
+    ],
+    2
+   ],
+   [
+    "Les grandes parties d'une pièce de théâtre classique s'appellent :",
+    [
+     "les actes",
+     "les chapitres",
+     "les strophes"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les didascalies sont dites à voix haute par les acteurs.",
+    false
+   ],
+   [
+    "La comédie vise souvent à faire rire tout en critiquant des défauts.",
+    true
+   ]
+  ]
+ },
+ "6e-francais-4": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Partir à l'aventure",
+  "video": "",
+  "cours": [
+   "Le récit d'aventures entraîne un héros dans un voyage ou une quête pleine de dangers et de rebondissements.",
+   "Le schéma narratif comporte la situation initiale, l'élément perturbateur, les péripéties, la résolution et la situation finale.",
+   "Le suspense est créé par les dangers, les retournements de situation et les fins de chapitre qui laissent en attente."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une péripétie ?",
+    "Un événement qui fait avancer ou rebondir l'action"
+   ],
+   [
+    "Quel élément déclenche l'aventure dans le schéma narratif ?",
+    "L'élément perturbateur"
+   ],
+   [
+    "Qu'est-ce qu'un narrateur ?",
+    "La voix qui raconte l'histoire"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans le schéma narratif, que trouve-t-on au tout début ?",
+    [
+     "La résolution",
+     "La situation finale",
+     "La situation initiale"
+    ],
+    2
+   ],
+   [
+    "Un narrateur qui dit « je » et participe à l'histoire est :",
+    [
+     "un narrateur personnage",
+     "un narrateur extérieur",
+     "un lecteur"
+    ],
+    0
+   ],
+   [
+    "Quel temps sert souvent à raconter les actions principales d'un récit au passé ?",
+    [
+     "Le futur simple",
+     "Le passé simple",
+     "Le présent du conditionnel"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le narrateur et l'auteur sont toujours la même personne.",
+    false
+   ],
+   [
+    "La situation finale se trouve à la fin du récit.",
+    true
+   ]
+  ]
+ },
+ "6e-francais-5": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Rencontrer des monstres",
+  "video": "",
+  "cours": [
+   "Le monstre est un être hors norme qui mêle parfois l'humain et l'animal et provoque peur ou fascination.",
+   "Dans les mythes et les contes, le héros affronte le monstre par la force, mais souvent aussi par la ruse.",
+   "La rencontre avec le monstre interroge la différence : celui qui paraît monstrueux n'est pas toujours le plus cruel.",
+   "La description utilise des adjectifs, des comparaisons et des verbes expressifs pour faire imaginer la créature."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le Minotaure ?",
+    "Un monstre au corps d'homme et à la tête de taureau, enfermé dans le Labyrinthe"
+   ],
+   [
+    "Qu'est-ce qu'un Cyclope ?",
+    "Un géant qui n'a qu'un œil au milieu du front"
+   ],
+   [
+    "Quel héros tue la Méduse ?",
+    "Persée"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui tue le Minotaure ?",
+    [
+     "Thésée",
+     "Héraclès",
+     "Ulysse"
+    ],
+    0
+   ],
+   [
+    "Par quelle ruse Ulysse trompe-t-il le Cyclope Polyphème ?",
+    [
+     "Il se déguise en dieu",
+     "Il dit s'appeler « Personne »",
+     "Il lui offre un cheval de bois"
+    ],
+    1
+   ],
+   [
+    "Quelle créature mi-femme mi-oiseau charme les marins par son chant dans les mythes grecs ?",
+    [
+     "La Gorgone",
+     "Le centaure",
+     "La sirène"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La Méduse change en pierre ceux qui la regardent.",
+    true
+   ],
+   [
+    "Dans un récit, le monstre est toujours physiquement petit.",
+    false
+   ]
+  ]
+ },
+ "6e-francais-6": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Les classes grammaticales",
+  "video": "",
+  "cours": [
+   "Chaque mot appartient à une classe grammaticale : nom, déterminant, adjectif, pronom, verbe, adverbe, préposition, conjonction ou interjection.",
+   "Le nom, le déterminant, l'adjectif, le pronom et le verbe sont des mots variables.",
+   "L'adverbe, la préposition et la conjonction sont invariables.",
+   "Le pronom remplace souvent un nom ou un groupe nominal appelé antécédent ou référent."
+  ],
+  "cartes": [
+   [
+    "Quel est le rôle d'un déterminant ?",
+    "Il introduit un nom (le, une, mon, ces…)"
+   ],
+   [
+    "Quelle est la classe du mot « rapidement » ?",
+    "Un adverbe"
+   ],
+   [
+    "Citez les principales conjonctions de coordination.",
+    "Mais, ou, et, donc, or, ni, car"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « un grand arbre », « grand » est :",
+    [
+     "un adverbe",
+     "un verbe",
+     "un adjectif"
+    ],
+    2
+   ],
+   [
+    "Dans « Léa arrive, elle sourit », « elle » est :",
+    [
+     "un pronom",
+     "un déterminant",
+     "une préposition"
+    ],
+    0
+   ],
+   [
+    "Lequel de ces mots est une préposition ?",
+    [
+     "très",
+     "dans",
+     "mais"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un adverbe s'accorde en genre et en nombre.",
+    false
+   ],
+   [
+    "« Mon » est un déterminant possessif.",
+    true
+   ]
+  ]
+ },
+ "6e-francais-7": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Les fonctions dans la phrase",
+  "video": "",
+  "cours": [
+   "Le sujet commande l'accord du verbe ; on peut l'encadrer par « c'est… qui ».",
+   "Le COD complète le verbe directement, sans préposition, tandis que le COI est introduit par une préposition comme à ou de.",
+   "L'attribut du sujet se rapporte au sujet par un verbe comme être, sembler, devenir ou paraître.",
+   "Le complément circonstanciel précise le lieu, le temps, la manière ou la cause ; on peut souvent le déplacer ou le supprimer."
+  ],
+  "cartes": [
+   [
+    "Dans « Le chat mange une souris », quelle est la fonction de « une souris » ?",
+    "COD"
+   ],
+   [
+    "Dans « Paul parle à son voisin », quelle est la fonction de « à son voisin » ?",
+    "COI"
+   ],
+   [
+    "Dans « Le ciel est gris », quelle est la fonction de « gris » ?",
+    "Attribut du sujet"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « Demain, nous partirons », « demain » est :",
+    [
+     "un complément circonstanciel de temps",
+     "le sujet",
+     "un COD"
+    ],
+    0
+   ],
+   [
+    "Dans « Au loin chantent les oiseaux », le sujet est :",
+    [
+     "au loin",
+     "les oiseaux",
+     "chantent"
+    ],
+    1
+   ],
+   [
+    "Dans « Elle semble heureuse », « heureuse » est :",
+    [
+     "un COD",
+     "un complément circonstanciel",
+     "un attribut du sujet"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le sujet est toujours placé avant le verbe.",
+    false
+   ],
+   [
+    "Le COD se construit sans préposition.",
+    true
+   ]
+  ]
+ },
+ "6e-francais-8": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Phrase simple et phrase complexe",
+  "video": "",
+  "cours": [
+   "Une phrase simple contient un seul verbe conjugué, donc une seule proposition.",
+   "Une phrase complexe contient plusieurs verbes conjugués, donc plusieurs propositions.",
+   "Les propositions peuvent être juxtaposées (virgule, point-virgule, deux-points), coordonnées (mais, et, car…) ou subordonnées (qui, que, quand, parce que…)."
+  ],
+  "cartes": [
+   [
+    "Comment repère-t-on le nombre de propositions ?",
+    "En comptant les verbes conjugués"
+   ],
+   [
+    "Comment sont reliées des propositions juxtaposées ?",
+    "Par une virgule, un point-virgule ou deux-points"
+   ],
+   [
+    "Citez les quatre types de phrases.",
+    "Déclarative, interrogative, exclamative, injonctive"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Il pleut, je reste ici. » contient des propositions :",
+    [
+     "coordonnées",
+     "juxtaposées",
+     "subordonnées"
+    ],
+    1
+   ],
+   [
+    "« Je sors car il fait beau. » contient des propositions :",
+    [
+     "juxtaposées",
+     "sans lien",
+     "coordonnées"
+    ],
+    2
+   ],
+   [
+    "Laquelle est une phrase simple ?",
+    [
+     "Le chien de mon voisin aboie fort.",
+     "Je pense qu'il viendra.",
+     "Il chante et elle danse."
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une phrase simple est toujours très courte.",
+    false
+   ],
+   [
+    "Dans « Je crois que tu as raison », il y a deux verbes conjugués.",
+    true
+   ]
+  ]
+ },
+ "6e-francais-9": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Les accords dans la phrase",
+  "video": "",
+  "cours": [
+   "Dans le groupe nominal, le déterminant et l'adjectif s'accordent en genre et en nombre avec le nom.",
+   "Le verbe s'accorde en personne et en nombre avec son sujet, même si celui-ci est éloigné ou placé après.",
+   "L'attribut du sujet s'accorde avec le sujet.",
+   "Avec l'auxiliaire être, le participe passé s'accorde en général avec le sujet."
+  ],
+  "cartes": [
+   [
+    "Accorder : « des fleur… blanc… »",
+    "des fleurs blanches"
+   ],
+   [
+    "Compléter : « Les enfants de la voisine (jouer, présent) »",
+    "jouent"
+   ],
+   [
+    "Accorder : « Elles sont (parti) »",
+    "parties"
+   ]
+  ],
+  "qcm": [
+   [
+    "Choisissez la forme correcte.",
+    [
+     "Les élèves de la classe travaillent.",
+     "Les élèves de la classe travaille.",
+     "Les élèves de la classe travailles."
+    ],
+    0
+   ],
+   [
+    "« Tu (chanter) » au présent s'écrit :",
+    [
+     "chante",
+     "chantes",
+     "chantent"
+    ],
+    1
+   ],
+   [
+    "Choisissez l'accord correct.",
+    [
+     "des histoires amusants",
+     "des histoires amusante",
+     "des histoires amusantes"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'adjectif s'accorde avec le nom qu'il qualifie.",
+    true
+   ],
+   [
+    "Le verbe s'accorde toujours avec le mot placé juste avant lui.",
+    false
+   ]
+  ]
+ },
+ "6e-francais-10": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Le présent, l'impératif et le futur",
+  "video": "",
+  "cours": [
+   "Au présent, les verbes en -er prennent les terminaisons -e, -es, -e, -ons, -ez, -ent.",
+   "L'impératif sert à donner un ordre ou un conseil et ne se conjugue qu'à trois personnes, sans sujet exprimé.",
+   "Au futur simple, les terminaisons sont -ai, -as, -a, -ons, -ez, -ont.",
+   "Certains verbes fréquents changent de radical : être, avoir, aller, faire, venir, pouvoir, voir, vouloir."
+  ],
+  "cartes": [
+   [
+    "Conjuguer « faire » au présent avec « vous ».",
+    "vous faites"
+   ],
+   [
+    "Conjuguer « aller » au futur avec « je ».",
+    "j'irai"
+   ],
+   [
+    "Impératif de « être » à la 2e personne du singulier ?",
+    "sois"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Nous (prendre) » au présent :",
+    [
+     "prendons",
+     "prenons",
+     "prennons"
+    ],
+    1
+   ],
+   [
+    "« Ils (pouvoir) » au futur :",
+    [
+     "pouvront",
+     "pourons",
+     "pourront"
+    ],
+    2
+   ],
+   [
+    "Quelle phrase est à l'impératif ?",
+    [
+     "Range ta chambre.",
+     "Tu ranges ta chambre.",
+     "Tu rangeras ta chambre."
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Chante » à l'impératif singulier s'écrit sans s.",
+    true
+   ],
+   [
+    "« Vous disez » est correct au présent.",
+    false
+   ]
+  ]
+ },
+ "6e-francais-11": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Les temps du récit au passé",
+  "video": "",
+  "cours": [
+   "L'imparfait sert à décrire, à présenter des habitudes ou des actions en cours dans le passé.",
+   "Le passé simple raconte les actions principales et soudaines, surtout à l'écrit.",
+   "Le passé composé se forme avec l'auxiliaire être ou avoir au présent et le participe passé.",
+   "Le plus-que-parfait se forme avec l'auxiliaire à l'imparfait et exprime une action antérieure à une autre action passée."
+  ],
+  "cartes": [
+   [
+    "Terminaisons de l'imparfait ?",
+    "-ais, -ais, -ait, -ions, -iez, -aient"
+   ],
+   [
+    "« Elle (finir) » au passé composé ?",
+    "elle a fini"
+   ],
+   [
+    "« J'(avoir) mangé » au plus-que-parfait ?",
+    "j'avais mangé"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Il (être) » au passé simple :",
+    [
+     "il était",
+     "il a été",
+     "il fut"
+    ],
+    2
+   ],
+   [
+    "« Nous étions partis » est au :",
+    [
+     "plus-que-parfait",
+     "passé composé",
+     "passé simple"
+    ],
+    0
+   ],
+   [
+    "Dans « Il dormait quand le téléphone sonna », « sonna » est au :",
+    [
+     "imparfait",
+     "passé simple",
+     "futur"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le passé composé est un temps composé.",
+    true
+   ],
+   [
+    "L'imparfait se forme avec un auxiliaire.",
+    false
+   ]
+  ]
+ },
+ "6e-francais-12": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "La formation des mots",
+  "video": "",
+  "cours": [
+   "Un mot peut être formé d'un radical auquel on ajoute un préfixe (avant) ou un suffixe (après).",
+   "Les mots construits sur le même radical forment une famille de mots.",
+   "Beaucoup de mots français viennent du latin ou du grec.",
+   "Des synonymes ont des sens proches, des antonymes des sens contraires, des homonymes se prononcent ou s'écrivent de la même façon avec des sens différents."
+  ],
+  "cartes": [
+   [
+    "Dans « impossible », que signifie le préfixe « im- » ?",
+    "Il exprime le contraire"
+   ],
+   [
+    "Donner un antonyme de « généreux ».",
+    "avare"
+   ],
+   [
+    "Que signifie la racine grecque « bio » ?",
+    "La vie"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « maisonnette », « -ette » est :",
+    [
+     "un préfixe",
+     "un suffixe",
+     "un radical"
+    ],
+    1
+   ],
+   [
+    "Quel mot n'appartient pas à la famille de « terre » ?",
+    [
+     "terrain",
+     "enterrer",
+     "terminer"
+    ],
+    2
+   ],
+   [
+    "Un synonyme de « content » est :",
+    [
+     "joyeux",
+     "triste",
+     "lent"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un préfixe se place à la fin du mot.",
+    false
+   ],
+   [
+    "« Ver », « vert » et « verre » sont des homophones.",
+    true
+   ]
+  ]
+ },
+ "6e-francais-13": {
+  "niveau": "6e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Orthographe : les homophones grammaticaux",
+  "video": "",
+  "cours": [
+   "« a » est le verbe avoir (on peut dire « avait »), « à » est une préposition.",
+   "« et » relie des éléments, « est » est le verbe être (on peut dire « était »).",
+   "« son » est un déterminant possessif, « sont » est le verbe être (on peut dire « étaient »).",
+   "« on » est un pronom sujet (on peut dire « il »), « ont » est le verbe avoir (on peut dire « avaient »)."
+  ],
+  "cartes": [
+   [
+    "Comment savoir s'il faut écrire « a » ou « à » ?",
+    "On remplace par « avait » : si la phrase a un sens, on écrit « a »"
+   ],
+   [
+    "Compléter : « Ils … faim. » (on / ont)",
+    "ont"
+   ],
+   [
+    "Compléter : « Il range … cartable. » (son / sont)",
+    "son"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Elle … partie … la mer. »",
+    [
+     "et / a",
+     "est / a",
+     "est / à"
+    ],
+    2
+   ],
+   [
+    "« Les oiseaux … dans … nid. »",
+    [
+     "sont / son",
+     "son / sont",
+     "sont / sont"
+    ],
+    0
+   ],
+   [
+    "« Paul … Zoé … un vélo. »",
+    [
+     "est / on",
+     "et / ont",
+     "et / on"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Dans « Il a un chat », on écrit « a » sans accent.",
+    true
+   ],
+   [
+    "« On » peut être remplacé par « avaient ».",
+    false
+   ]
+  ]
+ }
+}

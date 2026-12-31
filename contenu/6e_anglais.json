@@ -1,0 +1,596 @@
+{
+ "6e-anglais-1": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Se présenter : greetings and « to be »",
+  "video": "",
+  "cours": [
+   "Pour saluer, on dit « Hello », « Hi » ou « Good morning ».",
+   "Le verbe « be » au présent se conjugue : I am, you are, he/she/it is, we are, you are, they are.",
+   "Pour dire son âge, on utilise « be » : I am eleven (years old).",
+   "La forme négative ajoute « not » (I am not) et la question inverse le sujet et le verbe (Are you…?)."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « Je m'appelle Tom » ?",
+    "My name is Tom"
+   ],
+   [
+    "Comment demander l'âge de quelqu'un ?",
+    "How old are you?"
+   ],
+   [
+    "Comment dit-on « D'où viens-tu ? »",
+    "Where are you from?"
+   ]
+  ],
+  "qcm": [
+   [
+    "« She ___ English. »",
+    [
+     "are",
+     "is",
+     "am"
+    ],
+    1
+   ],
+   [
+    "« They ___ my friends. »",
+    [
+     "is",
+     "am",
+     "are"
+    ],
+    2
+   ],
+   [
+    "Comment répondre à « How are you? »",
+    [
+     "I'm fine, thank you.",
+     "I'm eleven.",
+     "I'm from France."
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« I is happy » est correct.",
+    false
+   ],
+   [
+    "« You're » est la forme contractée de « you are ».",
+    true
+   ]
+  ]
+ },
+ "6e-anglais-2": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "La famille et « have got »",
+  "video": "",
+  "cours": [
+   "On parle de sa famille avec mother, father, sister, brother, grandparents, cousin.",
+   "« Have got » exprime la possession : I have got, he/she has got.",
+   "Les adjectifs possessifs sont my, your, his, her, its, our, your, their.",
+   "Le possesseur se marque aussi avec « 's » : Lucy's dog."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « J'ai un frère » ?",
+    "I have got a brother"
+   ],
+   [
+    "Traduire « her bike » (en parlant d'une fille).",
+    "son vélo (à elle)"
+   ],
+   [
+    "Que signifie « grandmother » ?",
+    "grand-mère"
+   ]
+  ],
+  "qcm": [
+   [
+    "« He ___ got two sisters. »",
+    [
+     "have",
+     "is",
+     "has"
+    ],
+    2
+   ],
+   [
+    "« This is Paul and ___ dog. »",
+    [
+     "his",
+     "her",
+     "their"
+    ],
+    0
+   ],
+   [
+    "Comment dit-on « le chat de Emma » ?",
+    [
+     "cat's Emma",
+     "Emma's cat",
+     "the Emma cat of"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Her » s'emploie pour un possesseur féminin.",
+    true
+   ],
+   [
+    "« They has got a house » est correct.",
+    false
+   ]
+  ]
+ },
+ "6e-anglais-3": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "L'école et l'heure",
+  "video": "",
+  "cours": [
+   "Les matières se disent Maths, English, French, History, Geography, Science, Art, Music et PE.",
+   "Les jours et les mois prennent toujours une majuscule en anglais.",
+   "Pour demander l'heure, on dit « What time is it? ».",
+   "« It's half past two » signifie 2 h 30 et « It's a quarter to three » 2 h 45."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « mercredi » ?",
+    "Wednesday"
+   ],
+   [
+    "Que signifie « PE » ?",
+    "Physical Education, l'EPS"
+   ],
+   [
+    "Comment dit-on 8 h 15 ?",
+    "It's a quarter past eight"
+   ]
+  ],
+  "qcm": [
+   [
+    "« It's ten o'clock » signifie :",
+    [
+     "Il est 2 heures.",
+     "Il est 10 heures.",
+     "Il est 10 h 30."
+    ],
+    1
+   ],
+   [
+    "« half past six » correspond à :",
+    [
+     "5 h 30",
+     "6 h 15",
+     "6 h 30"
+    ],
+    2
+   ],
+   [
+    "Que signifie « timetable » ?",
+    [
+     "emploi du temps",
+     "table de multiplication",
+     "montre"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "En anglais, « monday » s'écrit sans majuscule.",
+    false
+   ],
+   [
+    "« a ruler » désigne une règle pour mesurer.",
+    true
+   ]
+  ]
+ },
+ "6e-anglais-4": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Le présent simple : la vie quotidienne",
+  "video": "",
+  "cours": [
+   "Le présent simple exprime les habitudes et les goûts : I get up at seven.",
+   "À la 3e personne du singulier, on ajoute -s ou -es : he plays, she goes.",
+   "La négation se construit avec « don't » ou « doesn't » suivi de la base verbale.",
+   "Les questions commencent par « Do » ou « Does » : Does she like music?"
+  ],
+  "cartes": [
+   [
+    "Mettre à la 3e personne : « I watch TV » → He …",
+    "He watches TV"
+   ],
+   [
+    "Que signifie « I usually walk to school » ?",
+    "D'habitude, je vais à l'école à pied"
+   ],
+   [
+    "Où placer « always » avec un verbe ordinaire ?",
+    "Avant le verbe (I always eat breakfast)"
+   ]
+  ],
+  "qcm": [
+   [
+    "« My father ___ in a shop. »",
+    [
+     "work",
+     "working",
+     "works"
+    ],
+    2
+   ],
+   [
+    "« She ___ like fish. »",
+    [
+     "doesn't",
+     "don't",
+     "isn't"
+    ],
+    0
+   ],
+   [
+    "« ___ you play tennis? »",
+    [
+     "Does",
+     "Do",
+     "Are"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "On écrit « He doesn't plays ».",
+    false
+   ],
+   [
+    "« He studies » est la 3e personne de « study ».",
+    true
+   ]
+  ]
+ },
+ "6e-anglais-5": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Goûts et capacités : like et can",
+  "video": "",
+  "cours": [
+   "Après « like », « love » ou « hate », on emploie souvent un verbe en -ing : I like swimming.",
+   "« Can » exprime la capacité ou la permission et reste identique à toutes les personnes.",
+   "« Can » est suivi de la base verbale sans « to » : She can dance.",
+   "La négation est « cannot » ou « can't » et la question inverse : Can you…?"
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « Je sais nager » ?",
+    "I can swim"
+   ],
+   [
+    "Comment dit-on « J'adore lire » ?",
+    "I love reading"
+   ],
+   [
+    "Que signifie « Can I go out, please? »",
+    "Puis-je sortir, s'il vous plaît ?"
+   ]
+  ],
+  "qcm": [
+   [
+    "« He can ___ the guitar. »",
+    [
+     "play",
+     "plays",
+     "to play"
+    ],
+    0
+   ],
+   [
+    "« I like ___ football. »",
+    [
+     "plays",
+     "playing",
+     "played"
+    ],
+    1
+   ],
+   [
+    "La négation de « I can » est :",
+    [
+     "I don't can",
+     "I not can",
+     "I can't"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« She cans swim » est correct.",
+    false
+   ],
+   [
+    "« I hate getting up early » exprime ce qu'on n'aime pas.",
+    true
+   ]
+  ]
+ },
+ "6e-anglais-6": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "La maison et la ville : there is / there are",
+  "video": "",
+  "cours": [
+   "« There is » s'emploie devant un singulier et « there are » devant un pluriel.",
+   "Les prépositions de lieu principales sont in, on, under, behind, in front of, next to, between.",
+   "Pour les pièces : kitchen, bedroom, bathroom, living room, garden.",
+   "En ville, on trouve a library (bibliothèque), a bakery, a station, a park."
+  ],
+  "cartes": [
+   [
+    "Que signifie « under the bed » ?",
+    "sous le lit"
+   ],
+   [
+    "Que signifie « library » ?",
+    "bibliothèque"
+   ],
+   [
+    "Comment dire « Il y a deux chambres » ?",
+    "There are two bedrooms"
+   ]
+  ],
+  "qcm": [
+   [
+    "« There ___ a cat in the garden. »",
+    [
+     "are",
+     "have",
+     "is"
+    ],
+    2
+   ],
+   [
+    "« next to » signifie :",
+    [
+     "à côté de",
+     "derrière",
+     "entre"
+    ],
+    0
+   ],
+   [
+    "Où prépare-t-on les repas ?",
+    [
+     "in the bathroom",
+     "in the kitchen",
+     "in the bedroom"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« library » signifie « librairie ».",
+    false
+   ],
+   [
+    "« There are some books on the table » parle de plusieurs livres.",
+    true
+   ]
+  ]
+ },
+ "6e-anglais-7": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "En ce moment : le présent en be + -ing",
+  "video": "",
+  "cours": [
+   "Le présent en be + -ing décrit une action en train de se dérouler : I am reading.",
+   "Il se forme avec « be » au présent et le verbe terminé par -ing.",
+   "La négation ajoute « not » et la question inverse le sujet et « be ».",
+   "Les mots « now » et « look! » l'accompagnent souvent."
+  ],
+  "cartes": [
+   [
+    "Forme en -ing de « run » ?",
+    "running"
+   ],
+   [
+    "Forme en -ing de « write » ?",
+    "writing"
+   ],
+   [
+    "Traduire « What are you doing? »",
+    "Qu'est-ce que tu fais (en ce moment) ?"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Look! The boys ___ football. »",
+    [
+     "are playing",
+     "plays",
+     "is playing"
+    ],
+    0
+   ],
+   [
+    "« I ___ listening to music now. »",
+    [
+     "is",
+     "am",
+     "do"
+    ],
+    1
+   ],
+   [
+    "La forme en -ing de « swim » est :",
+    [
+     "swiming",
+     "swimmeing",
+     "swimming"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« She is sleep » est correct.",
+    false
+   ],
+   [
+    "« We aren't working » signifie que nous ne sommes pas en train de travailler.",
+    true
+   ]
+  ]
+ },
+ "6e-anglais-8": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "La nourriture, les quantités et le pluriel",
+  "video": "",
+  "cours": [
+   "On forme en général le pluriel en ajoutant -s, mais certains pluriels sont irréguliers : child → children.",
+   "Les noms indénombrables comme water ou bread n'ont pas de pluriel.",
+   "On emploie « some » dans les phrases affirmatives et « any » dans les négations et les questions.",
+   "« How much » s'emploie avec les indénombrables et « How many » avec les dénombrables au pluriel."
+  ],
+  "cartes": [
+   [
+    "Pluriel de « man » ?",
+    "men"
+   ],
+   [
+    "Que signifie « Would you like some juice? »",
+    "Voudrais-tu du jus de fruits ?"
+   ],
+   [
+    "Que signifie « bread » ?",
+    "pain"
+   ]
+  ],
+  "qcm": [
+   [
+    "« I haven't got ___ money. »",
+    [
+     "some",
+     "any",
+     "a"
+    ],
+    1
+   ],
+   [
+    "« How ___ apples do you want? »",
+    [
+     "much",
+     "old",
+     "many"
+    ],
+    2
+   ],
+   [
+    "Le pluriel de « tooth » est :",
+    [
+     "teeth",
+     "tooths",
+     "toothes"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« waters » est le pluriel habituel de l'eau à boire.",
+    false
+   ],
+   [
+    "« child » devient « children » au pluriel.",
+    true
+   ]
+  ]
+ },
+ "6e-anglais-9": {
+  "niveau": "6e",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Culture : le monde anglophone",
+  "video": "",
+  "cours": [
+   "Le Royaume-Uni réunit l'Angleterre, l'Écosse, le pays de Galles et l'Irlande du Nord.",
+   "Sa capitale est Londres, traversée par la Tamise.",
+   "L'anglais est aussi parlé aux États-Unis, au Canada, en Australie, en Irlande et dans bien d'autres pays.",
+   "Des fêtes comme Halloween, Christmas ou Thanksgiving (aux États-Unis) rythment l'année."
+  ],
+  "cartes": [
+   [
+    "Quelle est la capitale de l'Écosse ?",
+    "Édimbourg"
+   ],
+   [
+    "Quelle est la capitale des États-Unis ?",
+    "Washington"
+   ],
+   [
+    "Quelle fête a lieu le 31 octobre ?",
+    "Halloween"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel pays ne fait pas partie du Royaume-Uni ?",
+    [
+     "La république d'Irlande",
+     "L'Écosse",
+     "Le pays de Galles"
+    ],
+    0
+   ],
+   [
+    "Quelle célèbre horloge de Londres désigne-t-on souvent par le nom de sa cloche ?",
+    [
+     "Tower Bridge",
+     "Big Ben",
+     "Buckingham"
+    ],
+    1
+   ],
+   [
+    "Quelle est la capitale de l'Australie ?",
+    [
+     "Sydney",
+     "Melbourne",
+     "Canberra"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La Tamise traverse Londres.",
+    true
+   ],
+   [
+    "Thanksgiving est la fête nationale de l'Angleterre.",
+    false
+   ]
+  ]
+ }
+}

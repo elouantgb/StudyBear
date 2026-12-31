@@ -1,0 +1,596 @@
+{
+ "1re-emc-1": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "🤝",
+  "titre": "Solidarité et fraternité",
+  "video": "",
+  "cours": [
+   "La fraternité est, avec la liberté et l'égalité, l'un des termes de la devise de la République.",
+   "La solidarité s'exerce par la protection sociale, l'impôt et les associations.",
+   "En 2018, le Conseil constitutionnel a reconnu la fraternité comme principe à valeur constitutionnelle.",
+   "La cohésion sociale suppose de concilier diversité des individus et appartenance commune."
+  ],
+  "cartes": [
+   [
+    "Devise de la République ?",
+    "Liberté, Égalité, Fraternité"
+   ],
+   [
+    "Année de la reconnaissance constitutionnelle de la fraternité ?",
+    "2018"
+   ],
+   [
+    "Exemple de solidarité nationale ?",
+    "La Sécurité sociale"
+   ]
+  ],
+  "qcm": [
+   [
+    "La loi de 1901 encadre",
+    [
+     "les élections",
+     "les associations",
+     "les impôts locaux"
+    ],
+    1
+   ],
+   [
+    "Le bénévolat est un engagement",
+    [
+     "libre et non rémunéré",
+     "obligatoire et salarié",
+     "réservé aux élus"
+    ],
+    0
+   ],
+   [
+    "Qui contrôle la conformité des lois à la Constitution ?",
+    [
+     "Le Conseil constitutionnel",
+     "Le préfet",
+     "Le maire"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'impôt participe à la solidarité.",
+    true
+   ],
+   [
+    "La fraternité ne figure pas dans la devise.",
+    false
+   ]
+  ]
+ },
+ "1re-emc-2": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "L'égalité entre les femmes et les hommes",
+  "video": "",
+  "cours": [
+   "Le préambule de 1946 garantit à la femme des droits égaux à ceux de l'homme.",
+   "Les Françaises obtiennent le droit de vote en 1944 et votent en 1945.",
+   "Des lois ont fait progresser l'égalité, comme la loi Veil (1975) et les lois sur la parité.",
+   "Des écarts persistent dans les salaires, les tâches domestiques et les violences subies."
+  ],
+  "cartes": [
+   [
+    "Année du droit de vote des femmes ?",
+    "1944"
+   ],
+   [
+    "Loi dépénalisant l'IVG ?",
+    "La loi Veil (1975)"
+   ],
+   [
+    "Qu'est-ce que la parité ?",
+    "La représentation égale des deux sexes"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une femme peut ouvrir un compte bancaire sans l'accord de son mari depuis",
+    [
+     "1900",
+     "1965",
+     "2000"
+    ],
+    1
+   ],
+   [
+    "La liberté de recourir à l'IVG est inscrite dans la Constitution depuis",
+    [
+     "2024",
+     "1975",
+     "1958"
+    ],
+    0
+   ],
+   [
+    "Le numéro d'écoute pour les violences faites aux femmes est le",
+    [
+     "3919",
+     "15",
+     "112"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'égalité en droit garantit à elle seule l'égalité réelle.",
+    false
+   ],
+   [
+    "La loi interdit les discriminations salariales selon le sexe.",
+    true
+   ]
+  ]
+ },
+ "1re-emc-3": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "🚫",
+  "titre": "Discriminations et société inclusive",
+  "video": "",
+  "cours": [
+   "Une discrimination est un traitement défavorable fondé sur un critère interdit par la loi.",
+   "L'origine, le sexe, le handicap, l'âge, la religion ou l'orientation sexuelle font partie de ces critères.",
+   "Le Défenseur des droits peut être saisi gratuitement.",
+   "La loi de 2005 affirme le droit à la compensation du handicap et à l'accessibilité."
+  ],
+  "cartes": [
+   [
+    "Autorité que l'on peut saisir ?",
+    "Le Défenseur des droits"
+   ],
+   [
+    "Année de la grande loi sur le handicap ?",
+    "2005"
+   ],
+   [
+    "La discrimination à l'embauche est-elle un délit ?",
+    "Oui"
+   ]
+  ],
+  "qcm": [
+   [
+    "Refuser un emploi à cause de l'origine est",
+    [
+     "une discrimination punie par la loi",
+     "un droit de l'employeur",
+     "une simple impolitesse"
+    ],
+    0
+   ],
+   [
+    "Le testing sert à",
+    [
+     "noter les élèves",
+     "élire un député",
+     "mettre en évidence une discrimination"
+    ],
+    2
+   ],
+   [
+    "Une société inclusive cherche à",
+    [
+     "séparer les publics",
+     "uniformiser les personnes",
+     "permettre la participation de chacun"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La saisine du Défenseur des droits est payante.",
+    false
+   ],
+   [
+    "Le handicap est un critère de discrimination interdit.",
+    true
+   ]
+  ]
+ },
+ "1re-emc-4": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "✋",
+  "titre": "Racisme, antisémitisme et haines",
+  "video": "",
+  "cours": [
+   "Le racisme, l'antisémitisme, l'antitsiganisme, la xénophobie et la haine anti-LGBT portent atteinte à la dignité.",
+   "La loi Pleven de 1972 réprime la provocation à la haine raciale.",
+   "La loi Gayssot de 1990 sanctionne la contestation des crimes contre l'humanité jugés à Nuremberg.",
+   "Signaler les contenus haineux et éduquer à l'histoire contribuent à lutter contre ces haines."
+  ],
+  "cartes": [
+   [
+    "Loi contre le négationnisme de la Shoah ?",
+    "La loi Gayssot (1990)"
+   ],
+   [
+    "Plateforme de signalement des contenus illicites ?",
+    "Pharos"
+   ],
+   [
+    "Qu'est-ce que la xénophobie ?",
+    "L'hostilité envers les étrangers"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les propos racistes publics sont",
+    [
+     "un délit",
+     "une opinion protégée sans limite",
+     "autorisés en ligne"
+    ],
+    0
+   ],
+   [
+    "L'antitsiganisme vise",
+    [
+     "les touristes",
+     "les élus",
+     "les Roms et les Gens du voyage"
+    ],
+    2
+   ],
+   [
+    "La loi Pleven date de",
+    [
+     "1972",
+     "1905",
+     "2005"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un caractère raciste peut aggraver une infraction.",
+    true
+   ],
+   [
+    "La liberté d'expression autorise l'incitation à la haine.",
+    false
+   ]
+  ]
+ },
+ "1re-emc-5": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "🗳️",
+  "titre": "Le pluralisme",
+  "video": "",
+  "cours": [
+   "Le pluralisme reconnaît la diversité des opinions, des partis, des médias et des convictions.",
+   "La Constitution reconnaît le rôle des partis dans l'expression du suffrage.",
+   "La laïcité garantit la liberté de croire ou de ne pas croire.",
+   "Le débat démocratique suppose le respect des désaccords et le refus de la violence."
+  ],
+  "cartes": [
+   [
+    "Autorité qui veille au pluralisme audiovisuel ?",
+    "L'Arcom"
+   ],
+   [
+    "Article de la Constitution sur les partis ?",
+    "L'article 4"
+   ],
+   [
+    "Que garantit la laïcité ?",
+    "La liberté de conscience et la neutralité de l'État"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le pluralisme des médias permet",
+    [
+     "d'imposer une opinion unique",
+     "de supprimer les débats",
+     "d'accéder à des points de vue variés"
+    ],
+    2
+   ],
+   [
+    "Un fonctionnaire en service doit respecter",
+    [
+     "la promotion de sa religion",
+     "le soutien à un parti",
+     "la neutralité"
+    ],
+    2
+   ],
+   [
+    "Une démocratie comporte normalement",
+    [
+     "un parti unique",
+     "une presse officielle unique",
+     "une opposition libre"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le désaccord est incompatible avec la démocratie.",
+    false
+   ],
+   [
+    "Les partis concourent à l'expression du suffrage.",
+    true
+   ]
+  ]
+ },
+ "1re-emc-6": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "🏛️",
+  "titre": "Indivisibilité de la République et décentralisation",
+  "video": "",
+  "cours": [
+   "L'article 1er de la Constitution définit la France comme une République indivisible, laïque, démocratique et sociale.",
+   "La même loi s'applique en principe sur tout le territoire, avec des adaptations outre-mer et en Alsace-Moselle.",
+   "Les lois de décentralisation à partir de 1982 transfèrent des compétences aux collectivités.",
+   "La révision de 2003 affirme que l'organisation de la République est décentralisée."
+  ],
+  "cartes": [
+   [
+    "Les quatre adjectifs de l'article 1er ?",
+    "Indivisible, laïque, démocratique et sociale"
+   ],
+   [
+    "Trois niveaux de collectivités principaux ?",
+    "Commune, département, région"
+   ],
+   [
+    "Qui représente l'État dans le département ?",
+    "Le préfet"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les lycées relèvent pour leurs bâtiments de",
+    [
+     "la région",
+     "la commune",
+     "l'Union européenne"
+    ],
+    0
+   ],
+   [
+    "Les collèges relèvent du",
+    [
+     "préfet seul",
+     "département",
+     "Sénat"
+    ],
+    1
+   ],
+   [
+    "La première grande loi de décentralisation date de",
+    [
+     "1982",
+     "1958",
+     "2010"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le maire est élu par le conseil municipal.",
+    true
+   ],
+   [
+    "La décentralisation rend la France fédérale.",
+    false
+   ]
+  ]
+ },
+ "1re-emc-7": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "🪪",
+  "titre": "Nationalité et citoyenneté",
+  "video": "",
+  "cours": [
+   "La nationalité française s'acquiert par filiation, par la naissance et la résidence en France sous conditions, par mariage ou par naturalisation.",
+   "La citoyenneté donne des droits politiques comme le vote et l'éligibilité.",
+   "Les citoyens de l'UE peuvent voter aux élections municipales et européennes en France.",
+   "Les mémoires nationales peuvent rassembler mais aussi faire débat."
+  ],
+  "cartes": [
+   [
+    "Droit du sang : définition ?",
+    "La nationalité transmise par un parent"
+   ],
+   [
+    "Qu'est-ce que la naturalisation ?",
+    "L'obtention de la nationalité par décision de l'autorité publique"
+   ],
+   [
+    "Âge du droit de vote ?",
+    "18 ans"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un citoyen européen résidant en France peut voter aux",
+    [
+     "municipales",
+     "présidentielles",
+     "législatives"
+    ],
+    0
+   ],
+   [
+    "Le droit du sol concerne",
+    [
+     "la naissance sur le territoire",
+     "la propriété d'un terrain",
+     "le mariage des parents seul"
+    ],
+    0
+   ],
+   [
+    "Missak Manouchian est entré au Panthéon en",
+    [
+     "1945",
+     "1998",
+     "2024"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Tout résident étranger est citoyen français.",
+    false
+   ],
+   [
+    "La citoyenneté européenne complète la citoyenneté nationale.",
+    true
+   ]
+  ]
+ },
+ "1re-emc-8": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "🛡️",
+  "titre": "Défense et sécurité nationale",
+  "video": "",
+  "cours": [
+   "La défense protège le territoire, la population et les intérêts de la nation.",
+   "Le service national obligatoire a été suspendu à la fin des années 1990.",
+   "La Journée défense et citoyenneté concerne les jeunes Français.",
+   "Les menaces incluent le terrorisme, les cyberattaques et la désinformation, face auxquelles la France agit aussi avec ses alliés."
+  ],
+  "cartes": [
+   [
+    "Chef des armées en France ?",
+    "Le président de la République"
+   ],
+   [
+    "Que signifie JDC ?",
+    "Journée défense et citoyenneté"
+   ],
+   [
+    "Alliance militaire transatlantique ?",
+    "L'OTAN"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le recensement citoyen se fait à partir de",
+    [
+     "16 ans",
+     "12 ans",
+     "21 ans"
+    ],
+    0
+   ],
+   [
+    "La dissuasion française repose sur",
+    [
+     "les seules frontières",
+     "l'arme nucléaire",
+     "la neutralité"
+    ],
+    1
+   ],
+   [
+    "Une cyberattaque vise",
+    [
+     "uniquement des navires",
+     "les récoltes",
+     "des systèmes informatiques"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le service militaire obligatoire a été suspendu.",
+    true
+   ],
+   [
+    "La défense nationale ne concerne que les militaires.",
+    false
+   ]
+  ]
+ },
+ "1re-emc-9": {
+  "niveau": "1re",
+  "nom": "EMC",
+  "icone": "💻",
+  "titre": "La société numérique",
+  "video": "",
+  "cours": [
+   "Le numérique transforme l'information, le débat public et la vie privée.",
+   "Le RGPD, appliqué depuis 2018, protège les données personnelles dans l'Union européenne.",
+   "La CNIL veille en France au respect de ces droits.",
+   "Le cyberharcèlement est puni par la loi et l'esprit critique est nécessaire face aux fausses informations."
+  ],
+  "cartes": [
+   [
+    "Que signifie RGPD ?",
+    "Règlement général sur la protection des données"
+   ],
+   [
+    "Autorité française des données personnelles ?",
+    "La CNIL"
+   ],
+   [
+    "Numéro national contre le cyberharcèlement ?",
+    "3018"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le droit à l'effacement permet",
+    [
+     "d'effacer les lois",
+     "de demander la suppression de données",
+     "de supprimer un média"
+    ],
+    1
+   ],
+   [
+    "Un algorithme de recommandation peut",
+    [
+     "enfermer dans des contenus similaires",
+     "garantir la vérité",
+     "interdire la publicité"
+    ],
+    0
+   ],
+   [
+    "Face à une information douteuse, il faut d'abord",
+    [
+     "la partager",
+     "la commenter avec colère",
+     "vérifier la source"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le cyberharcèlement est un délit.",
+    true
+   ],
+   [
+    "Les données personnelles peuvent être utilisées sans aucune limite.",
+    false
+   ]
+  ]
+ }
+}

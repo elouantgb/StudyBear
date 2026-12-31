@@ -1,0 +1,461 @@
+{
+ "5e-geographie-1": {
+  "niveau": "5e",
+  "nom": "Géographie",
+  "icone": "👥",
+  "titre": "La croissance démographique",
+  "video": "",
+  "cours": [
+   "La population mondiale a dépassé 8 milliards d'habitants en 2022.",
+   "La croissance ralentit, mais reste forte dans de nombreux pays d'Afrique subsaharienne.",
+   "La transition démographique est le passage de fortes à faibles natalité et mortalité.",
+   "L'Inde et la Chine sont les deux pays les plus peuplés."
+  ],
+  "cartes": [
+   [
+    "Pays le plus peuplé depuis 2023",
+    "L'Inde"
+   ],
+   [
+    "Nombre d'enfants moyen par femme",
+    "L'indice de fécondité"
+   ],
+   [
+    "Naissances moins décès",
+    "L'accroissement naturel"
+   ]
+  ],
+  "qcm": [
+   [
+    "La population mondiale est d'environ :",
+    [
+     "5 milliards",
+     "12 milliards",
+     "8 milliards"
+    ],
+    2
+   ],
+   [
+    "Continent à la croissance la plus rapide :",
+    [
+     "l'Europe",
+     "l'Afrique",
+     "l'Amérique du Nord"
+    ],
+    1
+   ],
+   [
+    "Le vieillissement désigne :",
+    [
+     "la hausse de la part des personnes âgées",
+     "la baisse de l'espérance de vie",
+     "la hausse des naissances"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Au Japon, la population vieillit fortement.",
+    true
+   ],
+   [
+    "La natalité est élevée dans toute l'Europe.",
+    false
+   ]
+  ]
+ },
+ "5e-geographie-2": {
+  "niveau": "5e",
+  "nom": "Géographie",
+  "icone": "⚖️",
+  "titre": "Développement et inégalités",
+  "video": "",
+  "cours": [
+   "Le développement est l'amélioration des conditions de vie d'une population.",
+   "L'IDH, compris entre 0 et 1, combine espérance de vie, éducation et revenu.",
+   "Les inégalités existent entre pays et à l'intérieur de chaque pays.",
+   "Le développement durable répond aux besoins présents sans compromettre ceux des générations futures."
+  ],
+  "cartes": [
+   [
+    "Signification de IDH",
+    "Indice de développement humain"
+   ],
+   [
+    "Trois piliers du développement durable",
+    "Économie, social, environnement"
+   ],
+   [
+    "Habitat précaire des grandes villes",
+    "Les bidonvilles"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'IDH prend en compte :",
+    [
+     "santé, éducation et revenu",
+     "superficie et climat",
+     "armée et industrie"
+    ],
+    0
+   ],
+   [
+    "Un IDH proche de 1 indique :",
+    [
+     "une grande pauvreté",
+     "une forte population",
+     "un développement élevé"
+    ],
+    2
+   ],
+   [
+    "La pauvreté existe :",
+    [
+     "seulement en Afrique",
+     "dans tous les pays, à des degrés divers",
+     "seulement dans les campagnes"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La croissance économique ne supprime pas toujours les inégalités.",
+    true
+   ],
+   [
+    "L'IDH peut atteindre 100.",
+    false
+   ]
+  ]
+ },
+ "5e-geographie-3": {
+  "niveau": "5e",
+  "nom": "Géographie",
+  "icone": "💧",
+  "titre": "La ressource en eau",
+  "video": "",
+  "cours": [
+   "L'eau douce est très inégalement répartie et ne représente qu'une petite part de l'eau de la planète.",
+   "L'agriculture est le premier usage de l'eau douce dans le monde.",
+   "Le stress hydrique apparaît quand les besoins approchent ou dépassent la ressource disponible."
+  ],
+  "cartes": [
+   [
+    "Part approximative d'eau douce sur Terre",
+    "Environ 3 %"
+   ],
+   [
+    "Premier usage mondial de l'eau",
+    "L'agriculture (irrigation)"
+   ],
+   [
+    "Rendre l'eau de mer douce",
+    "Le dessalement"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel secteur consomme le plus d'eau douce ?",
+    [
+     "Les ménages",
+     "L'agriculture",
+     "Les loisirs"
+    ],
+    1
+   ],
+   [
+    "Une eau potable est :",
+    [
+     "buvable sans risque",
+     "salée",
+     "toujours en bouteille"
+    ],
+    0
+   ],
+   [
+    "Dans les régions sèches, on développe :",
+    [
+     "les fontaines",
+     "les rizières inondées",
+     "l'irrigation économe au goutte-à-goutte"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Des millions de personnes n'ont pas accès à une eau potable sûre.",
+    true
+   ],
+   [
+    "Toute l'eau douce est directement accessible dans les rivières.",
+    false
+   ]
+  ]
+ },
+ "5e-geographie-4": {
+  "niveau": "5e",
+  "nom": "Géographie",
+  "icone": "⚡",
+  "titre": "La ressource en énergie",
+  "video": "",
+  "cours": [
+   "Les énergies fossiles (pétrole, charbon, gaz) dominent encore la consommation mondiale.",
+   "Elles sont non renouvelables et émettent des gaz à effet de serre.",
+   "La transition énergétique développe les renouvelables et la sobriété."
+  ],
+  "cartes": [
+   [
+    "Trois énergies fossiles",
+    "Pétrole, charbon, gaz"
+   ],
+   [
+    "Énergie du vent",
+    "L'éolien"
+   ],
+   [
+    "Énergie tirée de la chaleur du sous-sol",
+    "La géothermie"
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est renouvelable ?",
+    [
+     "Le charbon",
+     "Le gaz naturel",
+     "Le solaire"
+    ],
+    2
+   ],
+   [
+    "La France produit surtout son électricité avec :",
+    [
+     "le charbon",
+     "le nucléaire",
+     "le pétrole"
+    ],
+    1
+   ],
+   [
+    "La sobriété énergétique consiste à :",
+    [
+     "consommer moins",
+     "extraire davantage",
+     "exporter le charbon"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'uranium est une ressource non renouvelable.",
+    true
+   ],
+   [
+    "Le pétrole se reforme en quelques années.",
+    false
+   ]
+  ]
+ },
+ "5e-geographie-5": {
+  "niveau": "5e",
+  "nom": "Géographie",
+  "icone": "🌾",
+  "titre": "Nourrir l'humanité",
+  "video": "",
+  "cours": [
+   "La production agricole a fortement augmenté, mais la faim persiste.",
+   "La sous-nutrition touche des centaines de millions de personnes.",
+   "La sécurité alimentaire suppose un accès suffisant à une nourriture saine.",
+   "L'agriculture doit produire en préservant les sols, l'eau et la biodiversité."
+  ],
+  "cartes": [
+   [
+    "Manque de calories",
+    "La sous-nutrition"
+   ],
+   [
+    "Carences en vitamines ou minéraux",
+    "La malnutrition"
+   ],
+   [
+    "Agriculture sans produits chimiques de synthèse",
+    "L'agriculture biologique"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une cause importante de la faim est :",
+    [
+     "la pauvreté",
+     "l'excès de récoltes partout",
+     "le manque d'habitants"
+    ],
+    0
+   ],
+   [
+    "L'agriculture intensive cherche :",
+    [
+     "à laisser les terres en friche",
+     "à supprimer les machines",
+     "de forts rendements"
+    ],
+    2
+   ],
+   [
+    "Le gaspillage alimentaire :",
+    [
+     "n'existe que dans les champs",
+     "existe à toutes les étapes, du champ à l'assiette",
+     "a disparu"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "On peut être en surpoids et mal nourri.",
+    true
+   ],
+   [
+    "La faim a disparu de la planète.",
+    false
+   ]
+  ]
+ },
+ "5e-geographie-6": {
+  "niveau": "5e",
+  "nom": "Géographie",
+  "icone": "🌡️",
+  "titre": "Le changement global et ses effets",
+  "video": "",
+  "cours": [
+   "Le changement climatique actuel est principalement dû aux activités humaines.",
+   "Il entraîne hausse des températures, montée du niveau des mers et événements extrêmes plus fréquents ou intenses.",
+   "Atténuer, c'est réduire les émissions ; s'adapter, c'est se préparer aux effets."
+  ],
+  "cartes": [
+   [
+    "Principal gaz à effet de serre émis par l'activité humaine",
+    "Le dioxyde de carbone (CO2)"
+   ],
+   [
+    "Groupe d'experts sur le climat",
+    "Le GIEC"
+   ],
+   [
+    "Réduire les émissions",
+    "L'atténuation"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel accord de 2015 vise à limiter le réchauffement ?",
+    [
+     "Le traité de Rome",
+     "L'accord de Paris",
+     "Le traité de Maastricht"
+    ],
+    1
+   ],
+   [
+    "La montée des mers menace surtout :",
+    [
+     "les littoraux bas et les petites îles",
+     "les sommets alpins",
+     "les déserts intérieurs"
+    ],
+    0
+   ],
+   [
+    "Construire une digue est une mesure :",
+    [
+     "d'atténuation",
+     "de dépollution",
+     "d'adaptation"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La fonte des glaciers continentaux fait monter la mer.",
+    true
+   ],
+   [
+    "Météo et climat désignent exactement la même chose.",
+    false
+   ]
+  ]
+ },
+ "5e-geographie-7": {
+  "niveau": "5e",
+  "nom": "Géographie",
+  "icone": "🚨",
+  "titre": "Prévenir les risques",
+  "video": "",
+  "cours": [
+   "Un risque naît de la rencontre entre un aléa et des enjeux exposés.",
+   "La vulnérabilité mesure la fragilité d'une société face à l'aléa.",
+   "La prévention passe par l'information, l'aménagement et l'alerte.",
+   "Les pays pauvres sont souvent les plus vulnérables."
+  ],
+  "cartes": [
+   [
+    "Phénomène dangereux possible",
+    "L'aléa"
+   ],
+   [
+    "Personnes et biens exposés",
+    "Les enjeux"
+   ],
+   [
+    "Plan de prévention en France",
+    "Le PPR (plan de prévention des risques)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un risque technologique ?",
+    [
+     "Un séisme",
+     "Un cyclone",
+     "Un accident dans une usine chimique"
+    ],
+    2
+   ],
+   [
+    "Un aléa dans un désert sans personne ni bien :",
+    [
+     "crée un risque maximal",
+     "crée très peu de risque",
+     "devient un risque technologique"
+    ],
+    1
+   ],
+   [
+    "Un tsunami est le plus souvent provoqué par :",
+    [
+     "un séisme sous-marin",
+     "une canicule",
+     "la marée"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "On peut réduire la vulnérabilité d'une population.",
+    true
+   ],
+   [
+    "Les pays riches ne connaissent aucun risque.",
+    false
+   ]
+  ]
+ }
+}

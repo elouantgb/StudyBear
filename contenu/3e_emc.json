@@ -1,0 +1,396 @@
+{
+ "3e-emc-1": {
+  "niveau": "3e",
+  "nom": "EMC",
+  "icone": "🇫🇷",
+  "titre": "La République et ses valeurs",
+  "video": "",
+  "cours": [
+   "La Constitution définit la France comme une République indivisible, laïque, démocratique et sociale.",
+   "La devise est « Liberté, Égalité, Fraternité ».",
+   "La Déclaration des droits de l'homme et du citoyen de 1789 fait partie du bloc de constitutionnalité."
+  ],
+  "cartes": [
+   [
+    "Année de la Constitution actuelle ?",
+    "1958"
+   ],
+   [
+    "Nommez deux symboles de la République.",
+    "Le drapeau tricolore et la Marseillaise"
+   ],
+   [
+    "Qui vérifie que les lois respectent la Constitution ?",
+    "Le Conseil constitutionnel"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'article 1er définit une République :",
+    [
+     "indivisible, laïque, démocratique et sociale",
+     "fédérale et religieuse",
+     "monarchique et libre"
+    ],
+    0
+   ],
+   [
+    "La Déclaration des droits de l'homme et du citoyen date de :",
+    [
+     "1848",
+     "1789",
+     "1958"
+    ],
+    1
+   ],
+   [
+    "La fête nationale a lieu le :",
+    [
+     "11 novembre",
+     "8 mai",
+     "14 juillet"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Marianne est une représentation de la République.",
+    true
+   ],
+   [
+    "La devise figure seulement sur les billets.",
+    false
+   ]
+  ]
+ },
+ "3e-emc-2": {
+  "niveau": "3e",
+  "nom": "EMC",
+  "icone": "🕊️",
+  "titre": "La laïcité et les libertés",
+  "video": "",
+  "cours": [
+   "La loi de 1905 sépare les Églises et l'État.",
+   "La laïcité garantit la liberté de croire ou de ne pas croire.",
+   "L'État est neutre ; les agents publics ne manifestent pas leurs convictions dans leur service.",
+   "Depuis 2004, les signes religieux ostensibles sont interdits aux élèves des écoles, collèges et lycées publics."
+  ],
+  "cartes": [
+   [
+    "Année de la loi de séparation ?",
+    "1905"
+   ],
+   [
+    "La laïcité interdit-elle de croire ?",
+    "Non, elle protège la liberté de conscience"
+   ],
+   [
+    "Année de la loi sur les signes religieux à l'école ?",
+    "2004"
+   ]
+  ],
+  "qcm": [
+   [
+    "La neutralité s'impose :",
+    [
+     "à tous les passants",
+     "aux agents du service public",
+     "aux touristes seulement"
+    ],
+    1
+   ],
+   [
+    "La liberté d'expression a des limites comme :",
+    [
+     "le désaccord politique",
+     "la critique d'un film",
+     "l'injure et la provocation à la haine"
+    ],
+    2
+   ],
+   [
+    "La Charte de la laïcité est affichée :",
+    [
+     "dans les écoles publiques",
+     "dans les supermarchés",
+     "dans les trains"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'État français a une religion officielle.",
+    false
+   ],
+   [
+    "Chacun est libre de changer de religion.",
+    true
+   ]
+  ]
+ },
+ "3e-emc-3": {
+  "niveau": "3e",
+  "nom": "EMC",
+  "icone": "🗳️",
+  "titre": "La démocratie et les institutions",
+  "video": "",
+  "cours": [
+   "Dans une démocratie, le peuple est souverain et vote au suffrage universel.",
+   "Le président et le gouvernement forment l'exécutif.",
+   "Le Parlement, composé de l'Assemblée nationale et du Sénat, vote les lois.",
+   "La justice est rendue par une autorité indépendante."
+  ],
+  "cartes": [
+   [
+    "Les deux chambres du Parlement ?",
+    "L'Assemblée nationale et le Sénat"
+   ],
+   [
+    "Qui nomme le Premier ministre ?",
+    "Le président de la République"
+   ],
+   [
+    "Âge minimal pour voter ?",
+    "18 ans"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les sénateurs sont élus :",
+    [
+     "par le président",
+     "par tirage au sort",
+     "au suffrage universel indirect"
+    ],
+    2
+   ],
+   [
+    "La séparation des pouvoirs distingue :",
+    [
+     "législatif, exécutif et judiciaire",
+     "mairie, école et armée",
+     "presse, radio et télévision"
+    ],
+    0
+   ],
+   [
+    "Une question directement posée aux électeurs est :",
+    [
+     "un décret",
+     "un référendum",
+     "un sondage officieux"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le vote est secret.",
+    true
+   ],
+   [
+    "Le Sénat est élu au suffrage direct.",
+    false
+   ]
+  ]
+ },
+ "3e-emc-4": {
+  "niveau": "3e",
+  "nom": "EMC",
+  "icone": "🛡️",
+  "titre": "La défense et la paix",
+  "video": "",
+  "cours": [
+   "La défense nationale protège le territoire, la population et les intérêts de la France.",
+   "Le président de la République est le chef des armées.",
+   "La Journée défense et citoyenneté est obligatoire pour les jeunes Français.",
+   "La France participe à l'ONU, à l'OTAN et à la défense européenne."
+  ],
+  "cartes": [
+   [
+    "Que signifie JDC ?",
+    "Journée défense et citoyenneté"
+   ],
+   [
+    "Âge du recensement citoyen ?",
+    "16 ans"
+   ],
+   [
+    "Qui est chef des armées ?",
+    "Le président de la République"
+   ]
+  ],
+  "qcm": [
+   [
+    "La France est membre permanent :",
+    [
+     "du Conseil de sécurité de l'ONU",
+     "du Commonwealth",
+     "de la Ligue arabe"
+    ],
+    0
+   ],
+   [
+    "Depuis la fin des années 1990, l'armée française est :",
+    [
+     "composée d'appelés obligatoires",
+     "professionnelle",
+     "supprimée"
+    ],
+    1
+   ],
+   [
+    "La cybersécurité relève aussi :",
+    [
+     "du seul sport",
+     "de la météo",
+     "de la défense"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les femmes peuvent s'engager dans l'armée.",
+    true
+   ],
+   [
+    "La Journée défense et citoyenneté est réservée aux garçons.",
+    false
+   ]
+  ]
+ },
+ "3e-emc-5": {
+  "niveau": "3e",
+  "nom": "EMC",
+  "icone": "📰",
+  "titre": "S'informer : médias et esprit critique",
+  "video": "",
+  "cours": [
+   "La liberté de la presse est protégée par la loi de 1881.",
+   "Vérifier une information, c'est identifier la source, la date et recouper avec d'autres sources.",
+   "Les algorithmes des réseaux sociaux peuvent enfermer dans une bulle de filtres."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une infox ?",
+    "Une fausse information"
+   ],
+   [
+    "Autorité qui régule l'audiovisuel et le numérique ?",
+    "L'Arcom"
+   ],
+   [
+    "Qu'est-ce que le pluralisme des médias ?",
+    "La diversité des opinions et des titres"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour vérifier une image, on peut :",
+    [
+     "faire une recherche inversée",
+     "la partager d'abord",
+     "compter les « j'aime »"
+    ],
+    0
+   ],
+   [
+    "Une théorie du complot :",
+    [
+     "repose sur des preuves vérifiées",
+     "est une loi",
+     "prétend révéler un plan secret sans preuve solide"
+    ],
+    2
+   ],
+   [
+    "L'année de la grande loi sur la liberté de la presse :",
+    [
+     "1958",
+     "1881",
+     "1905"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une information très partagée est forcément vraie.",
+    false
+   ],
+   [
+    "Des images peuvent être générées ou truquées par une intelligence artificielle.",
+    true
+   ]
+  ]
+ },
+ "3e-emc-6": {
+  "niveau": "3e",
+  "nom": "EMC",
+  "icone": "🤝",
+  "titre": "Engagement et responsabilité",
+  "video": "",
+  "cours": [
+   "Un citoyen peut s'engager dans une association, un parti, un syndicat ou comme bénévole.",
+   "À l'école, les délégués et le conseil de la vie collégienne permettent de participer.",
+   "La responsabilité pénale des mineurs tient compte de leur âge.",
+   "Le cyberharcèlement est un délit."
+  ],
+  "cartes": [
+   [
+    "Loi fondatrice sur les associations ?",
+    "La loi de 1901"
+   ],
+   [
+    "Numéro national contre le harcèlement scolaire ?",
+    "3018"
+   ],
+   [
+    "Que signifie CVC ?",
+    "Conseil de la vie collégienne"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un syndicat sert surtout à :",
+    [
+     "organiser les élections municipales",
+     "défendre les intérêts des travailleurs",
+     "rendre la justice"
+    ],
+    1
+   ],
+   [
+    "Participer à un cyberharcèlement en relayant des messages :",
+    [
+     "est toujours sans conséquence",
+     "est un droit",
+     "peut être puni"
+    ],
+    2
+   ],
+   [
+    "La solidarité correspond à la valeur de :",
+    [
+     "fraternité",
+     "propriété",
+     "concurrence"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un mineur peut être bénévole dans une association.",
+    true
+   ],
+   [
+    "Internet est une zone sans lois.",
+    false
+   ]
+  ]
+ }
+}

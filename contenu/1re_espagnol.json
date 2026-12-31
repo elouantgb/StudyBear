@@ -1,0 +1,596 @@
+{
+ "1re-espagnol-1": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "🪪",
+  "titre": "Identidades e intercambios",
+  "video": "",
+  "cours": [
+   "Este eje trata de las identidades, las lenguas, las migraciones y los contactos entre culturas.",
+   "Vocabulario útil: las raíces, el patrimonio, emigrar, la convivencia.",
+   "El verbo ser expresa la identidad y el origen; estar expresa el estado y la localización.",
+   "El pretérito perfecto se forma con haber y el participio: he viajado."
+  ],
+  "cartes": [
+   [
+    "« Les racines » en español ?",
+    "Las raíces"
+   ],
+   [
+    "« Je suis de Saumur » ?",
+    "Soy de Saumur"
+   ],
+   [
+    "Participio de « hacer » ?",
+    "Hecho"
+   ]
+  ],
+  "qcm": [
+   [
+    "Mi abuela ___ de Sevilla.",
+    [
+     "está",
+     "es",
+     "hay"
+    ],
+    1
+   ],
+   [
+    "Madrid ___ en el centro de España.",
+    [
+     "es",
+     "está",
+     "ser"
+    ],
+    1
+   ],
+   [
+    "El castellano es lengua cooficial junto con el catalán en",
+    [
+     "Cataluña",
+     "Andalucía",
+     "Castilla y León"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "En España hay varias lenguas cooficiales.",
+    true
+   ],
+   [
+    "Se dice « he hacido ».",
+    false
+   ]
+  ]
+ },
+ "1re-espagnol-2": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "🌈",
+  "titre": "Diversidad e inclusión",
+  "video": "",
+  "cours": [
+   "Este eje aborda la igualdad, los pueblos indígenas, el feminismo y la lucha contra la discriminación.",
+   "Vocabulario: los derechos, el género, rechazar, integrar.",
+   "Para expresar obligación: hay que, tener que, deber.",
+   "Para expresar un deseo: ojalá o quiero que, seguidos del subjuntivo."
+  ],
+  "cartes": [
+   [
+    "« Il faut » (impersonnel) ?",
+    "Hay que"
+   ],
+   [
+    "« Les droits » ?",
+    "Los derechos"
+   ],
+   [
+    "Subjuntivo de « ser » (yo) ?",
+    "Sea"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quiero que todos ___ los mismos derechos.",
+    [
+     "tienen",
+     "tendrán",
+     "tengan"
+    ],
+    2
+   ],
+   [
+    "___ respetar a los demás.",
+    [
+     "Hay de",
+     "Tiene a",
+     "Hay que"
+    ],
+    2
+   ],
+   [
+    "Rigoberta Menchú, premio Nobel de la Paz, es de",
+    [
+     "España",
+     "Guatemala",
+     "Chile"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Ojalá » va seguido del subjuntivo.",
+    true
+   ],
+   [
+    "El quechua es una lengua hablada solo en España.",
+    false
+   ]
+  ]
+ },
+ "1re-espagnol-3": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "🎨",
+  "titre": "Arte y poder",
+  "video": "",
+  "cours": [
+   "El arte puede servir al poder o denunciarlo.",
+   "Ejemplos: los retratos reales de Velázquez, Goya y los muralistas mexicanos.",
+   "Comparar: más... que, menos... que, tan... como.",
+   "Para describir un cuadro: en primer plano, al fondo, destaca."
+  ],
+  "cartes": [
+   [
+    "Pintor de « Las meninas » ?",
+    "Velázquez"
+   ],
+   [
+    "Pintor de « El tres de mayo » ?",
+    "Goya"
+   ],
+   [
+    "« Au premier plan » ?",
+    "En primer plano"
+   ]
+  ],
+  "qcm": [
+   [
+    "El Guernica fue pintado por",
+    [
+     "Dalí",
+     "Picasso",
+     "Miró"
+    ],
+    1
+   ],
+   [
+    "Diego Rivera es famoso por",
+    [
+     "sus murales",
+     "sus sinfonías",
+     "sus novelas"
+    ],
+    0
+   ],
+   [
+    "Este cuadro es ___ famoso como aquel.",
+    [
+     "tan",
+     "tanto",
+     "más"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "El Guernica denuncia un bombardeo de 1937.",
+    true
+   ],
+   [
+    "« Al fondo » significa au premier plan.",
+    false
+   ]
+  ]
+ },
+ "1re-espagnol-4": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "🔬",
+  "titre": "Innovaciones científicas y responsabilidad",
+  "video": "",
+  "cours": [
+   "Este eje trata del progreso técnico, la inteligencia artificial y sus riesgos.",
+   "Vocabulario: la investigación, el avance, la privacidad, las redes sociales.",
+   "El futuro simple expresa previsiones: tendremos, haremos, podrán.",
+   "La condición: si + presente, futuro o presente."
+  ],
+  "cartes": [
+   [
+    "« La recherche » ?",
+    "La investigación"
+   ],
+   [
+    "Futuro de « tener » (yo) ?",
+    "Tendré"
+   ],
+   [
+    "« Les réseaux sociaux » ?",
+    "Las redes sociales"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si estudias ciencias, ___ investigar.",
+    [
+     "podrías haber",
+     "podrás",
+     "pudiste"
+    ],
+    1
+   ],
+   [
+    "Futuro de « hacer » (nosotros) :",
+    [
+     "haremos",
+     "haceremos",
+     "hagamos"
+    ],
+    0
+   ],
+   [
+    "« Un avance » es",
+    [
+     "une avance bancaire uniquement",
+     "un retard",
+     "une avancée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Santiago Ramón y Cajal recibió el Nobel de Medicina en 1906.",
+    true
+   ],
+   [
+    "Se dice « si tendré tiempo, iré ».",
+    false
+   ]
+  ]
+ },
+ "1re-espagnol-5": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "🌿",
+  "titre": "El ser humano y la naturaleza",
+  "video": "",
+  "cours": [
+   "Este eje estudia el medio ambiente, el cambio climático, el agua y la biodiversidad.",
+   "Vocabulario: la deforestación, el reciclaje, el calentamiento global, las especies en peligro.",
+   "El imperativo da consejos: recicla, ahorra, cuida.",
+   "El gerundio con estar expresa la acción en curso: estamos contaminando."
+  ],
+  "cartes": [
+   [
+    "« Le réchauffement climatique » ?",
+    "El calentamiento global"
+   ],
+   [
+    "Imperativo (tú) de « cuidar » ?",
+    "Cuida"
+   ],
+   [
+    "Gerundio de « decir » ?",
+    "Diciendo"
+   ]
+  ],
+  "qcm": [
+   [
+    "El bosque amazónico está ___ rápidamente.",
+    [
+     "desaparecido por siempre ya",
+     "desaparecer",
+     "desapareciendo"
+    ],
+    2
+   ],
+   [
+    "Las islas Galápagos pertenecen a",
+    [
+     "Perú",
+     "Ecuador",
+     "México"
+    ],
+    1
+   ],
+   [
+    "Imperativo negativo (tú) de « contaminar » :",
+    [
+     "no contamines",
+     "no contamina",
+     "no contaminas"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Costa Rica es conocida por proteger su biodiversidad.",
+    true
+   ],
+   [
+    "El imperativo negativo usa el indicativo.",
+    false
+   ]
+  ]
+ },
+ "1re-espagnol-6": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "⛰️",
+  "titre": "El espacio andino",
+  "video": "",
+  "cours": [
+   "La cordillera de los Andes recorre el oeste de Sudamérica.",
+   "El eje andino abarca países como Perú, Bolivia, Ecuador, Colombia y Chile.",
+   "El Imperio inca tenía su capital en Cuzco.",
+   "Las culturas indígenas, como la quechua y la aimara, siguen vivas."
+  ],
+  "cartes": [
+   [
+    "Capital del Imperio inca ?",
+    "Cuzco"
+   ],
+   [
+    "Capital de Perú ?",
+    "Lima"
+   ],
+   [
+    "Ciudadela inca famosa ?",
+    "Machu Picchu"
+   ]
+  ],
+  "qcm": [
+   [
+    "El lago Titicaca está entre",
+    [
+     "Chile y Argentina",
+     "Ecuador y Colombia",
+     "Perú y Bolivia"
+    ],
+    2
+   ],
+   [
+    "El pico más alto de los Andes es",
+    [
+     "el Teide",
+     "el Aconcagua",
+     "el Everest"
+    ],
+    1
+   ],
+   [
+    "Los conquistadores del Imperio inca fueron dirigidos por",
+    [
+     "Francisco Pizarro",
+     "Hernán Cortés",
+     "Cristóbal Colón"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "El quechua es una lengua oficial en Perú.",
+    true
+   ],
+   [
+    "Los Andes están en el este del continente.",
+    false
+   ]
+  ]
+ },
+ "1re-espagnol-7": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "⏳",
+  "titre": "Gramática: los pasados",
+  "video": "",
+  "cours": [
+   "El pretérito indefinido narra acciones terminadas: llegué, comió.",
+   "El imperfecto describe y expresa costumbres: vivía, era.",
+   "Ser e ir tienen la misma forma en indefinido: fui, fuiste, fue.",
+   "El pluscuamperfecto expresa una acción anterior: había salido."
+  ],
+  "cartes": [
+   [
+    "Indefinido de « tener » (él) ?",
+    "Tuvo"
+   ],
+   [
+    "Imperfecto de « ir » (yo) ?",
+    "Iba"
+   ],
+   [
+    "Pluscuamperfecto de « comer » (yo) ?",
+    "Había comido"
+   ]
+  ],
+  "qcm": [
+   [
+    "De niño, yo ___ al campo cada verano.",
+    [
+     "fui ayer",
+     "iré",
+     "iba"
+    ],
+    2
+   ],
+   [
+    "Ayer ___ una carta.",
+    [
+     "escribía siempre",
+     "escribí",
+     "escribiré"
+    ],
+    1
+   ],
+   [
+    "Indefinido de « hacer » (él) :",
+    [
+     "hació",
+     "hacía",
+     "hizo"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "El imperfecto sirve para describir en el pasado.",
+    true
+   ],
+   [
+    "« Andé » es la forma correcta del indefinido de andar.",
+    false
+   ]
+  ]
+ },
+ "1re-espagnol-8": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "🧩",
+  "titre": "Gramática: subjuntivo y estilo indirecto",
+  "video": "",
+  "cours": [
+   "El presente de subjuntivo cambia la vocal: hablar da hable, comer da coma.",
+   "Se usa tras expresiones de voluntad, emoción, duda y tras cuando con sentido futuro.",
+   "En estilo indirecto en pasado, el presente pasa a imperfecto: dijo que estaba cansado.",
+   "Una orden indirecta usa el subjuntivo: me pide que venga."
+  ],
+  "cartes": [
+   [
+    "Subjuntivo de « venir » (yo) ?",
+    "Venga"
+   ],
+   [
+    "« Quand tu viendras » ?",
+    "Cuando vengas"
+   ],
+   [
+    "Estilo indirecto de « Dice: Ven » ?",
+    "Dice que venga"
+   ]
+  ],
+  "qcm": [
+   [
+    "Me alegro de que ___ aquí.",
+    [
+     "estás",
+     "estarás",
+     "estés"
+    ],
+    2
+   ],
+   [
+    "Cuando ___ mayor, viajaré.",
+    [
+     "seré",
+     "soy",
+     "sea"
+    ],
+    2
+   ],
+   [
+    "Dijo que ___ hambre.",
+    [
+     "tenía",
+     "tenga",
+     "tendrá tenido"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Dudo que venga » usa el subjuntivo.",
+    true
+   ],
+   [
+    "« Cuando vendrás » es correcto para expresar el futuro.",
+    false
+   ]
+  ]
+ },
+ "1re-espagnol-9": {
+  "niveau": "1re",
+  "nom": "Espagnol",
+  "icone": "🗨️",
+  "titre": "Expresar su opinión",
+  "video": "",
+  "cours": [
+   "Para opinar: en mi opinión, a mi parecer, considero que.",
+   "Conectores: además, sin embargo, por lo tanto, en cambio.",
+   "Gustar concuerda con lo que gusta: me gustan los museos.",
+   "Creer que va con indicativo, no creer que con subjuntivo."
+  ],
+  "cartes": [
+   [
+    "« Cependant » ?",
+    "Sin embargo"
+   ],
+   [
+    "« De plus » ?",
+    "Además"
+   ],
+   [
+    "« J'aime les films » ?",
+    "Me gustan las películas"
+   ]
+  ],
+  "qcm": [
+   [
+    "Me ___ mucho las canciones.",
+    [
+     "gusta",
+     "gustan",
+     "gusto"
+    ],
+    1
+   ],
+   [
+    "No creo que ___ verdad.",
+    [
+     "es",
+     "sea",
+     "será"
+    ],
+    1
+   ],
+   [
+    "« Por lo tanto » significa",
+    [
+     "en revanche",
+     "par conséquent",
+     "pourtant"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« En cambio » expresa un contraste.",
+    true
+   ],
+   [
+    "Se dice « yo gusto el fútbol » para « j'aime le football ».",
+    false
+   ]
+  ]
+ }
+}

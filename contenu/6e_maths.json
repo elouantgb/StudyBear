@@ -1,0 +1,925 @@
+{
+ "6e-maths-1": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🔢",
+  "titre": "Nombres entiers et décimaux",
+  "video": "",
+  "cours": [
+   "Un nombre décimal a une partie entière et une partie décimale.",
+   "Dans 34,57 : 5 est le chiffre des dixièmes, 7 celui des centièmes.",
+   "Pour comparer, on compare les parties entières, puis les dixièmes, les centièmes…"
+  ],
+  "cartes": [
+   [
+    "Chiffre des dixièmes de 8,42 ?",
+    "4"
+   ],
+   [
+    "Écrire 7/10 en décimal",
+    "0,7"
+   ],
+   [
+    "Lequel est le plus grand : 2,5 ou 2,45 ?",
+    "2,5"
+   ]
+  ],
+  "qcm": [
+   [
+    "3,4 × 10 = ?",
+    [
+     "3,40",
+     "34",
+     "340"
+    ],
+    1
+   ],
+   [
+    "Le plus petit nombre :",
+    [
+     "0,09",
+     "0,1",
+     "0,8"
+    ],
+    0
+   ],
+   [
+    "12,5 + 0,75 = ?",
+    [
+     "12,80",
+     "20",
+     "13,25"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "2,30 = 2,3",
+    true
+   ],
+   [
+    "1,12 est plus grand que 1,9.",
+    false
+   ]
+  ]
+ },
+ "6e-maths-2": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🍰",
+  "titre": "Les fractions",
+  "video": "",
+  "cours": [
+   "Dans 3/4, on partage l'unité en 4 parts égales et on en prend 3.",
+   "On ne change pas une fraction en multipliant numérateur et dénominateur par un même nombre non nul.",
+   "Au même dénominateur, on additionne les numérateurs."
+  ],
+  "cartes": [
+   [
+    "Comment s'appelle le nombre du bas ?",
+    "Le dénominateur"
+   ],
+   [
+    "1/2 en décimal ?",
+    "0,5"
+   ],
+   [
+    "2/7 + 3/7 ?",
+    "5/7"
+   ]
+  ],
+  "qcm": [
+   [
+    "Fraction égale à 1/3 :",
+    [
+     "2/6",
+     "3/1",
+     "1/6"
+    ],
+    0
+   ],
+   [
+    "3/4 de 20 = ?",
+    [
+     "12",
+     "15",
+     "16"
+    ],
+    1
+   ],
+   [
+    "Fraction supérieure à 1 :",
+    [
+     "4/5",
+     "5/5",
+     "7/5"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "5/5 = 1",
+    true
+   ],
+   [
+    "1/4 + 1/4 = 2/8",
+    false
+   ]
+  ]
+ },
+ "6e-maths-3": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "💯",
+  "titre": "Les pourcentages",
+  "video": "",
+  "cours": [
+   "p % signifie p pour 100.",
+   "50 % correspond à la moitié, 25 % au quart, 10 % au dixième.",
+   "Prendre 20 % d'un nombre, c'est le multiplier par 20/100."
+  ],
+  "cartes": [
+   [
+    "25 % sous forme de fraction ?",
+    "1/4"
+   ],
+   [
+    "10 % de 90 ?",
+    "9"
+   ],
+   [
+    "100 % d'une quantité ?",
+    "La quantité entière"
+   ]
+  ],
+  "qcm": [
+   [
+    "50 % de 48 = ?",
+    [
+     "12",
+     "24",
+     "50"
+    ],
+    1
+   ],
+   [
+    "20 % de 60 = ?",
+    [
+     "12",
+     "20",
+     "40"
+    ],
+    0
+   ],
+   [
+    "3/4 correspond à…",
+    [
+     "34 %",
+     "43 %",
+     "75 %"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "1 % de 200 vaut 2.",
+    true
+   ]
+  ]
+ },
+ "6e-maths-4": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🧩",
+  "titre": "Pensée algébrique",
+  "video": "",
+  "cours": [
+   "On peut chercher un nombre inconnu dans une égalité.",
+   "Si ? + 7 = 12, alors ? = 12 − 7 = 5.",
+   "Un motif qui grandit régulièrement se décrit par une règle."
+  ],
+  "cartes": [
+   [
+    "? + 8 = 20",
+    "12"
+   ],
+   [
+    "3 × ? = 21",
+    "7"
+   ],
+   [
+    "Suite 4, 7, 10… nombre suivant ?",
+    "13"
+   ]
+  ],
+  "qcm": [
+   [
+    "? − 6 = 9",
+    [
+     "3",
+     "15",
+     "54"
+    ],
+    1
+   ],
+   [
+    "Suite 2, 4, 8, 16…",
+    [
+     "32",
+     "18",
+     "24"
+    ],
+    0
+   ],
+   [
+    "? ÷ 5 = 6",
+    [
+     "11",
+     "1",
+     "30"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Si 2 × ? = 10, alors ? = 5.",
+    true
+   ]
+  ]
+ },
+ "6e-maths-5": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "📏",
+  "titre": "Longueurs et périmètres",
+  "video": "",
+  "cours": [
+   "1 m = 100 cm et 1 km = 1 000 m.",
+   "Le périmètre est la longueur du contour d'une figure.",
+   "Longueur d'un cercle : 2 × π × rayon."
+  ],
+  "cartes": [
+   [
+    "3,5 m en cm ?",
+    "350 cm"
+   ],
+   [
+    "Périmètre d'un carré de côté 6 ?",
+    "24"
+   ],
+   [
+    "Valeur approchée de π ?",
+    "3,14"
+   ]
+  ],
+  "qcm": [
+   [
+    "2 km = ?",
+    [
+     "200 m",
+     "2 000 m",
+     "20 000 m"
+    ],
+    1
+   ],
+   [
+    "Périmètre d'un rectangle 5 sur 3 :",
+    [
+     "16",
+     "15",
+     "8"
+    ],
+    0
+   ],
+   [
+    "45 mm = ?",
+    [
+     "45 cm",
+     "0,45 cm",
+     "4,5 cm"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le diamètre vaut deux rayons.",
+    true
+   ]
+  ]
+ },
+ "6e-maths-6": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🟦",
+  "titre": "Les aires",
+  "video": "",
+  "cours": [
+   "L'aire mesure une surface.",
+   "Rectangle : longueur × largeur. Carré : côté × côté.",
+   "1 m² = 10 000 cm²."
+  ],
+  "cartes": [
+   [
+    "Aire d'un carré de côté 5 cm ?",
+    "25 cm²"
+   ],
+   [
+    "Aire d'un rectangle 7 sur 4 ?",
+    "28"
+   ],
+   [
+    "1 m² en dm² ?",
+    "100 dm²"
+   ]
+  ],
+  "qcm": [
+   [
+    "Aire d'un rectangle 9 sur 2 :",
+    [
+     "11",
+     "18",
+     "22"
+    ],
+    1
+   ],
+   [
+    "Unité d'aire :",
+    [
+     "cm²",
+     "cm",
+     "cm³"
+    ],
+    0
+   ],
+   [
+    "1 m² = ?",
+    [
+     "100 cm²",
+     "1 000 cm²",
+     "10 000 cm²"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux figures de même périmètre ont toujours la même aire.",
+    false
+   ]
+  ]
+ },
+ "6e-maths-7": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🧊",
+  "titre": "Les volumes",
+  "video": "",
+  "cours": [
+   "Le volume mesure la place occupée par un solide.",
+   "Pavé droit : longueur × largeur × hauteur.",
+   "1 L = 1 dm³."
+  ],
+  "cartes": [
+   [
+    "Volume d'un cube d'arête 3 cm ?",
+    "27 cm³"
+   ],
+   [
+    "1 L en mL ?",
+    "1 000 mL"
+   ],
+   [
+    "1 dm³ en litres ?",
+    "1 L"
+   ]
+  ],
+  "qcm": [
+   [
+    "Volume d'un pavé 2 × 3 × 4 :",
+    [
+     "9",
+     "24",
+     "12"
+    ],
+    1
+   ],
+   [
+    "Unité de volume :",
+    [
+     "cm³",
+     "cm²",
+     "cm"
+    ],
+    0
+   ],
+   [
+    "50 cL = ?",
+    [
+     "5 L",
+     "0,05 L",
+     "0,5 L"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "1 m³ = 1 000 L",
+    true
+   ]
+  ]
+ },
+ "6e-maths-8": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "⏱️",
+  "titre": "Repérage dans le temps et durées",
+  "video": "",
+  "cours": [
+   "1 h = 60 min et 1 min = 60 s.",
+   "Une durée se calcule entre un instant de début et un instant de fin.",
+   "Attention : 1,5 h signifie 1 h 30 min."
+  ],
+  "cartes": [
+   [
+    "2 h en minutes ?",
+    "120 min"
+   ],
+   [
+    "0,25 h ?",
+    "15 min"
+   ],
+   [
+    "De 9 h 45 à 10 h 20 ?",
+    "35 min"
+   ]
+  ],
+  "qcm": [
+   [
+    "90 s = ?",
+    [
+     "1 min 30 s",
+     "1 min 50 s",
+     "9 min"
+    ],
+    0
+   ],
+   [
+    "De 14 h 10 à 15 h 00 :",
+    [
+     "90 min",
+     "50 min",
+     "40 min"
+    ],
+    1
+   ],
+   [
+    "1,5 h = ?",
+    [
+     "1 h 05",
+     "1 h 50",
+     "1 h 30"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un jour compte 1 440 minutes.",
+    true
+   ]
+  ]
+ },
+ "6e-maths-9": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "📐",
+  "titre": "Cercle, médiatrice et angles",
+  "video": "",
+  "cours": [
+   "Les points d'un cercle sont tous à la même distance du centre.",
+   "La médiatrice d'un segment le coupe perpendiculairement en son milieu.",
+   "La bissectrice partage un angle en deux angles égaux."
+  ],
+  "cartes": [
+   [
+    "Mesure d'un angle droit ?",
+    "90°"
+   ],
+   [
+    "Un angle aigu mesure…",
+    "Moins de 90°"
+   ],
+   [
+    "Un point de la médiatrice de [AB] est…",
+    "À égale distance de A et de B"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un angle de 120° est…",
+    [
+     "aigu",
+     "obtus",
+     "droit"
+    ],
+    1
+   ],
+   [
+    "Un angle plat mesure :",
+    [
+     "180°",
+     "90°",
+     "360°"
+    ],
+    0
+   ],
+   [
+    "La bissectrice de 70° donne :",
+    [
+     "70°",
+     "140°",
+     "35°"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un rayon relie le centre à un point du cercle.",
+    true
+   ]
+  ]
+ },
+ "6e-maths-10": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🔺",
+  "titre": "Triangles",
+  "video": "",
+  "cours": [
+   "La somme des angles d'un triangle vaut 180°.",
+   "Un triangle isocèle a deux côtés égaux ; un équilatéral en a trois.",
+   "Un triangle rectangle a un angle droit."
+  ],
+  "cartes": [
+   [
+    "Somme des angles d'un triangle ?",
+    "180°"
+   ],
+   [
+    "Angles d'un triangle équilatéral ?",
+    "60° chacun"
+   ],
+   [
+    "Triangle avec deux côtés égaux ?",
+    "Isocèle"
+   ]
+  ],
+  "qcm": [
+   [
+    "Angles 50° et 60°. Le troisième :",
+    [
+     "70°",
+     "80°",
+     "110°"
+    ],
+    0
+   ],
+   [
+    "Triangle avec un angle de 90° :",
+    [
+     "isocèle",
+     "rectangle",
+     "équilatéral"
+    ],
+    1
+   ],
+   [
+    "Périmètre d'un équilatéral de côté 4 :",
+    [
+     "8",
+     "16",
+     "12"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un triangle peut avoir deux angles droits.",
+    false
+   ]
+  ]
+ },
+ "6e-maths-11": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🦋",
+  "titre": "La symétrie axiale",
+  "video": "",
+  "cours": [
+   "Deux figures sont symétriques si elles se superposent en pliant le long de l'axe.",
+   "L'axe est la médiatrice du segment joignant un point à son symétrique.",
+   "La symétrie conserve les longueurs, les angles et les aires."
+  ],
+  "cartes": [
+   [
+    "Combien d'axes de symétrie a un carré ?",
+    "4"
+   ],
+   [
+    "Et un rectangle non carré ?",
+    "2"
+   ],
+   [
+    "Symétrique d'un point situé sur l'axe ?",
+    "Le point lui-même"
+   ]
+  ],
+  "qcm": [
+   [
+    "La symétrie axiale conserve…",
+    [
+     "les longueurs",
+     "la position",
+     "l'orientation"
+    ],
+    0
+   ],
+   [
+    "Axes d'un triangle équilatéral :",
+    [
+     "1",
+     "3",
+     "6"
+    ],
+    1
+   ],
+   [
+    "Un cercle possède…",
+    [
+     "1 axe",
+     "4 axes",
+     "une infinité d'axes"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les diagonales d'un rectangle non carré sont ses axes de symétrie.",
+    false
+   ]
+  ]
+ },
+ "6e-maths-12": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🎲",
+  "titre": "La vision dans l'espace",
+  "video": "",
+  "cours": [
+   "Un cube a 6 faces, 12 arêtes et 8 sommets.",
+   "Un patron est un dessin qui, plié, forme le solide.",
+   "Un même solide peut être vu différemment de face, de côté ou du dessus."
+  ],
+  "cartes": [
+   [
+    "Nombre de faces d'un cube ?",
+    "6"
+   ],
+   [
+    "Nombre de sommets d'un pavé droit ?",
+    "8"
+   ],
+   [
+    "Forme des faces d'un pavé droit ?",
+    "Des rectangles"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un cube a combien d'arêtes ?",
+    [
+     "8",
+     "12",
+     "6"
+    ],
+    1
+   ],
+   [
+    "Faces d'un cube :",
+    [
+     "carrés",
+     "triangles",
+     "cercles"
+    ],
+    0
+   ],
+   [
+    "Solide qui roule en tous sens :",
+    [
+     "cube",
+     "cylindre",
+     "boule"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un patron de cube compte 6 carrés.",
+    true
+   ]
+  ]
+ },
+ "6e-maths-13": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "📊",
+  "titre": "Données et probabilités",
+  "video": "",
+  "cours": [
+   "Un tableau ou un graphique permet d'organiser des données.",
+   "Une probabilité est comprise entre 0 et 1.",
+   "Avec des issues équiprobables : cas favorables ÷ cas possibles."
+  ],
+  "cartes": [
+   [
+    "Probabilité de « pile » ?",
+    "1/2"
+   ],
+   [
+    "Probabilité d'un événement impossible ?",
+    "0"
+   ],
+   [
+    "Probabilité d'obtenir 6 avec un dé équilibré ?",
+    "1/6"
+   ]
+  ],
+  "qcm": [
+   [
+    "Obtenir un nombre pair avec un dé :",
+    [
+     "1/6",
+     "1/2",
+     "1/3"
+    ],
+    1
+   ],
+   [
+    "Un événement certain a pour probabilité :",
+    [
+     "1",
+     "0",
+     "100"
+    ],
+    0
+   ],
+   [
+    "2 billes rouges, 3 bleues. P(rouge) :",
+    [
+     "2/3",
+     "1/2",
+     "2/5"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une probabilité peut valoir 1,5.",
+    false
+   ]
+  ]
+ },
+ "6e-maths-14": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "⚖️",
+  "titre": "La proportionnalité",
+  "video": "",
+  "cours": [
+   "Deux grandeurs sont proportionnelles si l'on passe de l'une à l'autre en multipliant par un même nombre.",
+   "On peut passer par la valeur d'une unité.",
+   "Exemple : 3 cahiers coûtent 6 €, donc 1 cahier coûte 2 €."
+  ],
+  "cartes": [
+   [
+    "4 stylos valent 8 €. Prix de 6 ?",
+    "12 €"
+   ],
+   [
+    "2 kg coûtent 5 €. Et 4 kg ?",
+    "10 €"
+   ],
+   [
+    "60 km en 1 h à vitesse constante. En 30 min ?",
+    "30 km"
+   ]
+  ],
+  "qcm": [
+   [
+    "5 pains coûtent 5,50 €. Un pain :",
+    [
+     "1 €",
+     "1,10 €",
+     "1,50 €"
+    ],
+    1
+   ],
+   [
+    "Pour 4 personnes 200 g. Pour 6 :",
+    [
+     "300 g",
+     "250 g",
+     "400 g"
+    ],
+    0
+   ],
+   [
+    "La taille et l'âge sont…",
+    [
+     "proportionnels",
+     "toujours égaux",
+     "non proportionnels"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le périmètre d'un carré est proportionnel à son côté.",
+    true
+   ]
+  ]
+ },
+ "6e-maths-15": {
+  "niveau": "6e",
+  "nom": "Maths",
+  "icone": "🤖",
+  "titre": "Initiation à la pensée informatique",
+  "video": "",
+  "cours": [
+   "Un algorithme est une suite d'instructions précises.",
+   "Une boucle répète des instructions.",
+   "Une condition permet de choisir selon une situation."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un algorithme ?",
+    "Une suite d'instructions"
+   ],
+   [
+    "À quoi sert une boucle ?",
+    "À répéter"
+   ],
+   [
+    "Combien de côtés : répéter 4 fois « avancer, tourner de 90° » ?",
+    "4 (un carré)"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Si… alors… » est :",
+    [
+     "une condition",
+     "une boucle",
+     "une variable"
+    ],
+    0
+   ],
+   [
+    "Répéter 3 fois « ajouter 2 » à 0 :",
+    [
+     "5",
+     "6",
+     "8"
+    ],
+    1
+   ],
+   [
+    "Pour un triangle équilatéral, répéter :",
+    [
+     "4 fois",
+     "6 fois",
+     "3 fois"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'ordre des instructions peut changer le résultat.",
+    true
+   ]
+  ]
+ }
+}

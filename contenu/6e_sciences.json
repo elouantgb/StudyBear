@@ -1,0 +1,859 @@
+{
+ "6e-sciences-1": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Les états de la matière",
+  "video": "",
+  "cours": [
+   "La matière existe principalement sous trois états : solide, liquide et gazeux.",
+   "Un solide a une forme propre, un liquide prend la forme du récipient, un gaz occupe tout l'espace disponible.",
+   "La fusion, la solidification, la vaporisation et la liquéfaction sont des changements d'état ; la masse se conserve.",
+   "À la pression atmosphérique normale, l'eau pure gèle à 0 °C et bout à 100 °C."
+  ],
+  "cartes": [
+   [
+    "Comment appelle-t-on le passage de solide à liquide ?",
+    "La fusion"
+   ],
+   [
+    "Comment appelle-t-on le passage de gaz à liquide ?",
+    "La liquéfaction"
+   ],
+   [
+    "Avec quel instrument mesure-t-on une masse ?",
+    "Une balance"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le passage de liquide à solide est :",
+    [
+     "la fusion",
+     "la solidification",
+     "la vaporisation"
+    ],
+    1
+   ],
+   [
+    "Quand de l'eau gèle, sa masse :",
+    [
+     "disparaît",
+     "double",
+     "reste la même"
+    ],
+    2
+   ],
+   [
+    "La surface libre d'un liquide au repos est :",
+    [
+     "plane et horizontale",
+     "verticale",
+     "toujours bombée en dôme"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'eau occupe plus de volume sous forme de glace que sous forme liquide.",
+    true
+   ],
+   [
+    "Un gaz a une forme propre.",
+    false
+   ]
+  ]
+ },
+ "6e-sciences-2": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Mélanges et constitution de la matière",
+  "video": "",
+  "cours": [
+   "Un mélange contient plusieurs constituants ; il est homogène si on ne les distingue pas à l'œil, hétérogène sinon.",
+   "Quand on dissout du sel dans l'eau, l'eau est le solvant et le sel le soluté.",
+   "La filtration et la décantation séparent des solides d'un liquide, l'évaporation permet de récupérer un solide dissous.",
+   "La masse se conserve lors d'une dissolution."
+  ],
+  "cartes": [
+   [
+    "Comment appelle-t-on un mélange où l'on voit plusieurs constituants ?",
+    "Un mélange hétérogène"
+   ],
+   [
+    "Comment récupérer le sel d'une eau salée ?",
+    "Par évaporation de l'eau"
+   ],
+   [
+    "Qu'est-ce qu'une solution saturée ?",
+    "Une solution qui ne peut plus dissoudre de soluté"
+   ]
+  ],
+  "qcm": [
+   [
+    "100 g d'eau et 10 g de sel dissous donnent une masse de :",
+    [
+     "100 g",
+     "90 g",
+     "110 g"
+    ],
+    2
+   ],
+   [
+    "L'eau salée limpide est un mélange :",
+    [
+     "homogène",
+     "hétérogène",
+     "qui ne contient que de l'eau"
+    ],
+    0
+   ],
+   [
+    "Pour séparer du sable et de l'eau, on peut utiliser :",
+    [
+     "un aimant",
+     "la filtration",
+     "la dissolution"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le sel disparaît complètement quand il se dissout.",
+    false
+   ],
+   [
+    "L'huile et l'eau forment un mélange hétérogène.",
+    true
+   ]
+  ]
+ },
+ "6e-sciences-3": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Les mouvements",
+  "video": "",
+  "cours": [
+   "Pour décrire un mouvement, il faut choisir un observateur ou un objet de référence.",
+   "La trajectoire est la ligne suivie par un point : rectiligne (droite), circulaire (cercle) ou curviligne (courbe).",
+   "La vitesse s'exprime par exemple en m/s ou en km/h.",
+   "Un mouvement est uniforme si la vitesse est constante, accéléré si elle augmente, ralenti si elle diminue."
+  ],
+  "cartes": [
+   [
+    "Quelle est la trajectoire d'un point d'une grande roue ?",
+    "Circulaire"
+   ],
+   [
+    "Comment calcule-t-on une vitesse moyenne ?",
+    "Distance parcourue divisée par la durée"
+   ],
+   [
+    "Un passager assis dans un train est-il en mouvement par rapport au quai ?",
+    "Oui, si le train roule"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un cycliste parcourt 30 km en 2 h. Sa vitesse moyenne est :",
+    [
+     "60 km/h",
+     "15 km/h",
+     "32 km/h"
+    ],
+    1
+   ],
+   [
+    "Une trajectoire en ligne droite est dite :",
+    [
+     "circulaire",
+     "uniforme",
+     "rectiligne"
+    ],
+    2
+   ],
+   [
+    "Un train qui freine a un mouvement :",
+    [
+     "ralenti",
+     "accéléré",
+     "uniforme"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mouvement dépend de l'observateur choisi.",
+    true
+   ],
+   [
+    "Un mouvement uniforme a une vitesse qui augmente.",
+    false
+   ]
+  ]
+ },
+ "6e-sciences-4": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "L'énergie",
+  "video": "",
+  "cours": [
+   "L'énergie est nécessaire pour se déplacer, chauffer, éclairer ou faire fonctionner un appareil.",
+   "Elle existe sous différentes formes et peut être convertie : une lampe transforme l'énergie électrique en lumière et en chaleur.",
+   "Les sources renouvelables sont le Soleil, le vent, l'eau, la biomasse et la géothermie.",
+   "Le charbon, le pétrole, le gaz naturel et l'uranium sont des ressources non renouvelables."
+  ],
+  "cartes": [
+   [
+    "Quelle source d'énergie utilise une éolienne ?",
+    "Le vent"
+   ],
+   [
+    "Quel appareil transforme la lumière du Soleil en électricité ?",
+    "Le panneau photovoltaïque"
+   ],
+   [
+    "Comment appelle-t-on l'énergie d'un objet en mouvement ?",
+    "L'énergie cinétique"
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est une énergie non renouvelable ?",
+    [
+     "Le vent",
+     "Le Soleil",
+     "Le pétrole"
+    ],
+    2
+   ],
+   [
+    "Un radiateur électrique convertit l'énergie électrique surtout en :",
+    [
+     "chaleur",
+     "énergie nucléaire",
+     "pétrole"
+    ],
+    0
+   ],
+   [
+    "Quel geste économise l'énergie ?",
+    [
+     "Laisser la télévision en veille",
+     "Éteindre la lumière en sortant",
+     "Ouvrir la fenêtre en chauffant"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le gaz naturel est une source renouvelable.",
+    false
+   ],
+   [
+    "Les aliments apportent de l'énergie au corps.",
+    true
+   ]
+  ]
+ },
+ "6e-sciences-5": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Signal et information",
+  "video": "",
+  "cours": [
+   "Une information peut être transmise par un signal sonore, lumineux ou radio.",
+   "Un son est produit par une vibration et a besoin d'un milieu matériel pour se propager.",
+   "Les ordinateurs codent les informations en binaire, avec des 0 et des 1.",
+   "Les informations circulent dans des réseaux, par câbles, fibres optiques ou ondes."
+  ],
+  "cartes": [
+   [
+    "Quels deux chiffres utilise le codage binaire ?",
+    "0 et 1"
+   ],
+   [
+    "Le son se propage-t-il dans le vide ?",
+    "Non"
+   ],
+   [
+    "Que transporte une fibre optique ?",
+    "Des signaux lumineux"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un signal lumineux ?",
+    [
+     "Le feu tricolore",
+     "La sonnette",
+     "La sirène"
+    ],
+    0
+   ],
+   [
+    "Qu'est-ce qu'Internet ?",
+    [
+     "Un logiciel de dessin",
+     "Un réseau mondial de réseaux informatiques",
+     "Un type d'écran"
+    ],
+    1
+   ],
+   [
+    "Le Wi-Fi transmet les informations grâce à :",
+    [
+     "des tuyaux d'air",
+     "des câbles uniquement",
+     "des ondes radio"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La lumière peut se propager dans le vide.",
+    true
+   ],
+   [
+    "Un son peut se propager dans le vide spatial.",
+    false
+   ]
+  ]
+ },
+ "6e-sciences-6": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "La diversité du vivant et son classement",
+  "video": "",
+  "cours": [
+   "Les êtres vivants sont formés d'une ou plusieurs cellules, l'unité du vivant.",
+   "On les classe selon les caractères qu'ils possèdent en commun, ce qui traduit des liens de parenté.",
+   "Des êtres vivants d'une même espèce peuvent se reproduire entre eux et avoir une descendance fertile.",
+   "Les fossiles montrent que les espèces ont changé au cours des temps géologiques."
+  ],
+  "cartes": [
+   [
+    "Quel est l'instrument pour observer des cellules ?",
+    "Le microscope"
+   ],
+   [
+    "Qu'est-ce qu'un vertébré ?",
+    "Un animal qui a des vertèbres"
+   ],
+   [
+    "Qu'est-ce qu'un fossile ?",
+    "Un reste ou une trace d'être vivant conservé dans les roches"
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien de pattes a un insecte adulte ?",
+    [
+     "8",
+     "10",
+     "6"
+    ],
+    2
+   ],
+   [
+    "La chauve-souris est :",
+    [
+     "un mammifère",
+     "un oiseau",
+     "un insecte"
+    ],
+    0
+   ],
+   [
+    "Un être vivant formé d'une seule cellule est :",
+    [
+     "pluricellulaire",
+     "unicellulaire",
+     "minéral"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La baleine est un poisson.",
+    false
+   ],
+   [
+    "L'être humain est un animal vertébré.",
+    true
+   ]
+  ]
+ },
+ "6e-sciences-7": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Alimentation et nutrition",
+  "video": "",
+  "cours": [
+   "Les êtres vivants ont besoin de matière et d'énergie pour grandir et fonctionner.",
+   "Les végétaux chlorophylliens fabriquent leur matière avec de l'eau, des sels minéraux, du dioxyde de carbone et la lumière.",
+   "Les animaux se nourrissent d'autres êtres vivants.",
+   "Chez l'être humain, les besoins varient avec l'âge et l'activité, et une alimentation variée est nécessaire."
+  ],
+  "cartes": [
+   [
+    "Comment s'appelle le processus par lequel les plantes fabriquent leur matière grâce à la lumière ?",
+    "La photosynthèse"
+   ],
+   [
+    "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+    "Le dioxyde de carbone"
+   ],
+   [
+    "Comment les aliments sont-ils transformés dans le corps ?",
+    "Par la digestion"
+   ]
+  ],
+  "qcm": [
+   [
+    "Par où la plante absorbe-t-elle surtout l'eau ?",
+    [
+     "Les racines",
+     "Les fleurs",
+     "Les fruits"
+    ],
+    0
+   ],
+   [
+    "Quel aliment est le plus riche en calcium ?",
+    [
+     "Le sucre",
+     "Le fromage",
+     "L'huile"
+    ],
+    1
+   ],
+   [
+    "Quelle boisson est indispensable ?",
+    [
+     "Le soda",
+     "Le sirop",
+     "L'eau"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les plantes vertes mangent de la terre pour grandir.",
+    false
+   ],
+   [
+    "Un sportif a en général des besoins en énergie plus élevés.",
+    true
+   ]
+  ]
+ },
+ "6e-sciences-8": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Reproduction et cycle de vie",
+  "video": "",
+  "cours": [
+   "La vie d'un être vivant passe par la naissance, la croissance, l'âge adulte, la reproduction et la mort.",
+   "La reproduction sexuée fait intervenir un gamète mâle et un gamète femelle, dont l'union est la fécondation.",
+   "Chez la plante à fleurs, la pollinisation précède la fécondation, puis la fleur donne un fruit contenant des graines.",
+   "Certains animaux, comme la grenouille ou le papillon, subissent une métamorphose."
+  ],
+  "cartes": [
+   [
+    "Comment s'appelle la transformation d'un têtard en grenouille ?",
+    "La métamorphose"
+   ],
+   [
+    "Que devient la fleur après la fécondation ?",
+    "Un fruit contenant des graines"
+   ],
+   [
+    "À quelle période l'être humain devient-il capable de se reproduire ?",
+    "À la puberté"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qu'est-ce qu'un animal ovipare ?",
+    [
+     "Un animal qui allaite toujours",
+     "Un animal qui pond des œufs",
+     "Un animal qui mange des plantes"
+    ],
+    1
+   ],
+   [
+    "La chenille devient un papillon en passant par :",
+    [
+     "le têtard",
+     "la graine",
+     "la chrysalide"
+    ],
+    2
+   ],
+   [
+    "Qui peut transporter le pollen ?",
+    [
+     "Les insectes et le vent",
+     "Les poissons rouges seulement",
+     "Les cailloux"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Certaines plantes peuvent se multiplier sans graines, par bouturage.",
+    true
+   ],
+   [
+    "La poule est vivipare.",
+    false
+   ]
+  ]
+ },
+ "6e-sciences-9": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "La planète Terre et ses activités",
+  "video": "",
+  "cours": [
+   "La Terre est une planète du système solaire qui tourne sur elle-même en 24 heures environ et autour du Soleil en un an.",
+   "La rotation explique l'alternance du jour et de la nuit, l'inclinaison de l'axe explique les saisons.",
+   "Les séismes et les éruptions volcaniques témoignent de l'activité interne de la Terre.",
+   "La météo décrit le temps à court terme, le climat les conditions moyennes sur au moins une trentaine d'années."
+  ],
+  "cartes": [
+   [
+    "Combien de planètes compte le système solaire ?",
+    "Huit"
+   ],
+   [
+    "Qu'est-ce qu'un séisme ?",
+    "Un tremblement du sol dû à une rupture de roches en profondeur"
+   ],
+   [
+    "Qu'est-ce que la Lune ?",
+    "Le satellite naturel de la Terre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle est la troisième planète à partir du Soleil ?",
+    [
+     "La Terre",
+     "Mars",
+     "Vénus"
+    ],
+    0
+   ],
+   [
+    "Qu'est-ce qui explique surtout les saisons ?",
+    [
+     "La distance à la Lune",
+     "L'inclinaison de l'axe de la Terre",
+     "Les éruptions volcaniques"
+    ],
+    1
+   ],
+   [
+    "« Il pleuvra demain » relève :",
+    [
+     "du climat",
+     "de la géologie",
+     "de la météo"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Soleil est une étoile.",
+    true
+   ],
+   [
+    "La Terre tourne autour du Soleil en 24 heures.",
+    false
+   ]
+  ]
+ },
+ "6e-sciences-10": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Écosystèmes et actions humaines",
+  "video": "",
+  "cours": [
+   "Un écosystème réunit un milieu de vie et les êtres vivants qui l'occupent, en interaction.",
+   "Une chaîne alimentaire commence par un producteur, souvent un végétal, suivi de consommateurs.",
+   "Les décomposeurs transforment les restes en matière minérale réutilisable par les plantes.",
+   "Les activités humaines peuvent détruire des milieux ou les protéger et les restaurer."
+  ],
+  "cartes": [
+   [
+    "Que signifie une flèche dans une chaîne alimentaire ?",
+    "« Est mangé par »"
+   ],
+   [
+    "Citer un décomposeur.",
+    "Le ver de terre (ou un champignon, des bactéries)"
+   ],
+   [
+    "Qu'est-ce que la biodiversité ?",
+    "La diversité des êtres vivants, des espèces et des milieux"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « herbe → lapin → renard », le producteur est :",
+    [
+     "le lapin",
+     "l'herbe",
+     "le renard"
+    ],
+    1
+   ],
+   [
+    "Quelle action protège la biodiversité ?",
+    [
+     "Arracher toutes les haies",
+     "Jeter des déchets dans la rivière",
+     "Planter des haies"
+    ],
+    2
+   ],
+   [
+    "Le réchauffement climatique actuel est principalement dû :",
+    [
+     "aux gaz à effet de serre émis par les humains",
+     "à la Lune",
+     "aux séismes"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une espèce qui disparaît peut déséquilibrer un écosystème.",
+    true
+   ],
+   [
+    "Les champignons sont des végétaux qui font la photosynthèse.",
+    false
+   ]
+  ]
+ },
+ "6e-sciences-11": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Les objets techniques : besoin et fonctions",
+  "video": "",
+  "cours": [
+   "Un objet technique est conçu par l'être humain pour répondre à un besoin.",
+   "La fonction d'usage indique à quoi sert l'objet, la fonction d'estime ce qui plaît (forme, couleur).",
+   "Chaque fonction technique est assurée par une ou plusieurs solutions techniques.",
+   "Les objets évoluent avec les progrès techniques et les besoins de la société."
+  ],
+  "cartes": [
+   [
+    "Quelle est la fonction d'usage d'un vélo ?",
+    "Se déplacer"
+   ],
+   [
+    "Qu'est-ce qu'une solution technique ?",
+    "L'élément ou le moyen choisi pour réaliser une fonction"
+   ],
+   [
+    "Qu'est-ce que le cycle de vie d'un objet ?",
+    "De l'extraction des matières à la fin de vie, en passant par fabrication et utilisation"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un objet technique ?",
+    [
+     "Un galet de rivière",
+     "Un nuage",
+     "Une chaise"
+    ],
+    2
+   ],
+   [
+    "Sur un vélo, les freins servent à :",
+    [
+     "ralentir et s'arrêter",
+     "éclairer la route",
+     "changer la couleur"
+    ],
+    0
+   ],
+   [
+    "La couleur d'un téléphone relève surtout de la fonction :",
+    [
+     "d'alimentation en énergie",
+     "d'estime",
+     "de stockage"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux objets différents peuvent répondre au même besoin.",
+    true
+   ],
+   [
+    "Une pomme cueillie sur l'arbre est un objet technique.",
+    false
+   ]
+  ]
+ },
+ "6e-sciences-12": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Matériaux et conception d'un objet",
+  "video": "",
+  "cours": [
+   "On distingue notamment les métaux, les matières plastiques, les céramiques et verres, et les matériaux d'origine organique comme le bois.",
+   "On choisit un matériau selon ses propriétés : solidité, masse, conduction, résistance à l'eau, recyclabilité.",
+   "La démarche de conception part du besoin, rédige un cahier des charges, imagine des solutions, réalise un prototype puis le teste."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un prototype ?",
+    "Un premier modèle fabriqué pour être testé"
+   ],
+   [
+    "Que contient un cahier des charges ?",
+    "Les fonctions et contraintes que l'objet doit respecter"
+   ],
+   [
+    "Citer un bon conducteur électrique.",
+    "Le cuivre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel matériau est un isolant électrique ?",
+    [
+     "L'aluminium",
+     "Le plastique",
+     "Le fer"
+    ],
+    1
+   ],
+   [
+    "Quel métal est attiré par un aimant ?",
+    [
+     "L'aluminium",
+     "Le cuivre",
+     "Le fer"
+    ],
+    2
+   ],
+   [
+    "Quelle est la première étape d'une conception ?",
+    [
+     "Identifier le besoin",
+     "Vendre l'objet",
+     "Recycler l'objet"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le verre peut être recyclé.",
+    true
+   ],
+   [
+    "Tous les métaux sont attirés par les aimants.",
+    false
+   ]
+  ]
+ },
+ "6e-sciences-13": {
+  "niveau": "6e",
+  "nom": "Sciences et technologie",
+  "icone": "🔬",
+  "titre": "Pilotage et programmation",
+  "video": "",
+  "cours": [
+   "Un système automatisé acquiert des informations avec des capteurs, les traite, puis agit avec des actionneurs.",
+   "Un algorithme est une suite d'instructions ordonnées pour réaliser une tâche.",
+   "Un programme traduit un algorithme dans un langage compréhensible par la machine, par exemple avec des blocs.",
+   "Les programmes utilisent des boucles pour répéter et des conditions pour choisir."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un capteur ?",
+    "Un composant qui détecte une information (lumière, distance, température)"
+   ],
+   [
+    "Qu'est-ce qu'un actionneur ?",
+    "Un composant qui agit, comme un moteur ou une lampe"
+   ],
+   [
+    "À quoi sert une boucle ?",
+    "À répéter des instructions"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un actionneur ?",
+    [
+     "Un détecteur de lumière",
+     "Un bouton-poussoir",
+     "Un moteur"
+    ],
+    2
+   ],
+   [
+    "« Si la nuit tombe, alors allumer » est une instruction :",
+    [
+     "conditionnelle",
+     "de répétition sans fin",
+     "de dessin"
+    ],
+    0
+   ],
+   [
+    "Pour tracer un carré, un robot peut répéter 4 fois : avancer puis tourner de :",
+    [
+     "45°",
+     "90°",
+     "180°"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'ordre des instructions d'un algorithme n'a aucune importance.",
+    false
+   ],
+   [
+    "Un détecteur de présence est un capteur.",
+    true
+   ]
+  ]
+ }
+}

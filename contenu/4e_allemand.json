@@ -1,0 +1,522 @@
+{
+ "4e-allemand-1": {
+  "niveau": "4e",
+  "nom": "Allemand",
+  "icone": "🔁",
+  "titre": "Le présent des verbes",
+  "video": "",
+  "cours": [
+   "Au présent, les terminaisons sont -e, -st, -t, -en, -t, -en.",
+   "Certains verbes forts changent de voyelle à la 2e et à la 3e personne du singulier : fahren → du fährst.",
+   "Le verbe conjugué occupe la deuxième place dans la phrase déclarative."
+  ],
+  "cartes": [
+   [
+    "« je joue » ?",
+    "ich spiele"
+   ],
+   [
+    "« il lit » ?",
+    "er liest"
+   ],
+   [
+    "« nous sommes » ?",
+    "wir sind"
+   ]
+  ],
+  "qcm": [
+   [
+    "Du ___ Fußball. (spielen)",
+    [
+     "spielst",
+     "spielt",
+     "spiele"
+    ],
+    0
+   ],
+   [
+    "Er ___ nach Berlin. (fahren)",
+    [
+     "fahrt",
+     "fahren",
+     "fährt"
+    ],
+    2
+   ],
+   [
+    "Phrase correcte :",
+    [
+     "Heute ich gehe ins Kino.",
+     "Heute gehe ich ins Kino.",
+     "Heute ins Kino ich gehe."
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Ihr habt » signifie « vous avez ».",
+    true
+   ],
+   [
+    "En phrase déclarative, le verbe conjugué est toujours en première place.",
+    false
+   ]
+  ]
+ },
+ "4e-allemand-2": {
+  "niveau": "4e",
+  "nom": "Allemand",
+  "icone": "🎯",
+  "titre": "Nominatif et accusatif",
+  "video": "",
+  "cours": [
+   "Le sujet est au nominatif et le complément d'objet direct à l'accusatif.",
+   "À l'accusatif, seul le masculin change : der → den, ein → einen.",
+   "La négation d'un nom s'exprime avec kein."
+  ],
+  "cartes": [
+   [
+    "Accusatif de « der Hund » ?",
+    "den Hund"
+   ],
+   [
+    "« Je n'ai pas de frère » ?",
+    "Ich habe keinen Bruder"
+   ],
+   [
+    "Genre de « Mädchen » ?",
+    "Neutre : das Mädchen"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich habe ___ Bruder.",
+    [
+     "ein",
+     "einen",
+     "eine"
+    ],
+    1
+   ],
+   [
+    "___ Mann liest.",
+    [
+     "Der",
+     "Den",
+     "Dem"
+    ],
+    0
+   ],
+   [
+    "Ich sehe ___ Katze.",
+    [
+     "den",
+     "der",
+     "die"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Für » est suivi de l'accusatif.",
+    true
+   ],
+   [
+    "À l'accusatif, « das » devient « den ».",
+    false
+   ]
+  ]
+ },
+ "4e-allemand-3": {
+  "niveau": "4e",
+  "nom": "Allemand",
+  "icone": "🧭",
+  "titre": "Le datif et les prépositions",
+  "video": "",
+  "cours": [
+   "Le complément d'attribution se met au datif : der et das deviennent dem, die devient der.",
+   "Mit, bei, nach, von, zu et aus sont toujours suivis du datif.",
+   "Avec in, an ou auf, le datif indique le lieu et l'accusatif la direction."
+  ],
+  "cartes": [
+   [
+    "« avec le bus » ?",
+    "mit dem Bus"
+   ],
+   [
+    "Datif de « die Frau » ?",
+    "der Frau"
+   ],
+   [
+    "« chez mon ami » ?",
+    "bei meinem Freund"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich fahre mit ___ Zug.",
+    [
+     "den",
+     "der",
+     "dem"
+    ],
+    2
+   ],
+   [
+    "Das Buch liegt auf ___ Tisch.",
+    [
+     "den",
+     "dem",
+     "das"
+    ],
+    1
+   ],
+   [
+    "Ich gehe in ___ Park.",
+    [
+     "den",
+     "dem",
+     "der"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Wo? » interroge sur le lieu où l'on est.",
+    true
+   ],
+   [
+    "« Mit » est suivi de l'accusatif.",
+    false
+   ]
+  ]
+ },
+ "4e-allemand-4": {
+  "niveau": "4e",
+  "nom": "Allemand",
+  "icone": "🚦",
+  "titre": "Les verbes de modalité",
+  "video": "",
+  "cours": [
+   "Können exprime la capacité, müssen l'obligation, dürfen la permission et wollen la volonté.",
+   "Le verbe de modalité est en deuxième position et l'infinitif à la fin.",
+   "Les première et troisième personnes du singulier sont identiques."
+  ],
+  "cartes": [
+   [
+    "« je peux » ?",
+    "ich kann"
+   ],
+   [
+    "« tu dois » (obligation) ?",
+    "du musst"
+   ],
+   [
+    "« Il est interdit de fumer » avec dürfen ?",
+    "Man darf nicht rauchen"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich kann gut ___ .",
+    [
+     "schwimmen",
+     "schwimme",
+     "geschwommen"
+    ],
+    0
+   ],
+   [
+    "Er ___ heute arbeiten.",
+    [
+     "musst",
+     "müssen",
+     "muss"
+    ],
+    2
+   ],
+   [
+    "« Ich will » signifie :",
+    [
+     "je serai",
+     "je veux",
+     "je dois"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Er kann » ne prend pas de -t.",
+    true
+   ],
+   [
+    "Avec un verbe de modalité, l'infinitif suit toujours immédiatement le sujet.",
+    false
+   ]
+  ]
+ },
+ "4e-allemand-5": {
+  "niveau": "4e",
+  "nom": "Allemand",
+  "icone": "✅",
+  "titre": "Le parfait",
+  "video": "",
+  "cours": [
+   "Le parfait se forme avec haben ou sein et le participe II en fin de phrase.",
+   "Sein s'emploie avec les verbes de déplacement ou de changement d'état.",
+   "Les verbes faibles forment souvent leur participe avec ge-…-t."
+  ],
+  "cartes": [
+   [
+    "Participe de « machen » ?",
+    "gemacht"
+   ],
+   [
+    "« Je suis allé » ?",
+    "Ich bin gegangen"
+   ],
+   [
+    "Participe de « sehen » ?",
+    "gesehen"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich ___ Pizza gegessen.",
+    [
+     "bin",
+     "habe",
+     "werde"
+    ],
+    1
+   ],
+   [
+    "Wir ___ nach Köln gefahren.",
+    [
+     "sind",
+     "haben",
+     "seid"
+    ],
+    0
+   ],
+   [
+    "Participe de « spielen » :",
+    [
+     "gespielen",
+     "spielt ge",
+     "gespielt"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Er ist gekommen » est correct.",
+    true
+   ],
+   [
+    "Le participe se place juste après le sujet.",
+    false
+   ]
+  ]
+ },
+ "4e-allemand-6": {
+  "niveau": "4e",
+  "nom": "Allemand",
+  "icone": "🔗",
+  "titre": "Subordonnées avec weil et dass",
+  "video": "",
+  "cours": [
+   "Weil introduit une cause et dass une complétive.",
+   "Dans ces subordonnées, le verbe conjugué se place à la fin.",
+   "Une virgule sépare la principale de la subordonnée."
+  ],
+  "cartes": [
+   [
+    "« parce que » ?",
+    "weil"
+   ],
+   [
+    "« que » (conjonction) ?",
+    "dass"
+   ],
+   [
+    "Place du verbe après weil ?",
+    "À la fin"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich bleibe hier, weil ich krank ___ .",
+    [
+     "sein",
+     "ist",
+     "bin"
+    ],
+    2
+   ],
+   [
+    "Compléter : Ich denke, …",
+    [
+     "dass kommt er.",
+     "dass er kommt.",
+     "dass er kommen."
+    ],
+    1
+   ],
+   [
+    "Phrase correcte :",
+    [
+     "…, weil er Musik hört.",
+     "…, weil er hört Musik.",
+     "…, weil hört er Musik."
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La virgule est obligatoire avant « weil » dans ce cas.",
+    true
+   ],
+   [
+    "« Denn » envoie le verbe à la fin comme « weil ».",
+    false
+   ]
+  ]
+ },
+ "4e-allemand-7": {
+  "niveau": "4e",
+  "nom": "Allemand",
+  "icone": "🚆",
+  "titre": "Voyages et pays germanophones",
+  "video": "",
+  "cours": [
+   "L'allemand est parlé notamment en Allemagne, en Autriche et en Suisse.",
+   "Berlin, Vienne et Berne sont les capitales ou siège fédéral de ces trois pays.",
+   "Pour demander son chemin : Wo ist der Bahnhof?"
+  ],
+  "cartes": [
+   [
+    "Capitale de l'Autriche ?",
+    "Vienne (Wien)"
+   ],
+   [
+    "« la gare » ?",
+    "der Bahnhof"
+   ],
+   [
+    "« à gauche » ?",
+    "links"
+   ]
+  ],
+  "qcm": [
+   [
+    "« rechts » signifie :",
+    [
+     "à droite",
+     "à gauche",
+     "tout droit"
+    ],
+    0
+   ],
+   [
+    "Le fleuve qui passe à Cologne :",
+    [
+     "le Danube",
+     "l'Elbe",
+     "le Rhin"
+    ],
+    2
+   ],
+   [
+    "« Ich komme aus Frankreich » :",
+    [
+     "je vais en France",
+     "je viens de France",
+     "j'aime la France"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mur de Berlin est tombé en 1989.",
+    true
+   ],
+   [
+    "L'allemand est la seule langue officielle de la Suisse.",
+    false
+   ]
+  ]
+ },
+ "4e-allemand-8": {
+  "niveau": "4e",
+  "nom": "Allemand",
+  "icone": "🎒",
+  "titre": "Se raconter : école, loisirs et traditions",
+  "video": "",
+  "cours": [
+   "Ce thème présente la vie quotidienne des jeunes dans les pays germanophones.",
+   "On indique la fréquence avec oft, manchmal ou nie et la préférence avec gern.",
+   "Parmi les traditions : les marchés de Noël et le carnaval, notamment à Cologne."
+  ],
+  "cartes": [
+   [
+    "« J'aime lire » avec gern ?",
+    "Ich lese gern"
+   ],
+   [
+    "« souvent » ?",
+    "oft"
+   ],
+   [
+    "« l'emploi du temps » ?",
+    "der Stundenplan"
+   ]
+  ],
+  "qcm": [
+   [
+    "« nie » signifie :",
+    [
+     "souvent",
+     "jamais",
+     "toujours"
+    ],
+    1
+   ],
+   [
+    "« Weihnachten » désigne :",
+    [
+     "Noël",
+     "Pâques",
+     "le carnaval"
+    ],
+    0
+   ],
+   [
+    "Une ville célèbre pour son carnaval :",
+    [
+     "Bern",
+     "Graz seulement en été",
+     "Köln"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "En allemand, les noms communs prennent une majuscule.",
+    true
+   ],
+   [
+    "« Das Gymnasium » désigne seulement une salle de sport.",
+    false
+   ]
+  ]
+ }
+}

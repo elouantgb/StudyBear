@@ -1,0 +1,860 @@
+{
+ "1re-enseignement-scientifique-1": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "⚛️",
+  "titre": "Les éléments chimiques",
+  "video": "",
+  "cours": [
+   "L'hydrogène et l'hélium se sont formés au début de l'Univers, les éléments plus lourds surtout dans les étoiles.",
+   "La fusion assemble des noyaux légers, la fission casse un noyau lourd.",
+   "La désintégration radioactive est aléatoire, et la demi-vie est la durée après laquelle la moitié des noyaux radioactifs s'est désintégrée.",
+   "Elle permet de dater des échantillons et a des usages médicaux."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la demi-vie ?",
+    "La durée de désintégration de la moitié des noyaux"
+   ],
+   [
+    "Élément le plus abondant de l'Univers ?",
+    "L'hydrogène"
+   ],
+   [
+    "Isotope utilisé pour dater des restes organiques ?",
+    "Le carbone 14"
+   ]
+  ],
+  "qcm": [
+   [
+    "Après deux demi-vies, il reste",
+    [
+     "la moitié",
+     "un quart des noyaux",
+     "aucun noyau"
+    ],
+    1
+   ],
+   [
+    "La réaction qui alimente le Soleil est",
+    [
+     "la fission",
+     "la fusion",
+     "la combustion"
+    ],
+    1
+   ],
+   [
+    "On peut prévoir l'instant de désintégration d'un noyau donné :",
+    [
+     "oui, précisément",
+     "non, c'est aléatoire",
+     "oui, avec sa masse"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La demi-vie du carbone 14 est d'environ 5 700 ans.",
+    true
+   ],
+   [
+    "La fission unit deux noyaux légers.",
+    false
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-2": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "💎",
+  "titre": "Les cristaux",
+  "video": "",
+  "cours": [
+   "Un cristal est un solide dont les entités sont disposées de façon ordonnée et répétée.",
+   "La maille est le motif élémentaire qui, répété, reconstitue le cristal.",
+   "Le chlorure de sodium a une structure cubique à faces centrées, avec quatre ions de chaque type par maille.",
+   "Un solide amorphe, comme le verre, n'a pas cet ordre à grande distance, souvent à cause d'un refroidissement rapide."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une maille ?",
+    "Le motif élémentaire répété du cristal"
+   ],
+   [
+    "Formule de la masse volumique ?",
+    "ρ = masse / volume"
+   ],
+   [
+    "Exemple de solide amorphe ?",
+    "Le verre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un refroidissement très rapide d'un magma favorise",
+    [
+     "de grands cristaux",
+     "le verre",
+     "le sel"
+    ],
+    1
+   ],
+   [
+    "Le nombre d'atomes en propre d'une maille cubique à faces centrées est",
+    [
+     "4",
+     "14",
+     "8"
+    ],
+    0
+   ],
+   [
+    "Le granite est composé notamment de",
+    [
+     "calcite seule",
+     "sel gemme",
+     "quartz, feldspath et mica"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Certains êtres vivants produisent des structures cristallines.",
+    true
+   ],
+   [
+    "Un minéral est toujours amorphe.",
+    false
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-3": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "🦠",
+  "titre": "La cellule vivante",
+  "video": "",
+  "cours": [
+   "La théorie cellulaire affirme que tous les êtres vivants sont constitués de cellules issues d'autres cellules.",
+   "Son élaboration est liée aux progrès du microscope.",
+   "La membrane plasmique est une bicouche lipidique contenant des protéines, qui contrôle les échanges.",
+   "Les virus ne sont pas des cellules et ne se multiplient qu'à l'intérieur d'une cellule hôte."
+  ],
+  "cartes": [
+   [
+    "Constituant principal de la membrane ?",
+    "Une bicouche de phospholipides"
+   ],
+   [
+    "Ordre de grandeur d'une cellule eucaryote ?",
+    "10 micromètres environ (10⁻⁵ m)"
+   ],
+   [
+    "Les virus sont-ils des cellules ?",
+    "Non"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a observé des « cellules » dans le liège au XVIIe siècle ?",
+    [
+     "Louis Pasteur",
+     "Marie Curie",
+     "Robert Hooke"
+    ],
+    2
+   ],
+   [
+    "Un micromètre vaut",
+    [
+     "10⁻³ m",
+     "10⁻⁶ m",
+     "10⁻⁹ m"
+    ],
+    1
+   ],
+   [
+    "L'eau traverse la membrane surtout par",
+    [
+     "osmose",
+     "fission",
+     "photosynthèse"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les cellules naissent spontanément de la matière inerte.",
+    false
+   ],
+   [
+    "Le microscope électronique a permis d'observer la structure de la membrane.",
+    true
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-4": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "☀️",
+  "titre": "Le rayonnement solaire",
+  "video": "",
+  "cours": [
+   "La fusion de l'hydrogène en hélium libère de l'énergie et fait perdre de la masse au Soleil, selon E = mc².",
+   "Le Soleil émet un spectre proche de celui d'un corps à environ 5 800 K.",
+   "La loi de Wien indique que la longueur d'onde du maximum d'émission est inversement proportionnelle à la température.",
+   "La puissance reçue au sol dépend de l'inclinaison des rayons, donc de l'heure, de la saison et de la latitude."
+  ],
+  "cartes": [
+   [
+    "Loi de Wien ?",
+    "λmax × T = constante"
+   ],
+   [
+    "Qu'est-ce qui explique les saisons ?",
+    "L'inclinaison de l'axe de rotation de la Terre"
+   ],
+   [
+    "Relation masse-énergie ?",
+    "E = mc²"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une étoile plus chaude a son maximum d'émission",
+    [
+     "vers les grandes longueurs d'onde",
+     "vers les courtes longueurs d'onde",
+     "à la même longueur d'onde"
+    ],
+    1
+   ],
+   [
+    "À midi à l'équinoxe, la puissance reçue par m² est maximale",
+    [
+     "aux pôles",
+     "à 60° de latitude",
+     "à l'équateur"
+    ],
+    2
+   ],
+   [
+    "La masse du Soleil, par la fusion,",
+    [
+     "diminue",
+     "augmente",
+     "reste strictement constante"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les saisons s'expliquent principalement par la variation de la distance Terre-Soleil.",
+    false
+   ],
+   [
+    "Le Soleil émet aussi des ultraviolets et des infrarouges.",
+    true
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-5": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "🌡️",
+  "titre": "Bilan radiatif et effet de serre",
+  "video": "",
+  "cours": [
+   "L'albédo est la fraction du rayonnement solaire réfléchie, environ 0,3 pour la Terre.",
+   "Le sol absorbe une partie du rayonnement et émet des infrarouges.",
+   "Les gaz à effet de serre absorbent ces infrarouges et en renvoient une partie vers le sol.",
+   "La température est stable quand la puissance reçue égale la puissance émise."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'albédo ?",
+    "La fraction de lumière réfléchie"
+   ],
+   [
+    "Citer deux gaz à effet de serre.",
+    "La vapeur d'eau et le CO2"
+   ],
+   [
+    "Rayonnement émis par le sol ?",
+    "Infrarouge"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une surface enneigée a un albédo",
+    [
+     "faible",
+     "élevé",
+     "nul"
+    ],
+    1
+   ],
+   [
+    "Sans effet de serre, la température moyenne terrestre serait d'environ",
+    [
+     "15 °C",
+     "-18 °C",
+     "50 °C"
+    ],
+    1
+   ],
+   [
+    "La température moyenne actuelle au sol est d'environ",
+    [
+     "15 °C",
+     "-18 °C",
+     "30 °C"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'effet de serre naturel est nécessaire à la vie telle que nous la connaissons.",
+    true
+   ],
+   [
+    "Le diazote est le principal gaz à effet de serre.",
+    false
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-6": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "🍃",
+  "titre": "Photosynthèse et énergie du vivant",
+  "video": "",
+  "cours": [
+   "La photosynthèse utilise l'énergie lumineuse pour produire de la matière organique à partir de CO2 et d'eau, en libérant du dioxygène.",
+   "Les êtres vivants libèrent l'énergie de la matière organique par respiration ou fermentation.",
+   "L'alimentation doit couvrir les besoins énergétiques sans excès durable.",
+   "Les déséquilibres favorisent dénutrition, obésité, diabète de type 2 et maladies cardiovasculaires."
+  ],
+  "cartes": [
+   [
+    "Produits de la photosynthèse ?",
+    "Matière organique et dioxygène"
+   ],
+   [
+    "Pigment capteur de lumière ?",
+    "La chlorophylle"
+   ],
+   [
+    "La fermentation nécessite-t-elle du dioxygène ?",
+    "Non"
+   ]
+  ],
+  "qcm": [
+   [
+    "La respiration cellulaire consomme",
+    [
+     "du diazote",
+     "de la lumière",
+     "du dioxygène"
+    ],
+    2
+   ],
+   [
+    "Les combustibles fossiles proviennent",
+    [
+     "de la fusion solaire directe",
+     "de matière organique ancienne transformée",
+     "de roches volcaniques"
+    ],
+    1
+   ],
+   [
+    "La part de l'énergie solaire reçue convertie par la photosynthèse est",
+    [
+     "très faible",
+     "presque totale",
+     "environ la moitié"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les végétaux respirent aussi.",
+    true
+   ],
+   [
+    "La photosynthèse rejette du CO2.",
+    false
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-7": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "🔌",
+  "titre": "Sources d'énergie",
+  "video": "",
+  "cours": [
+   "Une source renouvelable se reconstitue à l'échelle d'une vie humaine, comme le solaire, le vent ou l'hydraulique.",
+   "Le pétrole, le gaz, le charbon et l'uranium sont non renouvelables.",
+   "La combustion des ressources fossiles libère du CO2 stocké depuis des millions d'années.",
+   "Le pouvoir calorifique mesure l'énergie fournie par kilogramme de combustible."
+  ],
+  "cartes": [
+   [
+    "Exemple d'énergie non renouvelable ?",
+    "Le charbon"
+   ],
+   [
+    "D'où vient l'énergie du vent ?",
+    "Indirectement du Soleil"
+   ],
+   [
+    "Unité d'énergie utilisée sur les factures ?",
+    "Le kilowattheure"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'uranium est une ressource",
+    [
+     "renouvelable",
+     "non renouvelable",
+     "issue de la photosynthèse"
+    ],
+    1
+   ],
+   [
+    "1 kWh correspond à",
+    [
+     "3,6 × 10⁶ J",
+     "1 000 J",
+     "3 600 J"
+    ],
+    0
+   ],
+   [
+    "La biomasse est renouvelable si",
+    [
+     "son exploitation respecte son renouvellement",
+     "on la brûle plus vite qu'elle ne pousse",
+     "elle est fossile"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La combustion du charbon émet du CO2.",
+    true
+   ],
+   [
+    "Le pétrole se reforme en quelques années.",
+    false
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-8": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "🌐",
+  "titre": "La forme de la Terre",
+  "video": "",
+  "cours": [
+   "La rotondité de la Terre est connue depuis l'Antiquité, par exemple grâce à l'ombre lors des éclipses de Lune.",
+   "Ératosthène estima la circonférence terrestre en comparant les ombres à Syène et à Alexandrie.",
+   "Delambre et Méchain mesurèrent un arc de méridien par triangulation, pour définir le mètre.",
+   "Un point se repère par sa latitude et sa longitude."
+  ],
+  "cartes": [
+   [
+    "Rayon moyen de la Terre ?",
+    "Environ 6 370 km"
+   ],
+   [
+    "Méthode de Delambre et Méchain ?",
+    "La triangulation"
+   ],
+   [
+    "La latitude de l'équateur ?",
+    "0°"
+   ]
+  ],
+  "qcm": [
+   [
+    "La circonférence de la Terre est d'environ",
+    [
+     "4 000 km",
+     "40 000 km",
+     "400 000 km"
+    ],
+    1
+   ],
+   [
+    "La longitude se mesure à partir du méridien de",
+    [
+     "Paris obligatoirement",
+     "Greenwich",
+     "Alexandrie"
+    ],
+    1
+   ],
+   [
+    "Ératosthène a utilisé",
+    [
+     "un satellite",
+     "la mesure d'angle d'une ombre",
+     "un télescope"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le plus court chemin sur une sphère suit un arc de grand cercle.",
+    true
+   ],
+   [
+    "Les parallèles sont tous de même longueur.",
+    false
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-9": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "⏳",
+  "titre": "L'âge de la Terre",
+  "video": "",
+  "cours": [
+   "Les estimations de l'âge de la Terre ont beaucoup varié, de quelques milliers d'années à des milliards.",
+   "Au XVIIIe siècle, Buffon l'estima à partir du refroidissement de boules métalliques.",
+   "La découverte de la radioactivité a permis la datation de météorites et de roches.",
+   "L'âge admis est d'environ 4,57 milliards d'années."
+  ],
+  "cartes": [
+   [
+    "Âge de la Terre ?",
+    "Environ 4,57 milliards d'années"
+   ],
+   [
+    "Technique décisive du XXe siècle ?",
+    "La radiochronologie"
+   ],
+   [
+    "Objets datés pour connaître cet âge ?",
+    "Des météorites"
+   ]
+  ],
+  "qcm": [
+   [
+    "Kelvin sous-estimait l'âge notamment parce qu'il ignorait",
+    [
+     "la gravitation",
+     "la rotondité",
+     "la radioactivité et la convection du manteau"
+    ],
+    2
+   ],
+   [
+    "Buffon s'appuyait sur",
+    [
+     "le carbone 14",
+     "le GPS",
+     "le refroidissement de boulets"
+    ],
+    2
+   ],
+   [
+    "Une controverse scientifique se résout par",
+    [
+     "de nouvelles preuves et le débat argumenté",
+     "un vote populaire",
+     "l'autorité seule"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le carbone 14 permet de dater la formation de la Terre.",
+    false
+   ],
+   [
+    "La géologie et la physique ont débattu de cet âge au XIXe siècle.",
+    true
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-10": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "🌙",
+  "titre": "La Terre dans l'Univers",
+  "video": "",
+  "cours": [
+   "Le modèle héliocentrique, défendu par Copernic puis Galilée, place le Soleil au centre du système solaire.",
+   "La Terre parcourt en un an une orbite presque circulaire.",
+   "Les phases de la Lune viennent des positions relatives du Soleil, de la Terre et de la Lune.",
+   "La distance au Soleil et l'atmosphère permettent à la Terre de conserver de l'eau liquide."
+  ],
+  "cartes": [
+   [
+    "Qui a proposé l'héliocentrisme en 1543 ?",
+    "Copernic"
+   ],
+   [
+    "Qu'est-ce qu'une exoplanète ?",
+    "Une planète tournant autour d'une autre étoile"
+   ],
+   [
+    "Durée d'un cycle des phases lunaires ?",
+    "Environ 29,5 jours"
+   ]
+  ],
+  "qcm": [
+   [
+    "Galilée observa en 1610",
+    [
+     "quatre satellites de Jupiter",
+     "Neptune",
+     "des exoplanètes"
+    ],
+    0
+   ],
+   [
+    "Les phases de la Lune sont dues",
+    [
+     "à l'ombre de la Terre",
+     "à la portion éclairée visible depuis la Terre",
+     "aux nuages"
+    ],
+    1
+   ],
+   [
+    "L'essentiel de l'eau sur Terre est",
+    [
+     "douce",
+     "salée",
+     "gazeuse"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La Lune produit sa propre lumière.",
+    false
+   ],
+   [
+    "La zone habitable dépend de l'étoile considérée.",
+    true
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-11": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "🎵",
+  "titre": "Son et musique",
+  "video": "",
+  "cours": [
+   "Un son pur est un signal sinusoïdal, un son composé contient une fondamentale et des harmoniques.",
+   "La fréquence fondamentale détermine la hauteur, et le spectre contribue au timbre.",
+   "La fréquence d'une corde augmente si elle est plus courte, plus tendue ou plus légère.",
+   "Monter d'une octave revient à doubler la fréquence."
+  ],
+  "cartes": [
+   [
+    "Unité du niveau sonore ?",
+    "Le décibel"
+   ],
+   [
+    "Fréquence d'une octave au-dessus de 440 Hz ?",
+    "880 Hz"
+   ],
+   [
+    "Que sont les harmoniques ?",
+    "Des multiples entiers de la fréquence fondamentale"
+   ]
+  ],
+  "qcm": [
+   [
+    "Raccourcir une corde de moitié multiplie la fréquence par",
+    [
+     "2",
+     "0,5",
+     "4"
+    ],
+    0
+   ],
+   [
+    "Doubler l'intensité sonore augmente le niveau d'environ",
+    [
+     "10 dB",
+     "3 dB",
+     "le double des dB"
+    ],
+    1
+   ],
+   [
+    "La gamme tempérée divise l'octave en",
+    [
+     "7 intervalles égaux",
+     "10 intervalles égaux",
+     "12 intervalles égaux"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux instruments jouant la même note peuvent avoir des timbres différents.",
+    true
+   ],
+   [
+    "Le son se propage dans le vide.",
+    false
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-12": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "💾",
+  "titre": "Le son numérisé",
+  "video": "",
+  "cours": [
+   "Numériser un son consiste à l'échantillonner puis à quantifier chaque valeur.",
+   "La qualité augmente avec la fréquence d'échantillonnage et le nombre de bits, mais le fichier grossit.",
+   "La compression avec perte, comme le MP3, supprime des informations peu perceptibles.",
+   "Le taux de compression compare la taille initiale à la taille compressée."
+  ],
+  "cartes": [
+   [
+    "Fréquence d'échantillonnage d'un CD ?",
+    "44,1 kHz"
+   ],
+   [
+    "Nombre de valeurs possibles sur 16 bits ?",
+    "65 536"
+   ],
+   [
+    "Exemple de compression avec perte ?",
+    "MP3"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un fichier passe de 50 Mo à 5 Mo : taux de compression",
+    [
+     "0,5",
+     "10",
+     "45"
+    ],
+    1
+   ],
+   [
+    "La fréquence d'échantillonnage doit dépasser",
+    [
+     "le double de la fréquence maximale utile",
+     "la moitié de la fréquence maximale",
+     "50 Hz seulement"
+    ],
+    0
+   ],
+   [
+    "8 bits forment",
+    [
+     "un kilooctet",
+     "un octet",
+     "un pixel obligatoirement"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La compression avec perte est réversible.",
+    false
+   ],
+   [
+    "Le stockage et les échanges de données ont un coût énergétique.",
+    true
+   ]
+  ]
+ },
+ "1re-enseignement-scientifique-13": {
+  "niveau": "1re",
+  "nom": "Enseignement scientifique",
+  "icone": "👂",
+  "titre": "Entendre et protéger l'audition",
+  "video": "",
+  "cours": [
+   "L'oreille humaine perçoit environ les fréquences de 20 Hz à 20 000 Hz.",
+   "Le tympan et les osselets transmettent les vibrations à la cochlée, dont les cellules ciliées produisent un message nerveux.",
+   "Les cellules ciliées détruites ne se régénèrent pas chez l'être humain.",
+   "Une exposition prolongée au-delà de 80 dB est dangereuse."
+  ],
+  "cartes": [
+   [
+    "Plage audible humaine ?",
+    "De 20 Hz à 20 kHz environ"
+   ],
+   [
+    "Organe de l'oreille interne sensible aux sons ?",
+    "La cochlée"
+   ],
+   [
+    "Seuil de danger en exposition prolongée ?",
+    "80 dB"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les lésions des cellules ciliées sont",
+    [
+     "réparées en une nuit",
+     "irréversibles",
+     "sans conséquence"
+    ],
+    1
+   ],
+   [
+    "Les sons au-dessus de 20 000 Hz sont des",
+    [
+     "ultrasons",
+     "infrasons",
+     "sons graves"
+    ],
+    0
+   ],
+   [
+    "Pour se protéger en concert, on peut",
+    [
+     "porter des bouchons et s'éloigner des enceintes",
+     "monter le volume",
+     "se rapprocher des enceintes"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le cerveau interprète les messages venus de l'oreille.",
+    true
+   ],
+   [
+    "L'oreille s'habitue au bruit sans aucun dommage.",
+    false
+   ]
+  ]
+ }
+}

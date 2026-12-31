@@ -1,0 +1,595 @@
+{
+ "6e-histoire-1": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Les débuts de l'humanité",
+  "video": "",
+  "cours": [
+   "Les plus anciens représentants de la lignée humaine sont apparus en Afrique il y a plusieurs millions d'années.",
+   "Notre espèce, Homo sapiens, est apparue en Afrique il y a environ 300 000 ans puis a peuplé progressivement tous les continents.",
+   "Au Paléolithique, les humains sont des chasseurs-cueilleurs nomades qui taillent la pierre et maîtrisent le feu.",
+   "Les archéologues connaissent cette période grâce aux fossiles, aux outils et à l'art comme les peintures de Lascaux."
+  ],
+  "cartes": [
+   [
+    "Sur quel continent l'humanité est-elle apparue ?",
+    "En Afrique"
+   ],
+   [
+    "Que signifie « nomade » ?",
+    "Qui se déplace sans habitat fixe"
+   ],
+   [
+    "Qui étudie les traces matérielles du passé ?",
+    "L'archéologue"
+   ]
+  ],
+  "qcm": [
+   [
+    "Comment les humains du Paléolithique se nourrissent-ils ?",
+    [
+     "D'agriculture et d'élevage",
+     "De chasse, de pêche et de cueillette",
+     "De commerce"
+    ],
+    1
+   ],
+   [
+    "La grotte de Lascaux est célèbre pour :",
+    [
+     "ses pyramides",
+     "ses temples grecs",
+     "ses peintures préhistoriques"
+    ],
+    2
+   ],
+   [
+    "Quel nom porte notre espèce ?",
+    [
+     "Homo sapiens",
+     "Homo habilis",
+     "Néandertal"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les hommes préhistoriques ont vécu en même temps que les dinosaures.",
+    false
+   ],
+   [
+    "Homo sapiens et l'homme de Néandertal ont coexisté.",
+    true
+   ]
+  ]
+ },
+ "6e-histoire-2": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La « révolution » néolithique",
+  "video": "",
+  "cours": [
+   "Vers 10 000 av. J.-C., au Proche-Orient, des groupes humains commencent à cultiver des plantes et à élever des animaux.",
+   "Ils deviennent peu à peu sédentaires et construisent les premiers villages.",
+   "De nouvelles techniques se développent, comme la poterie et la pierre polie.",
+   "Ces changements, lents, sont apparus dans plusieurs régions du monde et se sont diffusés, atteignant l'Europe par des migrations."
+  ],
+  "cartes": [
+   [
+    "Que signifie « sédentaire » ?",
+    "Qui vit dans un habitat fixe"
+   ],
+   [
+    "Comment appelle-t-on la région du Proche-Orient où apparaît tôt l'agriculture ?",
+    "Le Croissant fertile"
+   ],
+   [
+    "Citer deux nouveautés du Néolithique.",
+    "L'agriculture et l'élevage (ou la poterie, la pierre polie)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Que change surtout le Néolithique ?",
+    [
+     "Les humains découvrent le feu",
+     "Les humains inventent l'imprimerie",
+     "Les humains produisent leur nourriture"
+    ],
+    2
+   ],
+   [
+    "À quoi sert la poterie ?",
+    [
+     "À conserver et cuire les aliments",
+     "À chasser le gibier",
+     "À écrire des lois"
+    ],
+    0
+   ],
+   [
+    "Quelle plante est cultivée tôt dans le Croissant fertile ?",
+    [
+     "Le maïs",
+     "Le blé",
+     "La pomme de terre"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La révolution néolithique s'est faite en quelques années.",
+    false
+   ],
+   [
+    "Au Néolithique apparaissent des villages.",
+    true
+   ]
+  ]
+ },
+ "6e-histoire-3": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Premiers États, premières écritures",
+  "video": "",
+  "cours": [
+   "Vers 3500-3000 av. J.-C., les premières cités-États et les premiers États apparaissent en Mésopotamie et en Égypte.",
+   "L'écriture naît à cette époque : cunéiforme en Mésopotamie, hiéroglyphes en Égypte.",
+   "Elle sert d'abord à compter et à administrer, puis à écrire des lois, des récits et des textes religieux.",
+   "L'invention de l'écriture marque conventionnellement le passage de la Préhistoire à l'Histoire."
+  ],
+  "cartes": [
+   [
+    "Entre quels fleuves se trouve la Mésopotamie ?",
+    "Le Tigre et l'Euphrate"
+   ],
+   [
+    "Comment s'appelle l'écriture égyptienne ?",
+    "Les hiéroglyphes"
+   ],
+   [
+    "Quel est le titre du roi d'Égypte ?",
+    "Pharaon"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'écriture mésopotamienne est dite :",
+    [
+     "alphabétique grecque",
+     "cunéiforme",
+     "gothique"
+    ],
+    1
+   ],
+   [
+    "Quel fleuve traverse l'Égypte ?",
+    [
+     "L'Indus",
+     "Le Tibre",
+     "Le Nil"
+    ],
+    2
+   ],
+   [
+    "Sur quel support écrit-on souvent en Mésopotamie ?",
+    [
+     "Des tablettes d'argile",
+     "Du papier",
+     "Des écrans de cire uniquement"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'écriture est apparue avant les premiers villages.",
+    false
+   ],
+   [
+    "Les scribes sont des spécialistes de l'écriture.",
+    true
+   ]
+  ]
+ },
+ "6e-histoire-4": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Le monde des cités grecques",
+  "video": "",
+  "cours": [
+   "Au Ier millénaire av. J.-C., le monde grec est divisé en cités indépendantes comme Athènes et Sparte.",
+   "Les Grecs partagent une langue, des dieux, des récits comme l'Iliade et l'Odyssée et des sanctuaires comme Olympie.",
+   "Ils fondent des colonies autour de la Méditerranée, par exemple Massalia (Marseille) vers 600 av. J.-C.",
+   "Au Ve siècle av. J.-C., Athènes est une démocratie, mais seuls les citoyens, des hommes libres, participent aux décisions."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une cité ?",
+    "Un petit État indépendant avec une ville et son territoire"
+   ],
+   [
+    "À quel poète attribue-t-on l'Iliade et l'Odyssée ?",
+    "Homère"
+   ],
+   [
+    "Quel temple d'Athènes est dédié à Athéna sur l'Acropole ?",
+    "Le Parthénon"
+   ]
+  ],
+  "qcm": [
+   [
+    "En l'honneur de quel dieu organise-t-on les Jeux d'Olympie ?",
+    [
+     "Poséidon",
+     "Arès",
+     "Zeus"
+    ],
+    2
+   ],
+   [
+    "Comment s'appelle l'assemblée des citoyens à Athènes ?",
+    [
+     "L'Ecclésia",
+     "Le Sénat",
+     "Le forum"
+    ],
+    0
+   ],
+   [
+    "Qui peut être citoyen à Athènes au Ve siècle ?",
+    [
+     "Tous les habitants",
+     "Les hommes libres nés de parents athéniens",
+     "Les esclaves et les femmes"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les femmes athéniennes votent à l'assemblée.",
+    false
+   ],
+   [
+    "Marseille a été fondée par des Grecs.",
+    true
+   ]
+  ]
+ },
+ "6e-histoire-5": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Rome : du mythe à l'histoire",
+  "video": "",
+  "cours": [
+   "Selon la légende, Rome a été fondée en 753 av. J.-C. par Romulus, après qu'il a tué son frère Rémus.",
+   "Les archéologues montrent que Rome s'est formée progressivement à partir de villages installés sur des collines près du Tibre.",
+   "Après la période des rois, la République est instaurée en 509 av. J.-C. selon la tradition.",
+   "Sous la République, des magistrats élus et le Sénat gouvernent la cité."
+  ],
+  "cartes": [
+   [
+    "Quels jumeaux sont au cœur du mythe de fondation de Rome ?",
+    "Romulus et Rémus"
+   ],
+   [
+    "Quel animal les aurait nourris ?",
+    "Une louve"
+   ],
+   [
+    "Sur les bords de quel fleuve Rome est-elle située ?",
+    "Le Tibre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Selon la tradition, en quelle année Rome est-elle fondée ?",
+    [
+     "753 av. J.-C.",
+     "52 av. J.-C.",
+     "476 apr. J.-C."
+    ],
+    0
+   ],
+   [
+    "Quel récit raconte le voyage d'Énée, ancêtre légendaire des Romains ?",
+    [
+     "L'Odyssée d'Homère",
+     "L'Énéide de Virgile",
+     "La Bible"
+    ],
+    1
+   ],
+   [
+    "Sous la République romaine, les plus hauts magistrats sont :",
+    [
+     "les pharaons",
+     "les archontes",
+     "les consuls"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La date de 753 av. J.-C. est prouvée exactement par l'archéologie.",
+    false
+   ],
+   [
+    "La République romaine succède à la royauté.",
+    true
+   ]
+  ]
+ },
+ "6e-histoire-6": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La naissance du monothéisme juif",
+  "video": "",
+  "cours": [
+   "Les Hébreux, installés au Proche-Orient, développent au Ier millénaire av. J.-C. la croyance en un Dieu unique.",
+   "La Bible hébraïque rassemble des récits comme ceux d'Abraham, de Moïse ou du roi David, que les historiens confrontent à l'archéologie.",
+   "En 587 av. J.-C., les Babyloniens prennent Jérusalem et détruisent le Temple ; une partie de la population est exilée à Babylone.",
+   "En 70 apr. J.-C., les Romains détruisent le second Temple et la diaspora, la dispersion des Juifs, s'amplifie."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le monothéisme ?",
+    "La croyance en un seul Dieu"
+   ],
+   [
+    "Comment s'appellent les cinq premiers livres de la Bible hébraïque ?",
+    "La Torah"
+   ],
+   [
+    "Quel est le lieu de culte et d'étude des Juifs ?",
+    "La synagogue"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans quelle ville se trouvait le Temple ?",
+    [
+     "Babylone",
+     "Athènes",
+     "Jérusalem"
+    ],
+    2
+   ],
+   [
+    "Qui, selon la Bible, reçoit les Dix Commandements ?",
+    [
+     "Moïse",
+     "David",
+     "Abraham"
+    ],
+    0
+   ],
+   [
+    "Qu'est-ce que la diaspora ?",
+    [
+     "Une fête religieuse",
+     "La dispersion d'un peuple hors de son territoire",
+     "Un livre sacré"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les Grecs et les Romains étaient monothéistes à l'origine.",
+    false
+   ],
+   [
+    "Le premier Temple est détruit par les Babyloniens.",
+    true
+   ]
+  ]
+ },
+ "6e-histoire-7": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "L'Empire romain : conquêtes, paix et romanisation",
+  "video": "",
+  "cours": [
+   "Par ses conquêtes, Rome domine tout le pourtour de la Méditerranée ; la Gaule est conquise par Jules César (Alésia, 52 av. J.-C.).",
+   "En 27 av. J.-C., Octave reçoit le nom d'Auguste : c'est le début de l'Empire.",
+   "Aux Ier et IIe siècles, la paix romaine favorise les échanges et la diffusion du mode de vie romain, appelé romanisation.",
+   "En 212, l'édit de Caracalla accorde la citoyenneté romaine à presque tous les hommes libres de l'Empire."
+  ],
+  "cartes": [
+   [
+    "Qui est le premier empereur romain ?",
+    "Auguste"
+   ],
+   [
+    "Quel chef gaulois est vaincu à Alésia ?",
+    "Vercingétorix"
+   ],
+   [
+    "Qu'est-ce que la romanisation ?",
+    "L'adoption du mode de vie romain par les peuples conquis"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel monument sert à transporter l'eau ?",
+    [
+     "L'aqueduc",
+     "L'amphithéâtre",
+     "L'arc de triomphe"
+    ],
+    0
+   ],
+   [
+    "Quelle langue officielle se diffuse dans l'ouest de l'Empire ?",
+    [
+     "Le français",
+     "Le latin",
+     "L'hébreu"
+    ],
+    1
+   ],
+   [
+    "Quel monument accueille les combats de gladiateurs ?",
+    [
+     "Les thermes",
+     "La basilique",
+     "L'amphithéâtre"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les thermes sont des bains publics.",
+    true
+   ],
+   [
+    "Jules César a porté le titre d'empereur romain.",
+    false
+   ]
+  ]
+ },
+ "6e-histoire-8": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Des chrétiens dans l'Empire",
+  "video": "",
+  "cours": [
+   "Le christianisme naît au Ier siècle en Palestine, autour de Jésus, un Juif crucifié vers l'an 30.",
+   "Ses disciples, les apôtres, diffusent le message, qui se répand dans l'Empire romain.",
+   "Les chrétiens, qui refusent le culte impérial, subissent par moments des persécutions.",
+   "En 313, l'édit de Milan de Constantin leur accorde la liberté de culte et, à la fin du IVe siècle, le christianisme devient religion officielle."
+  ],
+  "cartes": [
+   [
+    "Comment s'appellent les textes qui racontent la vie de Jésus ?",
+    "Les Évangiles"
+   ],
+   [
+    "Quel empereur autorise le christianisme en 313 ?",
+    "Constantin"
+   ],
+   [
+    "Quel empereur fait du christianisme la religion officielle en 380 ?",
+    "Théodose"
+   ]
+  ],
+  "qcm": [
+   [
+    "Où naît le christianisme ?",
+    [
+     "En Gaule",
+     "En Palestine",
+     "En Égypte"
+    ],
+    1
+   ],
+   [
+    "Pourquoi des chrétiens sont-ils persécutés ?",
+    [
+     "Ils refusent de parler latin",
+     "Ils veulent détruire les routes",
+     "Ils refusent d'honorer les dieux romains et l'empereur"
+    ],
+    2
+   ],
+   [
+    "Quel lieu de culte accueille les chrétiens ?",
+    [
+     "L'église",
+     "La synagogue",
+     "Le temple d'Athéna"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le christianisme a toujours été autorisé dans l'Empire romain.",
+    false
+   ],
+   [
+    "Paul de Tarse a contribué à diffuser le christianisme.",
+    true
+   ]
+  ]
+ },
+ "6e-histoire-9": {
+  "niveau": "6e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Rome et les autres mondes : la Chine des Han",
+  "video": "",
+  "cours": [
+   "À la même époque que l'Empire romain, la dynastie Han dirige un vaste empire en Chine (206 av. J.-C. à 220 apr. J.-C.).",
+   "Des marchandises circulent entre les deux mondes par les routes de la soie, terrestres et maritimes.",
+   "Les échanges passent par de nombreux intermédiaires : Romains et Chinois se connaissent très peu directement."
+  ],
+  "cartes": [
+   [
+    "Quel produit chinois très recherché à Rome donne son nom à la route ?",
+    "La soie"
+   ],
+   [
+    "Quelle dynastie règne sur la Chine à l'époque de l'Empire romain ?",
+    "La dynastie Han"
+   ],
+   [
+    "Citer une invention attribuée à la Chine des Han.",
+    "Le papier"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelles sont les routes commerciales entre la Chine et la Méditerranée ?",
+    [
+     "Les routes de la soie",
+     "Les voies du Nil",
+     "Les routes de l'ambre uniquement"
+    ],
+    0
+   ],
+   [
+    "Comment les marchandises circulent-elles ?",
+    [
+     "Par des avions",
+     "Par de nombreux intermédiaires",
+     "Uniquement par des soldats romains"
+    ],
+    1
+   ],
+   [
+    "Qui dirige la Chine des Han ?",
+    [
+     "Un pharaon",
+     "Deux consuls",
+     "Un empereur"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les empereurs romains et chinois se rencontraient régulièrement.",
+    false
+   ],
+   [
+    "L'Empire Han et l'Empire romain ont existé en même temps.",
+    true
+   ]
+  ]
+ }
+}

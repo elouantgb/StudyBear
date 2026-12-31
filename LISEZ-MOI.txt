@@ -1,0 +1,28 @@
+BE WARE — version préparée pour un hébergement web
+
+Le projet est une application web Python/Flask (pas une application iPhone native).
+Le dossier contenu/ doit rester à côté de be_ware.py.
+
+Fichiers ajoutés :
+- requirements.txt : bibliothèques nécessaires
+- Procfile : commande de démarrage avec Gunicorn
+- .gitignore : fichiers temporaires à ne pas envoyer
+
+Déploiement possible sur Render (offre gratuite avec limites) :
+1. Décompresser ce ZIP sur un ordinateur.
+2. Mettre tout le contenu du dossier dans un dépôt GitHub (de préférence privé).
+3. Sur Render, créer un nouveau Web Service et connecter le dépôt.
+4. Choisir l'environnement Python.
+5. Build command : pip install -r requirements.txt
+6. Start command : gunicorn be_ware:app
+7. Choisir l'offre Free et lancer le déploiement.
+8. Ouvrir l'adresse HTTPS fournie sur l'iPhone, dans Safari.
+9. Dans Safari : bouton Partager > Sur l'écran d'accueil.
+
+À savoir :
+- L'offre gratuite Render met le site en veille après 15 minutes sans visite.
+- Le premier chargement après la veille peut prendre environ une minute.
+- Le stockage local d'un service gratuit peut être effacé lors d'un redémarrage/redéploiement.
+- Pour cette version, les cours sont intégrés dans les fichiers JSON du projet.
+- Le bouton « Tester le mode illimité » est une démonstration et ne constitue pas un vrai paiement.
+- Ne publie pas de données personnelles ou de mots de passe dans le dépôt.

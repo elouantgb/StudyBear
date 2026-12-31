@@ -1,0 +1,596 @@
+{
+ "1re-arts-plastiques-1": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "✏️",
+  "titre": "Le dessin et ses statuts",
+  "video": "",
+  "cours": [
+   "Le dessin peut être étude préparatoire, croquis, schéma ou œuvre autonome.",
+   "Il explore la ligne, la valeur, la trace et le geste.",
+   "À la Renaissance, le disegno désigne à la fois le dessin et le projet de l'artiste.",
+   "Aujourd'hui, le dessin peut sortir de la feuille et investir le mur ou l'espace."
+  ],
+  "cartes": [
+   [
+    "Que désigne le disegno ?",
+    "Le dessin et le dessein, l'idée"
+   ],
+   [
+    "Qu'est-ce qu'un croquis ?",
+    "Un dessin rapide saisissant l'essentiel"
+   ],
+   [
+    "Technique au bâton de bois brûlé ?",
+    "Le fusain"
+   ]
+  ],
+  "qcm": [
+   [
+    "Sol LeWitt est connu pour",
+    [
+     "des fresques romaines",
+     "des dessins muraux exécutés selon des protocoles",
+     "la photographie de guerre"
+    ],
+    1
+   ],
+   [
+    "La sanguine est de couleur",
+    [
+     "bleue",
+     "verte",
+     "rouge-brun"
+    ],
+    2
+   ],
+   [
+    "Le hachurage sert à",
+    [
+     "créer des valeurs et du volume",
+     "effacer",
+     "vernir"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un dessin peut être une œuvre à part entière.",
+    true
+   ],
+   [
+    "Le dessin se fait obligatoirement au crayon sur papier.",
+    false
+   ]
+  ]
+ },
+ "1re-arts-plastiques-2": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "🪞",
+  "titre": "Représentation et rapport au réel",
+  "video": "",
+  "cours": [
+   "La mimesis désigne l'imitation du réel.",
+   "La perspective linéaire, théorisée par Alberti au XVe siècle, organise l'espace depuis un point de vue.",
+   "La photographie, au XIXe siècle, a bouleversé la question de la ressemblance en peinture.",
+   "Une représentation est toujours un choix de cadrage, de point de vue et de traitement."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la mimesis ?",
+    "L'imitation de la nature ou du réel"
+   ],
+   [
+    "Vers quoi convergent les lignes perpendiculaires au plan du tableau ?",
+    "Vers un point de fuite"
+   ],
+   [
+    "Qu'est-ce qu'un trompe-l'œil ?",
+    "Une image donnant l'illusion du réel"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le traité De pictura est d'",
+    [
+     "Picasso",
+     "Duchamp",
+     "Alberti"
+    ],
+    2
+   ],
+   [
+    "La perspective atmosphérique suggère la distance par",
+    [
+     "des formes plus grandes au loin",
+     "des contours plus nets au loin",
+     "des teintes plus pâles et bleutées"
+    ],
+    2
+   ],
+   [
+    "La Trahison des images avec une pipe est de",
+    [
+     "Magritte",
+     "Monet",
+     "Rodin"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une image n'est jamais l'objet lui-même.",
+    true
+   ],
+   [
+    "La perspective linéaire a été théorisée au XXe siècle.",
+    false
+   ]
+  ]
+ },
+ "1re-arts-plastiques-3": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "🟥",
+  "titre": "De la figuration à la non-figuration",
+  "video": "",
+  "cours": [
+   "La figuration représente des êtres ou des objets reconnaissables.",
+   "Au début du XXe siècle, des artistes comme Kandinsky, Mondrian ou Malevitch s'engagent dans l'abstraction.",
+   "La couleur, la forme et la matière deviennent alors le sujet même de l'œuvre.",
+   "Cubisme et fauvisme avaient déjà pris des libertés avec la ressemblance."
+  ],
+  "cartes": [
+   [
+    "Auteur du Carré noir ?",
+    "Malevitch"
+   ],
+   [
+    "Mouvement de Picasso et Braque ?",
+    "Le cubisme"
+   ],
+   [
+    "Qu'est-ce que l'art abstrait ?",
+    "Un art qui ne représente pas d'objets reconnaissables"
+   ]
+  ],
+  "qcm": [
+   [
+    "Mondrian emploie surtout",
+    [
+     "des lignes orthogonales et des couleurs primaires",
+     "des paysages réalistes",
+     "des portraits en clair-obscur"
+    ],
+    0
+   ],
+   [
+    "Le fauvisme se caractérise par",
+    [
+     "le noir et blanc strict",
+     "des couleurs vives et libres",
+     "la ressemblance photographique"
+    ],
+    1
+   ],
+   [
+    "Jackson Pollock est associé au",
+    [
+     "pointillisme",
+     "trompe-l'œil",
+     "dripping"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'abstraction supprime toute composition.",
+    false
+   ],
+   [
+    "Kandinsky a écrit Du spirituel dans l'art.",
+    true
+   ]
+  ]
+ },
+ "1re-arts-plastiques-4": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "🧱",
+  "titre": "Matière, matériaux et matérialité",
+  "video": "",
+  "cours": [
+   "La matérialité désigne les qualités physiques d'une œuvre : texture, poids, transparence, fragilité.",
+   "Les artistes utilisent des matériaux traditionnels mais aussi des objets et des déchets.",
+   "Le collage cubiste introduit des éléments réels dans le tableau.",
+   "Le ready-made de Duchamp fait d'un objet manufacturé une œuvre par le choix de l'artiste."
+  ],
+  "cartes": [
+   [
+    "Auteur de Fontaine (1917) ?",
+    "Marcel Duchamp"
+   ],
+   [
+    "Mouvement italien utilisant des matériaux pauvres ?",
+    "L'Arte povera"
+   ],
+   [
+    "Différence entre modelage et taille ?",
+    "On ajoute ou façonne de la matière, ou on en retire"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le collage consiste à",
+    [
+     "assembler et coller des éléments sur un support",
+     "graver une plaque",
+     "fondre du bronze"
+    ],
+    0
+   ],
+   [
+    "La fonte à la cire perdue sert à produire des",
+    [
+     "sculptures en bronze",
+     "photographies",
+     "fresques"
+    ],
+    0
+   ],
+   [
+    "L'impasto désigne",
+    [
+     "un lavis très dilué",
+     "un dessin au fil",
+     "une peinture appliquée en épaisseur"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un matériau peut porter du sens.",
+    true
+   ],
+   [
+    "Seuls le marbre et la peinture à l'huile sont autorisés en art.",
+    false
+   ]
+  ]
+ },
+ "1re-arts-plastiques-5": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "🖼️",
+  "titre": "Présenter une œuvre",
+  "video": "",
+  "cours": [
+   "La présentation (socle, cadre, accrochage, projection) modifie la perception de l'œuvre.",
+   "Les lieux de monstration vont du musée et de la galerie à l'espace public.",
+   "L'in situ désigne une œuvre conçue pour un lieu précis.",
+   "L'installation organise un espace que le visiteur parcourt."
+  ],
+  "cartes": [
+   [
+    "Que signifie in situ ?",
+    "Conçu pour et dans un lieu donné"
+   ],
+   [
+    "Rôle d'un commissaire d'exposition ?",
+    "Concevoir et organiser l'exposition"
+   ],
+   [
+    "Qu'est-ce qu'une installation ?",
+    "Une œuvre disposant des éléments dans un espace"
+   ]
+  ],
+  "qcm": [
+   [
+    "Daniel Buren est connu pour",
+    [
+     "des bandes alternées in situ",
+     "des nymphéas",
+     "des mobiles en mouvement"
+    ],
+    0
+   ],
+   [
+    "Le white cube désigne",
+    [
+     "un type de sculpture antique",
+     "un logiciel",
+     "une salle d'exposition blanche et neutre"
+    ],
+    2
+   ],
+   [
+    "Le socle tend à",
+    [
+     "la rendre invisible",
+     "isoler et mettre en valeur la sculpture",
+     "supprimer son volume"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Déplacer une œuvre in situ peut lui faire perdre son sens.",
+    true
+   ],
+   [
+    "Une œuvre ne peut être exposée qu'au musée.",
+    false
+   ]
+  ]
+ },
+ "1re-arts-plastiques-6": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "👀",
+  "titre": "Réception et spectateur",
+  "video": "",
+  "cours": [
+   "Le spectateur interprète l'œuvre selon son regard, sa culture et le contexte.",
+   "Certaines œuvres sollicitent son corps, son déplacement ou sa participation.",
+   "La performance est une action réalisée devant un public.",
+   "La médiation et la diffusion, y compris numérique, influencent la réception."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une performance ?",
+    "Une action artistique vécue dans le temps"
+   ],
+   [
+    "Qu'est-ce qu'une œuvre interactive ?",
+    "Une œuvre qui réagit à l'action du public"
+   ],
+   [
+    "Artiste des Pénétrables ?",
+    "Jesús Rafael Soto"
+   ]
+  ],
+  "qcm": [
+   [
+    "Selon Duchamp, c'est aussi celui qui regarde qui",
+    [
+     "paie le cadre",
+     "fait le tableau",
+     "signe l'œuvre"
+    ],
+    1
+   ],
+   [
+    "Marina Abramović est une figure de",
+    [
+     "l'impressionnisme",
+     "l'art de la performance",
+     "l'enluminure"
+    ],
+    1
+   ],
+   [
+    "Une anamorphose se lit correctement",
+    [
+     "depuis un point de vue particulier",
+     "dans le noir",
+     "de n'importe où à l'identique"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le déplacement du spectateur peut faire partie de l'œuvre.",
+    true
+   ],
+   [
+    "La réception d'une œuvre est identique à toutes les époques.",
+    false
+   ]
+  ]
+ },
+ "1re-arts-plastiques-7": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "🛠️",
+  "titre": "Du projet à la création collective",
+  "video": "",
+  "cours": [
+   "Une démarche artistique passe par des recherches, des essais, des choix et parfois des accidents.",
+   "Carnets et maquettes gardent la trace du processus.",
+   "Certaines œuvres valorisent le processus plus que le résultat.",
+   "La création peut être collective, depuis les ateliers anciens jusqu'aux collectifs actuels."
+  ],
+  "cartes": [
+   [
+    "À quoi sert une maquette ?",
+    "À prévoir un projet à échelle réduite"
+   ],
+   [
+    "Jeu surréaliste de création à plusieurs ?",
+    "Le cadavre exquis"
+   ],
+   [
+    "Qu'est-ce qu'une démarche artistique ?",
+    "La manière dont un artiste conçoit et mène son travail"
+   ]
+  ],
+  "qcm": [
+   [
+    "Christo et Jeanne-Claude sont connus pour",
+    [
+     "emballer des monuments et des sites",
+     "peindre des miniatures",
+     "sculpter le marbre"
+    ],
+    0
+   ],
+   [
+    "Leurs dessins préparatoires servaient aussi à",
+    [
+     "remplacer les œuvres",
+     "décorer les ateliers privés d'autrui",
+     "financer les projets"
+    ],
+    2
+   ],
+   [
+    "Le hasard dans la création peut être",
+    [
+     "intégré par l'artiste",
+     "toujours interdit",
+     "sans aucun effet"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Dans les ateliers de la Renaissance, des assistants participaient aux œuvres.",
+    true
+   ],
+   [
+    "Une œuvre doit toujours être réalisée par une seule personne.",
+    false
+   ]
+  ]
+ },
+ "1re-arts-plastiques-8": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "🎬",
+  "titre": "Arts plastiques, architecture, cinéma et spectacle",
+  "video": "",
+  "cours": [
+   "Les arts plastiques dialoguent avec l'architecture, le paysage et le design.",
+   "Ils partagent avec le cinéma, l'animation et le jeu vidéo les questions d'image et de mouvement.",
+   "Théâtre, danse et musique inspirent des œuvres où le temps et le corps comptent.",
+   "Le Bauhaus a voulu rapprocher art, artisanat et industrie."
+  ],
+  "cartes": [
+   [
+    "École allemande fondée en 1919 ?",
+    "Le Bauhaus"
+   ],
+   [
+    "Qu'est-ce que le land art ?",
+    "Un art qui intervient directement dans le paysage"
+   ],
+   [
+    "Architecte du musée Guggenheim de Bilbao ?",
+    "Frank Gehry"
+   ]
+  ],
+  "qcm": [
+   [
+    "Spiral Jetty est une œuvre de",
+    [
+     "Robert Smithson",
+     "Claude Monet",
+     "Camille Claudel"
+    ],
+    0
+   ],
+   [
+    "Oskar Schlemmer a créé au Bauhaus",
+    [
+     "le Ballet triadique",
+     "Guernica",
+     "le Penseur"
+    ],
+    0
+   ],
+   [
+    "Le storyboard sert à",
+    [
+     "accorder un instrument",
+     "prévoir les plans d'un film",
+     "calculer une charpente"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'image de synthèse est un champ exploré par les artistes.",
+    true
+   ],
+   [
+    "Le design ne prend pas en compte l'usage.",
+    false
+   ]
+  ]
+ },
+ "1re-arts-plastiques-9": {
+  "niveau": "1re",
+  "nom": "Arts plastiques",
+  "icone": "🌍",
+  "titre": "Artiste, société, sciences et mondialisation",
+  "video": "",
+  "cours": [
+   "Des artistes s'engagent sur des questions politiques, sociales ou mémorielles.",
+   "Les archives et le témoignage peuvent devenir matériaux de création.",
+   "Les sciences et technologies offrent de nouveaux outils et de nouveaux sujets.",
+   "La mondialisation favorise métissages et échanges tout en interrogeant l'appropriation et la diversité culturelle."
+  ],
+  "cartes": [
+   [
+    "Tableau de Picasso de 1937 contre la guerre ?",
+    "Guernica"
+   ],
+   [
+    "Qu'est-ce que l'art numérique ?",
+    "Un art utilisant les technologies numériques"
+   ],
+   [
+    "Qu'est-ce qu'une biennale ?",
+    "Une grande exposition organisée tous les deux ans"
+   ]
+  ],
+  "qcm": [
+   [
+    "La biennale d'art la plus ancienne est celle de",
+    [
+     "Sydney",
+     "Dakar",
+     "Venise"
+    ],
+    2
+   ],
+   [
+    "Guernica évoque le bombardement d'une ville",
+    [
+     "polonaise",
+     "basque",
+     "italienne"
+    ],
+    1
+   ],
+   [
+    "Un commanditaire est",
+    [
+     "celui qui commande une œuvre",
+     "celui qui la critique",
+     "celui qui la restaure toujours"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'art peut participer à la mémoire collective.",
+    true
+   ],
+   [
+    "La mondialisation de l'art supprime tout échange entre cultures.",
+    false
+   ]
+  ]
+ }
+}

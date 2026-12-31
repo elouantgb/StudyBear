@@ -1,0 +1,392 @@
+{
+ "3e-education_musicale-1": {
+  "niveau": "3e",
+  "nom": "Éducation musicale",
+  "icone": "🎼",
+  "titre": "Les paramètres du son",
+  "video": "",
+  "cours": [
+   "Un son se caractérise par sa hauteur, sa durée, son intensité et son timbre.",
+   "La hauteur distingue l'aigu du grave.",
+   "Le timbre permet de reconnaître un instrument ou une voix."
+  ],
+  "cartes": [
+   [
+    "Qualité qui distingue une flûte d'un violon jouant la même note ?",
+    "Le timbre"
+   ],
+   [
+    "Que signifie « forte » ?",
+    "Fort"
+   ],
+   [
+    "Que signifie « crescendo » ?",
+    "De plus en plus fort"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le tempo désigne :",
+    [
+     "la hauteur des notes",
+     "la vitesse de la pulsation",
+     "le nombre d'instruments"
+    ],
+    1
+   ],
+   [
+    "« Piano » comme nuance signifie :",
+    [
+     "rapide",
+     "fort",
+     "doux"
+    ],
+    2
+   ],
+   [
+    "Un son grave a une fréquence :",
+    [
+     "basse",
+     "élevée",
+     "nulle"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La durée d'un son est un de ses paramètres.",
+    true
+   ],
+   [
+    "L'intensité et la hauteur sont la même chose.",
+    false
+   ]
+  ]
+ },
+ "3e-education_musicale-2": {
+  "niveau": "3e",
+  "nom": "Éducation musicale",
+  "icone": "🥁",
+  "titre": "Rythme, mélodie et forme",
+  "video": "",
+  "cours": [
+   "La pulsation est le battement régulier de la musique.",
+   "La mélodie est une succession de sons, l'harmonie une superposition.",
+   "La forme organise les parties : couplet et refrain, ABA, rondo ou variations."
+  ],
+  "cartes": [
+   [
+    "Partie d'une chanson qui revient avec les mêmes paroles ?",
+    "Le refrain"
+   ],
+   [
+    "Motif répété obstinément ?",
+    "Un ostinato"
+   ],
+   [
+    "Plusieurs sons joués en même temps ?",
+    "Un accord"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une mesure à trois temps est typique de :",
+    [
+     "la marche militaire",
+     "le rap",
+     "la valse"
+    ],
+    2
+   ],
+   [
+    "Le chant sans accompagnement est dit :",
+    [
+     "legato",
+     "a cappella",
+     "staccato"
+    ],
+    1
+   ],
+   [
+    "Dans un rondo :",
+    [
+     "un refrain alterne avec des couplets",
+     "rien ne se répète",
+     "il n'y a qu'une note"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un canon décale dans le temps une même mélodie entre plusieurs voix.",
+    true
+   ],
+   [
+    "Une ronde dure moins qu'une noire.",
+    false
+   ]
+  ]
+ },
+ "3e-education_musicale-3": {
+  "niveau": "3e",
+  "nom": "Éducation musicale",
+  "icone": "🎤",
+  "titre": "La voix et la pratique collective",
+  "video": "",
+  "cours": [
+   "La voix se prépare par un échauffement, la posture et la respiration.",
+   "On classe souvent les voix d'adultes en soprano, alto, ténor et basse.",
+   "Chanter en groupe demande d'écouter les autres et de suivre la direction."
+  ],
+  "cartes": [
+   [
+    "Voix de femme la plus aiguë ?",
+    "Soprano"
+   ],
+   [
+    "Voix d'homme la plus grave ?",
+    "Basse"
+   ],
+   [
+    "Personne qui dirige un chœur ?",
+    "Le chef de chœur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le muscle principal de la respiration est :",
+    [
+     "le biceps",
+     "le diaphragme",
+     "le mollet"
+    ],
+    1
+   ],
+   [
+    "Une voix de ténor est :",
+    [
+     "une voix de femme grave",
+     "une voix d'enfant",
+     "une voix d'homme aiguë"
+    ],
+    2
+   ],
+   [
+    "La mue correspond :",
+    [
+     "au changement de la voix à la puberté",
+     "à une nuance",
+     "à un instrument"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'échauffement protège la voix.",
+    true
+   ],
+   [
+    "Crier est la meilleure façon de chanter fort.",
+    false
+   ]
+  ]
+ },
+ "3e-education_musicale-4": {
+  "niveau": "3e",
+  "nom": "Éducation musicale",
+  "icone": "🌍",
+  "titre": "Styles et histoire des musiques",
+  "video": "",
+  "cours": [
+   "Les grandes périodes occidentales vont du Moyen Âge au XXe siècle en passant par la Renaissance, le baroque, le classique et le romantisme.",
+   "Le blues, né chez les Afro-Américains, a influencé le jazz et le rock.",
+   "Au XXe siècle, l'enregistrement et l'électricité transforment la création et l'écoute."
+  ],
+  "cartes": [
+   [
+    "Compositeur des « Quatre Saisons » ?",
+    "Antonio Vivaldi"
+   ],
+   [
+    "Compositeur du « Boléro » ?",
+    "Maurice Ravel"
+   ],
+   [
+    "Pays d'origine du reggae ?",
+    "La Jamaïque"
+   ]
+  ],
+  "qcm": [
+   [
+    "Mozart appartient à la période :",
+    [
+     "médiévale",
+     "classique",
+     "baroque primitive"
+    ],
+    1
+   ],
+   [
+    "L'improvisation est centrale dans :",
+    [
+     "le chant grégorien noté",
+     "la musique d'ascenseur",
+     "le jazz"
+    ],
+    2
+   ],
+   [
+    "La musique concrète, à partir de sons enregistrés, est liée à :",
+    [
+     "Pierre Schaeffer",
+     "Jean-Sébastien Bach",
+     "Frédéric Chopin"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Bach est un compositeur baroque.",
+    true
+   ],
+   [
+    "Le rock est né au Moyen Âge.",
+    false
+   ]
+  ]
+ },
+ "3e-education_musicale-5": {
+  "niveau": "3e",
+  "nom": "Éducation musicale",
+  "icone": "🎬",
+  "titre": "Musique, images et société",
+  "video": "",
+  "cours": [
+   "La musique de film crée une ambiance, annonce une action ou caractérise un personnage.",
+   "Un leitmotiv est un thème associé à un personnage ou une idée.",
+   "Des chansons engagées défendent des causes ou dénoncent des injustices."
+  ],
+  "cartes": [
+   [
+    "Thème récurrent lié à un personnage ?",
+    "Le leitmotiv"
+   ],
+   [
+    "Compositeur de la musique des films « Star Wars » ?",
+    "John Williams"
+   ],
+   [
+    "Hymne national français ?",
+    "La Marseillaise"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Marseillaise a été composée par :",
+    [
+     "Rouget de Lisle",
+     "Victor Hugo",
+     "Claude Debussy"
+    ],
+    0
+   ],
+   [
+    "Une musique entendue par les personnages du film est dite :",
+    [
+     "a cappella",
+     "diégétique",
+     "abstraite"
+    ],
+    1
+   ],
+   [
+    "L'hymne de l'Union européenne vient d'une symphonie de :",
+    [
+     "Mozart",
+     "Haydn",
+     "Beethoven"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La musique peut changer la perception d'une même image.",
+    true
+   ],
+   [
+    "Le « Chant des partisans » est lié à la Résistance.",
+    true
+   ]
+  ]
+ },
+ "3e-education_musicale-6": {
+  "niveau": "3e",
+  "nom": "Éducation musicale",
+  "icone": "🎧",
+  "titre": "Santé auditive, numérique et droits",
+  "video": "",
+  "cours": [
+   "Une écoute trop forte ou trop longue peut abîmer l'audition de façon irréversible.",
+   "On protège ses oreilles en baissant le volume, en faisant des pauses et avec des bouchons.",
+   "Les œuvres musicales sont protégées par le droit d'auteur."
+  ],
+  "cartes": [
+   [
+    "Unité du niveau sonore ?",
+    "Le décibel"
+   ],
+   [
+    "Sifflement ou bourdonnement sans source extérieure ?",
+    "Un acouphène"
+   ],
+   [
+    "Organisme français de gestion des droits d'auteur en musique ?",
+    "La Sacem"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les risques pour l'oreille commencent à partir d'environ :",
+    [
+     "10 décibels",
+     "80 décibels en exposition prolongée",
+     "30 décibels"
+    ],
+    1
+   ],
+   [
+    "Après un concert, des sifflements persistants :",
+    [
+     "sont toujours bénins",
+     "améliorent l'audition",
+     "justifient de consulter"
+    ],
+    2
+   ],
+   [
+    "Une œuvre du domaine public :",
+    [
+     "peut être utilisée sans payer de droits patrimoniaux",
+     "n'a jamais eu d'auteur",
+     "est interdite"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les cellules ciliées détruites repoussent chez l'humain.",
+    false
+   ],
+   [
+    "Télécharger illégalement de la musique porte atteinte aux droits des auteurs.",
+    true
+   ]
+  ]
+ }
+}

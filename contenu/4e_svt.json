@@ -1,0 +1,860 @@
+{
+ "4e-svt-1": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🧭",
+  "titre": "La tectonique des plaques",
+  "video": "",
+  "cours": [
+   "La lithosphère, rigide, est découpée en plaques qui se déplacent sur l'asthénosphère moins rigide.",
+   "Les plaques se déplacent de quelques centimètres par an.",
+   "Elles s'écartent au niveau des dorsales et se rapprochent dans les zones de subduction ou de collision.",
+   "Séismes et volcans se concentrent surtout à leurs limites."
+  ],
+  "cartes": [
+   [
+    "Couche rigide découpée en plaques ?",
+    "La lithosphère"
+   ],
+   [
+    "Où se forme la lithosphère océanique ?",
+    "Aux dorsales"
+   ],
+   [
+    "Vitesse des plaques ?",
+    "Quelques centimètres par an"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans une subduction :",
+    [
+     "une plaque plonge sous une autre",
+     "deux plaques s'écartent",
+     "la Terre cesse de chauffer"
+    ],
+    0
+   ],
+   [
+    "Une chaîne comme l'Himalaya résulte :",
+    [
+     "d'une dorsale",
+     "de l'érosion seule",
+     "d'une collision"
+    ],
+    2
+   ],
+   [
+    "Au niveau d'une dorsale, les plaques :",
+    [
+     "se chevauchent",
+     "s'écartent",
+     "sont immobiles"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les continents ont toujours occupé la même place.",
+    false
+   ],
+   [
+    "La dorsale médio-atlantique est une chaîne sous-marine.",
+    true
+   ]
+  ]
+ },
+ "4e-svt-2": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "📳",
+  "titre": "Les séismes",
+  "video": "",
+  "cours": [
+   "Un séisme est provoqué par la rupture brutale de roches le long d'une faille.",
+   "Il prend naissance au foyer ; l'épicentre est le point de la surface situé à sa verticale.",
+   "Les ondes sismiques sont enregistrées par des sismographes.",
+   "La magnitude mesure l'énergie libérée et l'intensité les effets observés."
+  ],
+  "cartes": [
+   [
+    "Lieu de la rupture en profondeur ?",
+    "Le foyer"
+   ],
+   [
+    "Appareil enregistrant les ondes ?",
+    "Un sismographe"
+   ],
+   [
+    "Que mesure la magnitude ?",
+    "L'énergie libérée"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'épicentre se situe :",
+    [
+     "au centre de la Terre",
+     "à la surface, à la verticale du foyer",
+     "toujours en mer"
+    ],
+    1
+   ],
+   [
+    "Pendant un séisme, à l'intérieur, on doit :",
+    [
+     "s'abriter sous un meuble solide",
+     "prendre l'ascenseur",
+     "se placer près des vitres"
+    ],
+    0
+   ],
+   [
+    "Un tsunami peut être déclenché par :",
+    [
+     "la pluie",
+     "une éclipse",
+     "un séisme sous-marin"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "On sait prédire précisément le jour d'un séisme.",
+    false
+   ],
+   [
+    "Les constructions parasismiques réduisent les dégâts.",
+    true
+   ]
+  ]
+ },
+ "4e-svt-3": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🌋",
+  "titre": "Le volcanisme",
+  "video": "",
+  "cours": [
+   "Une éruption résulte de la remontée d'un magma venu des profondeurs.",
+   "Les éruptions effusives émettent des coulées de lave fluide.",
+   "Les éruptions explosives, liées à un magma visqueux et riche en gaz, projettent cendres et blocs et peuvent produire des nuées ardentes.",
+   "La surveillance des volcans permet d'alerter les populations."
+  ],
+  "cartes": [
+   [
+    "Roche fondue en profondeur ?",
+    "Le magma"
+   ],
+   [
+    "Volcan actif de La Réunion ?",
+    "Le Piton de la Fournaise"
+   ],
+   [
+    "Type d'éruption avec coulées de lave fluide ?",
+    "Effusive"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un magma visqueux riche en gaz favorise une éruption :",
+    [
+     "effusive calme",
+     "impossible",
+     "explosive"
+    ],
+    2
+   ],
+   [
+    "La montagne Pelée, en 1902, a détruit :",
+    [
+     "Fort-de-France",
+     "Saint-Pierre",
+     "Pointe-à-Pitre"
+    ],
+    1
+   ],
+   [
+    "Une roche volcanique fréquente, sombre, issue de lave fluide :",
+    [
+     "le basalte",
+     "le calcaire",
+     "l'argile"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La surveillance peut détecter des signes précurseurs d'éruption.",
+    true
+   ],
+   [
+    "Le magma et la lave désignent toujours exactement le même matériau avec les mêmes gaz.",
+    false
+   ]
+  ]
+ },
+ "4e-svt-4": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🌦️",
+  "titre": "Météo, climat et changement climatique",
+  "video": "",
+  "cours": [
+   "La météo décrit le temps à court terme, le climat les moyennes sur au moins trente ans.",
+   "Les gaz à effet de serre retiennent une partie de la chaleur émise par la Terre.",
+   "Les activités humaines augmentent leur concentration, surtout en brûlant des combustibles fossiles.",
+   "Le réchauffement actuel entraîne notamment la montée du niveau des mers."
+  ],
+  "cartes": [
+   [
+    "Durée de référence pour définir un climat ?",
+    "Environ 30 ans"
+   ],
+   [
+    "Citer deux gaz à effet de serre",
+    "Dioxyde de carbone et méthane"
+   ],
+   [
+    "Agir sur les causes du réchauffement, c'est…",
+    "l'atténuation"
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est une observation météorologique ?",
+    [
+     "Il pleut ce matin",
+     "Cette région a un climat tempéré",
+     "La température moyenne a monté en un siècle"
+    ],
+    0
+   ],
+   [
+    "La principale cause du réchauffement récent est :",
+    [
+     "la rotation de la Lune",
+     "les séismes",
+     "l'activité humaine"
+    ],
+    2
+   ],
+   [
+    "S'adapter au changement climatique, c'est par exemple :",
+    [
+     "brûler plus de charbon",
+     "végétaliser les villes contre la chaleur",
+     "supprimer les zones humides"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'effet de serre existe naturellement.",
+    true
+   ],
+   [
+    "Une journée froide prouve l'absence de réchauffement climatique.",
+    false
+   ]
+  ]
+ },
+ "4e-svt-5": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "⛏️",
+  "titre": "Risques et ressources naturelles",
+  "video": "",
+  "cours": [
+   "Un risque combine un aléa et des enjeux exposés.",
+   "La prévention, la surveillance et l'éducation réduisent les risques.",
+   "Pétrole, gaz et charbon se forment en des millions d'années et ne sont pas renouvelables à l'échelle humaine.",
+   "L'eau, les sols et la biodiversité doivent être gérés durablement."
+  ],
+  "cartes": [
+   [
+    "Risque = aléa + …",
+    "enjeux (et leur vulnérabilité)"
+   ],
+   [
+    "Énergie renouvelable : un exemple",
+    "L'éolien"
+   ],
+   [
+    "Qu'est-ce qu'un aléa ?",
+    "Un phénomène pouvant causer des dommages"
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est une ressource non renouvelable ?",
+    [
+     "Le vent",
+     "Le pétrole",
+     "Le rayonnement solaire"
+    ],
+    1
+   ],
+   [
+    "Un PPR est un plan :",
+    [
+     "de prévention des risques",
+     "de production de roches",
+     "de protection des routes seulement"
+    ],
+    0
+   ],
+   [
+    "Un séisme dans un désert inhabité représente :",
+    [
+     "un risque maximal",
+     "aucun aléa",
+     "un aléa avec peu d'enjeux"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le pétrole se reconstitue en quelques années.",
+    false
+   ],
+   [
+    "L'urbanisation en zone inondable augmente le risque.",
+    true
+   ]
+  ]
+ },
+ "4e-svt-6": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🌸",
+  "titre": "Reproduction et peuplement des milieux",
+  "video": "",
+  "cours": [
+   "La reproduction sexuée unit un gamète mâle et un gamète femelle et produit des individus génétiquement différents.",
+   "La reproduction asexuée n'implique qu'un parent et produit généralement des individus identiques.",
+   "Chez les plantes à fleurs, la pollinisation précède la fécondation et la formation des graines.",
+   "Les conditions du milieu et les ressources influencent le succès reproducteur."
+  ],
+  "cartes": [
+   [
+    "Cellule issue de la fécondation ?",
+    "La cellule-œuf"
+   ],
+   [
+    "Gamètes mâles d'une plante à fleurs contenus dans…",
+    "le pollen"
+   ],
+   [
+    "Donner un exemple de reproduction asexuée",
+    "Le bouturage ou les stolons du fraisier"
+   ]
+  ],
+  "qcm": [
+   [
+    "Après fécondation, l'ovule de la fleur devient :",
+    [
+     "un pétale",
+     "une racine",
+     "une graine"
+    ],
+    2
+   ],
+   [
+    "Le transport du pollen peut être assuré par :",
+    [
+     "les racines",
+     "les insectes et le vent",
+     "les roches"
+    ],
+    1
+   ],
+   [
+    "La fécondation externe est fréquente chez :",
+    [
+     "les poissons",
+     "les mammifères",
+     "les oiseaux"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La reproduction sexuée crée de la diversité.",
+    true
+   ],
+   [
+    "Les fraisiers ne se reproduisent que par graines.",
+    false
+   ]
+  ]
+ },
+ "4e-svt-7": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🌱",
+  "titre": "Besoins et nutrition des êtres vivants",
+  "video": "",
+  "cours": [
+   "Les végétaux chlorophylliens produisent leur matière organique à la lumière, à partir d'eau, de sels minéraux et de dioxyde de carbone.",
+   "Ce processus, la photosynthèse, libère du dioxygène.",
+   "Les animaux se nourrissent de matière provenant d'autres êtres vivants.",
+   "Des micro-organismes décomposent la matière morte et recyclent les éléments."
+  ],
+  "cartes": [
+   [
+    "Gaz absorbé pour la photosynthèse ?",
+    "Le dioxyde de carbone"
+   ],
+   [
+    "Gaz libéré par la photosynthèse ?",
+    "Le dioxygène"
+   ],
+   [
+    "Premier maillon d'une chaîne alimentaire ?",
+    "Un producteur"
+   ]
+  ],
+  "qcm": [
+   [
+    "La photosynthèse nécessite :",
+    [
+     "de la lumière",
+     "l'obscurité complète",
+     "de la viande"
+    ],
+    0
+   ],
+   [
+    "Les racines absorbent surtout :",
+    [
+     "la lumière",
+     "le pollen",
+     "l'eau et les sels minéraux"
+    ],
+    2
+   ],
+   [
+    "Un décomposeur est par exemple :",
+    [
+     "un renard",
+     "un champignon du sol",
+     "un chêne"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les plantes respirent aussi.",
+    true
+   ],
+   [
+    "Un animal fabrique sa matière organique grâce à la photosynthèse.",
+    false
+   ]
+  ]
+ },
+ "4e-svt-8": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🦖",
+  "titre": "Parenté et évolution des êtres vivants",
+  "video": "",
+  "cours": [
+   "On classe les êtres vivants selon les caractères qu'ils partagent.",
+   "Des caractères partagés hérités d'un ancêtre commun traduisent une parenté.",
+   "Les fossiles montrent que les espèces ont changé au cours des temps géologiques.",
+   "La sélection naturelle favorise les individus dont les caractères héréditaires facilitent la reproduction dans un milieu."
+  ],
+  "cartes": [
+   [
+    "Auteur de la théorie de la sélection naturelle (1859) ?",
+    "Charles Darwin"
+   ],
+   [
+    "Qu'est-ce qu'un fossile ?",
+    "Une trace ou un reste d'être vivant conservé dans une roche"
+   ],
+   [
+    "Unité de base de tous les êtres vivants ?",
+    "La cellule"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les oiseaux sont issus :",
+    [
+     "des poissons actuels",
+     "d'un groupe de dinosaures",
+     "des chauves-souris"
+    ],
+    1
+   ],
+   [
+    "Une espèce regroupe des individus qui peuvent :",
+    [
+     "se reproduire et avoir une descendance fertile",
+     "seulement vivre au même endroit",
+     "avoir la même couleur"
+    ],
+    0
+   ],
+   [
+    "Plus deux espèces partagent de caractères hérités, plus elles sont :",
+    [
+     "éloignées",
+     "anciennes",
+     "proches parentes"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'être humain descend du chimpanzé actuel.",
+    false
+   ],
+   [
+    "Des crises biologiques ont fait disparaître de nombreuses espèces.",
+    true
+   ]
+  ]
+ },
+ "4e-svt-9": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Information génétique",
+  "video": "",
+  "cours": [
+   "Les chromosomes, situés dans le noyau, portent l'information génétique sous forme d'ADN.",
+   "Une cellule humaine non reproductrice contient en général 23 paires de chromosomes.",
+   "Un gène peut exister sous différentes versions appelées allèles.",
+   "Les gamètes contiennent 23 chromosomes et la fécondation rétablit les paires."
+  ],
+  "cartes": [
+   [
+    "Molécule support de l'information génétique ?",
+    "L'ADN"
+   ],
+   [
+    "Nombre de chromosomes d'un spermatozoïde humain ?",
+    "23"
+   ],
+   [
+    "Différentes versions d'un gène ?",
+    "Des allèles"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une cellule de peau humaine contient habituellement :",
+    [
+     "23 chromosomes",
+     "92 paires",
+     "46 chromosomes"
+    ],
+    2
+   ],
+   [
+    "Chez l'être humain, le sexe chromosomique XY correspond généralement à :",
+    [
+     "une fille",
+     "un garçon",
+     "un jumeau"
+    ],
+    1
+   ],
+   [
+    "La trisomie 21 correspond à :",
+    [
+     "trois chromosomes 21",
+     "21 chromosomes au total",
+     "l'absence du chromosome 21"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Tous les caractères dépendent uniquement des gènes.",
+    false
+   ],
+   [
+    "Chaque parent transmet la moitié des chromosomes.",
+    true
+   ]
+  ]
+ },
+ "4e-svt-10": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "👶",
+  "titre": "Puberté et reproduction humaine",
+  "video": "",
+  "cours": [
+   "À la puberté, les organes reproducteurs deviennent fonctionnels sous l'effet d'hormones.",
+   "Les testicules produisent des spermatozoïdes et les ovaires libèrent des ovules.",
+   "La fécondation a lieu dans une trompe et l'embryon s'implante dans l'utérus.",
+   "La contraception évite une grossesse ; le préservatif protège aussi des infections sexuellement transmissibles."
+  ],
+  "cartes": [
+   [
+    "Où a lieu la fécondation ?",
+    "Dans une trompe"
+   ],
+   [
+    "Organe d'échanges entre mère et fœtus ?",
+    "Le placenta"
+   ],
+   [
+    "Moyen protégeant des IST ?",
+    "Le préservatif"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les ovaires produisent :",
+    [
+     "les ovules",
+     "les spermatozoïdes",
+     "l'insuline"
+    ],
+    0
+   ],
+   [
+    "Les règles correspondent à l'élimination :",
+    [
+     "d'une trompe",
+     "du placenta d'une grossesse en cours",
+     "d'une partie de la muqueuse utérine"
+    ],
+    2
+   ],
+   [
+    "La pilule contraceptive :",
+    [
+     "protège du VIH",
+     "ne protège pas des IST",
+     "est un préservatif"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La puberté commence exactement au même âge pour tout le monde.",
+    false
+   ],
+   [
+    "L'embryon se développe dans l'utérus.",
+    true
+   ]
+  ]
+ },
+ "4e-svt-11": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🧠",
+  "titre": "Le système nerveux",
+  "video": "",
+  "cours": [
+   "Les organes des sens captent des stimulations et envoient des messages nerveux au cerveau.",
+   "Le cerveau traite les informations et commande les muscles par les nerfs moteurs.",
+   "Les neurones communiquent au niveau des synapses grâce à des messagers chimiques.",
+   "Sommeil insuffisant, alcool et drogues perturbent ce fonctionnement."
+  ],
+  "cartes": [
+   [
+    "Cellule spécialisée du système nerveux ?",
+    "Le neurone"
+   ],
+   [
+    "Zone de communication entre neurones ?",
+    "La synapse"
+   ],
+   [
+    "Centres nerveux principaux ?",
+    "Cerveau et moelle épinière"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un message sensitif va :",
+    [
+     "du muscle vers l'os",
+     "du récepteur vers le centre nerveux",
+     "du cerveau vers l'air"
+    ],
+    1
+   ],
+   [
+    "L'alcool peut :",
+    [
+     "allonger le temps de réaction",
+     "supprimer tout risque au volant",
+     "améliorer la mémoire durablement"
+    ],
+    0
+   ],
+   [
+    "Une écoute très forte et prolongée peut abîmer :",
+    [
+     "les os du pied",
+     "les poumons",
+     "les cellules de l'oreille interne"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le sommeil joue un rôle dans la mémorisation.",
+    true
+   ],
+   [
+    "Les cellules ciliées détruites de l'oreille repoussent chez l'être humain.",
+    false
+   ]
+  ]
+ },
+ "4e-svt-12": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🏃",
+  "titre": "Effort, digestion et santé",
+  "video": "",
+  "cours": [
+   "Pendant un effort, les muscles consomment plus de nutriments et de dioxygène.",
+   "Les rythmes cardiaque et respiratoire augmentent pour les approvisionner.",
+   "La digestion transforme les aliments en nutriments, absorbés surtout au niveau de l'intestin grêle.",
+   "Une alimentation équilibrée et l'activité physique préservent la santé."
+  ],
+  "cartes": [
+   [
+    "Gaz utilisé par les muscles ?",
+    "Le dioxygène"
+   ],
+   [
+    "Où les nutriments passent-ils surtout dans le sang ?",
+    "Dans l'intestin grêle"
+   ],
+   [
+    "Molécules digestives accélérant les transformations ?",
+    "Les enzymes"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pendant l'effort, la fréquence cardiaque :",
+    [
+     "devient nulle",
+     "reste forcément identique",
+     "augmente"
+    ],
+    2
+   ],
+   [
+    "Les échanges de gaz avec le sang se font dans :",
+    [
+     "l'estomac",
+     "les alvéoles pulmonaires",
+     "la vessie"
+    ],
+    1
+   ],
+   [
+    "L'amidon digéré donne finalement :",
+    [
+     "du glucose",
+     "des protéines",
+     "des sels minéraux"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le microbiote intestinal est utile à la digestion.",
+    true
+   ],
+   [
+    "Le sang transporte seulement le dioxygène, jamais les nutriments.",
+    false
+   ]
+  ]
+ },
+ "4e-svt-13": {
+  "niveau": "4e",
+  "nom": "SVT",
+  "icone": "🦠",
+  "titre": "Se défendre contre les micro-organismes",
+  "video": "",
+  "cours": [
+   "La peau et les muqueuses forment des barrières contre les micro-organismes.",
+   "Si elles sont franchies, des globules blancs réagissent par la phagocytose et, pour certains, par la production d'anticorps.",
+   "La vaccination prépare une mémoire immunitaire.",
+   "Les antibiotiques agissent sur les bactéries mais pas sur les virus."
+  ],
+  "cartes": [
+   [
+    "Cellules de défense du sang ?",
+    "Les globules blancs"
+   ],
+   [
+    "Qu'est-ce que la phagocytose ?",
+    "L'absorption et la destruction d'un microbe par une cellule"
+   ],
+   [
+    "Qui a mis au point le vaccin contre la rage ?",
+    "Louis Pasteur et son équipe"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les antibiotiques sont efficaces contre :",
+    [
+     "les bactéries",
+     "les virus",
+     "tous les microbes sans exception"
+    ],
+    0
+   ],
+   [
+    "La vaccination permet :",
+    [
+     "de remplacer les globules blancs",
+     "de désinfecter les mains",
+     "une réponse plus rapide lors d'une rencontre ultérieure"
+    ],
+    2
+   ],
+   [
+    "Le VIH affaiblit :",
+    [
+     "les os",
+     "le système immunitaire",
+     "l'émail des dents"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Tous les micro-organismes sont dangereux.",
+    false
+   ],
+   [
+    "Se laver les mains limite la transmission.",
+    true
+   ]
+  ]
+ }
+}

@@ -1,0 +1,530 @@
+{
+ "2de-histoire-1": {
+  "niveau": "2de",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La Méditerranée antique : empreintes grecques et romaines",
+  "video": "",
+  "cours": [
+   "Au Ve siècle av. J.-C., Athènes expérimente une démocratie directe réservée aux citoyens, des hommes libres.",
+   "Athènes domine alors un empire maritime à travers la ligue de Délos.",
+   "Rome étend sa domination autour de la Méditerranée et passe de la République à l'Empire avec Auguste en 27 av. J.-C.",
+   "En 212, l'édit de Caracalla accorde la citoyenneté romaine à presque tous les hommes libres de l'Empire."
+  ],
+  "cartes": [
+   [
+    "Qui était Périclès ?",
+    "Un stratège qui a dominé la vie politique d'Athènes au Ve siècle av. J.-C."
+   ],
+   [
+    "Quelle assemblée vote les lois à Athènes ?",
+    "L'Ecclésia."
+   ],
+   [
+    "Qu'est-ce que la romanisation ?",
+    "La diffusion de la culture et des modes de vie romains dans les territoires conquis."
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui est le premier empereur romain ?",
+    [
+     "Constantin",
+     "Auguste",
+     "Jules César"
+    ],
+    1
+   ],
+   [
+    "Qui était exclu de la citoyenneté athénienne ?",
+    [
+     "Les femmes, les métèques et les esclaves",
+     "Les paysans libres",
+     "Les hommes nés de parents athéniens"
+    ],
+    0
+   ],
+   [
+    "En 313, l'édit de Milan :",
+    [
+     "partage définitivement l'Empire",
+     "interdit le christianisme",
+     "accorde la liberté de culte, notamment aux chrétiens"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Constantin fonde Constantinople en 330.",
+    true
+   ],
+   [
+    "La démocratie athénienne accordait le droit de vote aux femmes.",
+    false
+   ]
+  ]
+ },
+ "2de-histoire-2": {
+  "niveau": "2de",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La Méditerranée médiévale : échanges et conflits",
+  "video": "",
+  "cours": [
+   "La Méditerranée médiévale met en contact la chrétienté latine, l'Empire byzantin et le monde musulman.",
+   "Les croisades commencent après l'appel du pape Urbain II à Clermont en 1095.",
+   "La Reconquista désigne la reconquête chrétienne de la péninsule Ibérique, achevée en 1492 avec la prise de Grenade.",
+   "Malgré les conflits, les marchands, notamment vénitiens et génois, font circuler produits et savoirs."
+  ],
+  "cartes": [
+   [
+    "En quelle année Jérusalem est-elle prise par les croisés ?",
+    "1099."
+   ],
+   [
+    "Qu'est-ce qu'un fondouk ?",
+    "Un bâtiment qui accueille les marchands étrangers et leurs marchandises en terre d'islam."
+   ],
+   [
+    "Quelle ville devient un grand centre de traduction au XIIe siècle en Espagne ?",
+    "Tolède."
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui reprend Jérusalem en 1187 ?",
+    [
+     "Saladin",
+     "Soliman",
+     "Richard Cœur de Lion"
+    ],
+    0
+   ],
+   [
+    "Le schisme de 1054 sépare :",
+    [
+     "les catholiques et les protestants",
+     "les sunnites et les chiites",
+     "les Églises catholique et orthodoxe"
+    ],
+    2
+   ],
+   [
+    "Quelle cité italienne domine une grande part du commerce avec l'Orient ?",
+    [
+     "Milan",
+     "Venise",
+     "Florence"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Constantinople est prise par les croisés en 1204.",
+    true
+   ],
+   [
+    "La Reconquista s'achève en 1099.",
+    false
+   ]
+  ]
+ },
+ "2de-histoire-3": {
+  "niveau": "2de",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "L'ouverture atlantique et les conséquences des grandes découvertes",
+  "video": "",
+  "cours": [
+   "En 1492, Christophe Colomb atteint les Antilles pour le compte des rois catholiques.",
+   "Vasco de Gama ouvre la route maritime des Indes en 1498.",
+   "Les conquêtes espagnoles détruisent les empires aztèque et inca, et les maladies causent un effondrement démographique des Amérindiens.",
+   "L'exploitation des Amériques entraîne le développement de la traite atlantique des Africains réduits en esclavage."
+  ],
+  "cartes": [
+   [
+    "Que partage le traité de Tordesillas (1494) ?",
+    "Les terres nouvelles entre l'Espagne et le Portugal."
+   ],
+   [
+    "Qui conquiert l'Empire aztèque ?",
+    "Hernán Cortés, entre 1519 et 1521."
+   ],
+   [
+    "Qu'est-ce que l'échange colombien ?",
+    "La circulation de plantes, d'animaux et de maladies entre l'Ancien et le Nouveau Monde."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle expédition réalise le premier tour du monde (1519-1522) ?",
+    [
+     "Celle de Vasco de Gama",
+     "Celle de Magellan, achevée par Elcano",
+     "Celle de Christophe Colomb"
+    ],
+    1
+   ],
+   [
+    "Qui défend les Indiens à la controverse de Valladolid (1550-1551) ?",
+    [
+     "Pizarro",
+     "Sepúlveda",
+     "Bartolomé de Las Casas"
+    ],
+    2
+   ],
+   [
+    "Qui a conquis l'Empire inca ?",
+    [
+     "Pizarro",
+     "Cortés",
+     "Cabral"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La pomme de terre vient d'Amérique.",
+    true
+   ],
+   [
+    "Magellan est rentré vivant de son tour du monde.",
+    false
+   ]
+  ]
+ },
+ "2de-histoire-4": {
+  "niveau": "2de",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Renaissance, humanisme et réformes",
+  "video": "",
+  "cours": [
+   "La Renaissance, née en Italie, renouvelle les arts en s'inspirant de l'Antiquité.",
+   "Les humanistes, comme Érasme, placent l'homme et l'étude des textes anciens au cœur de leur réflexion.",
+   "L'imprimerie à caractères mobiles, mise au point par Gutenberg vers 1450, accélère la diffusion des idées.",
+   "En 1517, Luther critique les indulgences, ouvrant la voie à la Réforme protestante."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un mécène ?",
+    "Une personne riche ou puissante qui finance des artistes."
+   ],
+   [
+    "Quelle réponse l'Église catholique apporte-t-elle à la Réforme ?",
+    "La Réforme catholique, avec le concile de Trente (1545-1563)."
+   ],
+   [
+    "Quel réformateur s'installe à Genève ?",
+    "Jean Calvin."
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a peint le plafond de la chapelle Sixtine ?",
+    [
+     "Léonard de Vinci",
+     "Michel-Ange",
+     "Botticelli"
+    ],
+    1
+   ],
+   [
+    "Que reproche Luther à l'Église en 1517 ?",
+    [
+     "La vente des indulgences",
+     "L'usage de l'imprimerie",
+     "La traduction de la Bible"
+    ],
+    0
+   ],
+   [
+    "L'édit de Nantes (1598) :",
+    [
+     "interdit le protestantisme",
+     "crée l'Église anglicane",
+     "accorde une liberté de culte encadrée aux protestants"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Érasme est une grande figure de l'humanisme.",
+    true
+   ],
+   [
+    "Gutenberg a inventé l'imprimerie vers 1650.",
+    false
+   ]
+  ]
+ },
+ "2de-histoire-5": {
+  "niveau": "2de",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "L'affirmation de l'État dans le royaume de France",
+  "video": "",
+  "cours": [
+   "Aux XVIe et XVIIe siècles, le roi de France renforce son autorité sur le royaume.",
+   "En 1539, l'ordonnance de Villers-Cotterêts impose le français dans les actes officiels et judiciaires.",
+   "Louis XIV gouverne personnellement à partir de 1661 et installe la cour à Versailles en 1682.",
+   "Colbert mène une politique mercantiliste pour accroître la richesse du royaume."
+  ],
+  "cartes": [
+   [
+    "Qui est ministre principal de Louis XIII à partir de 1624 ?",
+    "Le cardinal de Richelieu."
+   ],
+   [
+    "Qu'est-ce qu'un intendant ?",
+    "Un agent du roi chargé d'appliquer ses décisions dans une province."
+   ],
+   [
+    "Qu'est-ce que la monarchie absolue ?",
+    "Un régime où le roi, de droit divin, concentre les pouvoirs."
+   ]
+  ],
+  "qcm": [
+   [
+    "En 1685, Louis XIV :",
+    [
+     "révoque l'édit de Nantes",
+     "convoque les états généraux",
+     "signe l'édit de Nantes"
+    ],
+    0
+   ],
+   [
+    "La Fronde (1648-1653) est :",
+    [
+     "une guerre contre l'Angleterre",
+     "une réforme fiscale",
+     "une période de révoltes contre le pouvoir royal"
+    ],
+    2
+   ],
+   [
+    "Le mercantilisme cherche à :",
+    [
+     "supprimer les manufactures",
+     "exporter plus qu'importer",
+     "interdire les colonies"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Code noir, promulgué en 1685, encadre l'esclavage dans les colonies françaises.",
+    true
+   ],
+   [
+    "Louis XIV a convoqué régulièrement les états généraux.",
+    false
+   ]
+  ]
+ },
+ "2de-histoire-6": {
+  "niveau": "2de",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Le modèle britannique et son influence",
+  "video": "",
+  "cours": [
+   "Au XVIIe siècle, l'Angleterre connaît deux révolutions.",
+   "Charles Ier est exécuté en 1649, puis Cromwell dirige une république.",
+   "La Glorieuse Révolution de 1688 et le Bill of Rights de 1689 limitent le pouvoir royal au profit du Parlement.",
+   "Ce modèle de monarchie parlementaire inspire des philosophes des Lumières comme Voltaire et Montesquieu."
+  ],
+  "cartes": [
+   [
+    "Que garantit l'Habeas Corpus de 1679 ?",
+    "La protection contre les arrestations et détentions arbitraires."
+   ],
+   [
+    "Quelles sont les deux chambres du Parlement anglais ?",
+    "La Chambre des lords et la Chambre des communes."
+   ],
+   [
+    "Qui monte sur le trône après la Glorieuse Révolution ?",
+    "Guillaume III d'Orange et Marie II."
+   ]
+  ],
+  "qcm": [
+   [
+    "Le Bill of Rights date de :",
+    [
+     "1689",
+     "1789",
+     "1649"
+    ],
+    0
+   ],
+   [
+    "Qui a été exécuté en 1649 ?",
+    [
+     "Charles II",
+     "Jacques II",
+     "Charles Ier"
+    ],
+    2
+   ],
+   [
+    "La Constitution des États-Unis est rédigée en :",
+    [
+     "1804",
+     "1787",
+     "1689"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les colonies anglaises d'Amérique déclarent leur indépendance en 1776.",
+    true
+   ],
+   [
+    "Le Bill of Rights établit une monarchie absolue.",
+    false
+   ]
+  ]
+ },
+ "2de-histoire-7": {
+  "niveau": "2de",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "Les Lumières et le développement des sciences",
+  "video": "",
+  "cours": [
+   "Aux XVIIe et XVIIIe siècles, les savants fondent la connaissance sur l'observation et l'expérience.",
+   "En 1687, Newton publie ses principes, qui énoncent la gravitation universelle.",
+   "Les philosophes des Lumières défendent la raison, la tolérance et la liberté.",
+   "L'Encyclopédie, dirigée par Diderot et d'Alembert à partir de 1751, diffuse les savoirs."
+  ],
+  "cartes": [
+   [
+    "Qui a écrit « De l'esprit des lois » ?",
+    "Montesquieu."
+   ],
+   [
+    "Qu'est-ce qu'un salon au XVIIIe siècle ?",
+    "Une réunion, souvent tenue par une femme, où l'on débat d'idées."
+   ],
+   [
+    "Qui était Émilie du Châtelet ?",
+    "Une femme de science qui a traduit et commenté Newton."
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a écrit « Du contrat social » (1762) ?",
+    [
+     "Voltaire",
+     "Diderot",
+     "Rousseau"
+    ],
+    2
+   ],
+   [
+    "La séparation des pouvoirs est théorisée par :",
+    [
+     "Colbert",
+     "Montesquieu",
+     "Bossuet"
+    ],
+    1
+   ],
+   [
+    "Quel savant est condamné par l'Église en 1633 pour avoir soutenu l'héliocentrisme ?",
+    [
+     "Galilée",
+     "Newton",
+     "Lavoisier"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'Académie des sciences est fondée en 1666 sous Louis XIV.",
+    true
+   ],
+   [
+    "L'Encyclopédie a été dirigée par Louis XV.",
+    false
+   ]
+  ]
+ },
+ "2de-histoire-8": {
+  "niveau": "2de",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La société d'ordres : tensions et mutations au XVIIIe siècle",
+  "video": "",
+  "cours": [
+   "La société d'Ancien Régime est divisée en trois ordres : clergé, noblesse et tiers état.",
+   "Les deux premiers ordres bénéficient de privilèges, notamment fiscaux.",
+   "La croissance économique et le grand commerce enrichissent une partie de la bourgeoisie.",
+   "À la veille de 1789, la crise financière et les mauvaises récoltes aggravent les tensions."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la taille ?",
+    "Un impôt royal direct pesant surtout sur les roturiers."
+   ],
+   [
+    "Qu'est-ce que la dîme ?",
+    "Une part des récoltes prélevée au profit de l'Église."
+   ],
+   [
+    "Quel contrôleur général tente des réformes libérales entre 1774 et 1776 ?",
+    "Turgot."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel ordre regroupe la très grande majorité de la population ?",
+    [
+     "Le tiers état",
+     "Le clergé",
+     "La noblesse"
+    ],
+    0
+   ],
+   [
+    "Quel port français est le premier port négrier au XVIIIe siècle ?",
+    [
+     "Marseille",
+     "Nantes",
+     "Toulon"
+    ],
+    1
+   ],
+   [
+    "Les états généraux sont réunis en :",
+    [
+     "1715",
+     "1804",
+     "1789"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les cahiers de doléances sont rédigés en 1789.",
+    true
+   ],
+   [
+    "La noblesse payait la taille comme le tiers état dans tout le royaume.",
+    false
+   ]
+  ]
+ }
+}

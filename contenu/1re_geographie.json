@@ -1,0 +1,530 @@
+{
+ "1re-geographie-1": {
+  "niveau": "1re",
+  "nom": "Géographie",
+  "icone": "🏙️",
+  "titre": "La métropolisation dans le monde",
+  "video": "",
+  "cours": [
+   "Plus de la moitié de l'humanité vit en ville depuis la fin des années 2000.",
+   "La métropolisation concentre populations, activités et fonctions de commandement dans les grandes villes.",
+   "Les villes mondiales, comme New York, Londres ou Tokyo, organisent la mondialisation.",
+   "Les mégapoles dépassent 10 millions d'habitants, et leur croissance est forte en Asie et en Afrique."
+  ],
+  "cartes": [
+   [
+    "Définition d'une mégapole ?",
+    "Une agglomération de plus de 10 millions d'habitants"
+   ],
+   [
+    "Qu'est-ce que la métropolisation ?",
+    "La concentration des hommes et des fonctions dans les grandes villes"
+   ],
+   [
+    "Exemple de ville mondiale ?",
+    "New York"
+   ]
+  ],
+  "qcm": [
+   [
+    "La part des urbains dans le monde est aujourd'hui",
+    [
+     "d'environ 20 %",
+     "de 100 %",
+     "supérieure à 50 %"
+    ],
+    2
+   ],
+   [
+    "Une fonction métropolitaine est",
+    [
+     "le siège de grandes entreprises",
+     "la culture céréalière",
+     "l'élevage extensif"
+    ],
+    0
+   ],
+   [
+    "La mégalopole du nord-est des États-Unis s'étend de",
+    [
+     "Boston à Washington",
+     "Miami à Los Angeles",
+     "Chicago à Denver"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La métropolisation accentue la concurrence entre villes.",
+    true
+   ],
+   [
+    "Toutes les mégapoles sont des villes mondiales de premier rang.",
+    false
+   ]
+  ]
+ },
+ "1re-geographie-2": {
+  "niveau": "1re",
+  "nom": "Géographie",
+  "icone": "🚧",
+  "titre": "Des métropoles inégales et en mutation",
+  "video": "",
+  "cours": [
+   "Les métropoles connaissent étalement urbain, verticalisation et formation de nouveaux quartiers d'affaires.",
+   "Elles sont marquées par de fortes inégalités socio-spatiales, entre gentrification et quartiers précaires.",
+   "Les bidonvilles concentrent une part importante des citadins des pays du Sud.",
+   "Les politiques urbaines cherchent à améliorer transports, logement et durabilité."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la gentrification ?",
+    "L'arrivée de populations aisées dans un quartier populaire"
+   ],
+   [
+    "Qu'est-ce que l'étalement urbain ?",
+    "L'extension de la ville sur les espaces périphériques"
+   ],
+   [
+    "Qu'est-ce qu'un CBD ?",
+    "Un quartier central d'affaires"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Défense est",
+    [
+     "un parc naturel",
+     "un port",
+     "un quartier d'affaires de l'aire parisienne"
+    ],
+    2
+   ],
+   [
+    "La fragmentation urbaine désigne",
+    [
+     "la disparition des villes",
+     "l'unification sociale",
+     "la séparation croissante des quartiers"
+    ],
+    2
+   ],
+   [
+    "L'étalement urbain tend à",
+    [
+     "accroître l'usage de la voiture",
+     "protéger les terres agricoles",
+     "réduire les trajets"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les inégalités existent aussi dans les métropoles des pays riches.",
+    true
+   ],
+   [
+    "La gentrification fait toujours baisser les loyers.",
+    false
+   ]
+  ]
+ },
+ "1re-geographie-3": {
+  "niveau": "1re",
+  "nom": "Géographie",
+  "icone": "🇫🇷",
+  "titre": "La métropolisation en France",
+  "video": "",
+  "cours": [
+   "La métropolisation renforce le poids de Paris et de grandes villes comme Lyon, Toulouse, Nantes ou Bordeaux.",
+   "Paris est la seule ville mondiale française de premier plan.",
+   "Le statut de métropole, créé par des lois des années 2010, renforce certaines intercommunalités.",
+   "Les villes petites et moyennes connaissent des dynamiques contrastées, certaines avec des centres en déclin."
+  ],
+  "cartes": [
+   [
+    "Aire urbaine dominante en France ?",
+    "Paris"
+   ],
+   [
+    "Métropole de l'aéronautique ?",
+    "Toulouse"
+   ],
+   [
+    "Programme de revitalisation des villes moyennes lancé en 2018 ?",
+    "Action cœur de ville"
+   ]
+  ],
+  "qcm": [
+   [
+    "La macrocéphalie désigne",
+    [
+     "le poids disproportionné de la première ville",
+     "la forme ronde d'une ville",
+     "une campagne dense"
+    ],
+    0
+   ],
+   [
+    "Le Grand Paris Express est",
+    [
+     "un réseau de métro en construction et mise en service",
+     "un aéroport",
+     "une autoroute maritime"
+    ],
+    0
+   ],
+   [
+    "Lyon est située au confluent",
+    [
+     "de la Loire et de l'Allier",
+     "du Rhône et de la Saône",
+     "de la Seine et de la Marne"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La France compte plusieurs métropoles institutionnelles.",
+    true
+   ],
+   [
+    "Toutes les villes moyennes françaises sont en déclin.",
+    false
+   ]
+  ]
+ },
+ "1re-geographie-4": {
+  "niveau": "1re",
+  "nom": "Géographie",
+  "icone": "🏗️",
+  "titre": "Acteurs et espaces de la production",
+  "video": "",
+  "cours": [
+   "La production mondiale s'organise en chaînes de valeur réparties entre plusieurs pays.",
+   "Les firmes transnationales sont des acteurs majeurs, aux côtés des États, des PME et des organisations internationales.",
+   "La conception se concentre souvent dans les métropoles, la fabrication dans des pays à coûts plus faibles.",
+   "Les zones industrialo-portuaires et les zones franches sont des lieux clés des échanges."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une FTN ?",
+    "Une firme transnationale"
+   ],
+   [
+    "Qu'est-ce que la division internationale du travail ?",
+    "La répartition des tâches de production entre pays"
+   ],
+   [
+    "Outil essentiel du transport maritime ?",
+    "Le conteneur"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'essentiel des marchandises en volume voyage par",
+    [
+     "mer",
+     "avion",
+     "route"
+    ],
+    0
+   ],
+   [
+    "Un IDE est",
+    [
+     "un impôt sur les exportations",
+     "un institut de géographie",
+     "un investissement direct à l'étranger"
+    ],
+    2
+   ],
+   [
+    "La relocalisation consiste à",
+    [
+     "rapatrier une production",
+     "fermer toutes les usines",
+     "délocaliser plus loin"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les services occupent une part majeure de l'économie mondiale.",
+    true
+   ],
+   [
+    "Les chaînes de valeur sont toujours limitées à un seul pays.",
+    false
+   ]
+  ]
+ },
+ "1re-geographie-5": {
+  "niveau": "1re",
+  "nom": "Géographie",
+  "icone": "🔄",
+  "titre": "Métamorphoses des espaces productifs en France",
+  "video": "",
+  "cours": [
+   "L'économie française s'est tertiarisée et a connu une désindustrialisation.",
+   "Des clusters et pôles de compétitivité associent entreprises, recherche et formation.",
+   "Les façades maritimes, les métropoles et les régions frontalières attirent les activités.",
+   "L'intégration européenne et la mondialisation recomposent les spécialisations."
+  ],
+  "cartes": [
+   [
+    "Exemple de technopôle ?",
+    "Sophia Antipolis"
+   ],
+   [
+    "Secteur dominant l'emploi en France ?",
+    "Le tertiaire"
+   ],
+   [
+    "Qu'est-ce qu'un cluster ?",
+    "Un regroupement d'entreprises et de recherche d'une même filière"
+   ]
+  ],
+  "qcm": [
+   [
+    "Sophia Antipolis se situe près de",
+    [
+     "Lille",
+     "Brest",
+     "Nice et Antibes"
+    ],
+    2
+   ],
+   [
+    "Le Havre est surtout",
+    [
+     "un grand port à conteneurs",
+     "une station de ski",
+     "un centre minier actif"
+    ],
+    0
+   ],
+   [
+    "Airbus a un site majeur à",
+    [
+     "Clermont-Ferrand",
+     "Limoges",
+     "Toulouse"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La désindustrialisation a touché notamment le Nord et l'Est.",
+    true
+   ],
+   [
+    "L'agriculture est le premier secteur d'emploi français.",
+    false
+   ]
+  ]
+ },
+ "1re-geographie-6": {
+  "niveau": "1re",
+  "nom": "Géographie",
+  "icone": "🌾",
+  "titre": "Espaces ruraux dans le monde : fragmentation et multifonctionnalité",
+  "video": "",
+  "cours": [
+   "Les espaces ruraux connaissent des recompositions liées aux liens croissants avec les villes.",
+   "Ils ne sont plus seulement agricoles : résidence, tourisme, industrie, protection de la nature.",
+   "L'agriculture va de formes vivrières à des exploitations très intégrées à la mondialisation.",
+   "Des conflits d'usage opposent les acteurs autour de l'eau, du foncier ou des paysages."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la multifonctionnalité ?",
+    "La coexistence de plusieurs fonctions sur un même espace"
+   ],
+   [
+    "Qu'est-ce que l'agriculture vivrière ?",
+    "Une production destinée surtout à nourrir le producteur et ses proches"
+   ],
+   [
+    "Qu'est-ce qu'un conflit d'usage ?",
+    "Une opposition entre acteurs sur l'utilisation d'un espace"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'accaparement de terres désigne",
+    [
+     "l'acquisition massive de terres par des investisseurs",
+     "le remembrement d'un jardin",
+     "la mise en jachère"
+    ],
+    0
+   ],
+   [
+    "La périurbanisation transforme surtout les campagnes",
+    [
+     "proches des villes",
+     "les plus isolées",
+     "polaires"
+    ],
+    0
+   ],
+   [
+    "L'agro-industrie est liée",
+    [
+     "aux marchés mondiaux",
+     "à la seule autoconsommation",
+     "à la pêche artisanale uniquement"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La part des ruraux dans la population mondiale diminue.",
+    true
+   ],
+   [
+    "Les espaces ruraux sont partout en déclin démographique.",
+    false
+   ]
+  ]
+ },
+ "1re-geographie-7": {
+  "niveau": "1re",
+  "nom": "Géographie",
+  "icone": "🚜",
+  "titre": "Les espaces ruraux en France",
+  "video": "",
+  "cours": [
+   "La France garde une agriculture puissante, avec un nombre d'exploitations en forte baisse.",
+   "La PAC, créée dans les années 1960, oriente les productions et les aides.",
+   "Certaines campagnes gagnent des habitants par la périurbanisation et l'attrait résidentiel.",
+   "D'autres restent fragiles, avec un accès difficile aux services."
+  ],
+  "cartes": [
+   [
+    "Que signifie PAC ?",
+    "Politique agricole commune"
+   ],
+   [
+    "Qu'est-ce qu'une AOP ?",
+    "Une appellation d'origine protégée"
+   ],
+   [
+    "Qu'est-ce que le remembrement ?",
+    "Le regroupement de parcelles agricoles"
+   ]
+  ],
+  "qcm": [
+   [
+    "La tendance du nombre d'exploitations est",
+    [
+     "à la hausse",
+     "à la baisse",
+     "parfaitement stable"
+    ],
+    1
+   ],
+   [
+    "L'agrotourisme consiste à",
+    [
+     "accueillir des touristes à la ferme",
+     "exporter des céréales",
+     "construire des usines"
+    ],
+    0
+   ],
+   [
+    "Un parc naturel régional vise à",
+    [
+     "concilier protection et développement local",
+     "interdire toute activité",
+     "bâtir des métropoles"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le gîte rural participe à la diversification des revenus.",
+    true
+   ],
+   [
+    "La surface agricole française augmente fortement depuis 1950.",
+    false
+   ]
+  ]
+ },
+ "1re-geographie-8": {
+  "niveau": "1re",
+  "nom": "Géographie",
+  "icone": "🇨🇳",
+  "titre": "La Chine : des recompositions spatiales multiples",
+  "video": "",
+  "cours": [
+   "La Chine, ouverte à partir de 1978, est devenue une puissance économique majeure.",
+   "Le littoral concentre métropoles, zones économiques spéciales et grands ports.",
+   "L'intérieur et l'ouest restent en retrait malgré des politiques de développement.",
+   "L'urbanisation rapide, les migrations internes et la pollution transforment le territoire, et les nouvelles routes de la soie projettent la puissance chinoise."
+  ],
+  "cartes": [
+   [
+    "Qui lance les réformes d'ouverture ?",
+    "Deng Xiaoping"
+   ],
+   [
+    "Qu'est-ce qu'un mingong ?",
+    "Un travailleur migrant d'origine rurale"
+   ],
+   [
+    "Nom du système d'enregistrement des résidents ?",
+    "Le hukou"
+   ]
+  ],
+  "qcm": [
+   [
+    "Shenzhen fut l'une des premières",
+    [
+     "capitales impériales",
+     "zones économiques spéciales",
+     "réserves naturelles"
+    ],
+    1
+   ],
+   [
+    "Les nouvelles routes de la soie sont lancées en",
+    [
+     "1978",
+     "1949",
+     "2013"
+    ],
+    2
+   ],
+   [
+    "Les densités les plus fortes se trouvent",
+    [
+     "au Tibet",
+     "à l'est",
+     "dans le désert de Gobi"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La population chinoise est majoritairement urbaine aujourd'hui.",
+    true
+   ],
+   [
+    "La Chine est toujours le pays le plus peuplé du monde.",
+    false
+   ]
+  ]
+ }
+}

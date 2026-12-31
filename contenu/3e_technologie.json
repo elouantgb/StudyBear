@@ -1,0 +1,526 @@
+{
+ "3e-technologie-1": {
+  "niveau": "3e",
+  "nom": "Technologie",
+  "icone": "🧩",
+  "titre": "Besoin, fonctions et contraintes",
+  "video": "",
+  "cours": [
+   "Un objet technique est conçu pour répondre à un besoin.",
+   "La fonction d'usage dit à quoi il sert ; l'esthétique relève de l'apparence.",
+   "Le cahier des charges liste les fonctions, les contraintes et les critères attendus."
+  ],
+  "cartes": [
+   [
+    "Document qui décrit les exigences d'un produit ?",
+    "Le cahier des charges"
+   ],
+   [
+    "Fonction d'usage d'un vélo ?",
+    "Se déplacer"
+   ],
+   [
+    "Exemple de contrainte ?",
+    "Coût, sécurité ou dimensions maximales"
+   ]
+  ],
+  "qcm": [
+   [
+    "La fonction d'usage d'une lampe est :",
+    [
+     "être rouge",
+     "coûter peu",
+     "éclairer"
+    ],
+    2
+   ],
+   [
+    "Un critère du cahier des charges doit être :",
+    [
+     "vérifiable",
+     "secret",
+     "sans valeur attendue"
+    ],
+    0
+   ],
+   [
+    "L'ergonomie concerne :",
+    [
+     "le prix des actions",
+     "l'adaptation à l'utilisateur",
+     "la météo"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Plusieurs solutions techniques peuvent répondre au même besoin.",
+    true
+   ],
+   [
+    "Un objet naturel comme un galet est un objet technique.",
+    false
+   ]
+  ]
+ },
+ "3e-technologie-2": {
+  "niveau": "3e",
+  "nom": "Technologie",
+  "icone": "♻️",
+  "titre": "Cycle de vie et impacts",
+  "video": "",
+  "cours": [
+   "Le cycle de vie va de l'extraction des matières premières à la fin de vie.",
+   "Fabrication, transport, usage et élimination ont des impacts sur l'environnement.",
+   "L'écoconception cherche à réduire ces impacts dès la conception.",
+   "Réparer, réemployer et recycler limitent le gaspillage."
+  ],
+  "cartes": [
+   [
+    "Que signifie DEEE ?",
+    "Déchets d'équipements électriques et électroniques"
+   ],
+   [
+    "Première étape du cycle de vie ?",
+    "L'extraction des matières premières"
+   ],
+   [
+    "Qu'est-ce que l'obsolescence programmée ?",
+    "Réduire volontairement la durée de vie d'un produit"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'écoconception consiste à :",
+    [
+     "limiter les impacts dès la conception",
+     "ajouter de l'emballage",
+     "raccourcir la durée de vie"
+    ],
+    0
+   ],
+   [
+    "Un indice affiché sur certains appareils aide à évaluer :",
+    [
+     "leur vitesse maximale",
+     "leur année de naissance",
+     "leur réparabilité ou leur durabilité"
+    ],
+    2
+   ],
+   [
+    "Un vieux téléphone doit être :",
+    [
+     "jeté dans la nature",
+     "rapporté dans un point de collecte",
+     "mis dans le compost"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La fabrication d'un smartphone utilise des métaux variés.",
+    true
+   ],
+   [
+    "Le numérique n'a aucun impact environnemental.",
+    false
+   ]
+  ]
+ },
+ "3e-technologie-3": {
+  "niveau": "3e",
+  "nom": "Technologie",
+  "icone": "⚙️",
+  "titre": "Chaîne d'énergie et chaîne d'information",
+  "video": "",
+  "cours": [
+   "La chaîne d'information acquiert, traite et communique les données.",
+   "La chaîne d'énergie alimente, distribue, convertit et transmet l'énergie.",
+   "Un capteur acquiert une information, un actionneur produit une action."
+  ],
+  "cartes": [
+   [
+    "Exemple de capteur ?",
+    "Un capteur de température"
+   ],
+   [
+    "Exemple d'actionneur ?",
+    "Un moteur"
+   ],
+   [
+    "Composant qui traite l'information ?",
+    "Le microcontrôleur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un moteur électrique convertit l'électricité en :",
+    [
+     "énergie mécanique",
+     "information numérique",
+     "énergie nucléaire"
+    ],
+    0
+   ],
+   [
+    "Lequel est un capteur ?",
+    [
+     "un haut-parleur",
+     "un vérin",
+     "un détecteur de présence"
+    ],
+    2
+   ],
+   [
+    "Une batterie sert à :",
+    [
+     "mesurer une distance",
+     "stocker de l'énergie",
+     "afficher une image"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La carte programmable appartient à la chaîne d'information.",
+    true
+   ],
+   [
+    "Un capteur produit le mouvement principal du système.",
+    false
+   ]
+  ]
+ },
+ "3e-technologie-4": {
+  "niveau": "3e",
+  "nom": "Technologie",
+  "icone": "💻",
+  "titre": "Algorithmes et systèmes programmés",
+  "video": "",
+  "cours": [
+   "Un programme traduit un algorithme dans un langage compréhensible par la machine.",
+   "Les systèmes embarqués réagissent aux capteurs selon des conditions.",
+   "Variables, boucles et instructions conditionnelles structurent un programme.",
+   "Tester permet de repérer et corriger les erreurs."
+  ],
+  "cartes": [
+   [
+    "Comment appelle-t-on une erreur dans un programme ?",
+    "Un bogue"
+   ],
+   [
+    "Structure « si… alors… sinon » ?",
+    "Une instruction conditionnelle"
+   ],
+   [
+    "Représentation graphique d'un algorithme ?",
+    "L'algorigramme"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Si la luminosité est faible, allumer » est :",
+    [
+     "une boucle infinie",
+     "une variable",
+     "une condition"
+    ],
+    2
+   ],
+   [
+    "« Répéter indéfiniment » permet de :",
+    [
+     "arrêter la carte",
+     "surveiller un capteur en continu",
+     "effacer le programme"
+    ],
+    1
+   ],
+   [
+    "Avant de valider un programme, il faut :",
+    [
+     "le tester",
+     "le supprimer",
+     "débrancher les capteurs"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un programme exécute exactement les instructions qu'il contient.",
+    true
+   ],
+   [
+    "Une variable ne peut contenir que du texte.",
+    false
+   ]
+  ]
+ },
+ "3e-technologie-5": {
+  "niveau": "3e",
+  "nom": "Technologie",
+  "icone": "🌐",
+  "titre": "Réseaux et Internet",
+  "video": "",
+  "cours": [
+   "Un réseau relie des appareils pour échanger des données.",
+   "Sur Internet, chaque appareil communique grâce à des adresses IP.",
+   "Les données circulent en paquets acheminés par des routeurs.",
+   "Le Web n'est qu'un des services d'Internet."
+  ],
+  "cartes": [
+   [
+    "Appareil qui relie des réseaux et oriente les paquets ?",
+    "Le routeur"
+   ],
+   [
+    "Que signifie URL, en pratique ?",
+    "L'adresse d'une ressource sur le Web"
+   ],
+   [
+    "Rôle du DNS ?",
+    "Traduire un nom de domaine en adresse IP"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un réseau sans fil courant à la maison :",
+    [
+     "l'Ethernet par câble",
+     "le Wi-Fi",
+     "l'USB"
+    ],
+    1
+   ],
+   [
+    "Un serveur est :",
+    [
+     "un type de capteur",
+     "un câble",
+     "une machine qui fournit un service"
+    ],
+    2
+   ],
+   [
+    "HTTPS signale que la communication avec le site est :",
+    [
+     "chiffrée",
+     "forcément honnête",
+     "hors ligne"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Internet et le Web sont exactement la même chose.",
+    false
+   ],
+   [
+    "La fibre optique transmet les données par la lumière.",
+    true
+   ]
+  ]
+ },
+ "3e-technologie-6": {
+  "niveau": "3e",
+  "nom": "Technologie",
+  "icone": "🔐",
+  "titre": "Données et cybersécurité",
+  "video": "",
+  "cours": [
+   "L'information numérique est codée en bits (0 et 1) ; 8 bits forment un octet.",
+   "Les données personnelles sont protégées en Europe par le RGPD.",
+   "Mots de passe robustes, mises à jour et sauvegardes réduisent les risques.",
+   "L'hameçonnage vise à voler des informations par de faux messages."
+  ],
+  "cartes": [
+   [
+    "Combien de bits dans un octet ?",
+    "8"
+   ],
+   [
+    "Autorité française de protection des données ?",
+    "La CNIL"
+   ],
+   [
+    "Qu'est-ce que l'hameçonnage ?",
+    "Une tromperie pour obtenir des identifiants ou de l'argent"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le mot de passe le plus robuste :",
+    [
+     "123456",
+     "une longue phrase unique avec chiffres et signes",
+     "sa date de naissance"
+    ],
+    1
+   ],
+   [
+    "Face à un lien suspect dans un courriel :",
+    [
+     "donner son mot de passe",
+     "le transférer à tous",
+     "ne pas cliquer et vérifier"
+    ],
+    2
+   ],
+   [
+    "1 Mo vaut environ :",
+    [
+     "1 000 000 octets",
+     "1 000 octets",
+     "8 octets"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une sauvegarde protège contre la perte de fichiers.",
+    true
+   ],
+   [
+    "Utiliser le même mot de passe partout est plus sûr.",
+    false
+   ]
+  ]
+ },
+ "3e-technologie-7": {
+  "niveau": "3e",
+  "nom": "Technologie",
+  "icone": "🛠️",
+  "titre": "Concevoir et réaliser un prototype",
+  "video": "",
+  "cours": [
+   "Un projet part d'un besoin, cherche des solutions, puis les teste.",
+   "La modélisation 3D (CAO) permet de concevoir des pièces avant de les fabriquer.",
+   "Un prototype sert à vérifier les performances par rapport au cahier des charges."
+  ],
+  "cartes": [
+   [
+    "Que signifie CAO ?",
+    "Conception assistée par ordinateur"
+   ],
+   [
+    "Machine qui fabrique par ajout de couches ?",
+    "L'imprimante 3D"
+   ],
+   [
+    "Qu'est-ce qu'un prototype ?",
+    "Un premier modèle destiné aux essais"
+   ]
+  ],
+  "qcm": [
+   [
+    "La découpeuse laser sert surtout à :",
+    [
+     "découper ou graver des plaques",
+     "mesurer le pH",
+     "alimenter un réseau"
+    ],
+    0
+   ],
+   [
+    "Si un test échoue, on :",
+    [
+     "abandonne le besoin",
+     "modifie la solution et on reteste",
+     "cache le résultat"
+    ],
+    1
+   ],
+   [
+    "Une carte mentale ou un remue-méninges sert à :",
+    [
+     "imprimer en 3D",
+     "mesurer une tension",
+     "chercher des idées"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le travail en équipe répartit les tâches d'un projet.",
+    true
+   ],
+   [
+    "Un prototype est forcément le produit vendu en série.",
+    false
+   ]
+  ]
+ },
+ "3e-technologie-8": {
+  "niveau": "3e",
+  "nom": "Technologie",
+  "icone": "📜",
+  "titre": "Innovations et évolution des objets",
+  "video": "",
+  "cours": [
+   "Les objets évoluent avec les sciences, les techniques, les matériaux et les attentes de la société.",
+   "On peut ranger des objets d'une même famille sur une frise chronologique.",
+   "Une innovation est une nouveauté adoptée par les utilisateurs."
+  ],
+  "cartes": [
+   [
+    "Différence entre invention et innovation ?",
+    "L'innovation est diffusée et utilisée"
+   ],
+   [
+    "Qu'est-ce qu'un brevet d'invention ?",
+    "Un titre qui protège une invention"
+   ],
+   [
+    "Famille d'objets ?",
+    "Des objets répondant à la même fonction d'usage"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un matériau métallique courant et recyclable :",
+    [
+     "le bois",
+     "l'aluminium",
+     "le verre"
+    ],
+    1
+   ],
+   [
+    "Le biomimétisme consiste à :",
+    [
+     "copier un logo",
+     "fabriquer sans matériaux",
+     "s'inspirer du vivant"
+    ],
+    2
+   ],
+   [
+    "Des objets rangés par date montrent :",
+    [
+     "l'évolution des solutions techniques",
+     "la météo",
+     "le cahier des charges futur"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le téléphone a beaucoup évolué depuis le XIXe siècle.",
+    true
+   ],
+   [
+    "Une innovation est toujours sans inconvénient.",
+    false
+   ]
+  ]
+ }
+}

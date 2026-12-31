@@ -1,0 +1,464 @@
+{
+ "4e-geographie-1": {
+  "niveau": "4e",
+  "nom": "Géographie",
+  "icone": "🏙️",
+  "titre": "Espaces et paysages de l'urbanisation",
+  "video": "",
+  "cours": [
+   "Plus de la moitié de l'humanité vit en ville et cette part augmente.",
+   "Une métropole concentre population, activités et pouvoirs de commandement.",
+   "L'étalement urbain étend la ville sur les espaces ruraux voisins.",
+   "La croissance est particulièrement rapide en Afrique et en Asie."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une mégapole ?",
+    "Une ville de plus de 10 millions d'habitants"
+   ],
+   [
+    "Qu'est-ce qu'un bidonville ?",
+    "Un quartier d'habitat précaire"
+   ],
+   [
+    "Quartier d'affaires en anglais (sigle) ?",
+    "CBD"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'étalement urbain désigne :",
+    [
+     "l'extension de la ville vers sa périphérie",
+     "la disparition des villes",
+     "la construction d'un seul gratte-ciel"
+    ],
+    0
+   ],
+   [
+    "La métropolisation est :",
+    [
+     "le retour massif à l'agriculture",
+     "la fermeture des ports",
+     "la concentration des activités dans les grandes villes"
+    ],
+    2
+   ],
+   [
+    "Une mobilité pendulaire est un trajet :",
+    [
+     "sans retour entre continents",
+     "domicile-travail régulier",
+     "de vacances annuel"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Plus d'un humain sur deux vit en ville.",
+    true
+   ],
+   [
+    "La ségrégation sociale n'existe pas dans les métropoles.",
+    false
+   ]
+  ]
+ },
+ "4e-geographie-2": {
+  "niveau": "4e",
+  "nom": "Géographie",
+  "icone": "🌐",
+  "titre": "Les villes dans la mondialisation",
+  "video": "",
+  "cours": [
+   "Quelques villes mondiales, comme New York, Londres ou Tokyo, commandent l'économie mondiale.",
+   "Elles accueillent sièges de grandes entreprises, bourses et institutions.",
+   "Les métropoles sont reliées par les aéroports, les câbles et les réseaux financiers.",
+   "Elles sont aussi marquées par de fortes inégalités."
+  ],
+  "cartes": [
+   [
+    "Citer deux villes mondiales",
+    "New York et Londres"
+   ],
+   [
+    "Qu'est-ce qu'un hub ?",
+    "Un nœud de correspondances du transport"
+   ],
+   [
+    "Qu'est-ce que la mondialisation ?",
+    "La mise en relation croissante des territoires du monde"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un siège de l'ONU se trouve à :",
+    [
+     "Sydney",
+     "New York",
+     "Lima"
+    ],
+    1
+   ],
+   [
+    "La gentrification désigne :",
+    [
+     "l'arrivée de ménages aisés dans un quartier populaire",
+     "la montée des eaux",
+     "la construction d'une autoroute"
+    ],
+    0
+   ],
+   [
+    "Une ville mondiale se distingue par :",
+    [
+     "sa seule superficie",
+     "son absence d'échanges",
+     "son pouvoir de commandement"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Toutes les très grandes villes ont la même influence mondiale.",
+    false
+   ],
+   [
+    "Les câbles sous-marins relient des métropoles de différents continents.",
+    true
+   ]
+  ]
+ },
+ "4e-geographie-3": {
+  "niveau": "4e",
+  "nom": "Géographie",
+  "icone": "🧳",
+  "titre": "Les migrations internationales",
+  "video": "",
+  "cours": [
+   "Un migrant international vit hors de son pays de naissance.",
+   "Les migrations ont des causes économiques, politiques, climatiques ou familiales.",
+   "Elles se font aussi beaucoup entre pays du Sud.",
+   "Les migrants envoient des fonds à leurs familles, appelés remises."
+  ],
+  "cartes": [
+   [
+    "Différence entre émigrer et immigrer ?",
+    "Quitter un pays / s'installer dans un pays"
+   ],
+   [
+    "Personne fuyant des persécutions et protégée par un statut ?",
+    "Un réfugié"
+   ],
+   [
+    "Argent envoyé par les migrants à leur famille ?",
+    "Les remises"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un réfugié est protégé notamment par la Convention de Genève de :",
+    [
+     "1789",
+     "1905",
+     "1951"
+    ],
+    2
+   ],
+   [
+    "La « fuite des cerveaux » désigne :",
+    [
+     "le tourisme d'études d'un jour",
+     "le départ de personnes très qualifiées",
+     "une maladie"
+    ],
+    1
+   ],
+   [
+    "La plupart des migrations dans le monde :",
+    [
+     "ne vont pas toutes du Sud vers le Nord",
+     "vont uniquement vers l'Europe",
+     "restent interdites partout"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une frontière peut être renforcée par des murs ou des contrôles.",
+    true
+   ],
+   [
+    "Les migrations Sud-Sud n'existent pas.",
+    false
+   ]
+  ]
+ },
+ "4e-geographie-4": {
+  "niveau": "4e",
+  "nom": "Géographie",
+  "icone": "🏖️",
+  "titre": "Le tourisme et ses espaces",
+  "video": "",
+  "cours": [
+   "Le tourisme international compte plus d'un milliard d'arrivées par an.",
+   "L'Europe est la première région d'accueil et la France figure parmi les pays les plus visités.",
+   "Le tourisme crée des emplois et des revenus, mais pèse sur l'environnement.",
+   "Le tourisme durable cherche à limiter ces effets et à profiter aux habitants."
+  ],
+  "cartes": [
+   [
+    "Différence entre touriste et excursionniste ?",
+    "Le touriste passe au moins une nuit sur place"
+   ],
+   [
+    "Qu'est-ce que le surtourisme ?",
+    "Une fréquentation excessive d'un lieu"
+   ],
+   [
+    "Espace spécialisé dans les loisirs au bord de mer ?",
+    "Une station balnéaire"
+   ]
+  ],
+  "qcm": [
+   [
+    "Première région touristique mondiale :",
+    [
+     "l'Europe",
+     "l'Antarctique",
+     "l'Afrique centrale"
+    ],
+    0
+   ],
+   [
+    "Un effet négatif possible du tourisme :",
+    [
+     "la création d'emplois",
+     "la valorisation du patrimoine",
+     "la pression sur l'eau"
+    ],
+    2
+   ],
+   [
+    "Le tourisme durable vise à :",
+    [
+     "multiplier les vols sans limite",
+     "préserver les ressources et les populations locales",
+     "fermer tous les sites"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le tourisme est un flux de la mondialisation.",
+    true
+   ],
+   [
+    "Le tourisme n'a aucun impact sur les paysages.",
+    false
+   ]
+  ]
+ },
+ "4e-geographie-5": {
+  "niveau": "4e",
+  "nom": "Géographie",
+  "icone": "🚢",
+  "titre": "Mers et océans : un monde maritimisé",
+  "video": "",
+  "cours": [
+   "L'essentiel des marchandises échangées dans le monde, plus de 80 % en volume, voyage par mer.",
+   "Le conteneur facilite le transport et le transbordement.",
+   "Détroits et canaux sont des passages stratégiques.",
+   "Un État côtier dispose d'une zone économique exclusive jusqu'à 200 milles marins."
+  ],
+  "cartes": [
+   [
+    "Que signifie ZEE ?",
+    "Zone économique exclusive"
+   ],
+   [
+    "Canal reliant Méditerranée et mer Rouge ?",
+    "Suez"
+   ],
+   [
+    "Canal reliant Atlantique et Pacifique ?",
+    "Panama"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une façade maritime est :",
+    [
+     "une île déserte",
+     "un littoral concentrant des grands ports",
+     "un courant marin"
+    ],
+    1
+   ],
+   [
+    "La limite d'une ZEE est au maximum à :",
+    [
+     "200 milles marins",
+     "12 kilomètres",
+     "1 000 milles marins"
+    ],
+    0
+   ],
+   [
+    "Le détroit de Malacca se situe en :",
+    [
+     "Europe du Nord",
+     "Amérique du Sud",
+     "Asie du Sud-Est"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les fonds marins portent des câbles de télécommunication.",
+    true
+   ],
+   [
+    "La plupart du commerce mondial en volume passe par avion.",
+    false
+   ]
+  ]
+ },
+ "4e-geographie-6": {
+  "niveau": "4e",
+  "nom": "Géographie",
+  "icone": "🗽",
+  "titre": "Les États-Unis face à la mondialisation",
+  "video": "",
+  "cours": [
+   "Les États-Unis sont une puissance majeure par leur économie, leur monnaie et leurs firmes transnationales.",
+   "La mondialisation renforce les façades maritimes et les grandes métropoles.",
+   "La Silicon Valley illustre le poids de l'innovation numérique.",
+   "Certaines anciennes régions industrielles, comme une partie de la Rust Belt, ont été fragilisées."
+  ],
+  "cartes": [
+   [
+    "Monnaie très utilisée dans les échanges mondiaux ?",
+    "Le dollar"
+   ],
+   [
+    "Région californienne des technologies ?",
+    "La Silicon Valley"
+   ],
+   [
+    "Que signifie FTN ?",
+    "Firme transnationale"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Sun Belt désigne surtout :",
+    [
+     "l'Alaska seul",
+     "les Grands Lacs industriels en crise",
+     "le Sud et l'Ouest dynamiques"
+    ],
+    2
+   ],
+   [
+    "La Rust Belt se situe surtout :",
+    [
+     "à Hawaï",
+     "dans le Nord-Est et les Grands Lacs",
+     "en Floride"
+    ],
+    1
+   ],
+   [
+    "La frontière sud des États-Unis les sépare :",
+    [
+     "du Mexique",
+     "du Canada",
+     "du Brésil"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La capitale des États-Unis est Washington.",
+    true
+   ],
+   [
+    "Tous les territoires des États-Unis profitent également de la mondialisation.",
+    false
+   ]
+  ]
+ },
+ "4e-geographie-7": {
+  "niveau": "4e",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Les dynamiques d'un continent : l'Afrique",
+  "video": "",
+  "cours": [
+   "L'Afrique dépasse 1,4 milliard d'habitants et sa population, très jeune, croît rapidement.",
+   "Elle s'insère de plus en plus dans la mondialisation par ses ressources, ses ports et ses métropoles.",
+   "La téléphonie mobile et le paiement par mobile s'y sont fortement développés.",
+   "Les situations sont très inégales d'un pays à l'autre."
+  ],
+  "cartes": [
+   [
+    "Ville la plus peuplée du Nigeria ?",
+    "Lagos"
+   ],
+   [
+    "Ressource exportée par le Nigeria ?",
+    "Le pétrole"
+   ],
+   [
+    "Organisation regroupant les États africains ?",
+    "L'Union africaine"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un grand port du Maroc intégré au commerce mondial :",
+    [
+     "Tanger Med",
+     "Bamako",
+     "Niamey"
+    ],
+    0
+   ],
+   [
+    "La transition démographique africaine se caractérise par :",
+    [
+     "une population en net recul partout",
+     "une majorité de personnes âgées",
+     "une croissance encore forte"
+    ],
+    2
+   ],
+   [
+    "Un investisseur majeur en infrastructures en Afrique depuis les années 2000 :",
+    [
+     "l'Islande",
+     "la Chine",
+     "le Népal"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'Afrique est un seul pays.",
+    false
+   ],
+   [
+    "L'Afrique compte plus de cinquante États.",
+    true
+   ]
+  ]
+ }
+}

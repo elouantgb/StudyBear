@@ -1,0 +1,784 @@
+{
+ "3e-francais-1": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "🪞",
+  "titre": "Se raconter, se représenter",
+  "video": "",
+  "cours": [
+   "Dans une autobiographie, l'auteur, le narrateur et le personnage principal sont la même personne.",
+   "Le « je » narrant (au moment d'écrire) commente les actes du « je » narré (dans le passé).",
+   "Philippe Lejeune a appelé « pacte autobiographique » l'engagement de l'auteur à dire la vérité sur sa vie.",
+   "L'autofiction mêle récit de soi et invention."
+  ],
+  "cartes": [
+   [
+    "Auteur des « Confessions » au XVIIIe siècle ?",
+    "Jean-Jacques Rousseau"
+   ],
+   [
+    "Différence entre autobiographie et biographie ?",
+    "La biographie raconte la vie d'un autre"
+   ],
+   [
+    "Qu'est-ce qu'un autoportrait ?",
+    "La représentation de soi par soi-même"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans une autobiographie, auteur et narrateur sont :",
+    [
+     "toujours différents",
+     "la même personne",
+     "deux personnages inventés"
+    ],
+    1
+   ],
+   [
+    "Un journal intime est généralement :",
+    [
+     "écrit par un narrateur extérieur",
+     "rédigé en vers",
+     "écrit au jour le jour"
+    ],
+    2
+   ],
+   [
+    "Le texte où un témoin raconte des événements historiques vécus :",
+    [
+     "les mémoires",
+     "la fable",
+     "le conte"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'autofiction comporte une part d'invention.",
+    true
+   ],
+   [
+    "Une biographie est toujours écrite à la première personne.",
+    false
+   ]
+  ]
+ },
+ "3e-francais-2": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "🎭",
+  "titre": "Dénoncer les travers de la société",
+  "video": "",
+  "cours": [
+   "La satire critique les défauts des individus ou de la société en les ridiculisant.",
+   "L'ironie consiste à faire entendre le contraire de ce que l'on dit.",
+   "La fable, la comédie, la caricature et le dessin de presse peuvent être des armes satiriques."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'ironie ?",
+    "Dire le contraire de ce qu'on veut faire comprendre"
+   ],
+   [
+    "Auteur de la comédie « L'Avare » ?",
+    "Molière"
+   ],
+   [
+    "Qu'est-ce qu'une caricature ?",
+    "Un portrait qui exagère des traits pour faire rire ou critiquer"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Quel temps magnifique ! » dit sous une pluie battante est :",
+    [
+     "une métaphore",
+     "une ironie",
+     "une personnification"
+    ],
+    1
+   ],
+   [
+    "La morale se trouve typiquement dans :",
+    [
+     "la fable",
+     "la recette",
+     "le mode d'emploi"
+    ],
+    0
+   ],
+   [
+    "La satire cherche surtout à :",
+    [
+     "informer de façon neutre",
+     "décrire un paysage",
+     "critiquer en faisant rire"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La Fontaine a écrit des fables au XVIIe siècle.",
+    true
+   ],
+   [
+    "La satire évite toujours l'exagération.",
+    false
+   ]
+  ]
+ },
+ "3e-francais-3": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "🌌",
+  "titre": "Visions poétiques du monde",
+  "video": "",
+  "cours": [
+   "La poésie propose un regard singulier sur le monde en jouant sur les sons, les rythmes et les images.",
+   "Un sonnet compte 14 vers : deux quatrains puis deux tercets.",
+   "Un alexandrin est un vers de douze syllabes.",
+   "Une allitération répète un son consonne, une assonance un son voyelle."
+  ],
+  "cartes": [
+   [
+    "Vers de douze syllabes ?",
+    "L'alexandrin"
+   ],
+   [
+    "Groupe de quatre vers ?",
+    "Un quatrain"
+   ],
+   [
+    "Qu'est-ce que le lyrisme ?",
+    "L'expression des sentiments personnels"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un sonnet compte :",
+    [
+     "12 vers",
+     "14 vers",
+     "16 vers"
+    ],
+    1
+   ],
+   [
+    "La répétition d'un son voyelle est :",
+    [
+     "une assonance",
+     "une allitération",
+     "une anaphore"
+    ],
+    0
+   ],
+   [
+    "Un poème sans vers, écrit en paragraphes, est :",
+    [
+     "un sonnet",
+     "une ballade",
+     "un poème en prose"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un vers libre n'obéit pas à un mètre fixe.",
+    true
+   ],
+   [
+    "Un tercet compte quatre vers.",
+    false
+   ]
+  ]
+ },
+ "3e-francais-4": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "✊",
+  "titre": "Agir dans la cité : individu et pouvoir",
+  "video": "",
+  "cours": [
+   "La littérature engagée prend parti pour défendre des idées ou dénoncer des injustices.",
+   "Théâtre, poésie, roman et discours peuvent servir à résister à l'oppression.",
+   "Antigone, héroïne de Sophocle, s'oppose au pouvoir de Créon au nom de ses convictions."
+  ],
+  "cartes": [
+   [
+    "Auteur de « J'accuse… ! » en 1898 ?",
+    "Émile Zola"
+   ],
+   [
+    "Que signifie « engagé » pour un auteur ?",
+    "Il prend position sur les affaires de son temps"
+   ],
+   [
+    "Qui a écrit une « Antigone » pendant l'Occupation ?",
+    "Jean Anouilh"
+   ]
+  ],
+  "qcm": [
+   [
+    "« J'accuse… ! » concerne l'affaire :",
+    [
+     "Calas",
+     "Dreyfus",
+     "Seznec"
+    ],
+    1
+   ],
+   [
+    "Antigone veut avant tout :",
+    [
+     "donner une sépulture à son frère",
+     "devenir reine",
+     "quitter la Grèce"
+    ],
+    0
+   ],
+   [
+    "La censure est :",
+    [
+     "un prix littéraire",
+     "une figure de style",
+     "le contrôle qui interdit certaines publications"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Des poètes ont publié clandestinement pendant l'Occupation.",
+    true
+   ],
+   [
+    "Un texte engagé est forcément un essai.",
+    false
+   ]
+  ]
+ },
+ "3e-francais-5": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "🚀",
+  "titre": "Progrès et rêves scientifiques",
+  "video": "",
+  "cours": [
+   "La science-fiction imagine des mondes transformés par les sciences et les techniques.",
+   "La dystopie décrit une société imaginaire cauchemardesque, l'utopie une société idéale.",
+   "Ces récits interrogent les limites et les dangers du progrès."
+  ],
+  "cartes": [
+   [
+    "Auteur de « Vingt mille lieues sous les mers » ?",
+    "Jules Verne"
+   ],
+   [
+    "Contraire d'une utopie ?",
+    "Une dystopie"
+   ],
+   [
+    "Qui a écrit « Frankenstein » ?",
+    "Mary Shelley"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le mot « utopie » a été forgé par :",
+    [
+     "Thomas More",
+     "Victor Hugo",
+     "Jules Verne"
+    ],
+    0
+   ],
+   [
+    "« Le Meilleur des mondes » est un roman de :",
+    [
+     "George Orwell",
+     "H. G. Wells",
+     "Aldous Huxley"
+    ],
+    2
+   ],
+   [
+    "Une dystopie sert souvent à :",
+    [
+     "donner un mode d'emploi",
+     "alerter sur une dérive possible",
+     "raconter la vie de l'auteur"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« 1984 » a été écrit par George Orwell.",
+    true
+   ],
+   [
+    "La science-fiction se déroule toujours dans le passé.",
+    false
+   ]
+  ]
+ },
+ "3e-francais-6": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "🖼️",
+  "titre": "Les figures de style",
+  "video": "",
+  "cours": [
+   "La comparaison rapproche deux éléments avec un outil comme « comme » ou « tel ».",
+   "La métaphore fait ce rapprochement sans outil de comparaison.",
+   "La personnification prête des traits humains à une chose ou un animal."
+  ],
+  "cartes": [
+   [
+    "Figure qui répète un mot en début de vers ou de phrase ?",
+    "L'anaphore"
+   ],
+   [
+    "Figure d'exagération ?",
+    "L'hyperbole"
+   ],
+   [
+    "Figure qui associe deux mots contraires ?",
+    "L'oxymore"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Cette obscure clarté » est :",
+    [
+     "une comparaison",
+     "un oxymore",
+     "une litote"
+    ],
+    1
+   ],
+   [
+    "« Le vent gémit » est :",
+    [
+     "une anaphore",
+     "une antithèse",
+     "une personnification"
+    ],
+    2
+   ],
+   [
+    "« Ce n'est pas mauvais » pour dire que c'est très bon est :",
+    [
+     "une litote",
+     "une hyperbole",
+     "une métaphore"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une métaphore utilise le mot « comme ».",
+    false
+   ],
+   [
+    "« Je meurs de faim » est une hyperbole.",
+    true
+   ]
+  ]
+ },
+ "3e-francais-7": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "🔗",
+  "titre": "Les propositions dans la phrase",
+  "video": "",
+  "cours": [
+   "Une phrase complexe contient plusieurs verbes conjugués, donc plusieurs propositions.",
+   "Les propositions peuvent être juxtaposées, coordonnées ou subordonnées.",
+   "La relative complète un nom ; la complétive est souvent COD du verbe ; la circonstancielle exprime le temps, la cause, le but, etc."
+  ],
+  "cartes": [
+   [
+    "Nature de « qui chante » dans « l'oiseau qui chante » ?",
+    "Une proposition subordonnée relative"
+   ],
+   [
+    "« Je pense qu'il viendra » : nature de la subordonnée ?",
+    "Complétive"
+   ],
+   [
+    "Conjonctions de coordination ?",
+    "Mais, ou, et, donc, or, ni, car"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Je sors parce qu'il fait beau » : la subordonnée exprime",
+    [
+     "le but",
+     "la cause",
+     "la conséquence"
+    ],
+    1
+   ],
+   [
+    "« Il parle pour que tu comprennes » : la subordonnée exprime",
+    [
+     "le but",
+     "le temps",
+     "la condition"
+    ],
+    0
+   ],
+   [
+    "« Il pleut, je reste » : les propositions sont",
+    [
+     "subordonnées",
+     "coordonnées",
+     "juxtaposées"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Bien que » introduit une concession.",
+    true
+   ],
+   [
+    "Une proposition relative commence toujours par « que ».",
+    false
+   ]
+  ]
+ },
+ "3e-francais-8": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "✅",
+  "titre": "Les accords",
+  "video": "",
+  "cours": [
+   "Le verbe s'accorde avec son sujet en personne et en nombre.",
+   "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet (cas général, hors verbes pronominaux).",
+   "Avec l'auxiliaire avoir, il s'accorde avec le COD seulement si celui-ci est placé avant le verbe."
+  ],
+  "cartes": [
+   [
+    "Accorder : « Elles sont (parti) »",
+    "parties"
+   ],
+   [
+    "Accorder : « La lettre que j'ai (écrit) »",
+    "écrite"
+   ],
+   [
+    "Accorder : « J'ai (mangé) des pommes »",
+    "mangé"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les fleurs que tu as …",
+    [
+     "cueilli",
+     "cueillis",
+     "cueillies"
+    ],
+    2
+   ],
+   [
+    "La plupart des élèves … venus.",
+    [
+     "sont",
+     "est",
+     "es"
+    ],
+    0
+   ],
+   [
+    "C'est moi qui … raison.",
+    [
+     "a",
+     "ai",
+     "as"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Avec avoir, le participe s'accorde toujours avec le sujet.",
+    false
+   ],
+   [
+    "« Elle est arrivée » est correctement accordé.",
+    true
+   ]
+  ]
+ },
+ "3e-francais-9": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "⏳",
+  "titre": "Temps, modes et valeurs",
+  "video": "",
+  "cours": [
+   "L'imparfait sert à la description et à l'habitude, le passé simple aux actions de premier plan d'un récit.",
+   "Le conditionnel exprime une hypothèse, un souhait ou un futur dans le passé.",
+   "Le subjonctif s'emploie notamment après « il faut que » ou « pour que »."
+  ],
+  "cartes": [
+   [
+    "« Il faut que tu (venir) »",
+    "viennes"
+   ],
+   [
+    "Passé simple de « il prend » ?",
+    "il prit"
+   ],
+   [
+    "Valeur du présent dans « L'eau bout à 100 °C » ?",
+    "Vérité générale"
+   ]
+  ],
+  "qcm": [
+   [
+    "Subjonctif présent : « que nous … » (faire)",
+    [
+     "faisons",
+     "ferons",
+     "fassions"
+    ],
+    2
+   ],
+   [
+    "« Si j'avais le temps, je … » (lire)",
+    [
+     "lirais",
+     "lirai",
+     "lisais"
+    ],
+    0
+   ],
+   [
+    "Dans un récit au passé, l'action soudaine est au :",
+    [
+     "imparfait",
+     "passé simple",
+     "présent du subjonctif"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Après « si » de condition, on met le conditionnel.",
+    false
+   ],
+   [
+    "Le plus-que-parfait exprime une action antérieure à une autre action passée.",
+    true
+   ]
+  ]
+ },
+ "3e-francais-10": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "💬",
+  "titre": "Les paroles rapportées",
+  "video": "",
+  "cours": [
+   "Le discours direct cite les paroles telles quelles, avec des guillemets ou des tirets.",
+   "Le discours indirect les intègre à une subordonnée, avec changement des pronoms et des temps.",
+   "Le discours indirect libre mêle la voix du personnage à celle du narrateur, sans verbe introducteur subordonnant."
+  ],
+  "cartes": [
+   [
+    "Au discours indirect passé, « Je viendrai » devient ?",
+    "Il dit qu'il viendrait"
+   ],
+   [
+    "Au discours indirect passé, « demain » devient ?",
+    "le lendemain"
+   ],
+   [
+    "Que sont les verbes de parole ?",
+    "Dire, répondre, s'écrier…"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Il demanda : “Viens-tu ?” » au discours indirect :",
+    [
+     "Il demanda qu'il vient.",
+     "Il demanda s'il venait.",
+     "Il demanda est-ce qu'il vient."
+    ],
+    1
+   ],
+   [
+    "Dans « Elle dit qu'elle était fatiguée », le discours est :",
+    [
+     "indirect",
+     "direct",
+     "indirect libre"
+    ],
+    0
+   ],
+   [
+    "Les guillemets signalent surtout le discours :",
+    [
+     "indirect",
+     "narrativisé",
+     "direct"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Au discours indirect, on garde les points d'exclamation.",
+    false
+   ],
+   [
+    "« Hier » peut devenir « la veille » au discours indirect.",
+    true
+   ]
+  ]
+ },
+ "3e-francais-11": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Lexique et formation des mots",
+  "video": "",
+  "cours": [
+   "Un mot peut se composer d'un radical, d'un préfixe et d'un suffixe.",
+   "Des synonymes ont des sens proches, des antonymes des sens opposés.",
+   "Le champ lexical regroupe les mots d'un même thème."
+  ],
+  "cartes": [
+   [
+    "Sens du préfixe « anti- » dans « antigel » ?",
+    "Contre"
+   ],
+   [
+    "Sens de la racine grecque « bio » ?",
+    "La vie"
+   ],
+   [
+    "Sens propre ou figuré : « un cœur de pierre » ?",
+    "Figuré"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « illisible », le préfixe il- exprime :",
+    [
+     "la négation",
+     "la répétition",
+     "la supériorité"
+    ],
+    0
+   ],
+   [
+    "Synonyme de « perpétuel » :",
+    [
+     "passager",
+     "incessant",
+     "rare"
+    ],
+    1
+   ],
+   [
+    "La connotation d'un mot est :",
+    [
+     "sa définition exacte",
+     "son orthographe",
+     "l'idée qu'il évoque en plus de son sens"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Démocratie » vient du grec.",
+    true
+   ],
+   [
+    "Des homophones ont forcément le même sens.",
+    false
+   ]
+  ]
+ },
+ "3e-francais-12": {
+  "niveau": "3e",
+  "nom": "Français",
+  "icone": "📝",
+  "titre": "Méthode : réussir l'épreuve du brevet",
+  "video": "",
+  "cours": [
+   "L'épreuve de français comprend une étude de texte et d'image, une dictée et une rédaction.",
+   "Une réponse de compréhension est rédigée et appuyée sur des citations du texte.",
+   "En rédaction, on choisit entre un sujet d'imagination et un sujet de réflexion."
+  ],
+  "cartes": [
+   [
+    "Les deux types de sujets de rédaction ?",
+    "Imagination et réflexion"
+   ],
+   [
+    "Comment citer un texte ?",
+    "Entre guillemets, en indiquant la ligne"
+   ],
+   [
+    "Que faire avant de rendre sa copie ?",
+    "Se relire"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans un sujet de réflexion, on attend :",
+    [
+     "un dialogue inventé uniquement",
+     "une liste sans phrases",
+     "des arguments et des exemples"
+    ],
+    2
+   ],
+   [
+    "Un connecteur d'opposition :",
+    [
+     "donc",
+     "cependant",
+     "d'abord"
+    ],
+    1
+   ],
+   [
+    "Un bon paragraphe argumenté contient :",
+    [
+     "une idée, une explication et un exemple",
+     "trois idées sans lien",
+     "seulement une citation"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La rédaction peut être écrite en style SMS.",
+    false
+   ],
+   [
+    "Organiser son brouillon aide à structurer le devoir.",
+    true
+   ]
+  ]
+ }
+}

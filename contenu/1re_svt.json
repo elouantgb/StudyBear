@@ -1,0 +1,926 @@
+{
+ "1re-svt-1": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🔬",
+  "titre": "Divisions cellulaires",
+  "video": "",
+  "cours": [
+   "La mitose produit deux cellules filles génétiquement identiques à la cellule mère.",
+   "Elle comporte la prophase, la métaphase, l'anaphase et la télophase.",
+   "La méiose, précédée d'une seule réplication, enchaîne deux divisions et produit quatre cellules haploïdes.",
+   "Le cycle cellulaire alterne interphase (G1, S, G2) et division."
+  ],
+  "cartes": [
+   [
+    "Phase du cycle où l'ADN est répliqué ?",
+    "La phase S"
+   ],
+   [
+    "Combien de cellules issues d'une méiose ?",
+    "Quatre cellules haploïdes"
+   ],
+   [
+    "En quelle phase les chromatides se séparent-elles lors de la mitose ?",
+    "L'anaphase"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une cellule humaine à 46 chromosomes donne par mitose des cellules à",
+    [
+     "23 chromosomes",
+     "46 chromosomes",
+     "92 chromosomes"
+    ],
+    1
+   ],
+   [
+    "La première division de méiose sépare",
+    [
+     "les chromosomes homologues",
+     "les chromatides sœurs seulement",
+     "les brins d'ADN"
+    ],
+    0
+   ],
+   [
+    "Les chromosomes s'alignent sur la plaque équatoriale en",
+    [
+     "métaphase",
+     "prophase",
+     "télophase"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La méiose conserve le nombre de chromosomes.",
+    false
+   ],
+   [
+    "Un chromosome répliqué possède deux chromatides.",
+    true
+   ]
+  ]
+ },
+ "1re-svt-2": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Réplication de l'ADN",
+  "video": "",
+  "cours": [
+   "L'ADN est une double hélice de nucléotides où A s'apparie avec T et C avec G.",
+   "La réplication est semi-conservative : chaque molécule fille garde un brin ancien.",
+   "L'ADN polymérase synthétise le nouveau brin par complémentarité.",
+   "La PCR reproduit cette réplication au laboratoire pour amplifier un fragment d'ADN."
+  ],
+  "cartes": [
+   [
+    "Que signifie semi-conservative ?",
+    "Chaque molécule fille contient un brin ancien et un brin neuf"
+   ],
+   [
+    "Enzyme de la réplication ?",
+    "L'ADN polymérase"
+   ],
+   [
+    "Complémentaire de ATGC ?",
+    "TACG"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a démontré la réplication semi-conservative ?",
+    [
+     "Watson et Darwin",
+     "Mendel et Morgan",
+     "Meselson et Stahl"
+    ],
+    2
+   ],
+   [
+    "Après n cycles de PCR, le nombre de copies est environ multiplié par",
+    [
+     "n²",
+     "2^n",
+     "2n"
+    ],
+    1
+   ],
+   [
+    "Si A représente 30 % des bases d'un ADN double brin, G représente",
+    [
+     "30 %",
+     "40 %",
+     "20 %"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La réplication a lieu avant la mitose.",
+    true
+   ],
+   [
+    "L'uracile est une base de l'ADN.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-3": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "⚠️",
+  "titre": "Mutations et histoire du génome humain",
+  "video": "",
+  "cours": [
+   "Une mutation est une modification de la séquence d'ADN : substitution, addition ou délétion.",
+   "Des erreurs de réplication peuvent être réparées, et des agents mutagènes comme les UV augmentent leur fréquence.",
+   "Seules les mutations des cellules germinales peuvent être transmises à la descendance.",
+   "La comparaison des génomes retrace l'histoire des populations humaines, avec des traces d'ADN néandertalien chez de nombreux humains actuels."
+  ],
+  "cartes": [
+   [
+    "Trois types de mutations ponctuelles ?",
+    "Substitution, addition, délétion"
+   ],
+   [
+    "Citer un agent mutagène physique.",
+    "Les rayons UV"
+   ],
+   [
+    "Quelles mutations sont héréditaires ?",
+    "Celles des cellules germinales"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un allèle est",
+    [
+     "un chromosome entier",
+     "une protéine",
+     "une version d'un gène"
+    ],
+    2
+   ],
+   [
+    "La persistance de la lactase chez l'adulte illustre",
+    [
+     "une absence de gène",
+     "une maladie virale",
+     "une mutation sélectionnée dans certaines populations"
+    ],
+    2
+   ],
+   [
+    "Une mutation somatique",
+    [
+     "n'est pas transmise aux enfants",
+     "est toujours héréditaire",
+     "touche uniquement les gamètes"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Toutes les mutations ont un effet néfaste.",
+    false
+   ],
+   [
+    "Les mutations sont une source de diversité génétique.",
+    true
+   ]
+  ]
+ },
+ "1re-svt-4": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🏭",
+  "titre": "Expression du patrimoine génétique",
+  "video": "",
+  "cours": [
+   "La transcription copie un gène en ARN, dans le noyau des cellules eucaryotes.",
+   "L'ARN pré-messager peut subir un épissage qui élimine les introns.",
+   "La traduction, réalisée par les ribosomes dans le cytoplasme, assemble les acides aminés selon les codons.",
+   "Le code génétique est presque universel et redondant."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un codon ?",
+    "Trois nucléotides successifs de l'ARN messager"
+   ],
+   [
+    "Où a lieu la traduction ?",
+    "Sur les ribosomes, dans le cytoplasme"
+   ],
+   [
+    "Codon initiateur usuel ?",
+    "AUG"
+   ]
+  ],
+  "qcm": [
+   [
+    "La transcription produit",
+    [
+     "de l'ADN",
+     "des glucides",
+     "de l'ARN"
+    ],
+    2
+   ],
+   [
+    "L'épissage alternatif permet",
+    [
+     "plusieurs protéines à partir d'un même gène",
+     "de copier l'ADN",
+     "de supprimer les ribosomes"
+    ],
+    0
+   ],
+   [
+    "Combien de codons possibles avec 4 bases ?",
+    [
+     "64",
+     "16",
+     "12"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un même acide aminé peut être codé par plusieurs codons.",
+    true
+   ],
+   [
+    "L'ARN contient de la thymine.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-5": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "✂️",
+  "titre": "Les enzymes",
+  "video": "",
+  "cours": [
+   "Les enzymes sont des catalyseurs biologiques, généralement protéiques, qui accélèrent les réactions sans être consommées.",
+   "Leur site actif fixe le substrat et forme un complexe enzyme-substrat.",
+   "Elles présentent une double spécificité : de substrat et de réaction.",
+   "Leur structure tridimensionnelle, déterminée par la séquence d'acides aminés, conditionne leur activité."
+  ],
+  "cartes": [
+   [
+    "Partie de l'enzyme qui fixe le substrat ?",
+    "Le site actif"
+   ],
+   [
+    "Les deux spécificités d'une enzyme ?",
+    "De substrat et de réaction"
+   ],
+   [
+    "Effet d'une forte température ?",
+    "Dénaturation, perte d'activité"
+   ]
+  ],
+  "qcm": [
+   [
+    "Après la réaction, l'enzyme est",
+    [
+     "intacte et réutilisable",
+     "détruite",
+     "transformée en produit"
+    ],
+    0
+   ],
+   [
+    "L'amylase hydrolyse",
+    [
+     "les lipides",
+     "l'ADN",
+     "l'amidon"
+    ],
+    2
+   ],
+   [
+    "À saturation en substrat, la vitesse initiale",
+    [
+     "devient nulle",
+     "augmente indéfiniment",
+     "atteint un plateau"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une mutation peut modifier l'activité d'une enzyme.",
+    true
+   ],
+   [
+    "Une enzyme catalyse n'importe quelle réaction.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-6": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🌍",
+  "titre": "Structure du globe",
+  "video": "",
+  "cours": [
+   "L'étude des ondes sismiques révèle une Terre organisée en croûte, manteau et noyau.",
+   "La discontinuité de Mohorovicic (Moho) sépare la croûte du manteau.",
+   "Le noyau externe est liquide, le noyau interne solide.",
+   "La lithosphère rigide repose sur l'asthénosphère plus ductile, à l'isotherme d'environ 1300 °C."
+  ],
+  "cartes": [
+   [
+    "Que sépare le Moho ?",
+    "La croûte et le manteau"
+   ],
+   [
+    "État du noyau externe ?",
+    "Liquide"
+   ],
+   [
+    "Roche principale du manteau supérieur ?",
+    "La péridotite"
+   ]
+  ],
+  "qcm": [
+   [
+    "La croûte océanique est surtout constituée de",
+    [
+     "granite",
+     "basalte et gabbro",
+     "calcaire seulement"
+    ],
+    1
+   ],
+   [
+    "Les ondes S",
+    [
+     "ne traversent pas les liquides",
+     "sont les plus rapides",
+     "ne traversent que les liquides"
+    ],
+    0
+   ],
+   [
+    "La discontinuité de Gutenberg se situe vers",
+    [
+     "2900 km",
+     "30 km",
+     "5100 km"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La lithosphère comprend la croûte et le sommet du manteau.",
+    true
+   ],
+   [
+    "La croûte continentale est plus dense que la croûte océanique.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-7": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🗺️",
+  "titre": "Dynamique de la lithosphère",
+  "video": "",
+  "cours": [
+   "La lithosphère est découpée en plaques mobiles les unes par rapport aux autres.",
+   "Leurs déplacements sont mesurés par GPS et reconstitués grâce au paléomagnétisme et à l'âge des sédiments.",
+   "Les plaques s'écartent aux dorsales, se rapprochent aux zones de subduction et de collision, et coulissent le long des failles transformantes.",
+   "L'âge de la lithosphère océanique augmente en s'éloignant de la dorsale."
+  ],
+  "cartes": [
+   [
+    "Que se passe-t-il à une dorsale ?",
+    "Production de lithosphère océanique"
+   ],
+   [
+    "Outil actuel de mesure des mouvements de plaques ?",
+    "Le GPS"
+   ],
+   [
+    "Frontière où les plaques coulissent ?",
+    "Une faille transformante"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les sédiments les plus anciens au contact du basalte se trouvent",
+    [
+     "à l'axe de la dorsale",
+     "loin de la dorsale",
+     "nulle part"
+    ],
+    1
+   ],
+   [
+    "Les plaques se déplacent typiquement de quelques",
+    [
+     "mètres par jour",
+     "centimètres par an",
+     "kilomètres par an"
+    ],
+    1
+   ],
+   [
+    "Les anomalies magnétiques sont disposées",
+    [
+     "symétriquement de part et d'autre des dorsales",
+     "au hasard",
+     "uniquement sur les continents"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les séismes sont concentrés aux limites de plaques.",
+    true
+   ],
+   [
+    "La lithosphère océanique se forme aux zones de subduction.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-8": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🌋",
+  "titre": "Dorsales et magmatisme",
+  "video": "",
+  "cours": [
+   "Sous les dorsales, la remontée de la péridotite provoque sa fusion partielle par décompression.",
+   "Le magma donne en surface des basaltes et en profondeur des gabbros.",
+   "La circulation d'eau de mer hydrate et altère les roches de la lithosphère océanique.",
+   "En refroidissant et en s'éloignant, la lithosphère s'épaissit et devient plus dense."
+  ],
+  "cartes": [
+   [
+    "Cause de la fusion sous les dorsales ?",
+    "La décompression"
+   ],
+   [
+    "Roche magmatique à refroidissement lent de composition basaltique ?",
+    "Le gabbro"
+   ],
+   [
+    "Que devient la lithosphère en vieillissant ?",
+    "Plus froide, plus épaisse et plus dense"
+   ]
+  ],
+  "qcm": [
+   [
+    "La fusion de la péridotite à la dorsale est",
+    [
+     "totale",
+     "partielle",
+     "impossible"
+    ],
+    1
+   ],
+   [
+    "Les basaltes en coussins indiquent une mise en place",
+    [
+     "dans le désert",
+     "en profondeur du manteau",
+     "sous l'eau"
+    ],
+    2
+   ],
+   [
+    "Le basalte a une texture",
+    [
+     "microlitique",
+     "grenue",
+     "sédimentaire"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le gabbro a une texture grenue.",
+    true
+   ],
+   [
+    "L'hydrothermalisme n'affecte pas les roches océaniques.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-9": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "⛰️",
+  "titre": "Subduction et collision",
+  "video": "",
+  "cours": [
+   "En subduction, une lithosphère océanique dense plonge sous une autre plaque.",
+   "La déshydratation de la plaque plongeante hydrate le manteau sus-jacent, ce qui provoque sa fusion partielle.",
+   "Le volcanisme associé est souvent explosif et des séismes se répartissent selon le plan de Wadati-Benioff.",
+   "La fermeture d'un océan conduit à la collision, qui crée des chaînes de montagnes."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qui déclenche la fusion en subduction ?",
+    "L'apport d'eau au manteau"
+   ],
+   [
+    "Exemple de chaîne de collision ?",
+    "L'Himalaya"
+   ],
+   [
+    "Nom du plan des foyers sismiques en subduction ?",
+    "Plan de Wadati-Benioff"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le magmatisme de subduction produit notamment",
+    [
+     "uniquement basaltes en coussins",
+     "du sel",
+     "andésite et granitoïdes"
+    ],
+    2
+   ],
+   [
+    "Des ophiolites dans les Alpes témoignent",
+    [
+     "d'un ancien océan",
+     "d'une météorite",
+     "d'un désert"
+    ],
+    0
+   ],
+   [
+    "Lors d'une collision, la croûte",
+    [
+     "disparaît totalement",
+     "s'épaissit",
+     "s'amincit toujours"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La subduction est un moteur du mouvement des plaques.",
+    true
+   ],
+   [
+    "La croûte continentale s'enfonce aussi facilement que la croûte océanique.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-10": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🌳",
+  "titre": "Écosystèmes et services environnementaux",
+  "video": "",
+  "cours": [
+   "Un écosystème réunit un biotope et une biocénose liés par des interactions.",
+   "La matière circule dans les réseaux trophiques et l'énergie se dissipe à chaque niveau.",
+   "Les écosystèmes évoluent, par perturbations et résilience.",
+   "Ils rendent des services (pollinisation, épuration de l'eau, stockage de carbone) que l'ingénierie écologique cherche à préserver."
+  ],
+  "cartes": [
+   [
+    "Biotope + biocénose = ?",
+    "Écosystème"
+   ],
+   [
+    "Citer un service écosystémique.",
+    "La pollinisation"
+   ],
+   [
+    "Qu'est-ce que la résilience ?",
+    "La capacité à se rétablir après une perturbation"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les producteurs primaires sont surtout",
+    [
+     "les carnivores",
+     "les végétaux chlorophylliens",
+     "les décomposeurs animaux"
+    ],
+    1
+   ],
+   [
+    "D'un niveau trophique au suivant, l'énergie disponible",
+    [
+     "augmente",
+     "diminue",
+     "reste identique"
+    ],
+    1
+   ],
+   [
+    "Une symbiose est une association",
+    [
+     "à bénéfices réciproques",
+     "où l'un tue l'autre",
+     "sans aucun contact"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les décomposeurs recyclent la matière organique.",
+    true
+   ],
+   [
+    "L'être humain n'a pas d'effet sur les écosystèmes.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-11": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🧑‍⚕️",
+  "titre": "Variation génétique et santé",
+  "video": "",
+  "cours": [
+   "Certaines maladies sont monogéniques, comme la mucoviscidose, liée à des mutations du gène CFTR.",
+   "La thérapie génique vise à apporter un gène fonctionnel.",
+   "Beaucoup de maladies, comme le diabète de type 2, sont multifactorielles et dépendent aussi de l'environnement.",
+   "L'épidémiologie compare des populations pour identifier des facteurs de risque."
+  ],
+  "cartes": [
+   [
+    "Gène impliqué dans la mucoviscidose ?",
+    "CFTR"
+   ],
+   [
+    "Mode de transmission de la mucoviscidose ?",
+    "Autosomique récessif"
+   ],
+   [
+    "Qu'est-ce qu'une maladie multifactorielle ?",
+    "Une maladie liée à plusieurs gènes et à l'environnement"
+   ]
+  ],
+  "qcm": [
+   [
+    "Deux parents porteurs hétérozygotes d'une maladie récessive : risque pour chaque enfant",
+    [
+     "1/4",
+     "1/2",
+     "0"
+    ],
+    0
+   ],
+   [
+    "L'activité physique face au diabète de type 2 est",
+    [
+     "un facteur de risque",
+     "un facteur protecteur",
+     "sans effet"
+    ],
+    1
+   ],
+   [
+    "La thérapie génique consiste à",
+    [
+     "prescrire des antibiotiques",
+     "introduire un gène fonctionnel dans des cellules",
+     "opérer un organe"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une prédisposition génétique rend la maladie certaine.",
+    false
+   ],
+   [
+    "La mucoviscidose est une maladie monogénique.",
+    true
+   ]
+  ]
+ },
+ "1re-svt-12": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🎗️",
+  "titre": "Cancer et résistance aux antibiotiques",
+  "video": "",
+  "cours": [
+   "La cancérisation résulte d'une accumulation de mutations dans une cellule qui prolifère de façon incontrôlée.",
+   "Des agents comme le tabac ou les UV et certains virus augmentent le risque, et la prévention comprend dépistage et vaccination.",
+   "Des bactéries peuvent devenir résistantes aux antibiotiques par mutation ou transfert de gènes.",
+   "L'usage excessif d'antibiotiques sélectionne les bactéries résistantes."
+  ],
+  "cartes": [
+   [
+    "Origine d'une tumeur ?",
+    "Une accumulation de mutations dans un clone cellulaire"
+   ],
+   [
+    "Virus lié au cancer du col de l'utérus ?",
+    "Le papillomavirus (HPV)"
+   ],
+   [
+    "Que test-on avec un antibiogramme ?",
+    "La sensibilité d'une bactérie aux antibiotiques"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les antibiotiques sont efficaces contre",
+    [
+     "les virus",
+     "les prions",
+     "les bactéries"
+    ],
+    2
+   ],
+   [
+    "L'antibiotique, face à une population bactérienne variée,",
+    [
+     "crée à la demande des mutations utiles",
+     "sélectionne les résistantes",
+     "transforme les bactéries en virus"
+    ],
+    1
+   ],
+   [
+    "Les métastases sont",
+    [
+     "des cellules immunitaires",
+     "des bactéries",
+     "des foyers tumoraux secondaires à distance"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Il faut interrompre un antibiotique dès que l'on se sent mieux, sans avis médical.",
+    false
+   ],
+   [
+    "Un vaccin contre l'HPV contribue à prévenir certains cancers.",
+    true
+   ]
+  ]
+ },
+ "1re-svt-13": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "🛡️",
+  "titre": "L'immunité innée",
+  "video": "",
+  "cours": [
+   "L'immunité innée est présente dès la naissance et agit rapidement, sans apprentissage préalable.",
+   "La réaction inflammatoire se manifeste par rougeur, chaleur, gonflement et douleur.",
+   "Les macrophages et les neutrophiles phagocytent les agents reconnus par des récepteurs de motifs.",
+   "Les cellules dendritiques font le lien avec l'immunité adaptative en présentant des antigènes."
+  ],
+  "cartes": [
+   [
+    "Quatre signes de l'inflammation ?",
+    "Rougeur, chaleur, gonflement, douleur"
+   ],
+   [
+    "Qu'est-ce que la phagocytose ?",
+    "L'ingestion et la digestion d'un élément par une cellule"
+   ],
+   [
+    "Rôle des cellules dendritiques ?",
+    "Présenter l'antigène aux lymphocytes T"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'immunité innée est",
+    [
+     "lente et spécifique",
+     "rapide et peu spécifique",
+     "acquise uniquement par vaccin"
+    ],
+    1
+   ],
+   [
+    "Les médiateurs de l'inflammation comprennent",
+    [
+     "l'insuline",
+     "l'histamine et des cytokines",
+     "l'amylase"
+    ],
+    1
+   ],
+   [
+    "Les anti-inflammatoires",
+    [
+     "tuent les virus",
+     "limitent la réaction inflammatoire",
+     "sont des vaccins"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'immunité innée existe chez de nombreux animaux.",
+    true
+   ],
+   [
+    "La phagocytose est réalisée par les globules rouges.",
+    false
+   ]
+  ]
+ },
+ "1re-svt-14": {
+  "niveau": "1re",
+  "nom": "SVT",
+  "icone": "💉",
+  "titre": "L'immunité adaptative et la vaccination",
+  "video": "",
+  "cours": [
+   "Les lymphocytes B sélectionnés par un antigène se différencient en plasmocytes producteurs d'anticorps.",
+   "Les lymphocytes T CD8 donnent des cellules cytotoxiques qui détruisent les cellules infectées, et les T CD4 coordonnent la réponse.",
+   "Après une première rencontre, des cellules mémoire permettent une réponse plus rapide et plus forte.",
+   "La vaccination exploite cette mémoire et une couverture suffisante protège aussi la population."
+  ],
+  "cartes": [
+   [
+    "Cellules produisant les anticorps ?",
+    "Les plasmocytes"
+   ],
+   [
+    "Cible principale du VIH ?",
+    "Les lymphocytes T CD4"
+   ],
+   [
+    "Sur quoi repose la vaccination ?",
+    "La mémoire immunitaire"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un anticorps se lie spécifiquement à",
+    [
+     "n'importe quelle molécule",
+     "un seul type de globule rouge",
+     "un antigène"
+    ],
+    2
+   ],
+   [
+    "La réponse secondaire est",
+    [
+     "plus lente",
+     "identique",
+     "plus rapide et plus intense"
+    ],
+    2
+   ],
+   [
+    "Les adjuvants des vaccins servent à",
+    [
+     "renforcer la réponse immunitaire",
+     "stériliser la peau",
+     "remplacer l'antigène"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'immunité de groupe protège indirectement les personnes non vaccinées.",
+    true
+   ],
+   [
+    "Les lymphocytes T cytotoxiques produisent des anticorps.",
+    false
+   ]
+  ]
+ }
+}

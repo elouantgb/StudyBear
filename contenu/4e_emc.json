@@ -1,0 +1,397 @@
+{
+ "4e-emc-1": {
+  "niveau": "4e",
+  "nom": "EMC",
+  "icone": "🕊️",
+  "titre": "Libertés individuelles et collectives",
+  "video": "",
+  "cours": [
+   "Les libertés individuelles, comme la liberté d'aller et venir ou d'expression, appartiennent à chaque personne.",
+   "Les libertés collectives, comme les libertés de réunion, d'association et de manifestation, s'exercent à plusieurs.",
+   "Elles sont garanties par des textes comme la DDHC de 1789 et la Constitution de 1958."
+  ],
+  "cartes": [
+   [
+    "Donner une liberté collective",
+    "La liberté d'association"
+   ],
+   [
+    "Année de la Constitution de la Ve République ?",
+    "1958"
+   ],
+   [
+    "La liberté de conscience permet…",
+    "de croire, de ne pas croire ou de changer de religion"
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est une liberté collective ?",
+    [
+     "La liberté de manifestation",
+     "La liberté d'aller et venir",
+     "La liberté de conscience"
+    ],
+    0
+   ],
+   [
+    "La liberté d'association est consacrée par la loi de :",
+    [
+     "1804",
+     "1848",
+     "1901"
+    ],
+    2
+   ],
+   [
+    "Une manifestation sur la voie publique doit en principe :",
+    [
+     "être payante",
+     "être déclarée à l'avance",
+     "être réservée aux élus"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une association permet d'agir à plusieurs dans un but non lucratif.",
+    true
+   ],
+   [
+    "La liberté d'expression autorise à diffamer.",
+    false
+   ]
+  ]
+ },
+ "4e-emc-2": {
+  "niveau": "4e",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "Les limites des libertés",
+  "video": "",
+  "cours": [
+   "La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui.",
+   "La loi fixe des limites pour protéger les droits des autres et l'ordre public.",
+   "La dignité de la personne humaine fait partie de l'ordre public.",
+   "L'injure, la diffamation et la provocation à la haine sont punies."
+  ],
+  "cartes": [
+   [
+    "Quel texte dit que la liberté s'arrête à ce qui nuit à autrui ?",
+    "La DDHC (article 4)"
+   ],
+   [
+    "Qu'est-ce que la diffamation ?",
+    "Une accusation portant atteinte à l'honneur d'une personne"
+   ],
+   [
+    "Qui peut fixer les limites d'une liberté ?",
+    "La loi"
+   ]
+  ],
+  "qcm": [
+   [
+    "Publier la photo d'une personne sans son accord peut porter atteinte à :",
+    [
+     "la laïcité de l'État",
+     "son droit à l'image",
+     "la séparation des pouvoirs"
+    ],
+    1
+   ],
+   [
+    "Sur les réseaux sociaux, la loi :",
+    [
+     "s'applique aussi",
+     "ne s'applique pas",
+     "ne vaut que pour les adultes"
+    ],
+    0
+   ],
+   [
+    "Le harcèlement en ligne est :",
+    [
+     "une liberté",
+     "une simple opinion",
+     "un délit"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Toute restriction d'une liberté est forcément illégale.",
+    false
+   ],
+   [
+    "Une incitation à la haine raciale est punie par la loi.",
+    true
+   ]
+  ]
+ },
+ "4e-emc-3": {
+  "niveau": "4e",
+  "nom": "EMC",
+  "icone": "📜",
+  "titre": "L'État de droit",
+  "video": "",
+  "cours": [
+   "Dans un État de droit, tous, y compris les gouvernants, doivent respecter la loi.",
+   "La séparation des pouvoirs distingue le législatif, l'exécutif et le judiciaire.",
+   "La justice doit être indépendante.",
+   "Le Conseil constitutionnel contrôle la conformité des lois à la Constitution."
+  ],
+  "cartes": [
+   [
+    "Qui vote la loi en France ?",
+    "Le Parlement"
+   ],
+   [
+    "Les deux assemblées du Parlement ?",
+    "Assemblée nationale et Sénat"
+   ],
+   [
+    "Qui contrôle la constitutionnalité des lois ?",
+    "Le Conseil constitutionnel"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le pouvoir judiciaire consiste à :",
+    [
+     "voter le budget",
+     "nommer les maires",
+     "juger en appliquant la loi"
+    ],
+    2
+   ],
+   [
+    "Le chef du Gouvernement est :",
+    [
+     "le président du Sénat",
+     "le Premier ministre",
+     "le préfet"
+    ],
+    1
+   ],
+   [
+    "Dans un État de droit, un ministre :",
+    [
+     "est soumis à la loi",
+     "peut l'ignorer",
+     "la rédige seul sans contrôle"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'indépendance de la justice protège les citoyens.",
+    true
+   ],
+   [
+    "Dans un État de droit, le gouvernement est au-dessus des lois.",
+    false
+   ]
+  ]
+ },
+ "4e-emc-4": {
+  "niveau": "4e",
+  "nom": "EMC",
+  "icone": "👩‍⚖️",
+  "titre": "L'organisation de la justice",
+  "video": "",
+  "cours": [
+   "La justice judiciaire juge les litiges entre personnes et les infractions ; la justice administrative juge les litiges avec l'administration.",
+   "Les infractions sont les contraventions, les délits et les crimes.",
+   "Après un jugement en première instance, on peut faire appel ; la Cour de cassation vérifie ensuite le respect du droit.",
+   "Les mineurs relèvent d'une justice spécialisée qui privilégie l'éducatif."
+  ],
+  "cartes": [
+   [
+    "Quel tribunal juge les délits ?",
+    "Le tribunal correctionnel"
+   ],
+   [
+    "Plus haute juridiction de l'ordre judiciaire ?",
+    "La Cour de cassation"
+   ],
+   [
+    "Qui juge les mineurs ?",
+    "Le juge des enfants et le tribunal pour enfants"
+   ]
+  ],
+  "qcm": [
+   [
+    "Des jurés citoyens siègent :",
+    [
+     "à la cour d'assises",
+     "au Conseil d'État",
+     "à la Cour de cassation"
+    ],
+    0
+   ],
+   [
+    "La plus haute juridiction administrative est :",
+    [
+     "la cour d'appel",
+     "le tribunal de police",
+     "le Conseil d'État"
+    ],
+    2
+   ],
+   [
+    "La présomption d'innocence signifie :",
+    [
+     "que personne ne peut être jugé",
+     "qu'on est innocent tant qu'on n'est pas déclaré coupable",
+     "que l'avocat décide du verdict"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un accusé a le droit d'être défendu par un avocat.",
+    true
+   ],
+   [
+    "La Cour de cassation rejuge entièrement les faits.",
+    false
+   ]
+  ]
+ },
+ "4e-emc-5": {
+  "niveau": "4e",
+  "nom": "EMC",
+  "icone": "🛡️",
+  "titre": "Sécurité intérieure et défense nationale",
+  "video": "",
+  "cours": [
+   "La police, la gendarmerie, les pompiers et les douanes participent à la sécurité sur le territoire.",
+   "Les armées de terre, de l'air et de l'espace et la marine nationale défendent la souveraineté du pays.",
+   "Le président de la République est le chef des armées.",
+   "La gendarmerie est une force militaire chargée aussi de missions de police."
+  ],
+  "cartes": [
+   [
+    "Chef des armées en France ?",
+    "Le président de la République"
+   ],
+   [
+    "La gendarmerie a un statut…",
+    "militaire"
+   ],
+   [
+    "Numéro d'urgence européen ?",
+    "112"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Journée défense et citoyenneté concerne :",
+    [
+     "les seuls garçons majeurs",
+     "les jeunes Français, filles et garçons",
+     "les retraités"
+    ],
+    1
+   ],
+   [
+    "Lequel fait partie des forces armées ?",
+    [
+     "La marine nationale",
+     "La police municipale",
+     "Les douanes"
+    ],
+    0
+   ],
+   [
+    "Le plan Vigipirate vise à :",
+    [
+     "organiser les élections",
+     "gérer les programmes scolaires",
+     "prévenir la menace terroriste"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le service militaire obligatoire est suspendu depuis 1997.",
+    true
+   ],
+   [
+    "La police nationale est une armée.",
+    false
+   ]
+  ]
+ },
+ "4e-emc-6": {
+  "niveau": "4e",
+  "nom": "EMC",
+  "icone": "💻",
+  "titre": "Guerre de l'information et cyberdéfense",
+  "video": "",
+  "cours": [
+   "Des acteurs étrangers peuvent manipuler l'information pour influencer l'opinion : on parle d'ingérence numérique.",
+   "Viginum est le service de l'État chargé de détecter ces manipulations venues de l'étranger.",
+   "La cyberdéfense protège les réseaux et les services contre les attaques informatiques.",
+   "Vérifier avant de partager aide à résister à la désinformation."
+  ],
+  "cartes": [
+   [
+    "Service détectant les ingérences numériques étrangères ?",
+    "Viginum"
+   ],
+   [
+    "Agence chargée de la cybersécurité en France (sigle) ?",
+    "ANSSI"
+   ],
+   [
+    "Message frauduleux visant à voler des informations ?",
+    "Hameçonnage (phishing)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un réseau de faux comptes relayant le même message peut être :",
+    [
+     "une élection officielle",
+     "une preuve de vérité",
+     "une manœuvre de manipulation"
+    ],
+    2
+   ],
+   [
+    "Un rançongiciel :",
+    [
+     "protège un mot de passe",
+     "bloque des données et exige une rançon",
+     "sauvegarde les fichiers"
+    ],
+    1
+   ],
+   [
+    "Un bon réflexe face à une vidéo choquante :",
+    [
+     "chercher sa source",
+     "la partager aussitôt",
+     "supposer qu'elle est authentique"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les hôpitaux peuvent être visés par des cyberattaques.",
+    true
+   ],
+   [
+    "Une image générée par intelligence artificielle est toujours facile à repérer.",
+    false
+   ]
+  ]
+ }
+}

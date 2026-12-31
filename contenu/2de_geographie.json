@@ -1,0 +1,530 @@
+{
+ "2de-geographie-1": {
+  "niveau": "2de",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Les sociétés face aux risques",
+  "video": "",
+  "cours": [
+   "Un risque résulte de la combinaison d'un aléa et d'enjeux vulnérables.",
+   "Une catastrophe est la réalisation d'un risque avec des dommages importants.",
+   "À aléa égal, les populations les plus pauvres sont souvent les plus vulnérables.",
+   "La prévention, la prévision et l'aménagement réduisent la vulnérabilité."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un aléa ?",
+    "Un phénomène potentiellement dangereux, naturel ou technologique."
+   ],
+   [
+    "Qu'est-ce que la résilience ?",
+    "La capacité d'une société à se relever après une crise."
+   ],
+   [
+    "Quel document français encadre les constructions dans les zones exposées ?",
+    "Le plan de prévention des risques (PPR)."
+   ]
+  ],
+  "qcm": [
+   [
+    "Un séisme dans un désert totalement inhabité constitue :",
+    [
+     "un risque technologique",
+     "un aléa sans enjeu humain majeur",
+     "une catastrophe majeure"
+    ],
+    1
+   ],
+   [
+    "Quel est un risque technologique ?",
+    [
+     "Une éruption volcanique",
+     "Un cyclone",
+     "Une explosion dans une usine chimique"
+    ],
+    2
+   ],
+   [
+    "La vulnérabilité désigne :",
+    [
+     "la fragilité d'une société face à un aléa",
+     "la fréquence des pluies",
+     "la puissance d'un aléa"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le changement climatique accroît la fréquence ou l'intensité de certains aléas.",
+    true
+   ],
+   [
+    "Les pays riches ne sont jamais touchés par des catastrophes.",
+    false
+   ]
+  ]
+ },
+ "2de-geographie-2": {
+  "niveau": "2de",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Des ressources sous pression",
+  "video": "",
+  "cours": [
+   "La croissance démographique et économique accroît la demande en eau, en énergie et en nourriture.",
+   "Les énergies fossiles (charbon, pétrole, gaz) dominent encore le mix énergétique mondial.",
+   "Les ressources en eau sont très inégalement réparties.",
+   "La transition énergétique vise à développer les énergies bas carbone et la sobriété."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une ressource renouvelable ?",
+    "Une ressource qui se reconstitue à un rythme comparable à sa consommation."
+   ],
+   [
+    "Qu'est-ce que le stress hydrique ?",
+    "Une situation où la demande en eau est trop forte par rapport à la ressource disponible."
+   ],
+   [
+    "Quel est le principal secteur consommateur d'eau douce dans le monde ?",
+    "L'agriculture."
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est une énergie fossile ?",
+    [
+     "L'éolien",
+     "Le gaz naturel",
+     "L'énergie solaire"
+    ],
+    1
+   ],
+   [
+    "L'irrigation sert à :",
+    [
+     "produire de l'électricité",
+     "dessaler la mer",
+     "apporter de l'eau aux cultures"
+    ],
+    2
+   ],
+   [
+    "Le seuil de pénurie d'eau est souvent fixé à moins de :",
+    [
+     "1 000 m³ par habitant et par an",
+     "100 000 m³ par habitant et par an",
+     "10 m³ par habitant et par siècle"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'agriculture représente environ 70 % des prélèvements d'eau douce dans le monde.",
+    true
+   ],
+   [
+    "Le pétrole est une ressource renouvelable à l'échelle humaine.",
+    false
+   ]
+  ]
+ },
+ "2de-geographie-3": {
+  "niveau": "2de",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "La France : des milieux à valoriser et à protéger",
+  "video": "",
+  "cours": [
+   "La France métropolitaine et ultramarine offre une grande diversité de milieux.",
+   "Elle possède le deuxième domaine maritime mondial par la superficie.",
+   "Parcs nationaux, parcs naturels régionaux et réserves protègent des espaces remarquables.",
+   "Ces milieux sont soumis à des pressions : urbanisation, pollution, tourisme et agriculture intensive."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une ZEE ?",
+    "Une zone économique exclusive, qui s'étend jusqu'à 200 milles marins des côtes."
+   ],
+   [
+    "Quelle loi de 1986 protège les côtes françaises ?",
+    "La loi Littoral."
+   ],
+   [
+    "Qu'est-ce que Natura 2000 ?",
+    "Un réseau européen de sites naturels protégés."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel territoire ultramarin français est couvert en grande partie par la forêt amazonienne ?",
+    [
+     "Mayotte",
+     "La Martinique",
+     "La Guyane"
+    ],
+    2
+   ],
+   [
+    "Quel est le premier parc national français, créé en 1963 ?",
+    [
+     "Les Cévennes",
+     "La Vanoise",
+     "Les Calanques"
+    ],
+    1
+   ],
+   [
+    "La loi Montagne date de :",
+    [
+     "1985",
+     "1901",
+     "2020"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'essentiel de la ZEE française se situe autour des territoires ultramarins.",
+    true
+   ],
+   [
+    "La France métropolitaine ne possède qu'un seul type de climat.",
+    false
+   ]
+  ]
+ },
+ "2de-geographie-4": {
+  "niveau": "2de",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Trajectoires démographiques et développement",
+  "video": "",
+  "cours": [
+   "La population mondiale a dépassé 8 milliards d'habitants en 2022.",
+   "La transition démographique fait passer d'une forte natalité et mortalité à une faible natalité et mortalité.",
+   "Le vieillissement touche de nombreux pays, comme le Japon ou l'Italie.",
+   "L'IDH combine l'espérance de vie, l'éducation et le revenu par habitant."
+  ],
+  "cartes": [
+   [
+    "Que signifie IDH ?",
+    "Indice de développement humain."
+   ],
+   [
+    "Qu'est-ce que l'accroissement naturel ?",
+    "La différence entre les naissances et les décès."
+   ],
+   [
+    "Qu'est-ce que l'indice de fécondité ?",
+    "Le nombre moyen d'enfants par femme."
+   ]
+  ],
+  "qcm": [
+   [
+    "L'IDH est compris entre :",
+    [
+     "0 et 100 milliards",
+     "0 et 1",
+     "−1 et 10"
+    ],
+    1
+   ],
+   [
+    "Quel continent a la plus forte croissance démographique ?",
+    [
+     "L'Océanie",
+     "L'Europe",
+     "L'Afrique"
+    ],
+    2
+   ],
+   [
+    "Le seuil de renouvellement des générations dans les pays développés est d'environ :",
+    [
+     "2,1 enfants par femme",
+     "4 enfants par femme",
+     "1 enfant par femme"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'Inde est devenue le pays le plus peuplé du monde en 2023.",
+    true
+   ],
+   [
+    "Le PIB par habitant suffit à mesurer toutes les dimensions du développement.",
+    false
+   ]
+  ]
+ },
+ "2de-geographie-5": {
+  "niveau": "2de",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Développement et inégalités",
+  "video": "",
+  "cours": [
+   "Le développement est l'amélioration des conditions de vie d'une population.",
+   "Les inégalités existent entre les pays, mais aussi à l'intérieur de chacun d'eux.",
+   "En 2015, l'ONU a adopté 17 objectifs de développement durable pour 2030.",
+   "Le développement durable cherche à concilier économie, société et environnement."
+  ],
+  "cartes": [
+   [
+    "Que signifie ODD ?",
+    "Objectifs de développement durable."
+   ],
+   [
+    "Qu'est-ce qu'un PMA ?",
+    "Un pays parmi les moins avancés."
+   ],
+   [
+    "Quelle est la définition classique du développement durable ?",
+    "Répondre aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs."
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien y a-t-il d'objectifs de développement durable ?",
+    [
+     "8",
+     "30",
+     "17"
+    ],
+    2
+   ],
+   [
+    "Quel rapport de 1987 popularise la notion de développement durable ?",
+    [
+     "Le rapport Brundtland",
+     "Le rapport Meadows",
+     "Le rapport Beveridge"
+    ],
+    0
+   ],
+   [
+    "Un bidonville est :",
+    [
+     "un parc naturel",
+     "un quartier d'habitat précaire",
+     "un centre d'affaires"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Des inégalités socio-spatiales existent aussi dans les pays riches.",
+    true
+   ],
+   [
+    "Les trois piliers du développement durable sont militaire, religieux et sportif.",
+    false
+   ]
+  ]
+ },
+ "2de-geographie-6": {
+  "niveau": "2de",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Les migrations internationales",
+  "video": "",
+  "cours": [
+   "Un migrant international vit dans un pays différent de son pays de naissance.",
+   "Les migrations ont des causes économiques, politiques, familiales, études ou environnementales.",
+   "Une grande partie des migrations se fait entre pays du Sud.",
+   "Les transferts d'argent des migrants sont une ressource importante pour de nombreux pays."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un réfugié ?",
+    "Une personne protégée parce qu'elle a fui des persécutions, au sens de la convention de Genève de 1951."
+   ],
+   [
+    "Qu'est-ce qu'une diaspora ?",
+    "L'ensemble d'une population dispersée hors de son pays d'origine qui garde des liens avec lui."
+   ],
+   [
+    "Qu'est-ce que le solde migratoire ?",
+    "La différence entre les entrées et les sorties d'un territoire."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle convention définit le statut de réfugié ?",
+    [
+     "Le traité de Rome (1957)",
+     "La convention de Genève (1951)",
+     "L'accord de Paris (2015)"
+    ],
+    1
+   ],
+   [
+    "Les remises migratoires désignent :",
+    [
+     "les aides au retour",
+     "les frais de passeport",
+     "l'argent envoyé par les migrants à leurs proches"
+    ],
+    2
+   ],
+   [
+    "Frontex est liée :",
+    [
+     "à la surveillance des frontières de l'Union européenne",
+     "au commerce de l'eau",
+     "au tourisme spatial"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les migrations Sud-Sud sont très importantes.",
+    true
+   ],
+   [
+    "Tout migrant est juridiquement un réfugié.",
+    false
+   ]
+  ]
+ },
+ "2de-geographie-7": {
+  "niveau": "2de",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Les mobilités touristiques internationales",
+  "video": "",
+  "cours": [
+   "Un touriste passe au moins une nuit hors de son environnement habituel.",
+   "Le tourisme international s'est massifié avec la hausse des revenus et la baisse du coût du transport aérien.",
+   "La France, l'Espagne et les États-Unis figurent parmi les premières destinations mondiales.",
+   "Le tourisme crée des emplois mais peut provoquer une saturation et des dégradations."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le surtourisme ?",
+    "Une fréquentation excessive qui nuit au lieu et à ses habitants."
+   ],
+   [
+    "Quel est le premier pays d'accueil de touristes internationaux ?",
+    "La France."
+   ],
+   [
+    "Qu'est-ce que l'écotourisme ?",
+    "Un tourisme respectueux de l'environnement et des populations locales."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle ville italienne est emblématique du surtourisme ?",
+    [
+     "Parme",
+     "Turin",
+     "Venise"
+    ],
+    2
+   ],
+   [
+    "Quel mode de transport a le plus favorisé le tourisme lointain ?",
+    [
+     "Le tramway",
+     "L'avion",
+     "La péniche"
+    ],
+    1
+   ],
+   [
+    "Le tourisme de masse s'est surtout développé :",
+    [
+     "après 1950",
+     "pendant l'Antiquité",
+     "au XVIe siècle"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La pandémie de Covid-19 a fait chuter brutalement le tourisme international en 2020.",
+    true
+   ],
+   [
+    "Le tourisme n'a aucun impact sur l'environnement.",
+    false
+   ]
+  ]
+ },
+ "2de-geographie-8": {
+  "niveau": "2de",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "L'Afrique australe : un espace en profonde mutation",
+  "video": "",
+  "cours": [
+   "L'Afrique australe associe des milieux variés et d'importantes ressources minières.",
+   "L'Afrique du Sud est la principale puissance économique de la région.",
+   "Les inégalités socio-spatiales héritées de la colonisation et de l'apartheid restent fortes.",
+   "La Communauté de développement d'Afrique australe (SADC) favorise l'intégration régionale."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'apartheid ?",
+    "Un régime de ségrégation raciale en Afrique du Sud, de 1948 au début des années 1990."
+   ],
+   [
+    "Qui devient président de l'Afrique du Sud en 1994 ?",
+    "Nelson Mandela."
+   ],
+   [
+    "Qu'est-ce qu'un township ?",
+    "Un quartier autrefois réservé aux populations non blanches."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle est la plus grande ville d'Afrique du Sud ?",
+    [
+     "Johannesburg",
+     "Pretoria",
+     "Bloemfontein"
+    ],
+    0
+   ],
+   [
+    "Le Botswana est connu pour ses :",
+    [
+     "champs de pétrole géants",
+     "fjords",
+     "diamants"
+    ],
+    2
+   ],
+   [
+    "De quel groupe de pays émergents l'Afrique du Sud est-elle membre ?",
+    [
+     "Le G7",
+     "Les BRICS",
+     "L'ALENA"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le parc national Kruger est un haut lieu touristique sud-africain.",
+    true
+   ],
+   [
+    "L'apartheid a pris fin dans les années 1960.",
+    false
+   ]
+  ]
+ }
+}

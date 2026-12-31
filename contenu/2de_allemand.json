@@ -1,0 +1,464 @@
+{
+ "2de-allemand-1": {
+  "niveau": "2de",
+  "nom": "Allemand",
+  "icone": "🇩🇪",
+  "titre": "Sich vorstellen : se présenter",
+  "video": "",
+  "cours": [
+   "Le verbe conjugué occupe la deuxième place dans la phrase déclarative.",
+   "Les noms communs allemands prennent toujours une majuscule.",
+   "Sein et haben sont deux verbes essentiels et irréguliers : ich bin, ich habe.",
+   "Heißen sert à dire son nom : ich heiße Lena."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « J'ai quinze ans » ?",
+    "Ich bin fünfzehn Jahre alt."
+   ],
+   [
+    "Comment dit-on « J'habite à Lyon » ?",
+    "Ich wohne in Lyon."
+   ],
+   [
+    "Quels sont les trois genres en allemand ?",
+    "Masculin, féminin et neutre."
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich … Paul.",
+    [
+     "heiße",
+     "heißen",
+     "heißt"
+    ],
+    0
+   ],
+   [
+    "Du … sehr nett.",
+    [
+     "ist",
+     "bin",
+     "bist"
+    ],
+    2
+   ],
+   [
+    "Quel article défini accompagne « Mädchen » ?",
+    [
+     "die",
+     "das",
+     "der"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Wir haben » signifie « nous avons ».",
+    true
+   ],
+   [
+    "En allemand, les noms communs s'écrivent avec une minuscule.",
+    false
+   ]
+  ]
+ },
+ "2de-allemand-2": {
+  "niveau": "2de",
+  "nom": "Allemand",
+  "icone": "🇩🇪",
+  "titre": "Zwischen den Generationen : famille et possessifs",
+  "video": "",
+  "cours": [
+   "Les possessifs s'accordent avec le nom : mein Vater, meine Mutter.",
+   "L'accusatif marque le complément d'objet direct.",
+   "Au masculin, der devient den et ein devient einen à l'accusatif.",
+   "La négation d'un nom sans article défini se fait avec kein."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « les grands-parents » ?",
+    "die Großeltern"
+   ],
+   [
+    "Comment dit-on « les frères et sœurs » ?",
+    "die Geschwister"
+   ],
+   [
+    "Comment dit-on « Je n'ai pas de chien » ?",
+    "Ich habe keinen Hund."
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich habe … Bruder.",
+    [
+     "einen",
+     "ein",
+     "einem"
+    ],
+    0
+   ],
+   [
+    "Das ist … Schwester.",
+    [
+     "mein",
+     "meinen",
+     "meine"
+    ],
+    2
+   ],
+   [
+    "« Die Tante » signifie :",
+    [
+     "la nièce",
+     "la tante",
+     "la cousine"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "À l'accusatif, l'article neutre « das » ne change pas.",
+    true
+   ],
+   [
+    "« Ich sehe der Mann » est correct.",
+    false
+   ]
+  ]
+ },
+ "2de-allemand-3": {
+  "niveau": "2de",
+  "nom": "Allemand",
+  "icone": "🇩🇪",
+  "titre": "Die Vergangenheit : le parfait et le prétérit",
+  "video": "",
+  "cours": [
+   "Le parfait se forme avec haben ou sein et le participe II placé à la fin.",
+   "Sein s'emploie notamment avec les verbes de déplacement ou de changement d'état.",
+   "Le prétérit de sein est war et celui de haben est hatte.",
+   "Les verbes forts changent souvent de voyelle : ich ging, ich bin gegangen."
+  ],
+  "cartes": [
+   [
+    "Quel est le participe II de « machen » ?",
+    "gemacht"
+   ],
+   [
+    "Quel est le participe II de « sehen » ?",
+    "gesehen"
+   ],
+   [
+    "En quelle année le mur de Berlin est-il tombé ?",
+    "1989."
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich … nach Berlin gefahren.",
+    [
+     "werde",
+     "bin",
+     "habe"
+    ],
+    1
+   ],
+   [
+    "Er … Fußball gespielt.",
+    [
+     "wird",
+     "ist",
+     "hat"
+    ],
+    2
+   ],
+   [
+    "La réunification allemande a lieu en :",
+    [
+     "1990",
+     "1961",
+     "1949"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mur de Berlin a été construit en 1961.",
+    true
+   ],
+   [
+    "Le participe II se place juste après le sujet au parfait.",
+    false
+   ]
+  ]
+ },
+ "2de-allemand-4": {
+  "niveau": "2de",
+  "nom": "Allemand",
+  "icone": "🇩🇪",
+  "titre": "Herausforderungen : modaux et futur",
+  "video": "",
+  "cours": [
+   "Les verbes de modalité envoient l'infinitif à la fin : ich kann gut schwimmen.",
+   "Müssen exprime l'obligation, dürfen la permission et können la capacité.",
+   "Le futur se forme avec werden suivi de l'infinitif.",
+   "La protection de l'environnement se dit der Umweltschutz."
+  ],
+  "cartes": [
+   [
+    "Que signifie « die Umwelt » ?",
+    "L'environnement."
+   ],
+   [
+    "Que signifie « man darf nicht » ?",
+    "Il est interdit de, on n'a pas le droit de."
+   ],
+   [
+    "Conjuguez « können » avec « ich ».",
+    "ich kann"
+   ]
+  ],
+  "qcm": [
+   [
+    "Wir … die Umwelt schützen.",
+    [
+     "muss",
+     "müssen",
+     "müsst"
+    ],
+    1
+   ],
+   [
+    "Ich werde morgen … .",
+    [
+     "komme",
+     "gekommen",
+     "kommen"
+    ],
+    2
+   ],
+   [
+    "« Darf ich? » signifie :",
+    [
+     "Est-ce que je peux (ai-je le droit) ?",
+     "Dois-je ?",
+     "Sais-tu ?"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "À la première personne, « müssen » donne « ich muss ».",
+    true
+   ],
+   [
+    "Avec un modal, l'infinitif se place en deuxième position.",
+    false
+   ]
+  ]
+ },
+ "2de-allemand-5": {
+  "niveau": "2de",
+  "nom": "Allemand",
+  "icone": "🇩🇪",
+  "titre": "La subordonnée et l'expression de l'opinion",
+  "video": "",
+  "cours": [
+   "Dans une subordonnée, le verbe conjugué se place à la fin.",
+   "Weil exprime la cause et dass introduit une complétive.",
+   "Wenn exprime la condition ou la répétition.",
+   "Pour donner son avis, on dit ich finde, dass… ou meiner Meinung nach."
+  ],
+  "cartes": [
+   [
+    "Que signifie « weil » ?",
+    "Parce que."
+   ],
+   [
+    "Comment dit-on « je suis d'accord » ?",
+    "Ich bin einverstanden."
+   ],
+   [
+    "Où va le verbe après « dass » ?",
+    "À la fin de la subordonnée."
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich bleibe zu Hause, weil ich krank … .",
+    [
+     "sein",
+     "ist",
+     "bin"
+    ],
+    2
+   ],
+   [
+    "Ich glaube, dass er heute … .",
+    [
+     "kommt",
+     "kommen",
+     "gekommen"
+    ],
+    0
+   ],
+   [
+    "« Meiner Meinung nach » signifie :",
+    [
+     "après moi le repas",
+     "à mon avis",
+     "malgré tout"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une virgule sépare la principale de la subordonnée.",
+    true
+   ],
+   [
+    "Après « weil », le verbe conjugué reste en deuxième position en allemand écrit standard.",
+    false
+   ]
+  ]
+ },
+ "2de-allemand-6": {
+  "niveau": "2de",
+  "nom": "Allemand",
+  "icone": "🇩🇪",
+  "titre": "Schaffen und Gestalten : culture et arts",
+  "video": "",
+  "cours": [
+   "Goethe et Schiller sont deux grands auteurs de langue allemande.",
+   "Bach et Beethoven sont des compositeurs majeurs.",
+   "Le Bauhaus, fondé en 1919 à Weimar, a marqué l'architecture et le design.",
+   "Les frères Grimm ont recueilli et publié de célèbres contes."
+  ],
+  "cartes": [
+   [
+    "Qui a écrit « Faust » ?",
+    "Goethe."
+   ],
+   [
+    "Que signifie « das Märchen » ?",
+    "Le conte."
+   ],
+   [
+    "Dans quelle ville autrichienne Mozart est-il né ?",
+    "Salzbourg."
+   ]
+  ],
+  "qcm": [
+   [
+    "Où le Bauhaus a-t-il été fondé ?",
+    [
+     "À Weimar",
+     "À Munich",
+     "À Vienne"
+    ],
+    0
+   ],
+   [
+    "Quel conte a été publié par les frères Grimm ?",
+    [
+     "Le Petit Prince",
+     "Hänsel und Gretel",
+     "La Petite Sirène"
+    ],
+    1
+   ],
+   [
+    "« Das Gemälde » signifie :",
+    [
+     "le roman",
+     "la sculpture",
+     "le tableau peint"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Beethoven est né à Bonn.",
+    true
+   ],
+   [
+    "Goethe est un compositeur d'opéras.",
+    false
+   ]
+  ]
+ },
+ "2de-allemand-7": {
+  "niveau": "2de",
+  "nom": "Allemand",
+  "icone": "🇩🇪",
+  "titre": "Les pays germanophones au cœur de l'Europe",
+  "video": "",
+  "cours": [
+   "L'allemand est parlé notamment en Allemagne, en Autriche et en Suisse.",
+   "L'Allemagne est une république fédérale composée de 16 Länder.",
+   "La Suisse a quatre langues nationales : allemand, français, italien et romanche.",
+   "Le traité de l'Élysée, en 1963, scelle la coopération franco-allemande."
+  ],
+  "cartes": [
+   [
+    "Quelle est la capitale de l'Autriche ?",
+    "Vienne."
+   ],
+   [
+    "Comment appelle-t-on le chef du gouvernement allemand ?",
+    "Le chancelier ou la chancelière (Bundeskanzler, Bundeskanzlerin)."
+   ],
+   [
+    "Quelle ville suisse fait office de capitale ?",
+    "Berne."
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien de Länder compte l'Allemagne ?",
+    [
+     "9",
+     "16",
+     "26"
+    ],
+    1
+   ],
+   [
+    "Quel pays germanophone n'est pas membre de l'Union européenne ?",
+    [
+     "La Suisse",
+     "L'Autriche",
+     "L'Allemagne"
+    ],
+    0
+   ],
+   [
+    "Le traité de l'Élysée est signé par de Gaulle et :",
+    [
+     "Kohl",
+     "Brandt",
+     "Adenauer"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Liechtenstein a l'allemand pour langue officielle.",
+    true
+   ],
+   [
+    "Zurich est la capitale de l'Allemagne.",
+    false
+   ]
+  ]
+ }
+}

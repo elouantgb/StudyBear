@@ -1,0 +1,522 @@
+{
+ "3e-anglais-1": {
+  "niveau": "3e",
+  "nom": "Anglais",
+  "icone": "⏱️",
+  "titre": "Present simple et present continuous",
+  "video": "",
+  "cours": [
+   "Le present simple exprime une habitude ou une vérité générale.",
+   "Le present continuous (be + V-ing) décrit une action en cours.",
+   "À la 3e personne du singulier, le present simple prend un -s."
+  ],
+  "cartes": [
+   [
+    "Traduire « Elle joue au tennis le lundi »",
+    "She plays tennis on Mondays."
+   ],
+   [
+    "Traduire « Je suis en train de lire »",
+    "I am reading."
+   ],
+   [
+    "Auxiliaire de la question au present simple avec « he » ?",
+    "does"
+   ]
+  ],
+  "qcm": [
+   [
+    "Look! It … .",
+    [
+     "rains",
+     "is raining",
+     "rain"
+    ],
+    1
+   ],
+   [
+    "He … to school every day.",
+    [
+     "walk",
+     "is walk",
+     "walks"
+    ],
+    2
+   ],
+   [
+    "… you like music?",
+    [
+     "Do",
+     "Does",
+     "Are"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« He don't know » est la forme standard correcte.",
+    false
+   ],
+   [
+    "« Now » s'emploie souvent avec le present continuous.",
+    true
+   ]
+  ]
+ },
+ "3e-anglais-2": {
+  "niveau": "3e",
+  "nom": "Anglais",
+  "icone": "⏪",
+  "titre": "Prétérit et present perfect",
+  "video": "",
+  "cours": [
+   "Le prétérit situe une action dans un passé terminé, souvent daté.",
+   "Le present perfect (have/has + participe passé) relie le passé au présent.",
+   "« For » introduit une durée, « since » un point de départ."
+  ],
+  "cartes": [
+   [
+    "Prétérit de « go » ?",
+    "went"
+   ],
+   [
+    "Participe passé de « see » ?",
+    "seen"
+   ],
+   [
+    "Traduire « J'habite ici depuis 2020 »",
+    "I have lived here since 2020."
+   ]
+  ],
+  "qcm": [
+   [
+    "I … him yesterday.",
+    [
+     "saw",
+     "have seen",
+     "see"
+    ],
+    0
+   ],
+   [
+    "She has worked here … three years.",
+    [
+     "since",
+     "during",
+     "for"
+    ],
+    2
+   ],
+   [
+    "Have you ever … to London?",
+    [
+     "be",
+     "been",
+     "was"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "On emploie le present perfect avec « yesterday ».",
+    false
+   ],
+   [
+    "« Did you watch it? » est une question au prétérit.",
+    true
+   ]
+  ]
+ },
+ "3e-anglais-3": {
+  "niveau": "3e",
+  "nom": "Anglais",
+  "icone": "🔮",
+  "titre": "Exprimer le futur",
+  "video": "",
+  "cours": [
+   "« Will » exprime une prédiction ou une décision prise sur le moment.",
+   "« Be going to » exprime une intention ou un événement prévisible.",
+   "Après « if » ou « when » à sens futur, on emploie le présent."
+  ],
+  "cartes": [
+   [
+    "Traduire « Je vais étudier » (intention)",
+    "I am going to study."
+   ],
+   [
+    "Forme négative contractée de « will » ?",
+    "won't"
+   ],
+   [
+    "Traduire « J'espère qu'il viendra »",
+    "I hope he will come."
+   ]
+  ],
+  "qcm": [
+   [
+    "If it rains, we … at home.",
+    [
+     "will stay",
+     "would stayed",
+     "stayed"
+    ],
+    0
+   ],
+   [
+    "When I … 18, I will drive.",
+    [
+     "will be",
+     "would be",
+     "am"
+    ],
+    2
+   ],
+   [
+    "Look at those clouds! It … rain.",
+    [
+     "going",
+     "is going to",
+     "will to"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Will » est suivi de la base verbale.",
+    true
+   ],
+   [
+    "On dit « If I will see him, I tell him ».",
+    false
+   ]
+  ]
+ },
+ "3e-anglais-4": {
+  "niveau": "3e",
+  "nom": "Anglais",
+  "icone": "🎚️",
+  "titre": "Les modaux",
+  "video": "",
+  "cours": [
+   "Un modal est suivi de la base verbale, sans « to » et sans -s à la 3e personne.",
+   "« Can » exprime la capacité, « must » l'obligation, « should » le conseil.",
+   "« Mustn't » exprime l'interdiction, « don't have to » l'absence d'obligation."
+  ],
+  "cartes": [
+   [
+    "Traduire « Tu devrais dormir »",
+    "You should sleep."
+   ],
+   [
+    "Passé de « can » ?",
+    "could"
+   ],
+   [
+    "Traduire « Puis-je entrer ? »",
+    "May I come in?"
+   ]
+  ],
+  "qcm": [
+   [
+    "You … smoke here: it's forbidden.",
+    [
+     "don't have to",
+     "might",
+     "mustn't"
+    ],
+    2
+   ],
+   [
+    "She can … very well.",
+    [
+     "swims",
+     "swim",
+     "to swim"
+    ],
+    1
+   ],
+   [
+    "It's Sunday, you … get up early.",
+    [
+     "don't have to",
+     "mustn't",
+     "can't to"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« He musts go » est correct.",
+    false
+   ],
+   [
+    "« Might » exprime une possibilité.",
+    true
+   ]
+  ]
+ },
+ "3e-anglais-5": {
+  "niveau": "3e",
+  "nom": "Anglais",
+  "icone": "📏",
+  "titre": "Comparatifs et superlatifs",
+  "video": "",
+  "cours": [
+   "Adjectif court : adjectif + -er than ; the + adjectif + -est.",
+   "Adjectif long : more … than ; the most … .",
+   "« Good » donne better et the best ; « bad » donne worse et the worst."
+  ],
+  "cartes": [
+   [
+    "Comparatif de « big » ?",
+    "bigger"
+   ],
+   [
+    "Superlatif de « interesting » ?",
+    "the most interesting"
+   ],
+   [
+    "Traduire « aussi grand que »",
+    "as tall as"
+   ]
+  ],
+  "qcm": [
+   [
+    "This film is … than the book.",
+    [
+     "more good",
+     "better",
+     "gooder"
+    ],
+    1
+   ],
+   [
+    "It's the … day of my life.",
+    [
+     "happiest",
+     "most happy",
+     "happier"
+    ],
+    0
+   ],
+   [
+    "A plane is … expensive than a bus.",
+    [
+     "most",
+     "as",
+     "more"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Less… than » exprime l'infériorité.",
+    true
+   ],
+   [
+    "Le superlatif de « far » est « farrest ».",
+    false
+   ]
+  ]
+ },
+ "3e-anglais-6": {
+  "niveau": "3e",
+  "nom": "Anglais",
+  "icone": "🔁",
+  "titre": "La voix passive",
+  "video": "",
+  "cours": [
+   "La voix passive se forme avec be + participe passé.",
+   "Elle met en avant ce qui subit l'action.",
+   "L'agent, s'il est précisé, est introduit par « by »."
+  ],
+  "cartes": [
+   [
+    "Mettre au passif : « They built this bridge. »",
+    "This bridge was built."
+   ],
+   [
+    "Traduire « L'anglais est parlé ici »",
+    "English is spoken here."
+   ],
+   [
+    "Préposition introduisant l'agent ?",
+    "by"
+   ]
+  ],
+  "qcm": [
+   [
+    "The letter … yesterday.",
+    [
+     "sent",
+     "was sent",
+     "is send"
+    ],
+    1
+   ],
+   [
+    "Hamlet was written … Shakespeare.",
+    [
+     "from",
+     "of",
+     "by"
+    ],
+    2
+   ],
+   [
+    "These cars are … in France.",
+    [
+     "made",
+     "make",
+     "making"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Au passif, l'agent est toujours obligatoire.",
+    false
+   ],
+   [
+    "« It is being repaired » est un passif en cours.",
+    true
+   ]
+  ]
+ },
+ "3e-anglais-7": {
+  "niveau": "3e",
+  "nom": "Anglais",
+  "icone": "🤝",
+  "titre": "Relatives et questions",
+  "video": "",
+  "cours": [
+   "« Who » reprend une personne, « which » une chose, « whose » exprime la possession.",
+   "Les mots interrogatifs commencent souvent par wh- : what, where, when, why.",
+   "Dans une question, l'auxiliaire précède le sujet."
+  ],
+  "cartes": [
+   [
+    "Traduire « la fille dont le père est médecin »",
+    "the girl whose father is a doctor"
+   ],
+   [
+    "Traduire « Combien ça coûte ? »",
+    "How much is it?"
+   ],
+   [
+    "Mot pour demander la raison ?",
+    "why"
+   ]
+  ],
+  "qcm": [
+   [
+    "The man … lives next door is a chef.",
+    [
+     "who",
+     "which",
+     "whose"
+    ],
+    0
+   ],
+   [
+    "… did you go? — To Spain.",
+    [
+     "When",
+     "Where",
+     "Who"
+    ],
+    1
+   ],
+   [
+    "How … brothers have you got?",
+    [
+     "much",
+     "long",
+     "many"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Which » s'emploie couramment pour une chose.",
+    true
+   ],
+   [
+    "« Where you live? » est une question correcte.",
+    false
+   ]
+  ]
+ },
+ "3e-anglais-8": {
+  "niveau": "3e",
+  "nom": "Anglais",
+  "icone": "🌎",
+  "titre": "Culture : le monde anglophone",
+  "video": "",
+  "cours": [
+   "L'anglais est parlé sur tous les continents, comme langue maternelle ou officielle.",
+   "Le Royaume-Uni réunit l'Angleterre, l'Écosse, le pays de Galles et l'Irlande du Nord.",
+   "Aux États-Unis, le mouvement des droits civiques a combattu la ségrégation dans les années 1950-1960."
+  ],
+  "cartes": [
+   [
+    "Capitale de l'Australie ?",
+    "Canberra"
+   ],
+   [
+    "Auteur du discours « I have a dream » (1963) ?",
+    "Martin Luther King"
+   ],
+   [
+    "Capitale de l'Écosse ?",
+    "Édimbourg"
+   ]
+  ],
+  "qcm": [
+   [
+    "La capitale du Canada est :",
+    [
+     "Toronto",
+     "Vancouver",
+     "Ottawa"
+    ],
+    2
+   ],
+   [
+    "Rosa Parks est célèbre pour :",
+    [
+     "avoir traversé l'Atlantique",
+     "avoir refusé de céder sa place dans un bus",
+     "avoir inventé le téléphone"
+    ],
+    1
+   ],
+   [
+    "Le Parlement britannique siège à :",
+    [
+     "Westminster",
+     "Buckingham",
+     "Windsor"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La république d'Irlande fait partie du Royaume-Uni.",
+    false
+   ],
+   [
+    "La Nouvelle-Zélande est un pays anglophone.",
+    true
+   ]
+  ]
+ }
+}

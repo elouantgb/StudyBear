@@ -1,0 +1,457 @@
+{
+ "3e-latin-1": {
+  "niveau": "3e",
+  "nom": "Latin",
+  "icone": "📜",
+  "titre": "Les cinq déclinaisons",
+  "video": "",
+  "cours": [
+   "Le latin marque la fonction des mots par des terminaisons appelées cas.",
+   "Il y a six cas : nominatif, vocatif, accusatif, génitif, datif et ablatif.",
+   "On reconnaît la déclinaison d'un nom à son génitif singulier."
+  ],
+  "cartes": [
+   [
+    "Cas du sujet ?",
+    "Le nominatif"
+   ],
+   [
+    "Cas du complément d'objet direct ?",
+    "L'accusatif"
+   ],
+   [
+    "Génitif singulier de la 3e déclinaison ?",
+    "-is"
+   ]
+  ],
+  "qcm": [
+   [
+    "Accusatif singulier de « rosa » :",
+    [
+     "rosae",
+     "rosam",
+     "rosas"
+    ],
+    1
+   ],
+   [
+    "« Res, rei » appartient à la déclinaison :",
+    [
+     "5e",
+     "3e",
+     "4e"
+    ],
+    0
+   ],
+   [
+    "Le génitif exprime souvent :",
+    [
+     "le sujet",
+     "l'interpellation",
+     "le complément du nom"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Dominus » est de la 2e déclinaison.",
+    true
+   ],
+   [
+    "Le latin a des articles définis.",
+    false
+   ]
+  ]
+ },
+ "3e-latin-2": {
+  "niveau": "3e",
+  "nom": "Latin",
+  "icone": "⏳",
+  "titre": "Le système verbal",
+  "video": "",
+  "cours": [
+   "Les temps de l'infectum sont le présent, l'imparfait et le futur.",
+   "Les temps du perfectum sont le parfait, le plus-que-parfait et le futur antérieur.",
+   "La voix passive de l'infectum a des terminaisons propres : -r, -ris, -tur, -mur, -mini, -ntur."
+  ],
+  "cartes": [
+   [
+    "« Amabam » signifie ?",
+    "J'aimais"
+   ],
+   [
+    "« Amavi » signifie ?",
+    "J'ai aimé / j'aimai"
+   ],
+   [
+    "Infinitif présent de « sum » ?",
+    "esse"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Amatur » signifie :",
+    [
+     "il aime",
+     "il est aimé",
+     "il aimait"
+    ],
+    1
+   ],
+   [
+    "La marque de l'imparfait est souvent :",
+    [
+     "-ba-",
+     "-bi-",
+     "-vi-"
+    ],
+    0
+   ],
+   [
+    "« Erant » signifie :",
+    [
+     "ils sont",
+     "ils seront",
+     "ils étaient"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le verbe latin se place souvent à la fin de la phrase.",
+    true
+   ],
+   [
+    "« Amabo » est un présent.",
+    false
+   ]
+  ]
+ },
+ "3e-latin-3": {
+  "niveau": "3e",
+  "nom": "Latin",
+  "icone": "🔗",
+  "titre": "Proposition infinitive, participes et ablatif absolu",
+  "video": "",
+  "cours": [
+   "La proposition infinitive a son sujet à l'accusatif.",
+   "Le participe se décline et s'accorde avec le nom.",
+   "L'ablatif absolu est un groupe à l'ablatif, indépendant du reste de la phrase."
+  ],
+  "cartes": [
+   [
+    "Cas du sujet d'une infinitive ?",
+    "L'accusatif"
+   ],
+   [
+    "Traduire « Urbe capta »",
+    "La ville ayant été prise"
+   ],
+   [
+    "« Amans » est quel participe ?",
+    "Le participe présent"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « Scio Marcum venire », Marcum est :",
+    [
+     "le complément du nom",
+     "le sujet de l'infinitif",
+     "un vocatif"
+    ],
+    1
+   ],
+   [
+    "« His rebus gestis » est :",
+    [
+     "un nominatif",
+     "une relative",
+     "un ablatif absolu"
+    ],
+    2
+   ],
+   [
+    "Le subjonctif après « ut » peut exprimer :",
+    [
+     "le but",
+     "le lieu",
+     "la possession"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le participe parfait passif se décline comme un adjectif de la 1re classe.",
+    true
+   ],
+   [
+    "L'ablatif absolu a son verbe à l'indicatif.",
+    false
+   ]
+  ]
+ },
+ "3e-latin-4": {
+  "niveau": "3e",
+  "nom": "Latin",
+  "icone": "🏛️",
+  "titre": "De la République à l'Empire",
+  "video": "",
+  "cours": [
+   "Jules César est assassiné aux ides de mars, en 44 av. J.-C.",
+   "Octave reçoit le titre d'Auguste en 27 av. J.-C. : c'est le début de l'Empire.",
+   "La « paix romaine » désigne la longue période de stabilité qui suit."
+  ],
+  "cartes": [
+   [
+    "Date de la mort de César ?",
+    "15 mars 44 av. J.-C."
+   ],
+   [
+    "Premier empereur romain ?",
+    "Auguste"
+   ],
+   [
+    "Que désigne le « Sénat » ?",
+    "Une assemblée de notables qui conseillait les magistrats"
+   ]
+  ],
+  "qcm": [
+   [
+    "Octave devient Auguste en :",
+    [
+     "44 av. J.-C.",
+     "14 apr. J.-C.",
+     "27 av. J.-C."
+    ],
+    2
+   ],
+   [
+    "La bataille d'Actium (31 av. J.-C.) oppose Octave à :",
+    [
+     "Hannibal",
+     "Antoine et Cléopâtre",
+     "Vercingétorix"
+    ],
+    1
+   ],
+   [
+    "La dynastie d'Auguste est celle des :",
+    [
+     "Julio-Claudiens",
+     "Flaviens",
+     "Antonins"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Néron a été un empereur romain.",
+    true
+   ],
+   [
+    "La République romaine succède à l'Empire.",
+    false
+   ]
+  ]
+ },
+ "3e-latin-5": {
+  "niveau": "3e",
+  "nom": "Latin",
+  "icone": "🗺️",
+  "titre": "L'Empire et la romanisation",
+  "video": "",
+  "cours": [
+   "L'Empire s'étend tout autour de la Méditerranée.",
+   "Routes, aqueducs, thermes et amphithéâtres diffusent le mode de vie romain.",
+   "En 212, l'édit de Caracalla accorde la citoyenneté à presque tous les hommes libres de l'Empire."
+  ],
+  "cartes": [
+   [
+    "Nom romain de la Méditerranée ?",
+    "Mare nostrum"
+   ],
+   [
+    "Capitale des Gaules romaines ?",
+    "Lugdunum (Lyon)"
+   ],
+   [
+    "Monument romain de Nîmes pour les jeux ?",
+    "L'amphithéâtre (les arènes)"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'édit de Caracalla date de :",
+    [
+     "27",
+     "476",
+     "212"
+    ],
+    2
+   ],
+   [
+    "Un aqueduc sert à :",
+    [
+     "rendre la justice",
+     "conduire l'eau",
+     "stocker le blé"
+    ],
+    1
+   ],
+   [
+    "La fin de l'Empire romain d'Occident est datée de :",
+    [
+     "476",
+     "212",
+     "1453"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le pont du Gard fait partie d'un aqueduc.",
+    true
+   ],
+   [
+    "Les Romains n'ont construit aucune route en Gaule.",
+    false
+   ]
+  ]
+ },
+ "3e-latin-6": {
+  "niveau": "3e",
+  "nom": "Latin",
+  "icone": "⚡",
+  "titre": "Religion et mythes",
+  "video": "",
+  "cours": [
+   "La religion romaine est polythéiste et liée à la cité.",
+   "De nombreux dieux romains sont assimilés à des dieux grecs.",
+   "Le christianisme, d'abord persécuté, devient religion officielle à la fin du IVe siècle."
+  ],
+  "cartes": [
+   [
+    "Équivalent romain de Zeus ?",
+    "Jupiter"
+   ],
+   [
+    "Équivalent romain d'Athéna ?",
+    "Minerve"
+   ],
+   [
+    "Héros troyen ancêtre légendaire des Romains ?",
+    "Énée"
+   ]
+  ],
+  "qcm": [
+   [
+    "Mars est le dieu :",
+    [
+     "de la guerre",
+     "de la mer",
+     "du commerce"
+    ],
+    0
+   ],
+   [
+    "L'auteur de « L'Énéide » est :",
+    [
+     "Homère",
+     "Cicéron",
+     "Virgile"
+    ],
+    2
+   ],
+   [
+    "Sous quel empereur le christianisme est-il autorisé par l'édit de Milan (313) ?",
+    [
+     "Auguste",
+     "Constantin",
+     "Néron"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Vénus est associée à Aphrodite.",
+    true
+   ],
+   [
+    "Neptune est le dieu des Enfers.",
+    false
+   ]
+  ]
+ },
+ "3e-latin-7": {
+  "niveau": "3e",
+  "nom": "Latin",
+  "icone": "🔤",
+  "titre": "L'héritage latin dans le français",
+  "video": "",
+  "cours": [
+   "Le français est une langue romane issue du latin parlé.",
+   "Beaucoup de mots français viennent du latin, parfois par deux voies : populaire et savante.",
+   "Des expressions latines sont encore employées."
+  ],
+  "cartes": [
+   [
+    "Sens de « carpe diem » ?",
+    "Cueille le jour, profite du présent"
+   ],
+   [
+    "Racine latine de « aquatique » ?",
+    "aqua, l'eau"
+   ],
+   [
+    "Deux autres langues romanes ?",
+    "L'italien et l'espagnol"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Hôtel » et « hôpital » viennent tous deux de :",
+    [
+     "hostis",
+     "hortus",
+     "hospitalis"
+    ],
+    2
+   ],
+   [
+    "« Et cetera » signifie :",
+    [
+     "c'est-à-dire",
+     "et les autres choses",
+     "avant tout"
+    ],
+    1
+   ],
+   [
+    "Lequel n'est pas une langue romane ?",
+    [
+     "l'allemand",
+     "le roumain",
+     "le portugais"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Manuel » vient de « manus », la main.",
+    true
+   ],
+   [
+    "Le français vient principalement du grec.",
+    false
+   ]
+  ]
+ }
+}

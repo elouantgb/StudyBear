@@ -1,0 +1,530 @@
+{
+ "2de-ses-1": {
+  "niveau": "2de",
+  "nom": "SES",
+  "icone": "📊",
+  "titre": "Le raisonnement en sciences sociales",
+  "video": "",
+  "cours": [
+   "Les SES mobilisent l'économie, la sociologie et la science politique.",
+   "Les chercheurs formulent des hypothèses qu'ils confrontent à des données.",
+   "Ils utilisent des enquêtes, des statistiques, des modèles et des observations.",
+   "Une corrélation entre deux variables ne prouve pas une causalité."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un modèle ?",
+    "Une représentation simplifiée de la réalité pour l'analyser."
+   ],
+   [
+    "Qu'étudie la science politique ?",
+    "Le pouvoir et la vie politique."
+   ],
+   [
+    "Que signifie « toutes choses égales par ailleurs » ?",
+    "On isole l'effet d'une variable en supposant les autres inchangées."
+   ]
+  ],
+  "qcm": [
+   [
+    "Deux variables qui évoluent ensemble sont :",
+    [
+     "corrélées",
+     "forcément causales l'une de l'autre",
+     "indépendantes"
+    ],
+    0
+   ],
+   [
+    "La sociologie étudie principalement :",
+    [
+     "les réactions chimiques",
+     "les roches",
+     "les comportements et relations sociales"
+    ],
+    2
+   ],
+   [
+    "Une enquête par entretien est une méthode :",
+    [
+     "uniquement mathématique",
+     "qualitative",
+     "expérimentale en laboratoire"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une troisième variable peut expliquer une corrélation.",
+    true
+   ],
+   [
+    "Toute corrélation prouve une relation de cause à effet.",
+    false
+   ]
+  ]
+ },
+ "2de-ses-2": {
+  "niveau": "2de",
+  "nom": "SES",
+  "icone": "📊",
+  "titre": "Les agents économiques et la production",
+  "video": "",
+  "cours": [
+   "Produire, c'est créer des biens et des services à l'aide de travail et de capital.",
+   "La production marchande est vendue à un prix couvrant généralement au moins les coûts.",
+   "La production non marchande est fournie gratuitement ou presque, comme l'école publique.",
+   "Les organisations productives comprennent les entreprises, les administrations et les associations."
+  ],
+  "cartes": [
+   [
+    "Quels sont les deux principaux facteurs de production ?",
+    "Le travail et le capital."
+   ],
+   [
+    "Qu'est-ce qu'un service ?",
+    "Une production immatérielle."
+   ],
+   [
+    "Qu'est-ce que la consommation intermédiaire ?",
+    "Les biens et services détruits ou transformés au cours de la production."
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un service non marchand ?",
+    [
+     "Un cours dans un lycée public",
+     "Un abonnement téléphonique",
+     "Une coupe chez un coiffeur"
+    ],
+    0
+   ],
+   [
+    "Une machine utilisée plusieurs années relève du :",
+    [
+     "travail",
+     "revenu",
+     "capital fixe"
+    ],
+    2
+   ],
+   [
+    "Le bénéfice est égal à :",
+    [
+     "recettes plus coûts",
+     "recettes moins coûts",
+     "coûts moins salaires"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La farine utilisée par un boulanger est une consommation intermédiaire.",
+    true
+   ],
+   [
+    "Les associations ne produisent jamais de services.",
+    false
+   ]
+  ]
+ },
+ "2de-ses-3": {
+  "niveau": "2de",
+  "nom": "SES",
+  "icone": "📊",
+  "titre": "Valeur ajoutée, PIB et croissance",
+  "video": "",
+  "cours": [
+   "La valeur ajoutée est la valeur de la production moins les consommations intermédiaires.",
+   "Le PIB mesure principalement la somme des valeurs ajoutées réalisées sur un territoire en une année.",
+   "La croissance économique est l'augmentation du PIB en volume.",
+   "Le PIB a des limites : il ignore le travail domestique, les inégalités et une partie des dégâts environnementaux."
+  ],
+  "cartes": [
+   [
+    "Que signifie PIB ?",
+    "Produit intérieur brut."
+   ],
+   [
+    "Un boulanger produit 1 000 € de pain avec 300 € de consommations intermédiaires : quelle est sa valeur ajoutée ?",
+    "700 €."
+   ],
+   [
+    "Que signifie « en volume » ?",
+    "Corrigé de la variation des prix."
+   ]
+  ],
+  "qcm": [
+   [
+    "La valeur ajoutée se répartit notamment entre :",
+    [
+     "consommations intermédiaires seulement",
+     "salaires, profits et impôts sur la production",
+     "exportations et importations"
+    ],
+    1
+   ],
+   [
+    "Si le PIB en volume augmente, on parle de :",
+    [
+     "croissance",
+     "déflation",
+     "récession"
+    ],
+    0
+   ],
+   [
+    "Lequel n'est pas compté dans le PIB ?",
+    [
+     "Le salaire d'une aide ménagère déclarée",
+     "La vente d'une voiture neuve",
+     "Le ménage fait chez soi par ses habitants"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le PIB par habitant s'obtient en divisant le PIB par la population.",
+    true
+   ],
+   [
+    "La valeur ajoutée est égale au chiffre d'affaires.",
+    false
+   ]
+  ]
+ },
+ "2de-ses-4": {
+  "niveau": "2de",
+  "nom": "SES",
+  "icone": "📊",
+  "titre": "Le marché concurrentiel et la formation des prix",
+  "video": "",
+  "cours": [
+   "Un marché est le lieu, réel ou virtuel, de rencontre entre une offre et une demande.",
+   "En général, la demande diminue quand le prix augmente et l'offre augmente avec le prix.",
+   "Sur un marché concurrentiel, le prix d'équilibre égalise les quantités offertes et demandées.",
+   "Un choc d'offre ou de demande déplace la courbe correspondante et modifie l'équilibre."
+  ],
+  "cartes": [
+   [
+    "Qu'arrive-t-il si le prix est supérieur au prix d'équilibre ?",
+    "L'offre dépasse la demande : il y a un excédent."
+   ],
+   [
+    "Qu'arrive-t-il si le prix est inférieur au prix d'équilibre ?",
+    "La demande dépasse l'offre : il y a une pénurie."
+   ],
+   [
+    "Qu'est-ce qu'un preneur de prix ?",
+    "Un agent qui ne peut pas influencer seul le prix du marché."
+   ]
+  ],
+  "qcm": [
+   [
+    "Si la demande augmente, l'offre étant inchangée, le prix d'équilibre tend à :",
+    [
+     "augmenter",
+     "baisser",
+     "rester toujours fixe"
+    ],
+    0
+   ],
+   [
+    "Une mauvaise récolte de blé provoque :",
+    [
+     "une hausse de l'offre",
+     "la disparition de la demande",
+     "une baisse de l'offre"
+    ],
+    2
+   ],
+   [
+    "Une taxe sur les producteurs déplace :",
+    [
+     "aucune courbe",
+     "la courbe d'offre",
+     "uniquement la courbe de demande"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une subvention aux producteurs tend à augmenter l'offre.",
+    true
+   ],
+   [
+    "Sur un marché concurrentiel, un seul vendeur fixe librement le prix.",
+    false
+   ]
+  ]
+ },
+ "2de-ses-5": {
+  "niveau": "2de",
+  "nom": "SES",
+  "icone": "📊",
+  "titre": "La socialisation",
+  "video": "",
+  "cours": [
+   "La socialisation est le processus par lequel un individu apprend et intériorise des normes et des valeurs.",
+   "La famille, l'école, les pairs et les médias sont des instances de socialisation.",
+   "La socialisation primaire a lieu pendant l'enfance, la socialisation secondaire à l'âge adulte.",
+   "Elle diffère notamment selon le milieu social et le genre."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une norme sociale ?",
+    "Une règle de conduite attendue dans un groupe."
+   ],
+   [
+    "Qu'est-ce qu'une valeur ?",
+    "Un idéal qui oriente les conduites."
+   ],
+   [
+    "Qu'est-ce que la socialisation différenciée selon le genre ?",
+    "L'apprentissage de rôles différents selon qu'on est perçu comme fille ou garçon."
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est une instance de socialisation ?",
+    [
+     "Le taux de change",
+     "La famille",
+     "Le prix d'équilibre"
+    ],
+    1
+   ],
+   [
+    "Apprendre les règles d'un nouveau métier relève de la socialisation :",
+    [
+     "secondaire",
+     "biologique",
+     "primaire"
+    ],
+    0
+   ],
+   [
+    "Les pairs désignent :",
+    [
+     "les parents",
+     "les enseignants",
+     "les personnes de même âge ou statut"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La socialisation se poursuit tout au long de la vie.",
+    true
+   ],
+   [
+    "Les normes et les valeurs sont transmises génétiquement.",
+    false
+   ]
+  ]
+ },
+ "2de-ses-6": {
+  "niveau": "2de",
+  "nom": "SES",
+  "icone": "📊",
+  "titre": "Le pouvoir politique et l'État",
+  "video": "",
+  "cours": [
+   "Le pouvoir est la capacité d'obtenir d'autrui qu'il agisse d'une certaine façon.",
+   "Le pouvoir politique organise la société et peut recourir à la contrainte légitime.",
+   "Selon Max Weber, l'État revendique le monopole de la violence physique légitime.",
+   "Un État exerce sa souveraineté sur une population et un territoire."
+  ],
+  "cartes": [
+   [
+    "Quels sont les trois pouvoirs distingués dans une démocratie ?",
+    "Législatif, exécutif et judiciaire."
+   ],
+   [
+    "Qu'est-ce que la légitimité ?",
+    "Le fait qu'un pouvoir soit reconnu comme fondé par ceux qui lui obéissent."
+   ],
+   [
+    "Qui détient le pouvoir exécutif en France ?",
+    "Le Président de la République et le Gouvernement."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel sociologue définit l'État par le monopole de la violence légitime ?",
+    [
+     "Max Weber",
+     "Charles Darwin",
+     "Adam Smith"
+    ],
+    0
+   ],
+   [
+    "Le pouvoir législatif consiste à :",
+    [
+     "commander l'armée",
+     "juger les litiges",
+     "voter la loi"
+    ],
+    2
+   ],
+   [
+    "Dans un régime parlementaire, le gouvernement est :",
+    [
+     "élu par les juges",
+     "responsable devant le Parlement",
+     "sans aucun contrôle"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La séparation des pouvoirs vise à éviter leur concentration.",
+    true
+   ],
+   [
+    "Tout pouvoir est nécessairement politique.",
+    false
+   ]
+  ]
+ },
+ "2de-ses-7": {
+  "niveau": "2de",
+  "nom": "SES",
+  "icone": "📊",
+  "titre": "Les modes de scrutin et les partis",
+  "video": "",
+  "cours": [
+   "Un mode de scrutin est la règle qui transforme les voix en sièges.",
+   "Le scrutin majoritaire favorise le candidat ou la liste arrivé en tête.",
+   "Le scrutin proportionnel attribue les sièges selon la part des voix obtenues.",
+   "Les partis politiques cherchent à conquérir et exercer le pouvoir."
+  ],
+  "cartes": [
+   [
+    "Quel scrutin élit les députés français ?",
+    "Un scrutin uninominal majoritaire à deux tours."
+   ],
+   [
+    "Quel est l'avantage souvent attribué à la proportionnelle ?",
+    "Une meilleure représentation de la diversité des opinions."
+   ],
+   [
+    "Quel est l'avantage souvent attribué au scrutin majoritaire ?",
+    "Il facilite la formation d'une majorité."
+   ]
+  ],
+  "qcm": [
+   [
+    "En France, les députés européens sont élus :",
+    [
+     "par tirage au sort",
+     "au scrutin majoritaire uninominal",
+     "à la proportionnelle"
+    ],
+    2
+   ],
+   [
+    "Le scrutin présidentiel français est :",
+    [
+     "majoritaire à deux tours",
+     "proportionnel à un tour",
+     "indirect"
+    ],
+    0
+   ],
+   [
+    "La proportionnelle tend à favoriser :",
+    [
+     "l'absence de petits partis",
+     "le multipartisme",
+     "le parti unique"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mode de scrutin influence la composition d'une assemblée.",
+    true
+   ],
+   [
+    "Le scrutin proportionnel donne toujours la majorité absolue à un seul parti.",
+    false
+   ]
+  ]
+ },
+ "2de-ses-8": {
+  "niveau": "2de",
+  "nom": "SES",
+  "icone": "📊",
+  "titre": "Diplôme, emploi, salaire et chômage",
+  "video": "",
+  "cours": [
+   "Le capital humain désigne les compétences et connaissances qui accroissent la productivité d'une personne.",
+   "En moyenne, un diplôme élevé réduit le risque de chômage et augmente le salaire.",
+   "Au sens du BIT, un chômeur est sans emploi, disponible et en recherche active.",
+   "Le salaire dépend aussi de l'expérience, du secteur, du sexe et de l'origine sociale."
+  ],
+  "cartes": [
+   [
+    "Que signifie BIT ?",
+    "Bureau international du travail."
+   ],
+   [
+    "Comment calcule-t-on le taux de chômage ?",
+    "Nombre de chômeurs divisé par la population active, multiplié par 100."
+   ],
+   [
+    "Qui compose la population active ?",
+    "Les personnes en emploi et les chômeurs."
+   ]
+  ],
+  "qcm": [
+   [
+    "Avec 30 000 chômeurs et 270 000 actifs occupés, le taux de chômage est :",
+    [
+     "10 %",
+     "11,1 %",
+     "9 %"
+    ],
+    0
+   ],
+   [
+    "Investir dans le capital humain, c'est par exemple :",
+    [
+     "acheter une voiture de loisir",
+     "retirer de l'argent",
+     "suivre des études"
+    ],
+    2
+   ],
+   [
+    "Un étudiant qui ne cherche pas d'emploi est :",
+    [
+     "actif occupé",
+     "inactif",
+     "chômeur"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "À diplôme égal, des inégalités de salaire entre femmes et hommes peuvent exister.",
+    true
+   ],
+   [
+    "Toute personne sans emploi est un chômeur au sens du BIT.",
+    false
+   ]
+  ]
+ }
+}

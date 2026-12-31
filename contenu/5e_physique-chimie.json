@@ -1,0 +1,591 @@
+{
+ "5e-physique-chimie-1": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "🧊",
+  "titre": "Les états de la matière",
+  "video": "",
+  "cours": [
+   "La matière existe notamment à l'état solide, liquide ou gazeux.",
+   "Un solide a une forme propre ; un liquide prend la forme du récipient ; un gaz occupe tout l'espace disponible.",
+   "La surface libre d'un liquide au repos est plane et horizontale."
+  ],
+  "cartes": [
+   [
+    "Passage de solide à liquide",
+    "La fusion"
+   ],
+   [
+    "Passage de liquide à gaz",
+    "La vaporisation"
+   ],
+   [
+    "Passage de liquide à solide",
+    "La solidification"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le passage de gaz à liquide est :",
+    [
+     "la liquéfaction",
+     "la fusion",
+     "la sublimation"
+    ],
+    0
+   ],
+   [
+    "Sous pression normale, l'eau pure bout à :",
+    [
+     "90 °C",
+     "0 °C",
+     "100 °C"
+    ],
+    2
+   ],
+   [
+    "Pendant la fusion d'un corps pur, sa température :",
+    [
+     "augmente",
+     "reste constante",
+     "diminue"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un gaz peut être comprimé.",
+    true
+   ],
+   [
+    "La glace pure fond à 10 °C sous pression normale.",
+    false
+   ]
+  ]
+ },
+ "5e-physique-chimie-2": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "⚖️",
+  "titre": "Masse et volume",
+  "video": "",
+  "cours": [
+   "La masse se mesure avec une balance, en kilogrammes ou en grammes.",
+   "Le volume d'un liquide se mesure avec une éprouvette graduée.",
+   "Lors d'un changement d'état, la masse se conserve mais le volume peut varier.",
+   "1 L d'eau liquide a une masse d'environ 1 kg."
+  ],
+  "cartes": [
+   [
+    "Instrument pour mesurer une masse",
+    "La balance"
+   ],
+   [
+    "1 L en mL",
+    "1 000 mL"
+   ],
+   [
+    "Masse d'1 L d'eau",
+    "Environ 1 kg"
+   ]
+  ],
+  "qcm": [
+   [
+    "100 g de glace fondent. On obtient :",
+    [
+     "90 g d'eau",
+     "100 g d'eau",
+     "110 g d'eau"
+    ],
+    1
+   ],
+   [
+    "250 mL, c'est :",
+    [
+     "0,25 L",
+     "2,5 L",
+     "25 L"
+    ],
+    0
+   ],
+   [
+    "En gelant, l'eau :",
+    [
+     "perd de la masse",
+     "diminue de volume",
+     "augmente de volume"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La lecture d'une éprouvette se fait au bas du ménisque pour l'eau.",
+    true
+   ],
+   [
+    "Masse et volume se mesurent avec la même unité.",
+    false
+   ]
+  ]
+ },
+ "5e-physique-chimie-3": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "🧪",
+  "titre": "Mélanges et séparations",
+  "video": "",
+  "cours": [
+   "Un mélange homogène ne laisse voir qu'un seul constituant à l'œil nu, contrairement à un mélange hétérogène.",
+   "La décantation et la filtration séparent les solides non dissous.",
+   "La distillation et l'évaporation permettent de récupérer des constituants dissous."
+  ],
+  "cartes": [
+   [
+    "Deux liquides qui ne se mélangent pas",
+    "Non miscibles"
+   ],
+   [
+    "Séparer avec un filtre",
+    "La filtration"
+   ],
+   [
+    "Liquide obtenu après filtration",
+    "Le filtrat"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'eau et l'huile forment un mélange :",
+    [
+     "homogène",
+     "pur",
+     "hétérogène"
+    ],
+    2
+   ],
+   [
+    "Pour récupérer le sel de l'eau salée, on peut :",
+    [
+     "filtrer",
+     "évaporer l'eau",
+     "décanter"
+    ],
+    1
+   ],
+   [
+    "Laisser reposer une eau boueuse, c'est :",
+    [
+     "la décantation",
+     "la distillation",
+     "la fusion"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une eau limpide peut contenir des substances dissoutes.",
+    true
+   ],
+   [
+    "La filtration retire le sel dissous.",
+    false
+   ]
+  ]
+ },
+ "5e-physique-chimie-4": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "🧂",
+  "titre": "La dissolution",
+  "video": "",
+  "cours": [
+   "Lors d'une dissolution, le soluté se disperse dans le solvant.",
+   "La masse totale se conserve.",
+   "Une solution est saturée quand le soluté ne peut plus se dissoudre."
+  ],
+  "cartes": [
+   [
+    "Dans l'eau sucrée, le soluté",
+    "Le sucre"
+   ],
+   [
+    "Dans l'eau sucrée, le solvant",
+    "L'eau"
+   ],
+   [
+    "Solution qui ne dissout plus",
+    "Saturée"
+   ]
+  ],
+  "qcm": [
+   [
+    "On dissout 5 g de sel dans 100 g d'eau. La masse de la solution est :",
+    [
+     "105 g",
+     "100 g",
+     "95 g"
+    ],
+    0
+   ],
+   [
+    "La solubilité est :",
+    [
+     "la couleur d'un liquide",
+     "la température d'ébullition",
+     "la masse maximale dissoute par litre de solvant"
+    ],
+    2
+   ],
+   [
+    "Le sel dissous dans l'eau :",
+    [
+     "a disparu",
+     "est toujours présent",
+     "est devenu de l'eau"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le sable ne se dissout pas dans l'eau.",
+    true
+   ],
+   [
+    "Dissolution et fusion sont le même phénomène.",
+    false
+   ]
+  ]
+ },
+ "5e-physique-chimie-5": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "🔥",
+  "titre": "Transformations chimiques : découverte",
+  "video": "",
+  "cours": [
+   "Dans une transformation chimique, des réactifs disparaissent et des produits se forment.",
+   "Une combustion a besoin d'un combustible, d'un comburant et d'une énergie d'activation.",
+   "La combustion du carbone dans le dioxygène produit du dioxyde de carbone."
+  ],
+  "cartes": [
+   [
+    "Gaz qui trouble l'eau de chaux",
+    "Le dioxyde de carbone"
+   ],
+   [
+    "Comburant de l'air",
+    "Le dioxygène"
+   ],
+   [
+    "Gaz majoritaire dans l'air",
+    "Le diazote"
+   ]
+  ],
+  "qcm": [
+   [
+    "La proportion de dioxygène dans l'air est d'environ :",
+    [
+     "78 %",
+     "21 %",
+     "50 %"
+    ],
+    1
+   ],
+   [
+    "Lequel est une transformation chimique ?",
+    [
+     "La combustion du bois",
+     "La fusion de la glace",
+     "La dissolution du sucre"
+    ],
+    0
+   ],
+   [
+    "Le monoxyde de carbone est :",
+    [
+     "un gaz coloré et parfumé",
+     "inoffensif",
+     "un gaz toxique sans odeur"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Sans comburant, une flamme s'éteint.",
+    true
+   ],
+   [
+    "L'ébullition de l'eau est une transformation chimique.",
+    false
+   ]
+  ]
+ },
+ "5e-physique-chimie-6": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "🚲",
+  "titre": "Mouvements et vitesse",
+  "video": "",
+  "cours": [
+   "Un mouvement se décrit par rapport à un objet de référence.",
+   "La trajectoire peut être rectiligne, circulaire ou curviligne.",
+   "La vitesse moyenne est la distance divisée par la durée.",
+   "Le mouvement est uniforme si la vitesse reste constante."
+  ],
+  "cartes": [
+   [
+    "Formule de la vitesse",
+    "v = d ÷ t"
+   ],
+   [
+    "Mouvement dont la vitesse augmente",
+    "Accéléré"
+   ],
+   [
+    "Trajectoire en ligne droite",
+    "Rectiligne"
+   ]
+  ],
+  "qcm": [
+   [
+    "100 m en 20 s donnent une vitesse de :",
+    [
+     "20 m/s",
+     "2 000 m/s",
+     "5 m/s"
+    ],
+    2
+   ],
+   [
+    "10 m/s correspondent à :",
+    [
+     "10 km/h",
+     "36 km/h",
+     "100 km/h"
+    ],
+    1
+   ],
+   [
+    "Un passager assis dans un train est immobile par rapport :",
+    [
+     "au train",
+     "au quai",
+     "aux rails"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mouvement dépend de l'observateur.",
+    true
+   ],
+   [
+    "Une aiguille de montre a une trajectoire rectiligne.",
+    false
+   ]
+  ]
+ },
+ "5e-physique-chimie-7": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "🔋",
+  "titre": "L'énergie et ses formes",
+  "video": "",
+  "cours": [
+   "L'énergie existe sous plusieurs formes : cinétique, thermique, chimique, électrique, lumineuse.",
+   "Elle peut se convertir d'une forme à une autre.",
+   "Une source d'énergie est renouvelable si elle se reconstitue assez vite à l'échelle humaine."
+  ],
+  "cartes": [
+   [
+    "Unité de l'énergie",
+    "Le joule"
+   ],
+   [
+    "Énergie liée au mouvement",
+    "L'énergie cinétique"
+   ],
+   [
+    "Énergie stockée dans une pile",
+    "Chimique"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un panneau photovoltaïque convertit la lumière en énergie :",
+    [
+     "électrique",
+     "chimique",
+     "nucléaire"
+    ],
+    0
+   ],
+   [
+    "Laquelle est une source renouvelable ?",
+    [
+     "Le charbon",
+     "L'uranium",
+     "Le vent"
+    ],
+    2
+   ],
+   [
+    "Une lampe convertit l'énergie électrique en :",
+    [
+     "mouvement uniquement",
+     "lumière et chaleur",
+     "énergie chimique"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'énergie se conserve lors des conversions.",
+    true
+   ],
+   [
+    "Le gaz naturel est renouvelable.",
+    false
+   ]
+  ]
+ },
+ "5e-physique-chimie-8": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "💡",
+  "titre": "Les circuits électriques",
+  "video": "",
+  "cours": [
+   "Un circuit électrique fermé comprend un générateur, des fils et au moins un récepteur.",
+   "Le courant ne circule que si le circuit est fermé.",
+   "En série, les dipôles sont dans une même boucle ; en dérivation, il y a plusieurs boucles.",
+   "Un court-circuit du générateur est dangereux."
+  ],
+  "cartes": [
+   [
+    "Exemple de générateur",
+    "Une pile"
+   ],
+   [
+    "Objet qui ouvre ou ferme le circuit",
+    "L'interrupteur"
+   ],
+   [
+    "Matériau qui laisse passer le courant",
+    "Un conducteur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un isolant ?",
+    [
+     "Le cuivre",
+     "Le plastique",
+     "Le fer"
+    ],
+    1
+   ],
+   [
+    "En série, si une lampe grille, les autres :",
+    [
+     "s'éteignent",
+     "brillent plus",
+     "restent allumées"
+    ],
+    0
+   ],
+   [
+    "En dérivation, si une lampe grille, l'autre :",
+    [
+     "s'éteint",
+     "grille aussi",
+     "reste allumée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Il est dangereux de manipuler des appareils électriques avec les mains mouillées.",
+    true
+   ],
+   [
+    "Un interrupteur ouvert laisse passer le courant.",
+    false
+   ]
+  ]
+ },
+ "5e-physique-chimie-9": {
+  "niveau": "5e",
+  "nom": "Physique-Chimie",
+  "icone": "🔦",
+  "titre": "Lumière et son",
+  "video": "",
+  "cours": [
+   "La lumière se propage en ligne droite dans un milieu homogène transparent.",
+   "Elle voyage à environ 300 000 km/s.",
+   "Le son est une vibration qui a besoin d'un milieu matériel.",
+   "Dans l'air, le son va à environ 340 m/s."
+  ],
+  "cartes": [
+   [
+    "Exemple de source primaire de lumière",
+    "Le Soleil"
+   ],
+   [
+    "Unité de la fréquence",
+    "Le hertz"
+   ],
+   [
+    "Le son se propage-t-il dans le vide ?",
+    "Non"
+   ]
+  ],
+  "qcm": [
+   [
+    "La Lune est :",
+    [
+     "une source primaire",
+     "un trou noir",
+     "un objet diffusant"
+    ],
+    2
+   ],
+   [
+    "La vitesse du son dans l'air est d'environ :",
+    [
+     "300 000 km/s",
+     "340 m/s",
+     "34 m/s"
+    ],
+    1
+   ],
+   [
+    "Un son aigu a une fréquence :",
+    [
+     "élevée",
+     "faible",
+     "nulle"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La lumière peut traverser le vide.",
+    true
+   ],
+   [
+    "Les humains entendent les ultrasons.",
+    false
+   ]
+  ]
+ }
+}

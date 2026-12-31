@@ -1,0 +1,1761 @@
+{
+ "5e-maths-1": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🧮",
+  "titre": "Priorités opératoires",
+  "video": "",
+  "cours": [
+   "On effectue d'abord les calculs entre parenthèses.",
+   "Puis les multiplications et divisions, avant les additions et soustractions.",
+   "À priorité égale, on calcule de gauche à droite."
+  ],
+  "cartes": [
+   [
+    "Calculer 3 + 4 × 5",
+    "23"
+   ],
+   [
+    "Calculer (3 + 4) × 5",
+    "35"
+   ],
+   [
+    "Calculer 20 − 8 + 2",
+    "14"
+   ]
+  ],
+  "qcm": [
+   [
+    "18 − 6 ÷ 3 = ?",
+    [
+     "4",
+     "12",
+     "16"
+    ],
+    2
+   ],
+   [
+    "2 × (9 − 4) + 1 = ?",
+    [
+     "15",
+     "11",
+     "12"
+    ],
+    1
+   ],
+   [
+    "Le résultat de 7 + 3 est multiplié par 2. L'expression est :",
+    [
+     "(7 + 3) × 2",
+     "7 + 3 × 2",
+     "7 × 2 + 3"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "24 ÷ 4 × 2 = 12",
+    true
+   ],
+   [
+    "5 + 5 × 5 = 50",
+    false
+   ]
+  ]
+ },
+ "5e-maths-2": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "📦",
+  "titre": "Distributivité simple",
+  "video": "",
+  "cours": [
+   "Pour tous nombres k, a et b : k × (a + b) = k × a + k × b.",
+   "On a aussi k × (a − b) = k × a − k × b.",
+   "Elle sert à calculer de tête : 7 × 102 = 7 × 100 + 7 × 2 = 714."
+  ],
+  "cartes": [
+   [
+    "Calculer 6 × 101 de tête",
+    "606"
+   ],
+   [
+    "Développer 3 × (10 + 4) puis calculer",
+    "30 + 12 = 42"
+   ],
+   [
+    "Calculer 8 × 99 de tête",
+    "792"
+   ]
+  ],
+  "qcm": [
+   [
+    "12 × 7 + 12 × 3 = ?",
+    [
+     "120",
+     "252",
+     "96"
+    ],
+    0
+   ],
+   [
+    "5 × (20 − 1) = ?",
+    [
+     "99",
+     "101",
+     "95"
+    ],
+    2
+   ],
+   [
+    "Quelle écriture est égale à 4 × (6 + 2) ?",
+    [
+     "4 × 6 + 2",
+     "4 × 6 + 4 × 2",
+     "4 + 6 × 4 + 2"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "9 × 15 = 9 × 10 + 9 × 5",
+    true
+   ],
+   [
+    "2 × (5 + 3) = 2 × 5 + 3",
+    false
+   ]
+  ]
+ },
+ "5e-maths-3": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "➗",
+  "titre": "Multiples, diviseurs et divisibilité",
+  "video": "",
+  "cours": [
+   "a est un multiple de b si a = b × un nombre entier.",
+   "Un nombre est divisible par 2 s'il est pair et par 5 s'il finit par 0 ou 5.",
+   "Il est divisible par 3 (ou par 9) si la somme de ses chiffres est divisible par 3 (ou par 9)."
+  ],
+  "cartes": [
+   [
+    "237 est-il divisible par 3 ?",
+    "Oui : 2 + 3 + 7 = 12"
+   ],
+   [
+    "Citer les diviseurs de 12",
+    "1, 2, 3, 4, 6 et 12"
+   ],
+   [
+    "Critère de divisibilité par 10",
+    "Le nombre se termine par 0"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel nombre est divisible par 9 ?",
+    [
+     "384",
+     "486",
+     "593"
+    ],
+    1
+   ],
+   [
+    "Quel nombre est un multiple de 7 ?",
+    [
+     "56",
+     "54",
+     "48"
+    ],
+    0
+   ],
+   [
+    "Reste de la division euclidienne de 47 par 5 :",
+    [
+     "9",
+     "3",
+     "2"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Tout nombre divisible par 9 est divisible par 3.",
+    true
+   ],
+   [
+    "Tout nombre divisible par 3 est divisible par 9.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-4": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🔪",
+  "titre": "Diviser par un nombre décimal",
+  "video": "",
+  "cours": [
+   "On ne change pas un quotient en multipliant le dividende et le diviseur par le même nombre non nul.",
+   "Pour diviser par un décimal, on rend d'abord le diviseur entier.",
+   "Par exemple 7,2 ÷ 0,3 = 72 ÷ 3 = 24."
+  ],
+  "cartes": [
+   [
+    "Calculer 4,5 ÷ 0,5",
+    "9"
+   ],
+   [
+    "Calculer 6 ÷ 0,1",
+    "60"
+   ],
+   [
+    "Écrire 2,4 ÷ 0,06 avec un diviseur entier",
+    "240 ÷ 6"
+   ]
+  ],
+  "qcm": [
+   [
+    "8,4 ÷ 0,4 = ?",
+    [
+     "2,1",
+     "210",
+     "21"
+    ],
+    2
+   ],
+   [
+    "Diviser par 0,5 revient à :",
+    [
+     "diviser par 2",
+     "multiplier par 2",
+     "multiplier par 0,5"
+    ],
+    1
+   ],
+   [
+    "3,6 ÷ 1,2 = ?",
+    [
+     "3",
+     "0,3",
+     "30"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Diviser un nombre positif par 0,2 donne un résultat plus grand que ce nombre.",
+    true
+   ],
+   [
+    "5 ÷ 0,25 = 1,25",
+    false
+   ]
+  ]
+ },
+ "5e-maths-5": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🌡️",
+  "titre": "Nombres relatifs : repérage et comparaison",
+  "video": "",
+  "cours": [
+   "Un nombre relatif est positif ou négatif ; zéro est les deux à la fois.",
+   "Deux nombres opposés, comme −3 et 3, sont à la même distance de zéro.",
+   "La valeur absolue d'un nombre est sa distance à zéro.",
+   "Sur une droite graduée, le plus grand nombre est le plus à droite."
+  ],
+  "cartes": [
+   [
+    "Opposé de −7,5",
+    "7,5"
+   ],
+   [
+    "Valeur absolue de −4",
+    "4"
+   ],
+   [
+    "Comparer −8 et −2",
+    "−8 < −2"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le plus petit de ces nombres :",
+    [
+     "−10",
+     "−1",
+     "0"
+    ],
+    0
+   ],
+   [
+    "Ranger dans l'ordre croissant :",
+    [
+     "−3 < −5 < 2",
+     "2 < −3 < −5",
+     "−5 < −3 < 2"
+    ],
+    2
+   ],
+   [
+    "Il fait −4 °C puis la température monte de 6 °C. Il fait :",
+    [
+     "−10 °C",
+     "2 °C",
+     "10 °C"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Tout nombre négatif est inférieur à tout nombre positif.",
+    true
+   ],
+   [
+    "−9 est plus grand que −3.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-6": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "➕",
+  "titre": "Additionner et soustraire des relatifs",
+  "video": "",
+  "cours": [
+   "Même signe : on additionne les distances à zéro et on garde le signe.",
+   "Signes contraires : on soustrait les distances à zéro et on prend le signe du nombre le plus éloigné de zéro.",
+   "Soustraire un nombre, c'est ajouter son opposé."
+  ],
+  "cartes": [
+   [
+    "(−5) + (−3)",
+    "−8"
+   ],
+   [
+    "(−9) + 4",
+    "−5"
+   ],
+   [
+    "7 − (−2)",
+    "9"
+   ]
+  ],
+  "qcm": [
+   [
+    "(−6) + 10 = ?",
+    [
+     "−4",
+     "4",
+     "−16"
+    ],
+    1
+   ],
+   [
+    "3 − 8 = ?",
+    [
+     "−5",
+     "5",
+     "11"
+    ],
+    0
+   ],
+   [
+    "(−2,5) − (−4) = ?",
+    [
+     "−6,5",
+     "−1,5",
+     "1,5"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La somme de deux nombres opposés vaut 0.",
+    true
+   ],
+   [
+    "(−3) + (−3) = 0",
+    false
+   ]
+  ]
+ },
+ "5e-maths-7": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🍕",
+  "titre": "Fractions : égalité et comparaison",
+  "video": "",
+  "cours": [
+   "Multiplier ou diviser numérateur et dénominateur par un même nombre non nul donne une fraction égale.",
+   "Au même dénominateur, la plus grande fraction a le plus grand numérateur.",
+   "Sinon, on réduit les fractions au même dénominateur avant de comparer."
+  ],
+  "cartes": [
+   [
+    "Simplifier 12/18",
+    "2/3"
+   ],
+   [
+    "Comparer 3/4 et 5/8",
+    "3/4 > 5/8"
+   ],
+   [
+    "Écrire 2/5 avec le dénominateur 20",
+    "8/20"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle fraction est égale à 15/25 ?",
+    [
+     "5/3",
+     "1/10",
+     "3/5"
+    ],
+    2
+   ],
+   [
+    "La plus grande fraction :",
+    [
+     "2/3",
+     "5/6",
+     "7/12"
+    ],
+    1
+   ],
+   [
+    "Quelle fraction est inférieure à 1 ?",
+    [
+     "8/9",
+     "9/8",
+     "11/7"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "4/6 = 6/9",
+    true
+   ],
+   [
+    "1/3 = 0,3 exactement",
+    false
+   ]
+  ]
+ },
+ "5e-maths-8": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🥧",
+  "titre": "Fractions : addition et soustraction",
+  "video": "",
+  "cours": [
+   "Pour additionner ou soustraire des fractions, il faut le même dénominateur.",
+   "On additionne alors les numérateurs et on garde le dénominateur.",
+   "Exemple : 1/3 + 1/4 = 4/12 + 3/12 = 7/12."
+  ],
+  "cartes": [
+   [
+    "1/2 + 1/3",
+    "5/6"
+   ],
+   [
+    "3/4 − 1/8",
+    "5/8"
+   ],
+   [
+    "2 + 1/5",
+    "11/5"
+   ]
+  ],
+  "qcm": [
+   [
+    "2/3 + 1/6 = ?",
+    [
+     "5/6",
+     "3/9",
+     "3/6"
+    ],
+    0
+   ],
+   [
+    "1 − 3/7 = ?",
+    [
+     "3/7",
+     "2/7",
+     "4/7"
+    ],
+    2
+   ],
+   [
+    "3/5 − 1/2 = ?",
+    [
+     "2/3",
+     "1/10",
+     "2/10"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "1/4 + 1/2 = 3/4",
+    true
+   ],
+   [
+    "1/2 + 1/5 = 2/7",
+    false
+   ]
+  ]
+ },
+ "5e-maths-9": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "⏫",
+  "titre": "Carrés et cubes",
+  "video": "",
+  "cours": [
+   "Le carré d'un nombre a est a × a, noté a².",
+   "Le cube de a est a × a × a, noté a³.",
+   "Les carrés parfaits à connaître vont de 0² = 0 à 12² = 144."
+  ],
+  "cartes": [
+   [
+    "9²",
+    "81"
+   ],
+   [
+    "10³",
+    "1000"
+   ],
+   [
+    "12²",
+    "144"
+   ]
+  ],
+  "qcm": [
+   [
+    "5² = ?",
+    [
+     "10",
+     "25",
+     "52"
+    ],
+    1
+   ],
+   [
+    "2³ = ?",
+    [
+     "8",
+     "6",
+     "9"
+    ],
+    0
+   ],
+   [
+    "Quel nombre a pour carré 49 ?",
+    [
+     "24,5",
+     "9",
+     "7"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "11² = 121",
+    true
+   ],
+   [
+    "3² = 6",
+    false
+   ]
+  ]
+ },
+ "5e-maths-10": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🔤",
+  "titre": "Calcul littéral : formules",
+  "video": "",
+  "cours": [
+   "Une lettre désigne un nombre qui peut varier ou qu'on ne connaît pas.",
+   "On peut écrire 3x à la place de 3 × x.",
+   "Pour calculer une expression, on remplace la lettre par sa valeur.",
+   "Une égalité peut être vraie pour certaines valeurs et fausse pour d'autres."
+  ],
+  "cartes": [
+   [
+    "Périmètre d'un carré de côté c",
+    "4c"
+   ],
+   [
+    "Valeur de 2x + 5 pour x = 3",
+    "11"
+   ],
+   [
+    "Écrire a × a plus simplement",
+    "a²"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour x = 4, 3x − 2 vaut :",
+    [
+     "32",
+     "6",
+     "10"
+    ],
+    2
+   ],
+   [
+    "Le double de n augmenté de 1 s'écrit :",
+    [
+     "2(n + 1)",
+     "2n + 1",
+     "n + 2"
+    ],
+    1
+   ],
+   [
+    "L'égalité 5x = x + 8 est vraie pour :",
+    [
+     "x = 2",
+     "x = 1",
+     "x = 8"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "x + x = 2x",
+    true
+   ],
+   [
+    "Pour y = 5, 2y vaut 25.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-11": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🧩",
+  "titre": "Développer et factoriser",
+  "video": "",
+  "cours": [
+   "Développer, c'est transformer un produit en somme : k(a + b) = ka + kb.",
+   "Factoriser, c'est transformer une somme en produit : ka + kb = k(a + b).",
+   "Cela permet de réduire une expression : 3x + 5x = (3 + 5)x = 8x."
+  ],
+  "cartes": [
+   [
+    "Développer 4(x + 3)",
+    "4x + 12"
+   ],
+   [
+    "Factoriser 5a + 5b",
+    "5(a + b)"
+   ],
+   [
+    "Réduire 9y − 2y",
+    "7y"
+   ]
+  ],
+  "qcm": [
+   [
+    "Développer 2(3x − 5) :",
+    [
+     "6x − 10",
+     "6x − 5",
+     "5x − 7"
+    ],
+    0
+   ],
+   [
+    "Factoriser 6x + 12 :",
+    [
+     "6(x + 12)",
+     "x(6 + 12)",
+     "6(x + 2)"
+    ],
+    2
+   ],
+   [
+    "7x + x = ?",
+    [
+     "7x²",
+     "8x",
+     "8x²"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "3(a + 2) = 3a + 6",
+    true
+   ],
+   [
+    "2x + 3 = 5x",
+    false
+   ]
+  ]
+ },
+ "5e-maths-12": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "⚖️",
+  "titre": "Premières équations",
+  "video": "",
+  "cours": [
+   "Résoudre une équation, c'est trouver la valeur de l'inconnue qui rend l'égalité vraie.",
+   "Si x + b = c, alors x = c − b.",
+   "Si ax = c avec a non nul, alors x = c ÷ a."
+  ],
+  "cartes": [
+   [
+    "Résoudre x + 7 = 12",
+    "x = 5"
+   ],
+   [
+    "Résoudre 4x = 28",
+    "x = 7"
+   ],
+   [
+    "Résoudre x + 9 = 2",
+    "x = −7"
+   ]
+  ],
+  "qcm": [
+   [
+    "La solution de 3x = 21 est :",
+    [
+     "18",
+     "7",
+     "63"
+    ],
+    1
+   ],
+   [
+    "La solution de x + 15 = 40 est :",
+    [
+     "25",
+     "55",
+     "15"
+    ],
+    0
+   ],
+   [
+    "« Un nombre multiplié par 5 donne 45 » s'écrit :",
+    [
+     "x + 5 = 45",
+     "45x = 5",
+     "5x = 45"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "3 est solution de 2x = 6.",
+    true
+   ],
+   [
+    "La solution de x + 4 = 4 est 8.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-13": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "📏",
+  "titre": "Proportionnalité",
+  "video": "",
+  "cours": [
+   "Deux grandeurs sont proportionnelles si l'on passe de l'une à l'autre en multipliant par un même nombre.",
+   "Ce nombre est le coefficient de proportionnalité.",
+   "La quatrième proportionnelle permet de trouver une valeur manquante."
+  ],
+  "cartes": [
+   [
+    "3 kg coûtent 6 €. Prix de 5 kg ?",
+    "10 €"
+   ],
+   [
+    "Coefficient entre 4 et 12",
+    "3"
+   ],
+   [
+    "La taille d'une personne est-elle proportionnelle à son âge ?",
+    "Non"
+   ]
+  ],
+  "qcm": [
+   [
+    "4 cahiers coûtent 10 €. 10 cahiers coûtent :",
+    [
+     "16 €",
+     "40 €",
+     "25 €"
+    ],
+    2
+   ],
+   [
+    "Sur un plan au 1/100, 3 cm représentent :",
+    [
+     "30 m",
+     "3 m",
+     "30 cm"
+    ],
+    1
+   ],
+   [
+    "À 60 km/h constants, en 30 min on parcourt :",
+    [
+     "30 km",
+     "60 km",
+     "20 km"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un prix au kilo fixe donne une situation de proportionnalité.",
+    true
+   ],
+   [
+    "Le côté d'un carré et son aire sont proportionnels.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-14": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "💯",
+  "titre": "Proportions et pourcentages",
+  "video": "",
+  "cours": [
+   "Une proportion compare une partie au tout : 6 élèves sur 24 représentent 1/4.",
+   "Un pourcentage est une proportion sur 100.",
+   "Calculer t % d'une quantité, c'est la multiplier par t/100."
+  ],
+  "cartes": [
+   [
+    "20 % de 150",
+    "30"
+   ],
+   [
+    "1/4 en pourcentage",
+    "25 %"
+   ],
+   [
+    "12 élèves sur 30 en pourcentage",
+    "40 %"
+   ]
+  ],
+  "qcm": [
+   [
+    "15 % de 200 = ?",
+    [
+     "30",
+     "15",
+     "35"
+    ],
+    0
+   ],
+   [
+    "Un article à 80 € est soldé de 25 %. Il coûte :",
+    [
+     "55 €",
+     "75 €",
+     "60 €"
+    ],
+    2
+   ],
+   [
+    "3/5 correspond à :",
+    [
+     "35 %",
+     "60 %",
+     "53 %"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "75 % correspond à 3/4.",
+    true
+   ],
+   [
+    "10 % de 45 vaut 45.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-15": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "📈",
+  "titre": "Grandeurs et début des fonctions",
+  "video": "",
+  "cours": [
+   "Une grandeur peut dépendre d'une autre : on dit qu'elle s'exprime « en fonction de » celle-ci.",
+   "On peut décrire cette dépendance par une formule, un tableau de valeurs ou un graphique.",
+   "Sur un graphique, on lit une grandeur en abscisse et l'autre en ordonnée."
+  ],
+  "cartes": [
+   [
+    "Axe horizontal d'un repère",
+    "Axe des abscisses"
+   ],
+   [
+    "Périmètre d'un carré en fonction de son côté c",
+    "P = 4c"
+   ],
+   [
+    "Si y = 2x + 1, valeur de y pour x = 4",
+    "9"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un taxi coûte 3 € plus 2 € par km. Pour 5 km :",
+    [
+     "10 €",
+     "13 €",
+     "25 €"
+    ],
+    1
+   ],
+   [
+    "La proportionnalité se traduit sur un graphique par des points :",
+    [
+     "alignés avec l'origine",
+     "sur une courbe",
+     "alignés sur une droite ne passant pas par l'origine"
+    ],
+    0
+   ],
+   [
+    "Aire d'un carré de côté c :",
+    [
+     "4c",
+     "2c",
+     "c²"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un tableau de valeurs peut servir à tracer un graphique.",
+    true
+   ],
+   [
+    "Toute dépendance entre deux grandeurs est proportionnelle.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-16": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "📊",
+  "titre": "Statistiques",
+  "video": "",
+  "cours": [
+   "L'effectif est le nombre de fois où une valeur apparaît.",
+   "La fréquence est l'effectif divisé par l'effectif total.",
+   "La moyenne est la somme des valeurs divisée par leur nombre.",
+   "On représente des données par un tableau, un diagramme en bâtons ou circulaire."
+  ],
+  "cartes": [
+   [
+    "Moyenne de 8, 12 et 13",
+    "11"
+   ],
+   [
+    "Fréquence de 5 sur un total de 20",
+    "0,25 soit 25 %"
+   ],
+   [
+    "Somme de toutes les fréquences",
+    "1 (ou 100 %)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Moyenne de 10, 14, 6 et 18 :",
+    [
+     "10",
+     "14",
+     "12"
+    ],
+    2
+   ],
+   [
+    "Dans un diagramme circulaire, 50 % correspond à un angle de :",
+    [
+     "50°",
+     "180°",
+     "90°"
+    ],
+    1
+   ],
+   [
+    "Sur 25 élèves, 10 viennent à vélo. La fréquence est :",
+    [
+     "40 %",
+     "10 %",
+     "25 %"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La moyenne est toujours comprise entre la plus petite et la plus grande valeur.",
+    true
+   ],
+   [
+    "Une fréquence peut dépasser 100 %.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-17": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🎲",
+  "titre": "Probabilités",
+  "video": "",
+  "cours": [
+   "Une expérience aléatoire a plusieurs issues possibles qu'on ne peut pas prévoir.",
+   "Une probabilité est un nombre compris entre 0 et 1.",
+   "Si les issues sont équiprobables, la probabilité est le nombre de cas favorables divisé par le nombre de cas possibles."
+  ],
+  "cartes": [
+   [
+    "Probabilité d'obtenir pile",
+    "1/2"
+   ],
+   [
+    "Probabilité d'obtenir 6 avec un dé équilibré",
+    "1/6"
+   ],
+   [
+    "Probabilité d'un événement impossible",
+    "0"
+   ]
+  ],
+  "qcm": [
+   [
+    "Avec un dé à 6 faces, probabilité d'un nombre pair :",
+    [
+     "1/2",
+     "1/3",
+     "1/6"
+    ],
+    0
+   ],
+   [
+    "Une urne a 3 boules rouges et 7 bleues. Probabilité de tirer une rouge :",
+    [
+     "3/7",
+     "7/10",
+     "3/10"
+    ],
+    2
+   ],
+   [
+    "La probabilité d'un événement certain est :",
+    [
+     "100",
+     "1",
+     "0"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Une probabilité ne peut pas valoir 1,5.",
+    true
+   ],
+   [
+    "Après trois « pile », la probabilité d'obtenir face devient plus grande.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-18": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🗺️",
+  "titre": "Repérage dans le plan",
+  "video": "",
+  "cours": [
+   "Un repère orthogonal est formé de deux axes perpendiculaires qui se coupent à l'origine.",
+   "Un point est repéré par son abscisse puis son ordonnée : M(x ; y).",
+   "L'abscisse se lit sur l'axe horizontal, l'ordonnée sur l'axe vertical."
+  ],
+  "cartes": [
+   [
+    "Coordonnées de l'origine",
+    "(0 ; 0)"
+   ],
+   [
+    "Abscisse du point A(−2 ; 5)",
+    "−2"
+   ],
+   [
+    "Ordonnée du point B(3 ; −4)",
+    "−4"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le point (0 ; 3) est situé :",
+    [
+     "sur l'axe des abscisses",
+     "sur l'axe des ordonnées",
+     "à l'origine"
+    ],
+    1
+   ],
+   [
+    "Le symétrique de A(2 ; 5) par rapport à l'origine :",
+    [
+     "(−2 ; −5)",
+     "(−2 ; 5)",
+     "(5 ; 2)"
+    ],
+    0
+   ],
+   [
+    "Pour placer (4 ; −1), depuis l'origine on va :",
+    [
+     "1 vers la gauche puis 4 vers le haut",
+     "4 vers la gauche puis 1 vers le haut",
+     "4 vers la droite puis 1 vers le bas"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "On écrit toujours l'abscisse en premier.",
+    true
+   ],
+   [
+    "Les points (1 ; 2) et (2 ; 1) sont confondus.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-19": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🔄",
+  "titre": "Symétrie centrale",
+  "video": "",
+  "cours": [
+   "La symétrie de centre O correspond à un demi-tour autour de O.",
+   "Le symétrique A' de A est tel que O est le milieu du segment [AA'].",
+   "Elle conserve les longueurs, les angles, les aires et l'alignement."
+  ],
+  "cartes": [
+   [
+    "Symétrique du centre O",
+    "O lui-même"
+   ],
+   [
+    "Image d'une droite par symétrie centrale",
+    "Une droite parallèle"
+   ],
+   [
+    "Rotation équivalente",
+    "Un demi-tour (180°)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si A' est le symétrique de A par rapport à O, alors :",
+    [
+     "A est le milieu de [OA']",
+     "OA' = 2 × OA",
+     "O est le milieu de [AA']"
+    ],
+    2
+   ],
+   [
+    "Le symétrique d'un segment de 5 cm mesure :",
+    [
+     "10 cm",
+     "5 cm",
+     "2,5 cm"
+    ],
+    1
+   ],
+   [
+    "Quelle lettre majuscule a un centre de symétrie ?",
+    [
+     "S",
+     "A",
+     "T"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un parallélogramme a un centre de symétrie.",
+    true
+   ],
+   [
+    "Un triangle équilatéral a un centre de symétrie.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-20": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "📐",
+  "titre": "Angles et parallélisme",
+  "video": "",
+  "cours": [
+   "Deux angles opposés par le sommet sont égaux.",
+   "Si deux droites parallèles sont coupées par une sécante, les angles alternes-internes sont égaux, ainsi que les angles correspondants.",
+   "Réciproquement, des angles alternes-internes égaux prouvent que les droites sont parallèles."
+  ],
+  "cartes": [
+   [
+    "Deux angles supplémentaires ont pour somme",
+    "180°"
+   ],
+   [
+    "Deux angles complémentaires ont pour somme",
+    "90°"
+   ],
+   [
+    "Angle opposé par le sommet à un angle de 40°",
+    "40°"
+   ]
+  ],
+  "qcm": [
+   [
+    "Droites parallèles : un angle alterne-interne mesure 65°. L'autre mesure :",
+    [
+     "65°",
+     "115°",
+     "25°"
+    ],
+    0
+   ],
+   [
+    "Le supplémentaire d'un angle de 110° mesure :",
+    [
+     "80°",
+     "250°",
+     "70°"
+    ],
+    2
+   ],
+   [
+    "Pour prouver que deux droites sont parallèles, on peut utiliser :",
+    [
+     "une mesure à la règle",
+     "des angles correspondants égaux",
+     "des angles opposés par le sommet"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un angle plat mesure 180°.",
+    true
+   ],
+   [
+    "Des angles alternes-internes sont toujours égaux, même si les droites ne sont pas parallèles.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-21": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🔺",
+  "titre": "Les triangles",
+  "video": "",
+  "cours": [
+   "La somme des angles d'un triangle vaut 180°.",
+   "Dans un triangle, chaque côté est plus court que la somme des deux autres : c'est l'inégalité triangulaire.",
+   "Un triangle équilatéral a trois angles de 60°.",
+   "Un triangle isocèle a deux angles à la base égaux."
+  ],
+  "cartes": [
+   [
+    "Angles d'un triangle équilatéral",
+    "60° chacun"
+   ],
+   [
+    "Angles 50° et 70° : le troisième ?",
+    "60°"
+   ],
+   [
+    "Triangle rectangle isocèle : les angles aigus",
+    "45° et 45°"
+   ]
+  ],
+  "qcm": [
+   [
+    "Peut-on construire un triangle de côtés 2 cm, 3 cm et 7 cm ?",
+    [
+     "Oui",
+     "Non, car 7 > 2 + 3",
+     "Oui, s'il est rectangle"
+    ],
+    1
+   ],
+   [
+    "Un triangle a des angles de 90° et 35°. Le troisième mesure :",
+    [
+     "55°",
+     "65°",
+     "35°"
+    ],
+    0
+   ],
+   [
+    "Triangle isocèle avec un angle au sommet de 40°. Chaque angle à la base mesure :",
+    [
+     "40°",
+     "140°",
+     "70°"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un triangle ne peut pas avoir deux angles droits.",
+    true
+   ],
+   [
+    "La somme des angles d'un grand triangle dépasse 180°.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-22": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "⛰️",
+  "titre": "Hauteurs, médianes et aire du triangle",
+  "video": "",
+  "cours": [
+   "Une hauteur passe par un sommet et est perpendiculaire au côté opposé.",
+   "Une médiane passe par un sommet et par le milieu du côté opposé.",
+   "L'aire d'un triangle vaut (base × hauteur) ÷ 2."
+  ],
+  "cartes": [
+   [
+    "Aire : base 8 cm, hauteur 5 cm",
+    "20 cm²"
+   ],
+   [
+    "Droite passant par un sommet et le milieu opposé",
+    "Une médiane"
+   ],
+   [
+    "Une médiane partage le triangle en",
+    "deux triangles de même aire"
+   ]
+  ],
+  "qcm": [
+   [
+    "Aire d'un triangle de base 6 cm et de hauteur 7 cm :",
+    [
+     "42 cm²",
+     "13 cm²",
+     "21 cm²"
+    ],
+    2
+   ],
+   [
+    "La hauteur issue de A est :",
+    [
+     "parallèle à (BC)",
+     "perpendiculaire à (BC)",
+     "toujours au milieu de [BC]"
+    ],
+    1
+   ],
+   [
+    "Un triangle rectangle a des côtés de l'angle droit de 3 cm et 4 cm. Son aire :",
+    [
+     "6 cm²",
+     "12 cm²",
+     "7 cm²"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un triangle a trois hauteurs.",
+    true
+   ],
+   [
+    "Une hauteur est toujours à l'intérieur du triangle.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-23": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "▱",
+  "titre": "Parallélogrammes",
+  "video": "",
+  "cours": [
+   "Un parallélogramme a ses côtés opposés parallèles et de même longueur.",
+   "Ses diagonales se coupent en leur milieu et ses angles opposés sont égaux.",
+   "Le rectangle, le losange et le carré sont des parallélogrammes particuliers."
+  ],
+  "cartes": [
+   [
+    "Diagonales d'un losange",
+    "Perpendiculaires, se coupent en leur milieu"
+   ],
+   [
+    "Diagonales d'un rectangle",
+    "Même longueur, même milieu"
+   ],
+   [
+    "Aire d'un parallélogramme",
+    "Base × hauteur"
+   ]
+  ],
+  "qcm": [
+   [
+    "ABCD est un parallélogramme et l'angle A mesure 70°. L'angle B mesure :",
+    [
+     "110°",
+     "70°",
+     "20°"
+    ],
+    0
+   ],
+   [
+    "Un parallélogramme aux diagonales de même longueur est un :",
+    [
+     "losange",
+     "trapèze quelconque",
+     "rectangle"
+    ],
+    2
+   ],
+   [
+    "Un parallélogramme à deux côtés consécutifs égaux est un :",
+    [
+     "rectangle",
+     "losange",
+     "triangle"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un carré est à la fois un rectangle et un losange.",
+    true
+   ],
+   [
+    "Les diagonales d'un parallélogramme ont toujours la même longueur.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-24": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "⭕",
+  "titre": "Aire du disque et périmètres",
+  "video": "",
+  "cours": [
+   "Le périmètre d'un cercle vaut 2 × π × r.",
+   "L'aire d'un disque vaut π × r².",
+   "π est environ égal à 3,14."
+  ],
+  "cartes": [
+   [
+    "Périmètre d'un cercle de rayon r",
+    "2πr"
+   ],
+   [
+    "Aire d'un disque de rayon r",
+    "πr²"
+   ],
+   [
+    "Aire d'un disque de rayon 3 cm",
+    "9π cm², environ 28,3 cm²"
+   ]
+  ],
+  "qcm": [
+   [
+    "Aire d'un disque de rayon 10 cm (π ≈ 3,14) :",
+    [
+     "62,8 cm²",
+     "314 cm²",
+     "31,4 cm²"
+    ],
+    1
+   ],
+   [
+    "Périmètre d'un cercle de diamètre 5 cm :",
+    [
+     "5π cm",
+     "10π cm",
+     "25π cm"
+    ],
+    0
+   ],
+   [
+    "1 m² est égal à :",
+    [
+     "100 cm²",
+     "1 000 cm²",
+     "10 000 cm²"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le diamètre est le double du rayon.",
+    true
+   ],
+   [
+    "π est exactement égal à 3,14.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-25": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🧊",
+  "titre": "Volumes",
+  "video": "",
+  "cours": [
+   "Le volume d'un cube d'arête c est c³ ; celui d'un pavé droit est longueur × largeur × hauteur.",
+   "Le volume d'un prisme droit ou d'un cylindre est l'aire de la base × la hauteur.",
+   "1 dm³ correspond à 1 litre."
+  ],
+  "cartes": [
+   [
+    "Volume d'un cube d'arête 3 cm",
+    "27 cm³"
+   ],
+   [
+    "1 L en dm³",
+    "1 dm³"
+   ],
+   [
+    "Volume d'un cylindre",
+    "π × r² × h"
+   ]
+  ],
+  "qcm": [
+   [
+    "Volume d'un pavé 2 m × 3 m × 5 m :",
+    [
+     "10 m³",
+     "31 m³",
+     "30 m³"
+    ],
+    2
+   ],
+   [
+    "1 m³ contient :",
+    [
+     "100 L",
+     "1 000 L",
+     "10 L"
+    ],
+    1
+   ],
+   [
+    "Un prisme a une base d'aire 12 cm² et une hauteur de 5 cm. Son volume :",
+    [
+     "60 cm³",
+     "17 cm³",
+     "30 cm³"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "1 cm³ correspond à 1 mL.",
+    true
+   ],
+   [
+    "Si on double l'arête d'un cube, son volume double.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-26": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "📦",
+  "titre": "Solides : perspective et patrons",
+  "video": "",
+  "cours": [
+   "En perspective cavalière, les arêtes cachées sont dessinées en pointillés.",
+   "Les arêtes parallèles dans la réalité restent parallèles sur le dessin.",
+   "Un patron est une figure plane qui, pliée, forme le solide."
+  ],
+  "cartes": [
+   [
+    "Nombre de faces d'un pavé droit",
+    "6"
+   ],
+   [
+    "Nombre d'arêtes d'un cube",
+    "12"
+   ],
+   [
+    "Nombre de sommets d'un cube",
+    "8"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le patron d'un cylindre comporte :",
+    [
+     "deux disques et un rectangle",
+     "deux disques et un triangle",
+     "un disque et un carré"
+    ],
+    0
+   ],
+   [
+    "Les bases d'un prisme droit à base triangulaire sont :",
+    [
+     "deux rectangles",
+     "deux disques",
+     "deux triangles identiques"
+    ],
+    2
+   ],
+   [
+    "En perspective cavalière, une arête cachée est :",
+    [
+     "effacée",
+     "en pointillés",
+     "en trait épais"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un cube a plusieurs patrons différents.",
+    true
+   ],
+   [
+    "En perspective cavalière, toutes les faces gardent leur vraie forme.",
+    false
+   ]
+  ]
+ },
+ "5e-maths-27": {
+  "niveau": "5e",
+  "nom": "Maths",
+  "icone": "🤖",
+  "titre": "Pensée informatique",
+  "video": "",
+  "cours": [
+   "Un programme est une suite d'instructions exécutées dans l'ordre.",
+   "Une boucle « répéter » exécute plusieurs fois les mêmes instructions.",
+   "Une variable est une case mémoire qui porte un nom et contient une valeur."
+  ],
+  "cartes": [
+   [
+    "Instruction pour refaire 4 fois les mêmes actions",
+    "Répéter 4 fois"
+   ],
+   [
+    "Angle de rotation pour tracer un carré",
+    "90°"
+   ],
+   [
+    "x vaut 3, puis « ajouter 2 à x » : x vaut",
+    "5"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour tracer un triangle équilatéral, le lutin tourne à chaque sommet de :",
+    [
+     "60°",
+     "120°",
+     "90°"
+    ],
+    1
+   ],
+   [
+    "n vaut 0. On répète 5 fois « ajouter 3 à n ». n vaut :",
+    [
+     "15",
+     "8",
+     "3"
+    ],
+    0
+   ],
+   [
+    "Scratch est un langage de programmation :",
+    [
+     "uniquement textuel",
+     "réservé aux calculatrices",
+     "par blocs"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'ordre des instructions peut changer le résultat.",
+    true
+   ],
+   [
+    "Une variable ne peut jamais changer de valeur.",
+    false
+   ]
+  ]
+ }
+}

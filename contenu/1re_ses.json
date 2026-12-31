@@ -1,0 +1,794 @@
+{
+ "1re-ses-1": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "🛒",
+  "titre": "Le marché concurrentiel",
+  "video": "",
+  "cours": [
+   "Sur un marché, l'offre et la demande se rencontrent et déterminent un prix.",
+   "En concurrence parfaite, les agents sont preneurs de prix : atomicité, homogénéité, libre entrée, transparence et mobilité.",
+   "La demande diminue généralement quand le prix augmente, et l'offre augmente avec le prix.",
+   "L'équilibre maximise le surplus total des consommateurs et des producteurs."
+  ],
+  "cartes": [
+   [
+    "Que signifie « preneur de prix » ?",
+    "L'agent ne peut pas influencer seul le prix"
+   ],
+   [
+    "Qu'est-ce que le surplus du consommateur ?",
+    "La différence entre le prix qu'il était prêt à payer et le prix payé"
+   ],
+   [
+    "Effet d'une taxe sur les quantités échangées ?",
+    "Elles diminuent généralement"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si la demande augmente, à offre inchangée, le prix d'équilibre",
+    [
+     "augmente",
+     "baisse",
+     "reste fixe"
+    ],
+    0
+   ],
+   [
+    "L'atomicité signifie",
+    [
+     "un seul vendeur",
+     "de nombreux offreurs et demandeurs",
+     "des produits différents"
+    ],
+    1
+   ],
+   [
+    "Un producteur preneur de prix maximise son profit quand",
+    [
+     "le coût marginal est nul",
+     "le coût marginal égale le prix",
+     "le prix égale zéro"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La concurrence parfaite est un modèle théorique.",
+    true
+   ],
+   [
+    "Une hausse de l'offre, à demande inchangée, fait monter le prix.",
+    false
+   ]
+  ]
+ },
+ "1re-ses-2": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "🏢",
+  "titre": "La concurrence imparfaite",
+  "video": "",
+  "cours": [
+   "Une entreprise a un pouvoir de marché quand elle peut fixer un prix supérieur au coût marginal.",
+   "En monopole un seul offreur sert le marché ; en oligopole, quelques-uns.",
+   "Les oligopoles peuvent se livrer concurrence ou s'entendre, ce qui est illégal dans le cas des cartels.",
+   "La politique de concurrence sanctionne les ententes et les abus de position dominante et contrôle les fusions."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un monopole naturel ?",
+    "Une situation où une seule entreprise produit à moindre coût"
+   ],
+   [
+    "Qu'est-ce qu'un cartel ?",
+    "Une entente entre entreprises pour limiter la concurrence"
+   ],
+   [
+    "Institution française de la concurrence ?",
+    "L'Autorité de la concurrence"
+   ]
+  ],
+  "qcm": [
+   [
+    "Par rapport à la concurrence, le monopole tend à fixer",
+    [
+     "un prix plus bas",
+     "les mêmes valeurs",
+     "un prix plus élevé et une quantité plus faible"
+    ],
+    2
+   ],
+   [
+    "L'innovation peut créer",
+    [
+     "une disparition du marché",
+     "un monopole temporaire",
+     "une concurrence parfaite"
+    ],
+    1
+   ],
+   [
+    "Un oligopole comprend",
+    [
+     "une infinité d'offreurs",
+     "aucun offreur",
+     "peu d'offreurs"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les brevets confèrent un monopole temporaire.",
+    true
+   ],
+   [
+    "Les ententes sur les prix sont encouragées par le droit européen.",
+    false
+   ]
+  ]
+ },
+ "1re-ses-3": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "🏭",
+  "titre": "Les défaillances du marché",
+  "video": "",
+  "cours": [
+   "Le marché échoue parfois à allouer efficacement les ressources.",
+   "Les externalités sont des effets sur des tiers sans compensation monétaire, positifs ou négatifs.",
+   "Les biens collectifs sont non rivaux et non excluables, et les biens communs sont rivaux mais non excluables.",
+   "L'asymétrie d'information peut provoquer sélection adverse et aléa moral."
+  ],
+  "cartes": [
+   [
+    "Exemple d'externalité négative ?",
+    "La pollution"
+   ],
+   [
+    "Deux propriétés d'un bien collectif ?",
+    "Non-rivalité et non-exclusion"
+   ],
+   [
+    "Qu'est-ce que le passager clandestin ?",
+    "Celui qui profite d'un bien sans le financer"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une ressource halieutique est plutôt",
+    [
+     "un bien commun",
+     "un bien collectif pur",
+     "un bien privé"
+    ],
+    0
+   ],
+   [
+    "L'aléa moral est",
+    [
+     "un choix du hasard",
+     "une taxe",
+     "un changement de comportement après le contrat"
+    ],
+    2
+   ],
+   [
+    "Pour corriger une externalité négative, l'État peut",
+    [
+     "taxer l'activité",
+     "subventionner la pollution",
+     "interdire toute information"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La vaccination produit une externalité positive.",
+    true
+   ],
+   [
+    "L'éclairage public est un bien rival.",
+    false
+   ]
+  ]
+ },
+ "1re-ses-4": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "💶",
+  "titre": "La monnaie et la création monétaire",
+  "video": "",
+  "cours": [
+   "La monnaie est intermédiaire des échanges, unité de compte et réserve de valeur.",
+   "Les banques commerciales créent de la monnaie lorsqu'elles accordent des crédits.",
+   "Cette monnaie disparaît au remboursement du crédit.",
+   "La banque centrale, la BCE en zone euro, influence la création monétaire par son taux directeur et vise la stabilité des prix."
+  ],
+  "cartes": [
+   [
+    "Trois fonctions de la monnaie ?",
+    "Échange, unité de compte, réserve de valeur"
+   ],
+   [
+    "Qui crée la monnaie scripturale lors d'un crédit ?",
+    "Les banques commerciales"
+   ],
+   [
+    "Objectif d'inflation de la BCE ?",
+    "2 % à moyen terme"
+   ]
+  ],
+  "qcm": [
+   [
+    "Relever le taux directeur tend à",
+    [
+     "stimuler le crédit",
+     "freiner le crédit",
+     "supprimer l'inflation instantanément"
+    ],
+    1
+   ],
+   [
+    "La forme dominante de la monnaie est",
+    [
+     "métallique",
+     "les billets",
+     "scripturale"
+    ],
+    2
+   ],
+   [
+    "Le remboursement d'un crédit",
+    [
+     "crée de la monnaie",
+     "détruit de la monnaie",
+     "n'a aucun effet"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les banques ne peuvent prêter que l'argent des billets déposés.",
+    false
+   ],
+   [
+    "La BCE est indépendante des gouvernements.",
+    true
+   ]
+  ]
+ },
+ "1re-ses-5": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "🏦",
+  "titre": "Le financement de l'économie",
+  "video": "",
+  "cours": [
+   "Les agents à capacité de financement prêtent à ceux qui ont un besoin de financement.",
+   "Le financement externe peut être indirect, par les banques, ou direct, sur les marchés financiers.",
+   "Les entreprises peuvent aussi s'autofinancer avec leur épargne.",
+   "Le taux d'intérêt est le prix de l'argent prêté, et le solde budgétaire négatif de l'État creuse la dette."
+  ],
+  "cartes": [
+   [
+    "Différence entre action et obligation ?",
+    "L'action est un titre de propriété, l'obligation un titre de dette"
+   ],
+   [
+    "Financement par ses propres ressources ?",
+    "L'autofinancement"
+   ],
+   [
+    "Déficit public : définition ?",
+    "Des dépenses supérieures aux recettes sur l'année"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le financement intermédié passe par",
+    [
+     "la bourse directement",
+     "les banques",
+     "le troc"
+    ],
+    1
+   ],
+   [
+    "Un actionnaire perçoit éventuellement",
+    [
+     "des salaires",
+     "des impôts",
+     "des dividendes"
+    ],
+    2
+   ],
+   [
+    "Le taux d'intérêt réel est approximativement",
+    [
+     "le taux nominal plus l'inflation",
+     "l'inflation seule",
+     "le taux nominal moins l'inflation"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une obligation est un titre de créance.",
+    true
+   ],
+   [
+    "La dette publique est le déficit d'une seule année.",
+    false
+   ]
+  ]
+ },
+ "1re-ses-6": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "👶",
+  "titre": "La socialisation",
+  "video": "",
+  "cours": [
+   "La socialisation est le processus par lequel l'individu intériorise normes et valeurs.",
+   "La socialisation primaire, dans l'enfance, passe surtout par la famille, l'école et les pairs.",
+   "La socialisation secondaire se poursuit à l'âge adulte, au travail ou en couple.",
+   "Elle est différenciée selon le genre et le milieu social."
+  ],
+  "cartes": [
+   [
+    "Deux mécanismes de la socialisation ?",
+    "L'inculcation et l'imprégnation (imitation, interactions)"
+   ],
+   [
+    "Instances de socialisation primaire ?",
+    "Famille, école, pairs, médias"
+   ],
+   [
+    "Qu'est-ce que la socialisation anticipatrice ?",
+    "Adopter les normes d'un groupe que l'on souhaite rejoindre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Offrir des jouets différents aux filles et aux garçons illustre",
+    [
+     "un hasard biologique",
+     "un marché parfait",
+     "une socialisation genrée"
+    ],
+    2
+   ],
+   [
+    "La socialisation secondaire intervient",
+    [
+     "à l'âge adulte",
+     "avant la naissance",
+     "uniquement à la crèche"
+    ],
+    0
+   ],
+   [
+    "Les trajectoires improbables montrent que",
+    [
+     "la famille n'a aucun rôle",
+     "la socialisation n'est pas un destin",
+     "l'école est inutile"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La socialisation se poursuit toute la vie.",
+    true
+   ],
+   [
+    "Elle est identique dans tous les milieux sociaux.",
+    false
+   ]
+  ]
+ },
+ "1re-ses-7": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "🤝",
+  "titre": "Le lien social",
+  "video": "",
+  "cours": [
+   "Les liens sociaux se tissent dans la famille, le travail, les associations ou les réseaux.",
+   "Durkheim distingue la solidarité mécanique, fondée sur la ressemblance, et la solidarité organique, fondée sur la complémentarité.",
+   "Les PCS, l'âge et le diplôme influencent la sociabilité.",
+   "La précarité, l'isolement ou la ségrégation peuvent affaiblir le lien social."
+  ],
+  "cartes": [
+   [
+    "Sociologue de la solidarité organique ?",
+    "Émile Durkheim"
+   ],
+   [
+    "Qu'est-ce que la sociabilité ?",
+    "L'ensemble des relations qu'un individu entretient"
+   ],
+   [
+    "La solidarité mécanique repose sur ?",
+    "La similitude des individus"
+   ]
+  ],
+  "qcm": [
+   [
+    "La solidarité organique repose sur",
+    [
+     "la stricte ressemblance",
+     "la division du travail",
+     "l'absence de règles"
+    ],
+    1
+   ],
+   [
+    "Un facteur de fragilisation du lien social est",
+    [
+     "l'adhésion à une association",
+     "les repas de famille",
+     "le chômage durable"
+    ],
+    2
+   ],
+   [
+    "Le réseau social au sens sociologique désigne",
+    [
+     "un ensemble de relations entre individus",
+     "uniquement un site internet",
+     "un réseau électrique"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La sociabilité varie avec l'âge.",
+    true
+   ],
+   [
+    "Selon Durkheim, la société moderne n'a plus aucune solidarité.",
+    false
+   ]
+  ]
+ },
+ "1re-ses-8": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "🚫",
+  "titre": "La déviance",
+  "video": "",
+  "cours": [
+   "La déviance est la transgression d'une norme suscitant une réaction sociale.",
+   "La délinquance est la partie de la déviance qui enfreint la loi pénale.",
+   "Le contrôle social, formel ou informel, incite au respect des normes.",
+   "Becker montre que l'étiquetage contribue à construire la déviance, et les chiffres de la délinquance dépendent des méthodes de mesure."
+  ],
+  "cartes": [
+   [
+    "Différence entre déviance et délinquance ?",
+    "La délinquance viole la loi pénale"
+   ],
+   [
+    "Auteur d'Outsiders ?",
+    "Howard Becker"
+   ],
+   [
+    "Exemple de contrôle social formel ?",
+    "La police et la justice"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un regard réprobateur est",
+    [
+     "un contrôle social informel",
+     "une sanction pénale",
+     "une loi"
+    ],
+    0
+   ],
+   [
+    "Le chiffre noir désigne",
+    [
+     "les amendes payées",
+     "les infractions non enregistrées",
+     "le budget de la police"
+    ],
+    1
+   ],
+   [
+    "La déviance est relative car",
+    [
+     "les normes varient selon les époques et les sociétés",
+     "elle est biologique",
+     "la loi est universelle"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Toute déviance est un délit.",
+    false
+   ],
+   [
+    "Les enquêtes de victimation complètent les statistiques policières.",
+    true
+   ]
+  ]
+ },
+ "1re-ses-9": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "🗳️",
+  "titre": "L'opinion publique",
+  "video": "",
+  "cours": [
+   "L'opinion publique est liée à l'essor de l'espace public et de la démocratie.",
+   "Les sondages la mesurent à partir d'un échantillon, souvent construit par quotas.",
+   "Leur fiabilité dépend de la formulation des questions, de l'échantillon et de la marge d'erreur.",
+   "Ils influencent la vie politique, entre démocratie d'opinion et débat."
+  ],
+  "cartes": [
+   [
+    "Méthode d'échantillonnage courante en France ?",
+    "La méthode des quotas"
+   ],
+   [
+    "Que peut biaiser la réponse à un sondage ?",
+    "La formulation de la question"
+   ],
+   [
+    "Qu'est-ce qu'une marge d'erreur ?",
+    "L'intervalle d'incertitude autour d'un résultat"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un échantillon par quotas reproduit",
+    [
+     "les opinions attendues",
+     "la structure de la population sur certains critères",
+     "uniquement les abonnés"
+    ],
+    1
+   ],
+   [
+    "Quand la taille de l'échantillon augmente, la marge d'erreur",
+    [
+     "augmente",
+     "diminue",
+     "disparaît totalement"
+    ],
+    1
+   ],
+   [
+    "Une question qui suggère la réponse introduit",
+    [
+     "de la précision",
+     "de la neutralité",
+     "un biais"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un sondage est une prédiction certaine du résultat d'une élection.",
+    false
+   ],
+   [
+    "L'opinion publique est en partie construite par les instruments qui la mesurent.",
+    true
+   ]
+  ]
+ },
+ "1re-ses-10": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "🙋",
+  "titre": "Voter : une affaire individuelle ou collective",
+  "video": "",
+  "cours": [
+   "La participation électorale varie selon l'âge, le diplôme et l'intégration sociale.",
+   "L'abstention et la non-inscription ou mal-inscription limitent la participation.",
+   "Le vote dépend de variables lourdes (classe, religion, patrimoine) mais aussi du contexte et des enjeux.",
+   "La volatilité électorale traduit des changements de choix d'un scrutin à l'autre."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'abstention ?",
+    "Ne pas voter alors qu'on est inscrit"
+   ],
+   [
+    "Qu'est-ce que la volatilité électorale ?",
+    "Le changement de vote ou de participation entre scrutins"
+   ],
+   [
+    "Qu'est-ce que la mal-inscription ?",
+    "Être inscrit ailleurs que sur son lieu de résidence"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'abstention intermittente consiste à",
+    [
+     "voter à certaines élections seulement",
+     "ne jamais voter",
+     "voter deux fois"
+    ],
+    0
+   ],
+   [
+    "En moyenne, la participation est plus forte chez",
+    [
+     "les plus diplômés et les mieux intégrés",
+     "les moins intégrés",
+     "les mineurs"
+    ],
+    0
+   ],
+   [
+    "Le modèle de l'électeur stratège insiste sur",
+    [
+     "la seule hérédité",
+     "le hasard pur",
+     "les enjeux et le contexte"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le vote est obligatoire pour l'élection présidentielle en France.",
+    false
+   ],
+   [
+    "L'intégration familiale favorise la participation.",
+    true
+   ]
+  ]
+ },
+ "1re-ses-11": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "☂️",
+  "titre": "Assurance et protection sociale",
+  "video": "",
+  "cours": [
+   "Le risque est un événement incertain dont les conséquences peuvent être dommageables.",
+   "L'assurance mutualise les risques entre un grand nombre d'assurés.",
+   "La Sécurité sociale, créée en 1945, repose sur la mutualisation et la solidarité.",
+   "La protection combine logiques d'assurance (cotisations) et d'assistance (sous conditions de ressources)."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que mutualiser ?",
+    "Répartir le coût des risques entre de nombreuses personnes"
+   ],
+   [
+    "Date de création de la Sécurité sociale ?",
+    "1945"
+   ],
+   [
+    "Problème lié à une prime identique pour des risques différents ?",
+    "La sélection adverse"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le RSA relève d'une logique",
+    [
+     "d'assistance",
+     "d'assurance pure",
+     "de marché concurrentiel"
+    ],
+    0
+   ],
+   [
+    "La pension de retraite par répartition est financée",
+    [
+     "par l'épargne personnelle seule",
+     "par les cotisations des actifs actuels",
+     "par les actions"
+    ],
+    1
+   ],
+   [
+    "La franchise sert notamment à",
+    [
+     "augmenter le risque",
+     "supprimer la prime",
+     "limiter l'aléa moral"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les ménages peuvent aussi s'assurer par l'épargne de précaution.",
+    true
+   ],
+   [
+    "La Sécurité sociale est réservée aux seuls salariés volontaires.",
+    false
+   ]
+  ]
+ },
+ "1re-ses-12": {
+  "niveau": "1re",
+  "nom": "SES",
+  "icone": "👔",
+  "titre": "L'entreprise et sa gouvernance",
+  "video": "",
+  "cours": [
+   "L'entreprise combine du travail et du capital pour produire des biens et services marchands.",
+   "La gouvernance désigne la répartition des pouvoirs entre actionnaires, dirigeants, salariés et autres parties prenantes.",
+   "La société anonyme sépare souvent la propriété (actionnaires) et la direction (managers).",
+   "Les relations de travail mêlent coopération, hiérarchie et conflit, avec des syndicats et le dialogue social."
+  ],
+  "cartes": [
+   [
+    "Que sont les parties prenantes ?",
+    "Les acteurs concernés par l'activité de l'entreprise"
+   ],
+   [
+    "Qui élit le conseil d'administration ?",
+    "L'assemblée générale des actionnaires"
+   ],
+   [
+    "Que signifie RSE ?",
+    "Responsabilité sociétale des entreprises"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le manager salarié est chargé de",
+    [
+     "diriger l'entreprise",
+     "détenir tout le capital",
+     "voter les lois"
+    ],
+    0
+   ],
+   [
+    "Un syndicat défend",
+    [
+     "les consommateurs seulement",
+     "les intérêts professionnels de ses membres",
+     "les actionnaires concurrents"
+    ],
+    1
+   ],
+   [
+    "Dans une SA, la responsabilité des actionnaires est",
+    [
+     "illimitée",
+     "nulle même sur l'apport",
+     "limitée à leur apport"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Des intérêts divergents peuvent exister entre actionnaires et dirigeants.",
+    true
+   ],
+   [
+    "Une entreprise n'a aucune hiérarchie interne.",
+    false
+   ]
+  ]
+ }
+}

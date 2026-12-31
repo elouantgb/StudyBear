@@ -1,0 +1,525 @@
+{
+ "5e-latin-1": {
+  "niveau": "5e",
+  "nom": "Latin",
+  "icone": "🔤",
+  "titre": "L'alphabet et le latin autour de nous",
+  "video": "",
+  "cours": [
+   "Le latin était la langue de Rome et de son empire.",
+   "En prononciation restituée, C se prononce toujours [k] et V se prononce [w].",
+   "Le français, l'italien, l'espagnol, le portugais et le roumain viennent du latin."
+  ],
+  "cartes": [
+   [
+    "Sens de « aqua »",
+    "eau"
+   ],
+   [
+    "Langues issues du latin",
+    "Les langues romanes"
+   ],
+   [
+    "Sens de « carpe diem »",
+    "Cueille le jour"
+   ]
+  ],
+  "qcm": [
+   [
+    "Comment se prononce « Cicero » en prononciation restituée ?",
+    [
+     "Kikéro",
+     "Sisséro",
+     "Chitchéro"
+    ],
+    0
+   ],
+   [
+    "« Aquarium » vient de :",
+    [
+     "aquila",
+     "arbor",
+     "aqua"
+    ],
+    2
+   ],
+   [
+    "Laquelle n'est pas une langue romane ?",
+    [
+     "Le roumain",
+     "L'allemand",
+     "Le portugais"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Beaucoup de mots français viennent du latin.",
+    true
+   ],
+   [
+    "Les Romains écrivaient avec l'alphabet grec.",
+    false
+   ]
+  ]
+ },
+ "5e-latin-2": {
+  "niveau": "5e",
+  "nom": "Latin",
+  "icone": "🐺",
+  "titre": "La fondation de Rome",
+  "video": "",
+  "cours": [
+   "Selon la légende, les jumeaux Romulus et Rémus sont nourris par une louve.",
+   "Romulus tue Rémus et fonde Rome, traditionnellement en 753 av. J.-C.",
+   "La légende rattache les jumeaux au Troyen Énée.",
+   "Rome est bâtie près du Tibre, sur des collines."
+  ],
+  "cartes": [
+   [
+    "Date légendaire de fondation de Rome",
+    "753 av. J.-C."
+   ],
+   [
+    "Fleuve de Rome",
+    "Le Tibre"
+   ],
+   [
+    "Héros troyen ancêtre des Romains",
+    "Énée"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a nourri Romulus et Rémus ?",
+    [
+     "Une ourse",
+     "Une louve",
+     "Une chèvre"
+    ],
+    1
+   ],
+   [
+    "Combien de collines célèbres compte Rome ?",
+    [
+     "7",
+     "5",
+     "12"
+    ],
+    0
+   ],
+   [
+    "Qui raconte le voyage d'Énée dans l'Énéide ?",
+    [
+     "Homère",
+     "Ésope",
+     "Virgile"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Romulus est le premier roi de Rome selon la légende.",
+    true
+   ],
+   [
+    "L'enlèvement des Sabines est un fait prouvé par des photos et des archives.",
+    false
+   ]
+  ]
+ },
+ "5e-latin-3": {
+  "niveau": "5e",
+  "nom": "Latin",
+  "icone": "👑",
+  "titre": "De la royauté à la République",
+  "video": "",
+  "cours": [
+   "La tradition compte sept rois à Rome.",
+   "Le dernier, Tarquin le Superbe, est chassé en 509 av. J.-C.",
+   "La République confie le pouvoir à des magistrats élus, dont deux consuls, et au Sénat."
+  ],
+  "cartes": [
+   [
+    "Début de la République romaine",
+    "509 av. J.-C."
+   ],
+   [
+    "Deux magistrats les plus puissants",
+    "Les consuls"
+   ],
+   [
+    "Signification de SPQR",
+    "Le Sénat et le peuple romain"
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien de rois selon la tradition ?",
+    [
+     "3",
+     "12",
+     "7"
+    ],
+    2
+   ],
+   [
+    "Les consuls sont élus pour :",
+    [
+     "dix ans",
+     "un an",
+     "à vie"
+    ],
+    1
+   ],
+   [
+    "Dernier roi de Rome :",
+    [
+     "Tarquin le Superbe",
+     "Numa",
+     "Auguste"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le Sénat joue un grand rôle sous la République.",
+    true
+   ],
+   [
+    "Jules César est le premier roi de Rome.",
+    false
+   ]
+  ]
+ },
+ "5e-latin-4": {
+  "niveau": "5e",
+  "nom": "Latin",
+  "icone": "⚡",
+  "titre": "Les dieux et les mythes",
+  "video": "",
+  "cours": [
+   "Les Romains honorent de nombreux dieux, souvent rapprochés des dieux grecs.",
+   "Jupiter est le roi des dieux, Junon son épouse.",
+   "Le culte est rendu dans les temples et à la maison, aux Lares et aux Pénates."
+  ],
+  "cartes": [
+   [
+    "Équivalent romain de Zeus",
+    "Jupiter"
+   ],
+   [
+    "Équivalent romain d'Aphrodite",
+    "Vénus"
+   ],
+   [
+    "Dieu de la guerre",
+    "Mars"
+   ]
+  ],
+  "qcm": [
+   [
+    "Neptune est le dieu :",
+    [
+     "de la mer",
+     "du feu",
+     "du vin"
+    ],
+    0
+   ],
+   [
+    "Minerve correspond à la déesse grecque :",
+    [
+     "Héra",
+     "Artémis",
+     "Athéna"
+    ],
+    2
+   ],
+   [
+    "Les Lares protègent :",
+    [
+     "les seuls navires",
+     "le foyer et la maison",
+     "les ennemis de Rome"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Plusieurs planètes portent des noms de dieux romains.",
+    true
+   ],
+   [
+    "Les Romains étaient monothéistes sous la République.",
+    false
+   ]
+  ]
+ },
+ "5e-latin-5": {
+  "niveau": "5e",
+  "nom": "Latin",
+  "icone": "🏠",
+  "titre": "La vie quotidienne à Rome",
+  "video": "",
+  "cours": [
+   "La riche maison romaine est la domus ; les plus modestes vivent souvent dans des insulae.",
+   "Le forum est le centre de la vie publique.",
+   "La société distingue les citoyens libres, les affranchis et les esclaves.",
+   "Le père de famille, pater familias, a une grande autorité."
+  ],
+  "cartes": [
+   [
+    "Immeuble romain",
+    "insula"
+   ],
+   [
+    "Place publique centrale",
+    "le forum"
+   ],
+   [
+    "Vêtement du citoyen",
+    "la toge"
+   ]
+  ],
+  "qcm": [
+   [
+    "La pièce d'entrée principale d'une domus est :",
+    [
+     "l'arène",
+     "l'atrium",
+     "le cirque"
+    ],
+    1
+   ],
+   [
+    "Un affranchi est :",
+    [
+     "un ancien esclave libéré",
+     "un sénateur",
+     "un soldat étranger"
+    ],
+    0
+   ],
+   [
+    "Les courses de chars ont lieu :",
+    [
+     "aux thermes",
+     "au forum",
+     "au cirque"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les thermes sont des bains publics.",
+    true
+   ],
+   [
+    "Les esclaves avaient les mêmes droits que les citoyens.",
+    false
+   ]
+  ]
+ },
+ "5e-latin-6": {
+  "niveau": "5e",
+  "nom": "Latin",
+  "icone": "📜",
+  "titre": "Les cas et la première déclinaison",
+  "video": "",
+  "cours": [
+   "En latin, la terminaison d'un mot indique sa fonction dans la phrase.",
+   "Il y a six cas : nominatif, vocatif, accusatif, génitif, datif, ablatif.",
+   "Le nominatif est le cas du sujet, l'accusatif celui du COD.",
+   "La 1re déclinaison a pour modèle rosa, rosae."
+  ],
+  "cartes": [
+   [
+    "Cas du sujet",
+    "Le nominatif"
+   ],
+   [
+    "Cas du complément du nom",
+    "Le génitif"
+   ],
+   [
+    "Accusatif singulier de « rosa »",
+    "rosam"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le COD se met à :",
+    [
+     "au nominatif",
+     "au datif",
+     "l'accusatif"
+    ],
+    2
+   ],
+   [
+    "Nominatif pluriel de « puella » :",
+    [
+     "puellam",
+     "puellae",
+     "puellarum"
+    ],
+    1
+   ],
+   [
+    "Combien de cas en latin ?",
+    [
+     "6",
+     "4",
+     "8"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le latin n'a pas d'articles.",
+    true
+   ],
+   [
+    "L'ordre des mots indique toujours la fonction en latin.",
+    false
+   ]
+  ]
+ },
+ "5e-latin-7": {
+  "niveau": "5e",
+  "nom": "Latin",
+  "icone": "📗",
+  "titre": "La deuxième déclinaison",
+  "video": "",
+  "cours": [
+   "La 2e déclinaison regroupe surtout des masculins en -us ou -er et des neutres en -um.",
+   "Dominus fait domini au génitif et dominum à l'accusatif.",
+   "Au neutre, nominatif et accusatif sont identiques."
+  ],
+  "cartes": [
+   [
+    "Accusatif singulier de « dominus »",
+    "dominum"
+   ],
+   [
+    "Sens de « dominus »",
+    "le maître"
+   ],
+   [
+    "Nominatif pluriel de « templum »",
+    "templa"
+   ]
+  ],
+  "qcm": [
+   [
+    "Génitif singulier de « servus » :",
+    [
+     "servi",
+     "servo",
+     "servum"
+    ],
+    0
+   ],
+   [
+    "« Templum » est :",
+    [
+     "masculin",
+     "féminin",
+     "neutre"
+    ],
+    2
+   ],
+   [
+    "« Dominus servum vocat » signifie :",
+    [
+     "L'esclave appelle le maître",
+     "Le maître appelle l'esclave",
+     "Le maître est esclave"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Au neutre pluriel, le nominatif finit par -a.",
+    true
+   ],
+   [
+    "« Puer » (enfant) suit la 1re déclinaison.",
+    false
+   ]
+  ]
+ },
+ "5e-latin-8": {
+  "niveau": "5e",
+  "nom": "Latin",
+  "icone": "🔧",
+  "titre": "Le verbe au présent",
+  "video": "",
+  "cours": [
+   "La terminaison indique la personne : -o, -s, -t, -mus, -tis, -nt.",
+   "Amare (aimer) donne amo, amas, amat, amamus, amatis, amant.",
+   "Le verbe être donne sum, es, est, sumus, estis, sunt."
+  ],
+  "cartes": [
+   [
+    "« Nous aimons »",
+    "amamus"
+   ],
+   [
+    "« Ils sont »",
+    "sunt"
+   ],
+   [
+    "« Je suis »",
+    "sum"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Amatis » signifie :",
+    [
+     "nous aimons",
+     "vous aimez",
+     "ils aiment"
+    ],
+    1
+   ],
+   [
+    "La terminaison -nt correspond à :",
+    [
+     "la 3e personne du pluriel",
+     "la 1re personne du singulier",
+     "la 2e personne du singulier"
+    ],
+    0
+   ],
+   [
+    "« Puella cantat » signifie :",
+    [
+     "Les filles chantent",
+     "La fille danse",
+     "La fille chante"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Le pronom sujet n'est pas obligatoire en latin.",
+    true
+   ],
+   [
+    "« Est » signifie « nous sommes ».",
+    false
+   ]
+  ]
+ }
+}

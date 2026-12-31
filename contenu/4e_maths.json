@@ -1,0 +1,1182 @@
+{
+ "4e-maths-1": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "➗",
+  "titre": "Nombres relatifs : les quatre opérations",
+  "video": "",
+  "cours": [
+   "Le produit ou le quotient de deux nombres de même signe est positif.",
+   "Le produit ou le quotient de deux nombres de signes contraires est négatif.",
+   "Un produit de plusieurs facteurs non nuls est positif si le nombre de facteurs négatifs est pair.",
+   "Les multiplications et les divisions sont prioritaires sur les additions et les soustractions."
+  ],
+  "cartes": [
+   [
+    "Signe de (−3) × (−8) ?",
+    "Positif : le résultat est 24"
+   ],
+   [
+    "(−35) ÷ 5 = ?",
+    "−7"
+   ],
+   [
+    "Inverse de l'opposé : quel est l'opposé de −9 ?",
+    "9"
+   ]
+  ],
+  "qcm": [
+   [
+    "(−4) × (−6) = ?",
+    [
+     "24",
+     "−24",
+     "−10"
+    ],
+    0
+   ],
+   [
+    "(−2) × 3 × (−5) = ?",
+    [
+     "−30",
+     "−4",
+     "30"
+    ],
+    2
+   ],
+   [
+    "−3 + 4 × (−2) = ?",
+    [
+     "−2",
+     "−11",
+     "11"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le carré d'un nombre négatif est positif.",
+    true
+   ],
+   [
+    "Un produit de trois facteurs négatifs est positif.",
+    false
+   ]
+  ]
+ },
+ "4e-maths-2": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "➕",
+  "titre": "Additionner et soustraire des fractions",
+  "video": "",
+  "cours": [
+   "Pour additionner ou soustraire des fractions, on les écrit avec le même dénominateur.",
+   "On additionne ou soustrait ensuite les numérateurs et on garde le dénominateur.",
+   "On simplifie le résultat quand c'est possible."
+  ],
+  "cartes": [
+   [
+    "1/3 + 1/4 = ?",
+    "7/12"
+   ],
+   [
+    "Dénominateur commun à 6 et 4 le plus petit ?",
+    "12"
+   ],
+   [
+    "Simplifier 10/15",
+    "2/3"
+   ]
+  ],
+  "qcm": [
+   [
+    "5/6 − 1/4 = ?",
+    [
+     "4/2",
+     "7/12",
+     "1/2"
+    ],
+    1
+   ],
+   [
+    "2/7 + 3/7 = ?",
+    [
+     "5/7",
+     "5/14",
+     "6/7"
+    ],
+    0
+   ],
+   [
+    "1 − 3/8 = ?",
+    [
+     "3/8",
+     "2/8",
+     "5/8"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "1/2 + 1/3 = 2/5",
+    false
+   ],
+   [
+    "3/5 + 2/5 = 1",
+    true
+   ]
+  ]
+ },
+ "4e-maths-3": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "✖️",
+  "titre": "Multiplier et diviser des fractions",
+  "video": "",
+  "cours": [
+   "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux.",
+   "L'inverse d'un nombre non nul x est 1/x : leur produit vaut 1.",
+   "Diviser par une fraction non nulle revient à multiplier par son inverse.",
+   "Simplifier avant de multiplier allège les calculs."
+  ],
+  "cartes": [
+   [
+    "Inverse de 3/7 ?",
+    "7/3"
+   ],
+   [
+    "2/3 × 9/4 = ?",
+    "3/2"
+   ],
+   [
+    "Inverse de −5 ?",
+    "−1/5"
+   ]
+  ],
+  "qcm": [
+   [
+    "(3/4) ÷ (3/8) = ?",
+    [
+     "9/32",
+     "1/2",
+     "2"
+    ],
+    2
+   ],
+   [
+    "(2/5) ÷ 4 = ?",
+    [
+     "8/5",
+     "1/10",
+     "2/20 de 4"
+    ],
+    1
+   ],
+   [
+    "Le produit d'un nombre non nul par son inverse vaut…",
+    [
+     "1",
+     "0",
+     "−1"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Zéro possède un inverse.",
+    false
+   ],
+   [
+    "Diviser par 1/2 revient à multiplier par 2.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-4": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🚀",
+  "titre": "Puissances et écriture scientifique",
+  "video": "",
+  "cours": [
+   "aⁿ est le produit de n facteurs égaux à a, avec n entier au moins égal à 2.",
+   "Pour a non nul, a⁰ = 1 et a⁻ⁿ = 1/aⁿ.",
+   "10ⁿ s'écrit 1 suivi de n zéros et 10⁻ⁿ a son chiffre 1 au n-ième rang après la virgule.",
+   "En écriture scientifique, un nombre positif s'écrit a × 10ⁿ avec 1 ≤ a < 10."
+  ],
+  "cartes": [
+   [
+    "2⁵ = ?",
+    "32"
+   ],
+   [
+    "10⁻³ en écriture décimale ?",
+    "0,001"
+   ],
+   [
+    "Écriture scientifique de 45 000 ?",
+    "4,5 × 10⁴"
+   ]
+  ],
+  "qcm": [
+   [
+    "5³ = ?",
+    [
+     "125",
+     "15",
+     "53"
+    ],
+    0
+   ],
+   [
+    "10⁴ × 10³ = ?",
+    [
+     "10¹²",
+     "100⁷",
+     "10⁷"
+    ],
+    2
+   ],
+   [
+    "Écriture scientifique de 0,0062 :",
+    [
+     "62 × 10⁻⁴",
+     "6,2 × 10⁻³",
+     "6,2 × 10³"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "3² = 6",
+    false
+   ],
+   [
+    "7⁰ = 1",
+    true
+   ]
+  ]
+ },
+ "4e-maths-5": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🔑",
+  "titre": "Nombres premiers et divisibilité",
+  "video": "",
+  "cours": [
+   "Un nombre premier a exactement deux diviseurs positifs : 1 et lui-même.",
+   "Tout entier supérieur à 1 se décompose en produit de facteurs premiers, de façon unique à l'ordre près.",
+   "Cette décomposition aide à simplifier les fractions."
+  ],
+  "cartes": [
+   [
+    "Les quatre premiers nombres premiers ?",
+    "2, 3, 5 et 7"
+   ],
+   [
+    "Décomposition de 60 ?",
+    "2² × 3 × 5"
+   ],
+   [
+    "1 est-il premier ?",
+    "Non, il n'a qu'un diviseur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un nombre premier ?",
+    [
+     "51",
+     "29",
+     "91"
+    ],
+    1
+   ],
+   [
+    "Décomposition de 84 :",
+    [
+     "2² × 3 × 7",
+     "2 × 42",
+     "4 × 3 × 7"
+    ],
+    0
+   ],
+   [
+    "Un nombre divisible par 9 a une somme de chiffres…",
+    [
+     "égale à 9 obligatoirement",
+     "paire",
+     "divisible par 9"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "91 est un nombre premier.",
+    false
+   ],
+   [
+    "2 est le seul nombre premier pair.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-6": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🔤",
+  "titre": "Calcul littéral : réduire et développer",
+  "video": "",
+  "cours": [
+   "Réduire une expression, c'est regrouper les termes de même nature.",
+   "La distributivité simple s'écrit k(a + b) = ka + kb.",
+   "La double distributivité s'écrit (a + b)(c + d) = ac + ad + bc + bd.",
+   "Un signe moins devant une parenthèse change le signe de chaque terme qu'elle contient."
+  ],
+  "cartes": [
+   [
+    "Développer 3(x + 4)",
+    "3x + 12"
+   ],
+   [
+    "Réduire 5x − 2x + 7",
+    "3x + 7"
+   ],
+   [
+    "Développer (x + 2)(x + 3)",
+    "x² + 5x + 6"
+   ]
+  ],
+  "qcm": [
+   [
+    "Développer −2(x − 5) :",
+    [
+     "−2x − 10",
+     "−2x − 5",
+     "−2x + 10"
+    ],
+    2
+   ],
+   [
+    "Réduire 4a + 3 − a + 2 :",
+    [
+     "8a",
+     "3a + 5",
+     "4a + 5"
+    ],
+    1
+   ],
+   [
+    "Développer (x − 1)(x + 4) :",
+    [
+     "x² + 3x − 4",
+     "x² − 4",
+     "x² + 5x − 4"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "x + x = x²",
+    false
+   ],
+   [
+    "2x × 3x = 6x²",
+    true
+   ]
+  ]
+ },
+ "4e-maths-7": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🧩",
+  "titre": "Calcul littéral : factoriser",
+  "video": "",
+  "cours": [
+   "Factoriser, c'est transformer une somme en produit : c'est l'inverse de développer.",
+   "On utilise ka + kb = k(a + b), où k est le facteur commun.",
+   "On vérifie une factorisation en la développant."
+  ],
+  "cartes": [
+   [
+    "Factoriser 5x + 15",
+    "5(x + 3)"
+   ],
+   [
+    "Facteur commun de x² + 7x ?",
+    "x"
+   ],
+   [
+    "Factoriser 8a − 8b",
+    "8(a − b)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Factoriser 6x + 9 :",
+    [
+     "3(2x + 3)",
+     "6(x + 9)",
+     "3(2x + 9)"
+    ],
+    0
+   ],
+   [
+    "Factoriser x² − 4x :",
+    [
+     "x(x − 4x)",
+     "4x(x − 1)",
+     "x(x − 4)"
+    ],
+    2
+   ],
+   [
+    "7y + 7 = ?",
+    [
+     "7y",
+     "7(y + 1)",
+     "14y"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Factoriser transforme un produit en somme.",
+    false
+   ],
+   [
+    "4x + 4 = 4(x + 1)",
+    true
+   ]
+  ]
+ },
+ "4e-maths-8": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "⚖️",
+  "titre": "Équations du premier degré",
+  "video": "",
+  "cours": [
+   "Une équation est une égalité contenant un nombre inconnu.",
+   "Résoudre, c'est trouver toutes les valeurs de l'inconnue qui rendent l'égalité vraie.",
+   "On garde les mêmes solutions en ajoutant un même nombre aux deux membres ou en les multipliant par un même nombre non nul."
+  ],
+  "cartes": [
+   [
+    "Solution de x + 9 = 4 ?",
+    "x = −5"
+   ],
+   [
+    "Solution de 3x = 21 ?",
+    "x = 7"
+   ],
+   [
+    "Comment vérifier une solution ?",
+    "On la remplace dans les deux membres de l'équation"
+   ]
+  ],
+  "qcm": [
+   [
+    "Solution de 2x + 5 = 17 :",
+    [
+     "11",
+     "6",
+     "12"
+    ],
+    1
+   ],
+   [
+    "Solution de 5x − 3 = 2x + 9 :",
+    [
+     "4",
+     "2",
+     "12/7"
+    ],
+    0
+   ],
+   [
+    "Solution de x/4 = −3 :",
+    [
+     "−3/4",
+     "1",
+     "−12"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "3 est solution de 4x − 1 = 11.",
+    true
+   ],
+   [
+    "−x = 5 a pour solution 5.",
+    false
+   ]
+  ]
+ },
+ "4e-maths-9": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🚴",
+  "titre": "Proportionnalité et grandeurs composées",
+  "video": "",
+  "cours": [
+   "Dans un tableau de proportionnalité, les produits en croix sont égaux.",
+   "La vitesse moyenne est v = d ÷ t.",
+   "Augmenter de t % revient à multiplier par 1 + t/100, et diminuer de t % à multiplier par 1 − t/100.",
+   "Graphiquement, la proportionnalité se traduit par des points alignés avec l'origine."
+  ],
+  "cartes": [
+   [
+    "Vitesse moyenne pour 150 km en 2 h ?",
+    "75 km/h"
+   ],
+   [
+    "Coefficient pour une hausse de 20 % ?",
+    "1,2"
+   ],
+   [
+    "1 h 30 min en heures décimales ?",
+    "1,5 h"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si 3 kg coûtent 12 €, 5 kg au même tarif coûtent :",
+    [
+     "14 €",
+     "60 €",
+     "20 €"
+    ],
+    2
+   ],
+   [
+    "Un article à 80 € baisse de 25 %. Nouveau prix :",
+    [
+     "55 €",
+     "60 €",
+     "100 €"
+    ],
+    1
+   ],
+   [
+    "36 km/h équivaut à :",
+    [
+     "10 m/s",
+     "36 m/s",
+     "100 m/s"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une hausse de 10 % suivie d'une baisse de 10 % redonne le prix initial.",
+    false
+   ],
+   [
+    "À vitesse constante, la distance est proportionnelle à la durée.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-10": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "📈",
+  "titre": "Notion de fonction et graphiques",
+  "video": "",
+  "cours": [
+   "Un graphique permet de lire comment une grandeur varie en fonction d'une autre.",
+   "Une fonction associe à un nombre x un unique nombre appelé son image.",
+   "Un antécédent de y est un nombre dont l'image est y.",
+   "Avec une formule, on calcule une image en remplaçant x par sa valeur."
+  ],
+  "cartes": [
+   [
+    "Image de 3 par la fonction x ↦ 2x + 1 ?",
+    "7"
+   ],
+   [
+    "Antécédent de 10 par x ↦ 5x ?",
+    "2"
+   ],
+   [
+    "Sur quel axe lit-on habituellement les images ?",
+    "L'axe des ordonnées"
+   ]
+  ],
+  "qcm": [
+   [
+    "Image de −2 par x ↦ x² :",
+    [
+     "4",
+     "−4",
+     "1"
+    ],
+    0
+   ],
+   [
+    "Antécédent de 9 par x ↦ x + 4 :",
+    [
+     "13",
+     "36",
+     "5"
+    ],
+    2
+   ],
+   [
+    "Image de 0 par x ↦ 3x − 5 :",
+    [
+     "3",
+     "−5",
+     "5/3"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un nombre peut avoir deux images par une même fonction.",
+    false
+   ],
+   [
+    "Deux nombres différents peuvent avoir la même image.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-11": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "📊",
+  "titre": "Statistiques",
+  "video": "",
+  "cours": [
+   "La moyenne est la somme des valeurs divisée par leur nombre.",
+   "La médiane partage la série ordonnée en deux groupes de même effectif.",
+   "L'étendue est la différence entre la plus grande et la plus petite valeur.",
+   "Dans une moyenne pondérée, chaque valeur compte autant de fois que son coefficient."
+  ],
+  "cartes": [
+   [
+    "Moyenne de 8, 12 et 13 ?",
+    "11"
+   ],
+   [
+    "Médiane de 7, 9, 10, 12, 17 ?",
+    "10"
+   ],
+   [
+    "Étendue de 4, 15, 9 ?",
+    "11"
+   ]
+  ],
+  "qcm": [
+   [
+    "Moyenne de 7, 9, 10, 12, 17 :",
+    [
+     "10",
+     "11",
+     "12"
+    ],
+    1
+   ],
+   [
+    "Médiane de 2, 4, 6, 8 :",
+    [
+     "5",
+     "4",
+     "6"
+    ],
+    0
+   ],
+   [
+    "Fréquence d'un effectif 5 sur un total de 20 :",
+    [
+     "5 %",
+     "20 %",
+     "25 %"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La médiane est toujours égale à la moyenne.",
+    false
+   ],
+   [
+    "Avant de chercher la médiane, on range les valeurs dans l'ordre.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-12": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🎲",
+  "titre": "Probabilités",
+  "video": "",
+  "cours": [
+   "Une probabilité est un nombre compris entre 0 et 1.",
+   "Quand les issues sont équiprobables, la probabilité est le nombre de cas favorables divisé par le nombre de cas possibles.",
+   "La probabilité de l'événement contraire de A vaut 1 − P(A)."
+  ],
+  "cartes": [
+   [
+    "Probabilité d'obtenir pile avec une pièce équilibrée ?",
+    "1/2"
+   ],
+   [
+    "Probabilité d'un événement impossible ?",
+    "0"
+   ],
+   [
+    "Si P(A) = 0,3, probabilité du contraire ?",
+    "0,7"
+   ]
+  ],
+  "qcm": [
+   [
+    "Avec un dé équilibré à 6 faces, probabilité d'obtenir un nombre pair :",
+    [
+     "1/3",
+     "1/6",
+     "1/2"
+    ],
+    2
+   ],
+   [
+    "Urne de 3 boules rouges et 7 bleues : probabilité de tirer une rouge :",
+    [
+     "3/7",
+     "3/10",
+     "7/10"
+    ],
+    1
+   ],
+   [
+    "Probabilité d'un événement certain :",
+    [
+     "1",
+     "0",
+     "100"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une probabilité peut valoir 1,5.",
+    false
+   ],
+   [
+    "Après 5 « pile » de suite, une pièce équilibrée a encore une chance sur deux de donner « pile ».",
+    true
+   ]
+  ]
+ },
+ "4e-maths-13": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "📐",
+  "titre": "Théorème de Pythagore",
+  "video": "",
+  "cours": [
+   "Dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.",
+   "L'hypoténuse est le côté opposé à l'angle droit ; c'est le plus long.",
+   "La réciproque permet de prouver qu'un triangle est rectangle.",
+   "La racine carrée d'un nombre positif a est le nombre positif dont le carré vaut a."
+  ],
+  "cartes": [
+   [
+    "Dans ABC rectangle en A, l'égalité ?",
+    "BC² = AB² + AC²"
+   ],
+   [
+    "√81 = ?",
+    "9"
+   ],
+   [
+    "Hypoténuse si les côtés de l'angle droit mesurent 6 et 8 ?",
+    "10"
+   ]
+  ],
+  "qcm": [
+   [
+    "Côtés de l'angle droit 5 et 12 : hypoténuse =",
+    [
+     "13",
+     "17",
+     "√119"
+    ],
+    0
+   ],
+   [
+    "Hypoténuse 13, un côté 5 : l'autre côté =",
+    [
+     "8",
+     "18",
+     "12"
+    ],
+    2
+   ],
+   [
+    "Lequel est un triangle rectangle ?",
+    [
+     "4, 5, 6",
+     "9, 12, 15",
+     "5, 5, 5"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le théorème de Pythagore s'applique à tous les triangles.",
+    false
+   ],
+   [
+    "L'hypoténuse est le plus long côté d'un triangle rectangle.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-14": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🔍",
+  "titre": "Théorème de Thalès et agrandissements",
+  "video": "",
+  "cours": [
+   "Dans le triangle ABC, si M est sur [AB], N sur [AC] et (MN) parallèle à (BC), alors AM/AB = AN/AC = MN/BC.",
+   "La réciproque permet de démontrer que deux droites sont parallèles.",
+   "Dans un agrandissement ou une réduction de rapport k, les longueurs sont multipliées par k et les angles sont conservés."
+  ],
+  "cartes": [
+   [
+    "Condition sur (MN) et (BC) ?",
+    "Elles sont parallèles"
+   ],
+   [
+    "Rapport d'un agrandissement : supérieur ou inférieur à 1 ?",
+    "Supérieur à 1"
+   ],
+   [
+    "AM = 2, AB = 6, BC = 9 : MN ?",
+    "3"
+   ]
+  ],
+  "qcm": [
+   [
+    "AM = 3, AB = 5, AC = 10, (MN)//(BC) : AN =",
+    [
+     "8",
+     "6",
+     "15"
+    ],
+    1
+   ],
+   [
+    "Une réduction conserve…",
+    [
+     "les mesures d'angles",
+     "les longueurs",
+     "les aires"
+    ],
+    0
+   ],
+   [
+    "Un segment de 4 cm agrandi avec le rapport 2,5 mesure :",
+    [
+     "6,5 cm",
+     "8 cm",
+     "10 cm"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un agrandissement double les angles.",
+    false
+   ],
+   [
+    "Des triangles dont les côtés sont proportionnels sont semblables.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-15": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "📏",
+  "titre": "Cosinus d'un angle aigu",
+  "video": "",
+  "cours": [
+   "Dans un triangle rectangle, le cosinus d'un angle aigu est le côté adjacent divisé par l'hypoténuse.",
+   "Ce cosinus est compris entre 0 et 1.",
+   "La calculatrice, réglée en degrés, permet de trouver une longueur ou un angle."
+  ],
+  "cartes": [
+   [
+    "Formule du cosinus ?",
+    "côté adjacent ÷ hypoténuse"
+   ],
+   [
+    "cos 60° = ?",
+    "0,5"
+   ],
+   [
+    "Hypoténuse 10, angle 60° : côté adjacent ?",
+    "5"
+   ]
+  ],
+  "qcm": [
+   [
+    "Adjacent 4, hypoténuse 5 : le cosinus vaut",
+    [
+     "1,25",
+     "0,6",
+     "0,8"
+    ],
+    2
+   ],
+   [
+    "Pour retrouver un angle à partir de son cosinus, on utilise la touche :",
+    [
+     "√",
+     "cos⁻¹",
+     "x²"
+    ],
+    1
+   ],
+   [
+    "Hypoténuse 8 et cos = 0,25 : côté adjacent =",
+    [
+     "2",
+     "32",
+     "4"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le cosinus d'un angle aigu peut valoir 2.",
+    false
+   ],
+   [
+    "Le cosinus s'utilise ici dans un triangle rectangle.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-16": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🔄",
+  "titre": "Triangles égaux, translations et rotations",
+  "video": "",
+  "cours": [
+   "Deux triangles sont égaux s'ils sont superposables.",
+   "Ils le sont si leurs trois côtés sont égaux, ou un angle entre deux côtés égaux, ou un côté entre deux angles égaux.",
+   "Une translation fait glisser une figure et une rotation la fait tourner autour d'un centre.",
+   "Ces transformations conservent les longueurs, les angles et les aires."
+  ],
+  "cartes": [
+   [
+    "Une translation est définie par…",
+    "une direction, un sens et une longueur"
+   ],
+   [
+    "Une rotation est définie par…",
+    "un centre, un angle et un sens"
+   ],
+   [
+    "Une rotation de 180° correspond à…",
+    "une symétrie centrale"
+   ]
+  ],
+  "qcm": [
+   [
+    "Deux triangles aux côtés deux à deux égaux sont…",
+    [
+     "égaux",
+     "seulement semblables de tailles différentes",
+     "forcément rectangles"
+    ],
+    0
+   ],
+   [
+    "L'image d'un segment de 6 cm par une translation mesure :",
+    [
+     "12 cm",
+     "3 cm",
+     "6 cm"
+    ],
+    2
+   ],
+   [
+    "Le point invariant d'une rotation d'angle 90° est…",
+    [
+     "chaque point de la figure",
+     "son centre",
+     "aucun point"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux triangles ayant les mêmes angles sont forcément égaux.",
+    false
+   ],
+   [
+    "Une translation conserve le parallélisme.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-17": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "🔺",
+  "titre": "Pyramides et cônes",
+  "video": "",
+  "cours": [
+   "Une pyramide a une base polygonale et des faces latérales triangulaires réunies au sommet.",
+   "Un cône de révolution a pour base un disque.",
+   "Le volume d'une pyramide ou d'un cône vaut (aire de la base × hauteur) ÷ 3."
+  ],
+  "cartes": [
+   [
+    "Volume d'une pyramide ?",
+    "aire de la base × hauteur ÷ 3"
+   ],
+   [
+    "Aire d'un disque de rayon r ?",
+    "π × r²"
+   ],
+   [
+    "1 L correspond à…",
+    "1 dm³"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pyramide à base rectangulaire 8 cm × 6 cm, hauteur 5 cm : volume",
+    [
+     "240 cm³",
+     "80 cm³",
+     "120 cm³"
+    ],
+    1
+   ],
+   [
+    "Base carrée de côté 6 cm, hauteur 10 cm : volume",
+    [
+     "120 cm³",
+     "360 cm³",
+     "20 cm³"
+    ],
+    0
+   ],
+   [
+    "La base d'un cône est :",
+    [
+     "un triangle",
+     "un carré",
+     "un disque"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un cône a le même volume qu'un cylindre de même base et de même hauteur.",
+    false
+   ],
+   [
+    "Une pyramide à base carrée a quatre faces latérales.",
+    true
+   ]
+  ]
+ },
+ "4e-maths-18": {
+  "niveau": "4e",
+  "nom": "Maths",
+  "icone": "💻",
+  "titre": "Algorithmique et programmation",
+  "video": "",
+  "cours": [
+   "Un algorithme est une suite d'instructions permettant de résoudre un problème.",
+   "Une variable est une case mémoire nommée dont la valeur peut changer.",
+   "Une boucle répète des instructions et une condition « si… alors… sinon » choisit entre elles.",
+   "Avec un logiciel comme Scratch, des événements déclenchent les scripts."
+  ],
+  "cartes": [
+   [
+    "Instruction pour répéter ?",
+    "Une boucle"
+   ],
+   [
+    "x vaut 3, on fait x ← x + 2 : x ?",
+    "5"
+   ],
+   [
+    "Angle de rotation pour tracer un carré ?",
+    "90°"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour tracer un triangle équilatéral, on tourne à chaque sommet de :",
+    [
+     "60°",
+     "90°",
+     "120°"
+    ],
+    2
+   ],
+   [
+    "x ← 4, puis x ← x × x, puis x ← x − 1 : x vaut",
+    [
+     "7",
+     "15",
+     "12"
+    ],
+    1
+   ],
+   [
+    "« Répéter 5 fois : ajouter 3 à n », avec n = 0 au départ, donne",
+    [
+     "15",
+     "8",
+     "5"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une variable garde forcément la même valeur.",
+    false
+   ],
+   [
+    "Un même problème peut avoir plusieurs algorithmes.",
+    true
+   ]
+  ]
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "6e-eps-1": {
+  "niveau": "6e",
+  "nom": "EPS",
+  "icone": "🤸",
+  "titre": "Produire une performance mesurable",
+  "video": "",
+  "cours": [
+   "En athlétisme ou en natation, on cherche à réaliser la meilleure performance possible, mesurée par un temps ou une distance.",
+   "La course de vitesse demande un départ réactif et de garder sa vitesse jusqu'après la ligne.",
+   "En course longue, il faut choisir une allure régulière que l'on peut tenir."
+  ],
+  "cartes": [
+   [
+    "Avec quel instrument mesure-t-on un temps de course ?",
+    "Un chronomètre"
+   ],
+   [
+    "Comment appelle-t-on une course d'équipe où l'on se transmet un témoin ?",
+    "Le relais"
+   ],
+   [
+    "Qu'est-ce qu'une allure ?",
+    "La vitesse à laquelle on court"
+   ]
+  ],
+  "qcm": [
+   [
+    "En course de longue durée, il vaut mieux :",
+    [
+     "partir à fond",
+     "partir à une allure régulière",
+     "s'arrêter tous les dix mètres"
+    ],
+    1
+   ],
+   [
+    "Quelle activité est une performance mesurable ?",
+    [
+     "La danse libre",
+     "Le jeu d'échecs",
+     "Le saut en longueur"
+    ],
+    2
+   ],
+   [
+    "Dans un sprint, on doit :",
+    [
+     "courir jusqu'après la ligne d'arrivée",
+     "freiner avant la ligne",
+     "regarder derrière soi"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'élan aide à sauter plus loin.",
+    true
+   ],
+   [
+    "Une performance se mesure seulement à l'impression du public.",
+    false
+   ]
+  ]
+ },
+ "6e-eps-2": {
+  "niveau": "6e",
+  "nom": "EPS",
+  "icone": "🤸",
+  "titre": "Adapter ses déplacements : orientation et escalade",
+  "video": "",
+  "cours": [
+   "La course d'orientation consiste à trouver des balises à l'aide d'une carte et parfois d'une boussole.",
+   "En escalade, on apprend à grimper et à assurer son partenaire en respectant des règles de sécurité strictes.",
+   "Il faut observer l'environnement et choisir un itinéraire adapté à ses capacités."
+  ],
+  "cartes": [
+   [
+    "À quoi sert la légende d'une carte d'orientation ?",
+    "À comprendre les symboles"
+   ],
+   [
+    "Vers quelle direction pointe l'aiguille d'une boussole ?",
+    "Vers le nord magnétique"
+   ],
+   [
+    "En escalade, qui est l'assureur ?",
+    "La personne qui tient la corde pour sécuriser le grimpeur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Avant de grimper, il faut :",
+    [
+     "partir sans prévenir",
+     "enlever le baudrier",
+     "vérifier le matériel et les nœuds"
+    ],
+    2
+   ],
+   [
+    "Que faire si l'on est perdu en course d'orientation ?",
+    [
+     "Revenir au dernier point connu",
+     "Courir au hasard",
+     "Jeter la carte"
+    ],
+    0
+   ],
+   [
+    "Orienter sa carte, c'est :",
+    [
+     "la plier en quatre",
+     "la placer dans le même sens que le terrain",
+     "la colorier"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La sécurité de son partenaire est une responsabilité.",
+    true
+   ],
+   [
+    "En course d'orientation, la vitesse compte plus que la lecture de la carte dans tous les cas.",
+    false
+   ]
+  ]
+ },
+ "6e-eps-3": {
+  "niveau": "6e",
+  "nom": "EPS",
+  "icone": "🤸",
+  "titre": "S'exprimer par une prestation artistique ou acrobatique",
+  "video": "",
+  "cours": [
+   "La danse, les arts du cirque et la gymnastique permettent de présenter un enchaînement devant les autres.",
+   "On construit un début, des actions choisies et une fin claire.",
+   "En gymnastique, la maîtrise et les réceptions stables comptent ; les parades et les tapis protègent.",
+   "Le spectateur observe avec respect et donne des avis précis."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un enchaînement ?",
+    "Une suite d'actions liées entre elles"
+   ],
+   [
+    "Qu'est-ce qu'une parade en gymnastique ?",
+    "Une aide pour sécuriser le gymnaste"
+   ],
+   [
+    "Citer un art du cirque.",
+    "La jonglerie (ou l'acrobatie, l'équilibre)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour réussir une réception, il faut :",
+    [
+     "garder les jambes raides",
+     "fléchir les jambes et se gainer",
+     "fermer les yeux"
+    ],
+    1
+   ],
+   [
+    "Dans une chorégraphie, l'unisson signifie :",
+    [
+     "chacun part quand il veut",
+     "on danse sans bouger",
+     "les danseurs font le même mouvement en même temps"
+    ],
+    2
+   ],
+   [
+    "Un bon spectateur :",
+    [
+     "observe et donne un avis respectueux",
+     "se moque des erreurs",
+     "parle pendant toute la prestation"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "On peut exprimer une émotion avec son corps.",
+    true
+   ],
+   [
+    "Les tapis sont inutiles en gymnastique.",
+    false
+   ]
+  ]
+ },
+ "6e-eps-4": {
+  "niveau": "6e",
+  "nom": "EPS",
+  "icone": "🤸",
+  "titre": "Jeux et sports d'opposition",
+  "video": "",
+  "cours": [
+   "Dans les sports collectifs, une équipe attaque pour marquer et défend pour récupérer le ballon.",
+   "Dans les duels, comme la lutte, le badminton ou le tennis de table, on affronte un adversaire direct.",
+   "Les élèves apprennent aussi à arbitrer, à observer et à respecter les décisions."
+  ],
+  "cartes": [
+   [
+    "Au handball, combien de joueurs par équipe sur le terrain, gardien compris ?",
+    "Sept"
+   ],
+   [
+    "Comment appelle-t-on le projectile au badminton ?",
+    "Le volant"
+   ],
+   [
+    "Qu'est-ce que se démarquer ?",
+    "S'éloigner des défenseurs pour pouvoir recevoir le ballon"
+   ]
+  ],
+  "qcm": [
+   [
+    "Au basket, avancer en tenant le ballon sans dribbler s'appelle :",
+    [
+     "un hors-jeu",
+     "un filet",
+     "un marcher"
+    ],
+    2
+   ],
+   [
+    "Qui fait respecter les règles ?",
+    [
+     "L'arbitre",
+     "Le spectateur",
+     "Le remplaçant"
+    ],
+    0
+   ],
+   [
+    "Après un match, on :",
+    [
+     "insulte l'arbitre",
+     "salue ses adversaires",
+     "quitte le terrain en colère"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Au football, seul le gardien peut utiliser les mains en jeu, dans sa surface.",
+    true
+   ],
+   [
+    "En sport collectif, mieux vaut ne jamais faire de passe.",
+    false
+   ]
+  ]
+ },
+ "6e-eps-5": {
+  "niveau": "6e",
+  "nom": "EPS",
+  "icone": "🤸",
+  "titre": "Santé et sécurité dans l'effort",
+  "video": "",
+  "cours": [
+   "L'échauffement prépare les muscles, le cœur et la respiration et limite les risques de blessure.",
+   "Pendant l'effort, la fréquence cardiaque et la respiration augmentent.",
+   "Il faut boire de l'eau, porter une tenue adaptée et dormir suffisamment.",
+   "Pour les jeunes, on recommande au moins 60 minutes d'activité physique par jour."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la fréquence cardiaque ?",
+    "Le nombre de battements du cœur par minute"
+   ],
+   [
+    "Pourquoi le cœur bat-il plus vite pendant l'effort ?",
+    "Pour apporter plus de dioxygène aux muscles"
+   ],
+   [
+    "Quel numéro d'urgence européen peut-on appeler ?",
+    "Le 112"
+   ]
+  ],
+  "qcm": [
+   [
+    "Que fait-on avant un effort intense ?",
+    [
+     "Un échauffement progressif",
+     "Une sieste sur le stade",
+     "Un gros repas"
+    ],
+    0
+   ],
+   [
+    "Quelle boisson privilégier pendant le sport ?",
+    [
+     "Une boisson énergisante",
+     "L'eau",
+     "Un soda"
+    ],
+    1
+   ],
+   [
+    "En cas de douleur vive, il faut :",
+    [
+     "continuer plus fort",
+     "ne rien dire",
+     "arrêter et prévenir l'enseignant"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un retour au calme est utile après l'effort.",
+    true
+   ],
+   [
+    "L'activité physique n'a aucun effet sur la santé.",
+    false
+   ]
+  ]
+ },
+ "6e-eps-6": {
+  "niveau": "6e",
+  "nom": "EPS",
+  "icone": "🤸",
+  "titre": "Savoir nager en sécurité",
+  "video": "",
+  "cours": [
+   "L'attestation du savoir-nager en sécurité se valide au plus tard à la fin du cycle 3 quand c'est possible.",
+   "Le test comprend une entrée dans l'eau, des déplacements sur le ventre et sur le dos, une immersion et un surplace.",
+   "Savoir nager ne dispense pas de respecter les consignes et de se baigner dans les zones surveillées."
+  ],
+  "cartes": [
+   [
+    "Que valide l'attestation du savoir-nager en sécurité ?",
+    "La capacité à évoluer dans l'eau sans danger en milieu surveillé"
+   ],
+   [
+    "Que signifie un drapeau rouge à la plage ?",
+    "Baignade interdite"
+   ],
+   [
+    "Quel numéro d'urgence appeler pour un sauvetage en mer ?",
+    "Le 196"
+   ]
+  ],
+  "qcm": [
+   [
+    "Avant de se baigner, il faut :",
+    [
+     "plonger dans une eau inconnue",
+     "partir seul au large",
+     "entrer progressivement et vérifier la surveillance"
+    ],
+    2
+   ],
+   [
+    "Flotter sur le dos permet :",
+    [
+     "de se reposer et de respirer",
+     "de couler plus vite",
+     "de nager sans air sous l'eau"
+    ],
+    0
+   ],
+   [
+    "Si quelqu'un se noie, on doit d'abord :",
+    [
+     "sauter sans réfléchir",
+     "alerter les secours ou le maître-nageur",
+     "attendre en silence"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un drapeau rouge autorise la baignade prudente.",
+    false
+   ],
+   [
+    "Il est préférable de se baigner accompagné.",
+    true
+   ]
+  ]
+ }
+}

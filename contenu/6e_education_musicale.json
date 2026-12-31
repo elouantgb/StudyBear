@@ -1,0 +1,332 @@
+{
+ "6e-education-musicale-1": {
+  "niveau": "6e",
+  "nom": "Éducation musicale",
+  "icone": "🎵",
+  "titre": "Chanter et interpréter",
+  "video": "",
+  "cours": [
+   "La voix est un instrument : le son naît de la vibration des cordes vocales grâce au souffle.",
+   "Bien chanter demande une posture droite, une respiration maîtrisée et une articulation claire.",
+   "Interpréter, c'est faire des choix de nuances, de tempo et d'expression.",
+   "En chorale, on écoute les autres et on suit les gestes du chef de chœur."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que chanter à l'unisson ?",
+    "Chanter tous la même mélodie ensemble"
+   ],
+   [
+    "Qu'est-ce qu'un canon ?",
+    "Une même mélodie commencée à des moments décalés"
+   ],
+   [
+    "Qu'est-ce qu'un refrain ?",
+    "La partie d'une chanson qui revient entre les couplets"
+   ]
+  ],
+  "qcm": [
+   [
+    "Chanter a cappella, c'est chanter :",
+    [
+     "avec un grand orchestre",
+     "sans accompagnement instrumental",
+     "sans paroles obligatoirement"
+    ],
+    1
+   ],
+   [
+    "Qui dirige une chorale ?",
+    [
+     "Le soliste",
+     "Le public",
+     "Le chef de chœur"
+    ],
+    2
+   ],
+   [
+    "Une personne qui chante seule une partie est :",
+    [
+     "un soliste",
+     "un chœur",
+     "un métronome"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La respiration est importante pour chanter.",
+    true
+   ],
+   [
+    "Dans un canon, toutes les voix commencent exactement en même temps.",
+    false
+   ]
+  ]
+ },
+ "6e-education-musicale-2": {
+  "niveau": "6e",
+  "nom": "Éducation musicale",
+  "icone": "🎵",
+  "titre": "Les paramètres du son",
+  "video": "",
+  "cours": [
+   "La hauteur distingue les sons graves et aigus.",
+   "L'intensité correspond au volume, noté par des nuances comme piano (doux) et forte (fort).",
+   "La durée oppose les sons longs et courts.",
+   "Le timbre est la couleur du son, qui permet de reconnaître un instrument ou une voix."
+  ],
+  "cartes": [
+   [
+    "Que signifie « crescendo » ?",
+    "De plus en plus fort"
+   ],
+   [
+    "Qu'est-ce que le tempo ?",
+    "La vitesse de la pulsation"
+   ],
+   [
+    "Qu'est-ce que la pulsation ?",
+    "Le battement régulier sur lequel on peut frapper des mains"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un son très haut est dit :",
+    [
+     "grave",
+     "long",
+     "aigu"
+    ],
+    2
+   ],
+   [
+    "« forte » signifie :",
+    [
+     "fort",
+     "lent",
+     "doux"
+    ],
+    0
+   ],
+   [
+    "Qu'est-ce qui permet de distinguer une flûte d'un violon jouant la même note ?",
+    [
+     "La durée",
+     "Le timbre",
+     "Le tempo"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Piano » peut désigner une nuance douce.",
+    true
+   ],
+   [
+    "Un tempo rapide signifie que le son est aigu.",
+    false
+   ]
+  ]
+ },
+ "6e-education-musicale-3": {
+  "niveau": "6e",
+  "nom": "Éducation musicale",
+  "icone": "🎵",
+  "titre": "Écouter et comparer : les familles d'instruments",
+  "video": "",
+  "cours": [
+   "On classe souvent les instruments en cordes, vents et percussions.",
+   "Les cordes peuvent être frottées (violon), pincées (guitare, harpe) ou frappées (piano).",
+   "Les vents regroupent les bois (flûte, clarinette, saxophone) et les cuivres (trompette, trombone).",
+   "Un orchestre symphonique est conduit par un chef d'orchestre."
+  ],
+  "cartes": [
+   [
+    "Citer un instrument à cordes frottées.",
+    "Le violon (ou l'alto, le violoncelle, la contrebasse)"
+   ],
+   [
+    "Dans quelle famille est la timbale ?",
+    "Les percussions"
+   ],
+   [
+    "Dans quelle catégorie est le piano ?",
+    "Les cordes frappées"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un cuivre ?",
+    [
+     "La clarinette",
+     "La trompette",
+     "Le violoncelle"
+    ],
+    1
+   ],
+   [
+    "Le saxophone appartient à la famille des :",
+    [
+     "cuivres",
+     "percussions",
+     "bois"
+    ],
+    2
+   ],
+   [
+    "La harpe est un instrument à cordes :",
+    [
+     "pincées",
+     "frottées",
+     "frappées"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La flûte traversière fait partie des bois, même en métal.",
+    true
+   ],
+   [
+    "La batterie est un instrument à vent.",
+    false
+   ]
+  ]
+ },
+ "6e-education-musicale-4": {
+  "niveau": "6e",
+  "nom": "Éducation musicale",
+  "icone": "🎵",
+  "titre": "Repères d'histoire de la musique",
+  "video": "",
+  "cours": [
+   "La musique existe dans toutes les cultures et toutes les époques.",
+   "En Europe, on distingue notamment le Moyen Âge, la Renaissance, la période baroque, classique, romantique puis les XXe et XXIe siècles.",
+   "Vivaldi et Bach sont des compositeurs baroques, Mozart un classique, Chopin un romantique.",
+   "Le jazz naît aux États-Unis au début du XXe siècle, nourri par les musiques afro-américaines."
+  ],
+  "cartes": [
+   [
+    "Qui a composé « Les Quatre Saisons » ?",
+    "Antonio Vivaldi"
+   ],
+   [
+    "Quel compositeur allemand a continué à composer en devenant sourd ?",
+    "Beethoven"
+   ],
+   [
+    "Qu'est-ce qu'un compositeur ?",
+    "La personne qui invente une œuvre musicale"
+   ]
+  ],
+  "qcm": [
+   [
+    "Mozart appartient à la période :",
+    [
+     "médiévale",
+     "du XXIe siècle",
+     "classique"
+    ],
+    2
+   ],
+   [
+    "Où naît le jazz ?",
+    [
+     "Aux États-Unis",
+     "En Norvège",
+     "Au Japon"
+    ],
+    0
+   ],
+   [
+    "Quel chant religieux est typique du Moyen Âge ?",
+    [
+     "Le rap",
+     "Le chant grégorien",
+     "Le rock"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Bach est un compositeur de l'époque baroque.",
+    true
+   ],
+   [
+    "Le rock est apparu au XVIe siècle.",
+    false
+   ]
+  ]
+ },
+ "6e-education-musicale-5": {
+  "niveau": "6e",
+  "nom": "Éducation musicale",
+  "icone": "🎵",
+  "titre": "Créer et débattre",
+  "video": "",
+  "cours": [
+   "Créer en musique, c'est inventer des sons, des rythmes ou des mélodies, seul ou à plusieurs.",
+   "On peut organiser une création avec des répétitions, des contrastes et des superpositions.",
+   "Pour parler d'une musique, on décrit ce qu'on entend avant de dire si on l'apprécie.",
+   "Écouter à un volume trop élevé ou trop longtemps peut abîmer l'audition de façon irréversible."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un ostinato ?",
+    "Un motif qui se répète de façon continue"
+   ],
+   [
+    "Qu'est-ce qu'improviser ?",
+    "Inventer la musique au moment où on la joue"
+   ],
+   [
+    "En quelle unité mesure-t-on le niveau sonore ?",
+    "En décibels"
+   ]
+  ],
+  "qcm": [
+   [
+    "Que faire avec des écouteurs pour protéger ses oreilles ?",
+    [
+     "Baisser le volume et faire des pauses",
+     "Monter le son dans le bruit",
+     "Écouter toute la nuit"
+    ],
+    0
+   ],
+   [
+    "Dire « la flûte joue une mélodie lente » est :",
+    [
+     "un jugement de goût",
+     "une description",
+     "un ostinato"
+    ],
+    1
+   ],
+   [
+    "Une partition sert à :",
+    [
+     "accorder le volume d'un écouteur",
+     "mesurer le bruit",
+     "noter la musique"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les cellules auditives détruites repoussent toujours.",
+    false
+   ],
+   [
+    "On peut créer de la musique avec des objets ou son corps.",
+    true
+   ]
+  ]
+ }
+}

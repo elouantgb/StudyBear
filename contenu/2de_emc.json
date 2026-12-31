@@ -1,0 +1,398 @@
+{
+ "2de-emc-1": {
+  "niveau": "2de",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "L'État de droit",
+  "video": "",
+  "cours": [
+   "Dans un État de droit, les autorités publiques sont elles aussi soumises au droit.",
+   "La hiérarchie des normes place la Constitution au sommet du droit interne.",
+   "La séparation des pouvoirs distingue les fonctions législative, exécutive et judiciaire.",
+   "Des juges indépendants permettent de contester les décisions illégales."
+  ],
+  "cartes": [
+   [
+    "Qui contrôle la conformité des lois à la Constitution ?",
+    "Le Conseil constitutionnel."
+   ],
+   [
+    "Qui vote la loi en France ?",
+    "Le Parlement : Assemblée nationale et Sénat."
+   ],
+   [
+    "Quelle juridiction suprême juge les litiges avec l'administration ?",
+    "Le Conseil d'État."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quelle norme est au sommet du droit interne français ?",
+    [
+     "Un décret",
+     "La Constitution",
+     "Un arrêté municipal"
+    ],
+    1
+   ],
+   [
+    "La Constitution de la Ve République date de :",
+    [
+     "1946",
+     "1981",
+     "1958"
+    ],
+    2
+   ],
+   [
+    "La QPC permet à un justiciable de :",
+    [
+     "contester la constitutionnalité d'une loi",
+     "élire un juge",
+     "voter un budget"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Dans un État de droit, le gouvernement doit respecter la loi.",
+    true
+   ],
+   [
+    "En France, le Président de la République vote les lois.",
+    false
+   ]
+  ]
+ },
+ "2de-emc-2": {
+  "niveau": "2de",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "Les droits et libertés garantis",
+  "video": "",
+  "cours": [
+   "La Déclaration des droits de l'homme et du citoyen de 1789 a valeur constitutionnelle.",
+   "La Déclaration universelle des droits de l'homme est adoptée par l'ONU en 1948.",
+   "La Convention européenne des droits de l'homme est protégée par la Cour de Strasbourg.",
+   "Les libertés peuvent être limitées par la loi, notamment pour protéger les droits d'autrui et l'ordre public."
+  ],
+  "cartes": [
+   [
+    "Que dit l'article 1 de la Déclaration de 1789 ?",
+    "Les hommes naissent et demeurent libres et égaux en droits."
+   ],
+   [
+    "Qu'est-ce que le Défenseur des droits ?",
+    "Une autorité indépendante qui aide à faire respecter les droits."
+   ],
+   [
+    "En quelle année la peine de mort est-elle abolie en France ?",
+    "1981."
+   ]
+  ],
+  "qcm": [
+   [
+    "Où siège la Cour européenne des droits de l'homme ?",
+    [
+     "La Haye",
+     "Bruxelles",
+     "Strasbourg"
+    ],
+    2
+   ],
+   [
+    "Laquelle est une liberté fondamentale ?",
+    [
+     "La liberté de conscience",
+     "Le droit de conduire sans permis",
+     "Le droit de ne pas payer d'impôt"
+    ],
+    0
+   ],
+   [
+    "La loi de séparation des Églises et de l'État date de :",
+    [
+     "1881",
+     "1905",
+     "1945"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La laïcité garantit la liberté de conscience.",
+    true
+   ],
+   [
+    "La liberté d'expression permet d'appeler à la haine raciale.",
+    false
+   ]
+  ]
+ },
+ "2de-emc-3": {
+  "niveau": "2de",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "Pluralisme et vie démocratique",
+  "video": "",
+  "cours": [
+   "Le pluralisme permet l'expression d'opinions et de partis différents.",
+   "L'article 4 de la Constitution reconnaît le rôle des partis politiques.",
+   "Le suffrage est universel, égal et secret.",
+   "Les syndicats et les associations participent aussi à la vie démocratique."
+  ],
+  "cartes": [
+   [
+    "Depuis quand les femmes ont-elles le droit de vote en France ?",
+    "Depuis l'ordonnance du 21 avril 1944."
+   ],
+   [
+    "Quel est l'âge de la majorité électorale en France ?",
+    "18 ans."
+   ],
+   [
+    "Quelle loi fonde la liberté d'association ?",
+    "La loi du 1er juillet 1901."
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour combien de temps le Président de la République est-il élu ?",
+    [
+     "4 ans",
+     "5 ans",
+     "7 ans"
+    ],
+    1
+   ],
+   [
+    "Qui élit les sénateurs ?",
+    [
+     "Tous les citoyens directement",
+     "Le Premier ministre",
+     "Des grands électeurs"
+    ],
+    2
+   ],
+   [
+    "L'abstention désigne :",
+    [
+     "le fait de ne pas voter alors qu'on est inscrit",
+     "un bulletin nul",
+     "un vote pour deux candidats"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les députés sont élus au suffrage universel direct.",
+    true
+   ],
+   [
+    "Un régime démocratique n'autorise qu'un seul parti.",
+    false
+   ]
+  ]
+ },
+ "2de-emc-4": {
+  "niveau": "2de",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "L'information : liberté et responsabilité",
+  "video": "",
+  "cours": [
+   "La liberté d'informer est indispensable à la démocratie.",
+   "La loi de 1881 protège la liberté de la presse mais punit notamment la diffamation et l'injure.",
+   "Une information fiable se vérifie en identifiant sa source et en la recoupant.",
+   "Sur les réseaux sociaux, partager un contenu engage aussi sa responsabilité."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la désinformation ?",
+    "La diffusion volontaire d'informations fausses ou trompeuses."
+   ],
+   [
+    "Quelle autorité régule l'audiovisuel et le numérique en France ?",
+    "L'Arcom."
+   ],
+   [
+    "Qu'est-ce que la diffamation ?",
+    "L'allégation d'un fait qui porte atteinte à l'honneur d'une personne."
+   ]
+  ],
+  "qcm": [
+   [
+    "Recouper une information consiste à :",
+    [
+     "la partager rapidement",
+     "ne lire que son titre",
+     "la comparer à plusieurs sources indépendantes"
+    ],
+    2
+   ],
+   [
+    "Un algorithme de recommandation peut :",
+    [
+     "garantir la vérité des contenus",
+     "enfermer dans des contenus semblables",
+     "supprimer la publicité"
+    ],
+    1
+   ],
+   [
+    "Que protège le secret des sources ?",
+    [
+     "L'identité des informateurs des journalistes",
+     "Les mots de passe des élèves",
+     "Le salaire des députés"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le cyberharcèlement est puni par la loi.",
+    true
+   ],
+   [
+    "Une information très partagée est forcément vraie.",
+    false
+   ]
+  ]
+ },
+ "2de-emc-5": {
+  "niveau": "2de",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "Protéger l'environnement : droits et devoirs",
+  "video": "",
+  "cours": [
+   "La Charte de l'environnement de 2004 a été intégrée au bloc constitutionnel en 2005.",
+   "Elle reconnaît le droit de vivre dans un environnement équilibré et respectueux de la santé.",
+   "Elle affirme le devoir de chacun de participer à la préservation de l'environnement.",
+   "Elle inscrit aussi le principe de précaution."
+  ],
+  "cartes": [
+   [
+    "Que dit le principe de précaution ?",
+    "L'incertitude scientifique ne doit pas retarder des mesures face à un risque de dommage grave et irréversible à l'environnement."
+   ],
+   [
+    "Quel accord de 2015 vise à limiter le réchauffement climatique ?",
+    "L'accord de Paris."
+   ],
+   [
+    "Qu'est-ce que le principe pollueur-payeur ?",
+    "Celui qui pollue doit supporter le coût des mesures de prévention et de réparation."
+   ]
+  ],
+  "qcm": [
+   [
+    "La Charte de l'environnement a valeur :",
+    [
+     "de simple circulaire",
+     "purement symbolique",
+     "constitutionnelle"
+    ],
+    2
+   ],
+   [
+    "L'accord de Paris vise à contenir le réchauffement :",
+    [
+     "sous 5 °C",
+     "nettement sous 2 °C",
+     "sous 10 °C"
+    ],
+    1
+   ],
+   [
+    "Le GIEC est chargé de :",
+    [
+     "synthétiser les connaissances sur le climat",
+     "juger les pollueurs",
+     "voter des lois mondiales"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le préjudice écologique est reconnu dans le Code civil.",
+    true
+   ],
+   [
+    "La protection de l'environnement ne concerne que l'État, pas les citoyens.",
+    false
+   ]
+  ]
+ },
+ "2de-emc-6": {
+  "niveau": "2de",
+  "nom": "EMC",
+  "icone": "⚖️",
+  "titre": "Sauvegarder la biodiversité",
+  "video": "",
+  "cours": [
+   "La biodiversité désigne la diversité des écosystèmes, des espèces et des gènes.",
+   "Elle est menacée par la destruction des habitats, la surexploitation, la pollution, le climat et les espèces invasives.",
+   "Des lois, des aires protégées et des accords internationaux visent à la préserver.",
+   "Les citoyens peuvent agir par leurs choix, l'engagement associatif et la participation aux débats publics."
+  ],
+  "cartes": [
+   [
+    "Quel cadre mondial pour la biodiversité est adopté en 2022 ?",
+    "Le cadre de Kunming-Montréal."
+   ],
+   [
+    "Quel organisme public français est chargé de la biodiversité ?",
+    "L'Office français de la biodiversité (OFB)."
+   ],
+   [
+    "Qu'est-ce que la CITES ?",
+    "Une convention qui encadre le commerce international des espèces menacées."
+   ]
+  ],
+  "qcm": [
+   [
+    "L'objectif « 30×30 » vise à :",
+    [
+     "planter 30 arbres par personne",
+     "protéger 30 % des terres et des mers d'ici 2030",
+     "réduire la pêche de 30 jours"
+    ],
+    1
+   ],
+   [
+    "La liste rouge des espèces menacées est établie par :",
+    [
+     "l'UICN",
+     "l'OMC",
+     "le FMI"
+    ],
+    0
+   ],
+   [
+    "La séquence « ERC » signifie :",
+    [
+     "étudier, retarder, classer",
+     "exploiter, revendre, consommer",
+     "éviter, réduire, compenser"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La destruction des habitats est une cause majeure de perte de biodiversité.",
+    true
+   ],
+   [
+    "Aucune loi française ne protège les espèces menacées.",
+    false
+   ]
+  ]
+ }
+}

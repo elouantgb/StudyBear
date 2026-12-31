@@ -1,0 +1,522 @@
+{
+ "3e-allemand-1": {
+  "niveau": "3e",
+  "nom": "Allemand",
+  "icone": "🧱",
+  "titre": "La place du verbe",
+  "video": "",
+  "cours": [
+   "Dans une principale déclarative, le verbe conjugué est en 2e position.",
+   "Dans une subordonnée, le verbe conjugué se place à la fin.",
+   "Dans une question fermée, le verbe est en tête."
+  ],
+  "cartes": [
+   [
+    "« Aujourd'hui je joue au foot » ?",
+    "Heute spiele ich Fußball."
+   ],
+   [
+    "Place du verbe après « weil » ?",
+    "À la fin"
+   ],
+   [
+    "« Viens-tu ? » ?",
+    "Kommst du?"
+   ]
+  ],
+  "qcm": [
+   [
+    "Choisir la phrase correcte :",
+    [
+     "Morgen gehe ich ins Kino.",
+     "Morgen ich gehe ins Kino.",
+     "Morgen ich ins Kino gehe."
+    ],
+    0
+   ],
+   [
+    "Ich bleibe zu Hause, weil ich krank … .",
+    [
+     "bin ich",
+     "bin",
+     "sein"
+    ],
+    1
+   ],
+   [
+    "… du Deutsch?",
+    [
+     "Du sprichst",
+     "Sprechen",
+     "Sprichst"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Denn » ne renvoie pas le verbe à la fin.",
+    true
+   ],
+   [
+    "Avec « dass », le verbe est en 2e position.",
+    false
+   ]
+  ]
+ },
+ "3e-allemand-2": {
+  "niveau": "3e",
+  "nom": "Allemand",
+  "icone": "📦",
+  "titre": "Les cas : nominatif, accusatif, datif",
+  "video": "",
+  "cours": [
+   "Le nominatif est le cas du sujet.",
+   "L'accusatif est le cas du complément d'objet direct.",
+   "Le datif marque souvent le destinataire ; « mit », « bei », « von » le demandent."
+  ],
+  "cartes": [
+   [
+    "Article défini masculin à l'accusatif ?",
+    "den"
+   ],
+   [
+    "Article défini féminin au datif ?",
+    "der"
+   ],
+   [
+    "Cas après « mit » ?",
+    "Le datif"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich sehe … Hund.",
+    [
+     "den",
+     "der",
+     "dem"
+    ],
+    0
+   ],
+   [
+    "Ich fahre mit … Bus.",
+    [
+     "den",
+     "der",
+     "dem"
+    ],
+    2
+   ],
+   [
+    "Ich gebe … Mann das Buch.",
+    [
+     "den",
+     "dem",
+     "das"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Für » est suivi de l'accusatif.",
+    true
+   ],
+   [
+    "Le sujet est à l'accusatif.",
+    false
+   ]
+  ]
+ },
+ "3e-allemand-3": {
+  "niveau": "3e",
+  "nom": "Allemand",
+  "icone": "⏪",
+  "titre": "Le parfait et le prétérit",
+  "video": "",
+  "cours": [
+   "Le parfait se forme avec haben ou sein et le participe II à la fin.",
+   "Sein s'emploie avec les verbes de déplacement ou de changement d'état.",
+   "Le prétérit de sein et haben est courant : ich war, ich hatte."
+  ],
+  "cartes": [
+   [
+    "Parfait : « J'ai joué » ?",
+    "Ich habe gespielt."
+   ],
+   [
+    "Participe II de « gehen » ?",
+    "gegangen"
+   ],
+   [
+    "« J'étais » ?",
+    "ich war"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich … nach Berlin gefahren.",
+    [
+     "habe",
+     "werde",
+     "bin"
+    ],
+    2
+   ],
+   [
+    "Er hat ein Buch … .",
+    [
+     "lesen",
+     "gelesen",
+     "gelest"
+    ],
+    1
+   ],
+   [
+    "Wir … gestern müde.",
+    [
+     "waren",
+     "sind gewesen waren",
+     "werden"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le participe II se place en fin de proposition principale.",
+    true
+   ],
+   [
+    "On dit « Ich habe gegangen ».",
+    false
+   ]
+  ]
+ },
+ "3e-allemand-4": {
+  "niveau": "3e",
+  "nom": "Allemand",
+  "icone": "🎚️",
+  "titre": "Les verbes de modalité",
+  "video": "",
+  "cours": [
+   "Les modaux sont können, müssen, wollen, sollen, dürfen et mögen.",
+   "L'infinitif qui les accompagne va à la fin.",
+   "Ich et er ont la même forme : ich kann, er kann."
+  ],
+  "cartes": [
+   [
+    "« Je dois » (nécessité) ?",
+    "ich muss"
+   ],
+   [
+    "« Tu peux » (capacité) ?",
+    "du kannst"
+   ],
+   [
+    "« Il est permis de » : quel modal ?",
+    "dürfen"
+   ]
+  ],
+  "qcm": [
+   [
+    "Er … gut schwimmen.",
+    [
+     "kannt",
+     "kann",
+     "könnt"
+    ],
+    1
+   ],
+   [
+    "Ich will Arzt … .",
+    [
+     "werden",
+     "werde",
+     "geworden"
+    ],
+    0
+   ],
+   [
+    "« Interdit de fumer » : Man darf hier … rauchen.",
+    [
+     "kein",
+     "nie nicht",
+     "nicht"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Ich möchte » exprime un souhait poli.",
+    true
+   ],
+   [
+    "« Er musst » est correct.",
+    false
+   ]
+  ]
+ },
+ "3e-allemand-5": {
+  "niveau": "3e",
+  "nom": "Allemand",
+  "icone": "🔮",
+  "titre": "Futur, conditionnel et souhaits",
+  "video": "",
+  "cours": [
+   "Le futur se forme avec werden + infinitif.",
+   "« Würde » + infinitif exprime le conditionnel.",
+   "« Wenn » introduit une condition, avec le verbe à la fin."
+  ],
+  "cartes": [
+   [
+    "« Je viendrai » ?",
+    "Ich werde kommen."
+   ],
+   [
+    "« J'aimerais voyager » ?",
+    "Ich würde gern reisen."
+   ],
+   [
+    "« Si j'avais le temps » ?",
+    "Wenn ich Zeit hätte"
+   ]
+  ],
+  "qcm": [
+   [
+    "Er … morgen kommen.",
+    [
+     "werdet",
+     "werde",
+     "wird"
+    ],
+    2
+   ],
+   [
+    "Wenn ich reich …, würde ich reisen.",
+    [
+     "wäre",
+     "bin gewesen",
+     "sein"
+    ],
+    0
+   ],
+   [
+    "« Plus tard je veux être professeur » : Später möchte ich Lehrer … .",
+    [
+     "bekommen",
+     "werden",
+     "haben"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Bekommen » signifie « devenir ».",
+    false
+   ],
+   [
+    "Au futur, l'infinitif se place à la fin.",
+    true
+   ]
+  ]
+ },
+ "3e-allemand-6": {
+  "niveau": "3e",
+  "nom": "Allemand",
+  "icone": "📏",
+  "titre": "Comparatif et superlatif",
+  "video": "",
+  "cours": [
+   "Le comparatif se forme avec -er et « als ».",
+   "Le superlatif attribut se forme avec am …-sten.",
+   "« So … wie » exprime l'égalité."
+  ],
+  "cartes": [
+   [
+    "Comparatif de « groß » ?",
+    "größer"
+   ],
+   [
+    "Comparatif de « gut » ?",
+    "besser"
+   ],
+   [
+    "Superlatif « le plus volontiers » ?",
+    "am liebsten"
+   ]
+  ],
+  "qcm": [
+   [
+    "Er ist größer … ich.",
+    [
+     "als",
+     "wie",
+     "dann"
+    ],
+    0
+   ],
+   [
+    "Sie ist so alt … du.",
+    [
+     "als",
+     "so",
+     "wie"
+    ],
+    2
+   ],
+   [
+    "Superlatif de « schnell » :",
+    [
+     "am schneller",
+     "am schnellsten",
+     "mehr schnell"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Viel » donne « mehr » au comparatif.",
+    true
+   ],
+   [
+    "On forme le comparatif avec « mehr » devant tout adjectif long.",
+    false
+   ]
+  ]
+ },
+ "3e-allemand-7": {
+  "niveau": "3e",
+  "nom": "Allemand",
+  "icone": "👕",
+  "titre": "Se présenter, goûts et quotidien",
+  "video": "",
+  "cours": [
+   "On se présente avec « Ich heiße… » et « Ich komme aus… ».",
+   "« Gern » placé après le verbe exprime le goût.",
+   "Les noms prennent une majuscule."
+  ],
+  "cartes": [
+   [
+    "« J'ai quinze ans » ?",
+    "Ich bin fünfzehn Jahre alt."
+   ],
+   [
+    "« J'aime lire » ?",
+    "Ich lese gern."
+   ],
+   [
+    "« Comment vas-tu ? » ?",
+    "Wie geht es dir?"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich komme … Frankreich.",
+    [
+     "aus",
+     "nach",
+     "zu"
+    ],
+    0
+   ],
+   [
+    "« Lundi » se dit :",
+    [
+     "Mittwoch",
+     "Montag",
+     "Sonntag"
+    ],
+    1
+   ],
+   [
+    "« Halb drei » signifie :",
+    [
+     "3 h 30",
+     "3 h 15",
+     "2 h 30"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les noms communs prennent une majuscule en allemand.",
+    true
+   ],
+   [
+    "« Gern » est un verbe.",
+    false
+   ]
+  ]
+ },
+ "3e-allemand-8": {
+  "niveau": "3e",
+  "nom": "Allemand",
+  "icone": "🏰",
+  "titre": "Culture des pays germanophones",
+  "video": "",
+  "cours": [
+   "L'allemand est parlé notamment en Allemagne, en Autriche et dans une partie de la Suisse.",
+   "Le mur de Berlin est tombé en 1989 et l'Allemagne s'est réunifiée en 1990.",
+   "La fête nationale allemande a lieu le 3 octobre."
+  ],
+  "cartes": [
+   [
+    "Capitale de l'Autriche ?",
+    "Vienne"
+   ],
+   [
+    "Date de la fête nationale allemande ?",
+    "3 octobre"
+   ],
+   [
+    "Fleuve traversant Cologne ?",
+    "Le Rhin"
+   ]
+  ],
+  "qcm": [
+   [
+    "La capitale de l'Allemagne est :",
+    [
+     "Berlin",
+     "Bonn",
+     "Munich"
+    ],
+    0
+   ],
+   [
+    "La réunification a lieu en :",
+    [
+     "1961",
+     "1990",
+     "2002"
+    ],
+    1
+   ],
+   [
+    "Traité d'amitié franco-allemand de 1963 :",
+    [
+     "le traité de Rome",
+     "le traité de Versailles",
+     "le traité de l'Élysée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "On parle allemand en Autriche.",
+    true
+   ],
+   [
+    "Zurich est la capitale de l'Allemagne.",
+    false
+   ]
+  ]
+ }
+}

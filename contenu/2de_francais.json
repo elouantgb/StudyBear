@@ -1,0 +1,530 @@
+{
+ "2de-francais-1": {
+  "niveau": "2de",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "La poésie du Moyen Âge au XVIIIe siècle et ses formes",
+  "video": "",
+  "cours": [
+   "La poésie travaille le rythme, les sonorités et les images.",
+   "Le sonnet compte quatorze vers répartis en deux quatrains et deux tercets.",
+   "Au XVIe siècle, les poètes de la Pléiade, dont Ronsard et Du Bellay, veulent enrichir la langue française.",
+   "Un alexandrin est un vers de douze syllabes."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un quatrain ?",
+    "Une strophe de quatre vers."
+   ],
+   [
+    "Comment appelle-t-on des rimes de type ABBA ?",
+    "Des rimes embrassées."
+   ],
+   [
+    "Qui a écrit « Les Regrets » ?",
+    "Joachim du Bellay."
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien de syllabes compte un décasyllabe ?",
+    [
+     "8",
+     "12",
+     "10"
+    ],
+    2
+   ],
+   [
+    "Un sonnet est composé de :",
+    [
+     "14 vers",
+     "16 vers",
+     "12 vers"
+    ],
+    0
+   ],
+   [
+    "Des rimes ABAB sont dites :",
+    [
+     "suivies",
+     "croisées",
+     "embrassées"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Ronsard appartient à la Pléiade.",
+    true
+   ],
+   [
+    "Un tercet est une strophe de quatre vers.",
+    false
+   ]
+  ]
+ },
+ "2de-francais-2": {
+  "niveau": "2de",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "La poésie du XIXe au XXIe siècle",
+  "video": "",
+  "cours": [
+   "Le romantisme, avec Lamartine et Hugo, fait une large place à l'expression des sentiments et à la nature.",
+   "Baudelaire publie « Les Fleurs du mal » en 1857.",
+   "Le symbolisme, avec Verlaine et Mallarmé, cherche à suggérer plutôt qu'à décrire.",
+   "Au XXe siècle, le surréalisme, animé par André Breton, explore l'inconscient."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un poème en prose ?",
+    "Un poème écrit sans vers ni retour à la ligne obligatoire."
+   ],
+   [
+    "Qui a écrit « Les Contemplations » ?",
+    "Victor Hugo."
+   ],
+   [
+    "Qu'est-ce qu'un calligramme ?",
+    "Un poème dont la disposition des mots forme un dessin."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel poète a écrit « Alcools » (1913) ?",
+    [
+     "Lamartine",
+     "Baudelaire",
+     "Apollinaire"
+    ],
+    2
+   ],
+   [
+    "Qui a publié le « Manifeste du surréalisme » en 1924 ?",
+    [
+     "Paul Verlaine",
+     "André Breton",
+     "Victor Hugo"
+    ],
+    1
+   ],
+   [
+    "Le vers libre se caractérise par :",
+    [
+     "l'absence de mètre régulier imposé",
+     "des rimes obligatoires",
+     "douze syllabes obligatoires"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Les Fleurs du mal » ont donné lieu à un procès en 1857.",
+    true
+   ],
+   [
+    "Lamartine est un poète surréaliste.",
+    false
+   ]
+  ]
+ },
+ "2de-francais-3": {
+  "niveau": "2de",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "La littérature d'idées et la presse du XIXe au XXIe siècle",
+  "video": "",
+  "cours": [
+   "La littérature d'idées défend une thèse à l'aide d'arguments et d'exemples.",
+   "Convaincre fait appel à la raison, persuader aux émotions.",
+   "Au XIXe siècle, la presse devient un média de masse grâce aux progrès techniques et à la baisse des prix.",
+   "En 1898, Zola publie « J'accuse…! » dans L'Aurore pour défendre Dreyfus."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une thèse ?",
+    "L'opinion que l'auteur défend."
+   ],
+   [
+    "Qu'est-ce qu'un éditorial ?",
+    "Un article qui exprime la position d'un journal sur un sujet d'actualité."
+   ],
+   [
+    "Qu'est-ce que l'ironie ?",
+    "Un procédé qui consiste à faire entendre autre chose, souvent le contraire, de ce qu'on dit."
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans quel journal parut « J'accuse…! » ?",
+    [
+     "L'Aurore",
+     "Le Figaro",
+     "Le Monde"
+    ],
+    0
+   ],
+   [
+    "Un argument qui attaque la personne plutôt que ses idées est :",
+    [
+     "un syllogisme",
+     "un argument ad hominem",
+     "une concession"
+    ],
+    1
+   ],
+   [
+    "Admettre en partie l'avis adverse avant de le contester, c'est :",
+    [
+     "digresser",
+     "réfuter entièrement",
+     "concéder"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La loi du 29 juillet 1881 garantit en France la liberté de la presse.",
+    true
+   ],
+   [
+    "Persuader consiste à s'adresser uniquement à la raison.",
+    false
+   ]
+  ]
+ },
+ "2de-francais-4": {
+  "niveau": "2de",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Le roman et le récit du XVIIIe au XXIe siècle",
+  "video": "",
+  "cours": [
+   "Le narrateur raconte l'histoire et ne doit pas être confondu avec l'auteur.",
+   "La focalisation peut être zéro, interne ou externe.",
+   "Au XIXe siècle, le réalisme de Balzac, Stendhal ou Flaubert vise à représenter la société.",
+   "Le naturalisme de Zola s'inspire de la méthode des sciences expérimentales."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la focalisation interne ?",
+    "Le récit est perçu à travers la conscience d'un personnage."
+   ],
+   [
+    "Quel est le titre du cycle romanesque de Zola ?",
+    "Les Rougon-Macquart."
+   ],
+   [
+    "Qu'est-ce qu'une analepse ?",
+    "Un retour en arrière dans le récit."
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a écrit « Madame Bovary » ?",
+    [
+     "Flaubert",
+     "Zola",
+     "Balzac"
+    ],
+    0
+   ],
+   [
+    "« La Comédie humaine » est l'œuvre de :",
+    [
+     "Stendhal",
+     "Balzac",
+     "Maupassant"
+    ],
+    1
+   ],
+   [
+    "Un narrateur omniscient correspond à la focalisation :",
+    [
+     "interne",
+     "externe",
+     "zéro"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une prolepse annonce un événement futur du récit.",
+    true
+   ],
+   [
+    "Le narrateur et l'auteur désignent toujours la même personne.",
+    false
+   ]
+  ]
+ },
+ "2de-francais-5": {
+  "niveau": "2de",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Le théâtre du XVIIe au XXIe siècle",
+  "video": "",
+  "cours": [
+   "Le théâtre est écrit pour être joué : le texte comprend des répliques et des didascalies.",
+   "Au XVIIe siècle, le théâtre classique respecte les règles d'unité d'action, de temps et de lieu.",
+   "La comédie vise à faire rire et souvent à corriger les mœurs, la tragédie inspire terreur et pitié.",
+   "Au XXe siècle, le théâtre de l'absurde, avec Ionesco ou Beckett, bouscule les conventions."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une didascalie ?",
+    "Une indication de mise en scène qui n'est pas prononcée."
+   ],
+   [
+    "Qu'est-ce qu'un aparté ?",
+    "Une réplique que les autres personnages sont censés ne pas entendre."
+   ],
+   [
+    "Qu'est-ce qu'un monologue ?",
+    "Un long discours d'un personnage seul en scène."
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a écrit « Phèdre » ?",
+    [
+     "Molière",
+     "Corneille",
+     "Racine"
+    ],
+    2
+   ],
+   [
+    "Quelle pièce est de Ionesco ?",
+    [
+     "Hernani",
+     "La Cantatrice chauve",
+     "En attendant Godot"
+    ],
+    1
+   ],
+   [
+    "La double énonciation signifie que la réplique s'adresse :",
+    [
+     "à un personnage et au public",
+     "au seul metteur en scène",
+     "à deux acteurs"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Victor Hugo a défendu le drame romantique dans la préface de « Cromwell ».",
+    true
+   ],
+   [
+    "La règle de l'unité de temps limite l'action à une semaine.",
+    false
+   ]
+  ]
+ },
+ "2de-francais-6": {
+  "niveau": "2de",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Figures de style et analyse des textes",
+  "video": "",
+  "cours": [
+   "La comparaison rapproche deux éléments à l'aide d'un outil comme « tel » ou « comme ».",
+   "La métaphore établit ce rapprochement sans outil de comparaison.",
+   "Le commentaire organise une interprétation du texte en parties et s'appuie sur des citations analysées.",
+   "La dissertation répond à une problématique par un raisonnement organisé et illustré."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une anaphore ?",
+    "La répétition d'un mot ou d'un groupe au début de phrases ou de vers successifs."
+   ],
+   [
+    "Qu'est-ce qu'une hyperbole ?",
+    "Une exagération."
+   ],
+   [
+    "Qu'est-ce qu'un oxymore ?",
+    "L'alliance de deux mots de sens contraires, comme « un silence assourdissant »."
+   ]
+  ],
+  "qcm": [
+   [
+    "« Cette fille est une fleur » est :",
+    [
+     "une comparaison",
+     "une métaphore",
+     "une litote"
+    ],
+    1
+   ],
+   [
+    "« Ce n'est pas mauvais » pour dire « c'est très bon » est :",
+    [
+     "une litote",
+     "une hyperbole",
+     "une anaphore"
+    ],
+    0
+   ],
+   [
+    "Donner des traits humains à une chose, c'est une :",
+    [
+     "antithèse",
+     "périphrase",
+     "personnification"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un euphémisme atténue une réalité désagréable.",
+    true
+   ],
+   [
+    "Une métaphore contient toujours le mot « comme ».",
+    false
+   ]
+  ]
+ },
+ "2de-francais-7": {
+  "niveau": "2de",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Grammaire : la phrase et la subordination",
+  "video": "",
+  "cours": [
+   "Une phrase complexe contient plusieurs propositions, liées par juxtaposition, coordination ou subordination.",
+   "La proposition subordonnée relative complète généralement un nom appelé antécédent.",
+   "La subordonnée conjonctive complétive est le plus souvent complément d'objet d'un verbe.",
+   "Les subordonnées circonstancielles expriment notamment le temps, la cause, la conséquence, le but, la condition ou la concession."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une juxtaposition ?",
+    "La liaison de propositions par un signe de ponctuation sans mot de liaison."
+   ],
+   [
+    "Quels sont les pronoms relatifs simples ?",
+    "Qui, que, quoi, dont, où."
+   ],
+   [
+    "Quelle conjonction introduit souvent une concession ?",
+    "Bien que, suivie du subjonctif."
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans « Je pense qu'il viendra », la subordonnée est :",
+    [
+     "relative",
+     "circonstancielle",
+     "complétive"
+    ],
+    2
+   ],
+   [
+    "Dans « Le livre que je lis est long », « que je lis » est :",
+    [
+     "une interrogative indirecte",
+     "une relative",
+     "une complétive"
+    ],
+    1
+   ],
+   [
+    "« Il travaille pour que tu réussisses » exprime :",
+    [
+     "le but",
+     "la concession",
+     "la cause"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Après « bien que », on emploie normalement le subjonctif.",
+    true
+   ],
+   [
+    "La coordination se fait sans aucun mot de liaison.",
+    false
+   ]
+  ]
+ },
+ "2de-francais-8": {
+  "niveau": "2de",
+  "nom": "Français",
+  "icone": "📚",
+  "titre": "Grammaire : l'interrogation, la négation et le lexique",
+  "video": "",
+  "cours": [
+   "L'interrogation peut être totale, si la réponse attendue est oui ou non, ou partielle.",
+   "L'interrogation indirecte est intégrée à une phrase et ne prend pas de point d'interrogation après un verbe déclaratif.",
+   "La négation encadre généralement le verbe avec « ne » et un second terme comme « pas », « jamais » ou « rien ».",
+   "Un mot se forme à partir d'un radical auquel s'ajoutent éventuellement préfixes et suffixes."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que la négation restrictive ?",
+    "La tournure « ne… que », qui signifie « seulement »."
+   ],
+   [
+    "Qu'est-ce qu'un synonyme ?",
+    "Un mot de sens proche d'un autre."
+   ],
+   [
+    "Que signifie le préfixe « anti- » ?",
+    "Contre."
+   ]
+  ],
+  "qcm": [
+   [
+    "« Viendras-tu demain ? » est une interrogation :",
+    [
+     "indirecte",
+     "totale",
+     "partielle"
+    ],
+    1
+   ],
+   [
+    "« Il ne lit que des romans » exprime :",
+    [
+     "une interrogation",
+     "une négation totale",
+     "une restriction"
+    ],
+    2
+   ],
+   [
+    "Dans « impossible », le préfixe est :",
+    [
+     "im-",
+     "-ible",
+     "poss"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Je me demande où il est. » contient une interrogation indirecte.",
+    true
+   ],
+   [
+    "« Qui a appelé ? » est une interrogation totale.",
+    false
+   ]
+  ]
+ }
+}

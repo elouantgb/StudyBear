@@ -1,0 +1,596 @@
+{
+ "1re-allemand-1": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🪪",
+  "titre": "Identitäten und Austausch",
+  "video": "",
+  "cours": [
+   "Dieses Thema behandelt Identität, Herkunft, Migration und den Austausch zwischen Kulturen.",
+   "Wichtige Wörter: die Heimat, die Herkunft, der Austausch, auswandern.",
+   "Im Hauptsatz steht das konjugierte Verb an zweiter Stelle.",
+   "Das Perfekt bildet man mit haben oder sein und dem Partizip II."
+  ],
+  "cartes": [
+   [
+    "« L'origine » auf Deutsch ?",
+    "Die Herkunft"
+   ],
+   [
+    "Parfait de « ich reise nach Berlin » ?",
+    "Ich bin nach Berlin gereist"
+   ],
+   [
+    "« L'échange » ?",
+    "Der Austausch"
+   ]
+  ],
+  "qcm": [
+   [
+    "Morgen ___ ich nach Köln.",
+    [
+     "ich fahre",
+     "fahren",
+     "fahre"
+    ],
+    2
+   ],
+   [
+    "Er ___ 2020 nach Deutschland gekommen.",
+    [
+     "hat",
+     "wird",
+     "ist"
+    ],
+    2
+   ],
+   [
+    "Das deutsch-französische Jugendwerk wurde gegründet im Jahr",
+    [
+     "1918",
+     "2002",
+     "1963"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Das Verb steht im Aussagesatz an zweiter Stelle.",
+    true
+   ],
+   [
+    "« Gehen » bildet das Perfekt mit « haben ».",
+    false
+   ]
+  ]
+ },
+ "1re-allemand-2": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🌈",
+  "titre": "Vielfalt und Inklusion",
+  "video": "",
+  "cours": [
+   "Dieses Thema behandelt Gleichberechtigung, Integration und den Kampf gegen Diskriminierung.",
+   "Wichtige Wörter: die Gleichberechtigung, die Vielfalt, ausgrenzen, die Behinderung.",
+   "Modalverben: müssen, sollen, können, dürfen, wollen, mögen.",
+   "Mit Modalverb steht der Infinitiv am Satzende."
+  ],
+  "cartes": [
+   [
+    "« La diversité » ?",
+    "Die Vielfalt"
+   ],
+   [
+    "« Être autorisé à » ?",
+    "Dürfen"
+   ],
+   [
+    "« L'égalité des droits » ?",
+    "Die Gleichberechtigung"
+   ]
+  ],
+  "qcm": [
+   [
+    "Alle ___ die gleichen Rechte haben.",
+    [
+     "soll",
+     "sollen",
+     "sollst"
+    ],
+    1
+   ],
+   [
+    "Wir müssen andere ___.",
+    [
+     "respektiert haben zu",
+     "zu respektieren",
+     "respektieren"
+    ],
+    2
+   ],
+   [
+    "Frauen dürfen in Deutschland wählen seit",
+    [
+     "1949",
+     "1971",
+     "1918"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Ich darf nicht » drückt ein Verbot aus.",
+    true
+   ],
+   [
+    "Mit Modalverb steht der Infinitiv direkt nach dem Subjekt.",
+    false
+   ]
+  ]
+ },
+ "1re-allemand-3": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🎨",
+  "titre": "Kunst und Macht",
+  "video": "",
+  "cours": [
+   "Kunst kann der Macht dienen oder sie kritisieren.",
+   "Beispiele: das Bauhaus, die « entartete Kunst » unter den Nazis, die Berliner Mauerkunst.",
+   "Die Nationalsozialisten verfolgten viele moderne Künstler.",
+   "Nach dem Nomen im Nominativ und Akkusativ zu fragen: wer oder was, wen oder was."
+  ],
+  "cartes": [
+   [
+    "« L'œuvre d'art » ?",
+    "Das Kunstwerk"
+   ],
+   [
+    "Kunstschule, gegründet 1919 in Weimar ?",
+    "Das Bauhaus"
+   ],
+   [
+    "Bemalter Mauerrest in Berlin ?",
+    "Die East Side Gallery"
+   ]
+  ],
+  "qcm": [
+   [
+    "Die Nazis nannten moderne Kunst",
+    [
+     "klassisch",
+     "entartet",
+     "volkstümlich"
+    ],
+    1
+   ],
+   [
+    "Ich sehe ___ Maler.",
+    [
+     "der",
+     "den",
+     "dem"
+    ],
+    1
+   ],
+   [
+    "Die Berliner Mauer fiel",
+    [
+     "1961",
+     "1990",
+     "1989"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Das Bauhaus wurde 1933 unter nationalsozialistischem Druck geschlossen.",
+    true
+   ],
+   [
+    "Die East Side Gallery liegt in München.",
+    false
+   ]
+  ]
+ },
+ "1re-allemand-4": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🔬",
+  "titre": "Wissenschaftliche Innovationen und Verantwortung",
+  "video": "",
+  "cours": [
+   "Dieses Thema behandelt Forschung, künstliche Intelligenz und ethische Fragen.",
+   "Wichtige Wörter: die Forschung, die Erfindung, der Datenschutz, die Folgen.",
+   "Das Futur bildet man mit werden und Infinitiv.",
+   "Das Passiv bildet man mit werden und Partizip II: Das Gerät wird erfunden."
+  ],
+  "cartes": [
+   [
+    "« La recherche » ?",
+    "Die Forschung"
+   ],
+   [
+    "Futur de « ich komme » ?",
+    "Ich werde kommen"
+   ],
+   [
+    "« La protection des données » ?",
+    "Der Datenschutz"
+   ]
+  ],
+  "qcm": [
+   [
+    "Das Problem ___ bald gelöst.",
+    [
+     "wird",
+     "ist werden",
+     "hat"
+    ],
+    0
+   ],
+   [
+    "Wer entdeckte 1895 die Röntgenstrahlen?",
+    [
+     "Albert Einstein",
+     "Wilhelm Conrad Röntgen",
+     "Carl Benz"
+    ],
+    1
+   ],
+   [
+    "« Die Folgen » bedeutet",
+    [
+     "les conséquences",
+     "les feuilles",
+     "les couleurs"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Konrad Zuse baute frühe programmierbare Rechner.",
+    true
+   ],
+   [
+    "Das Passiv wird mit « haben » und Infinitiv gebildet.",
+    false
+   ]
+  ]
+ },
+ "1re-allemand-5": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🌿",
+  "titre": "Mensch und Natur",
+  "video": "",
+  "cours": [
+   "Dieses Thema behandelt Umweltschutz, Klimawandel und Energiewende.",
+   "Wichtige Wörter: die Umwelt, der Klimawandel, erneuerbare Energien, der Müll.",
+   "Nach « weil », « dass », « wenn » steht das Verb am Ende.",
+   "« Um ... zu » drückt ein Ziel aus."
+  ],
+  "cartes": [
+   [
+    "« L'environnement » ?",
+    "Die Umwelt"
+   ],
+   [
+    "« Les déchets » ?",
+    "Der Müll"
+   ],
+   [
+    "« Pour protéger le climat » ?",
+    "Um das Klima zu schützen"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich fahre Rad, weil es gut für die Umwelt ___.",
+    [
+     "sein",
+     "ist es",
+     "ist"
+    ],
+    2
+   ],
+   [
+    "Deutschland hat seine letzten Atomkraftwerke abgeschaltet im Jahr",
+    [
+     "2000",
+     "1990",
+     "2023"
+    ],
+    2
+   ],
+   [
+    "« Die Energiewende » ist",
+    [
+     "la transition énergétique",
+     "la panne de courant",
+     "la facture d'énergie"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Im Nebensatz mit « dass » steht das Verb am Ende.",
+    true
+   ],
+   [
+    "« Weil » leitet einen Hauptsatz mit Verbzweitstellung in der Standardsprache ein.",
+    false
+   ]
+  ]
+ },
+ "1re-allemand-6": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🌍",
+  "titre": "Deutschland in der Welt",
+  "video": "",
+  "cours": [
+   "Dieses Pflichtthema zeigt die Beziehungen Deutschlands zu Europa und zur Welt.",
+   "Deutschland ist eine Bundesrepublik mit 16 Ländern.",
+   "Es ist eine große Exportnation und Gründungsmitglied der europäischen Gemeinschaften.",
+   "Deutsch ist auch Amtssprache in Österreich, in der Schweiz und in Liechtenstein."
+  ],
+  "cartes": [
+   [
+    "Wie viele Bundesländer gibt es ?",
+    "16"
+   ],
+   [
+    "Hauptstadt Österreichs ?",
+    "Wien"
+   ],
+   [
+    "Name des deutschen Parlaments ?",
+    "Der Bundestag"
+   ]
+  ],
+  "qcm": [
+   [
+    "Die Hauptstadt Deutschlands ist",
+    [
+     "Bonn",
+     "Frankfurt",
+     "Berlin"
+    ],
+    2
+   ],
+   [
+    "Der Sitz der Europäischen Zentralbank ist",
+    [
+     "Frankfurt am Main",
+     "Hamburg",
+     "Wien"
+    ],
+    0
+   ],
+   [
+    "Die Wiedervereinigung war am",
+    [
+     "9. November 1989",
+     "8. Mai 1945",
+     "3. Oktober 1990"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Die Schweiz ist Mitglied der Europäischen Union.",
+    false
+   ],
+   [
+    "Der Bundeskanzler wird vom Bundestag gewählt.",
+    true
+   ]
+  ]
+ },
+ "1re-allemand-7": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🔤",
+  "titre": "Grammatik: die Fälle",
+  "video": "",
+  "cours": [
+   "Das Deutsche hat vier Fälle: Nominativ, Akkusativ, Dativ und Genitiv.",
+   "Nach für, ohne, gegen, durch und um steht der Akkusativ.",
+   "Nach mit, nach, aus, bei, von, zu und seit steht der Dativ.",
+   "Wechselpräpositionen stehen mit Akkusativ bei Richtung und Dativ bei Ort."
+  ],
+  "cartes": [
+   [
+    "Fall nach « mit » ?",
+    "Dativ"
+   ],
+   [
+    "Fall nach « für » ?",
+    "Akkusativ"
+   ],
+   [
+    "« Je vais au cinéma » ?",
+    "Ich gehe ins Kino"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich helfe ___ Mann.",
+    [
+     "dem",
+     "den",
+     "der"
+    ],
+    0
+   ],
+   [
+    "Das Buch liegt auf ___ Tisch.",
+    [
+     "dem",
+     "den",
+     "das"
+    ],
+    0
+   ],
+   [
+    "Ich lege das Buch auf ___ Tisch.",
+    [
+     "den",
+     "dem",
+     "der"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Ohne » verlangt den Akkusativ.",
+    true
+   ],
+   [
+    "« Helfen » verlangt den Akkusativ.",
+    false
+   ]
+  ]
+ },
+ "1re-allemand-8": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🧩",
+  "titre": "Grammatik: Nebensätze und Relativsätze",
+  "video": "",
+  "cours": [
+   "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "« Wenn » drückt Bedingung oder Wiederholung aus, « als » ein einmaliges Ereignis in der Vergangenheit.",
+   "Der Relativsatz beginnt mit der, die oder das und erklärt ein Nomen.",
+   "Der Konjunktiv II drückt Wünsche und Hypothesen aus: ich wäre, ich hätte, ich würde."
+  ],
+  "cartes": [
+   [
+    "« Quand j'étais petit » ?",
+    "Als ich klein war"
+   ],
+   [
+    "Konjunktiv II de « ich habe » ?",
+    "Ich hätte"
+   ],
+   [
+    "« L'homme qui chante » ?",
+    "Der Mann, der singt"
+   ]
+  ],
+  "qcm": [
+   [
+    "___ ich Kind war, wohnte ich in Bonn.",
+    [
+     "Wenn",
+     "Als",
+     "Ob"
+    ],
+    1
+   ],
+   [
+    "Wenn ich Zeit ___, würde ich reisen.",
+    [
+     "hätte",
+     "habe gehabt",
+     "haben"
+    ],
+    0
+   ],
+   [
+    "Die Frau, ___ ich sehe, ist Ärztin.",
+    [
+     "der",
+     "dem",
+     "die"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Relativsätze sind Nebensätze.",
+    true
+   ],
+   [
+    "« Ob » bedeutet « parce que ».",
+    false
+   ]
+  ]
+ },
+ "1re-allemand-9": {
+  "niveau": "1re",
+  "nom": "Allemand",
+  "icone": "🗨️",
+  "titre": "Meinung äußern",
+  "video": "",
+  "cours": [
+   "Eine Meinung äußert man mit: meiner Meinung nach, ich finde, ich glaube, dass.",
+   "Verbindungswörter: außerdem, trotzdem, deshalb, obwohl.",
+   "Nach « deshalb » und « trotzdem » folgt direkt das Verb.",
+   "« Obwohl » leitet einen Nebensatz ein."
+  ],
+  "cartes": [
+   [
+    "« Cependant, malgré tout » ?",
+    "Trotzdem"
+   ],
+   [
+    "« C'est pourquoi » ?",
+    "Deshalb"
+   ],
+   [
+    "« Je suis d'accord » ?",
+    "Ich bin einverstanden"
+   ]
+  ],
+  "qcm": [
+   [
+    "Es regnet, trotzdem ___ wir spazieren.",
+    [
+     "wir gehen",
+     "zu gehen",
+     "gehen"
+    ],
+    2
+   ],
+   [
+    "« Obwohl » bedeutet",
+    [
+     "parce que",
+     "bien que",
+     "pour que"
+    ],
+    1
+   ],
+   [
+    "Meiner Meinung ___ ist das richtig.",
+    [
+     "nach",
+     "von",
+     "zu"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Außerdem » bedeutet « en outre ».",
+    true
+   ],
+   [
+    "Nach « deshalb » steht das Verb am Satzende.",
+    false
+   ]
+  ]
+ }
+}

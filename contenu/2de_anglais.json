@@ -1,0 +1,530 @@
+{
+ "2de-anglais-1": {
+  "niveau": "2de",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Self-representation : se présenter au présent",
+  "video": "",
+  "cours": [
+   "Le présent simple exprime les habitudes et les vérités générales : I play tennis every week.",
+   "À la troisième personne du singulier, on ajoute -s : she plays.",
+   "Le présent en be + -ing exprime une action en cours ou une situation temporaire : I am reading.",
+   "Les verbes d'état comme know, like ou want s'emploient généralement au présent simple."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « Elle vit à Londres » ?",
+    "She lives in London."
+   ],
+   [
+    "Que signifie self-esteem ?",
+    "L'estime de soi."
+   ],
+   [
+    "Comment forme-t-on la question avec « he » au présent simple ?",
+    "Does he + base verbale ?"
+   ]
+  ],
+  "qcm": [
+   [
+    "Look! It … .",
+    [
+     "rains",
+     "is raining",
+     "rain"
+    ],
+    1
+   ],
+   [
+    "He … coffee every morning.",
+    [
+     "drinks",
+     "is drink",
+     "drink"
+    ],
+    0
+   ],
+   [
+    "Quelle phrase est correcte ?",
+    [
+     "I knows the answer.",
+     "I am knowing the answer.",
+     "I know the answer."
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« She doesn't like crowds » est correct.",
+    true
+   ],
+   [
+    "« He don't work here » est la forme standard correcte.",
+    false
+   ]
+  ]
+ },
+ "2de-anglais-2": {
+  "niveau": "2de",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Living between generations : raconter au passé",
+  "video": "",
+  "cours": [
+   "Le prétérit simple décrit un fait terminé et daté : I visited my grandparents yesterday.",
+   "Les verbes réguliers prennent -ed, les irréguliers ont une forme propre.",
+   "Le prétérit en be + -ing décrit une action en cours dans le passé.",
+   "Used to exprime une habitude ou un état passé qui n'est plus vrai."
+  ],
+  "cartes": [
+   [
+    "Quel est le prétérit de « go » ?",
+    "went"
+   ],
+   [
+    "Que signifie « to get on well with » ?",
+    "Bien s'entendre avec."
+   ],
+   [
+    "Comment dit-on « les grands-parents » ?",
+    "grandparents"
+   ]
+  ],
+  "qcm": [
+   [
+    "I … TV when the phone rang.",
+    [
+     "was watching",
+     "watched always",
+     "am watching"
+    ],
+    0
+   ],
+   [
+    "My gran … to walk to school.",
+    [
+     "use",
+     "was use",
+     "used"
+    ],
+    2
+   ],
+   [
+    "Le prétérit de « teach » est :",
+    [
+     "teached",
+     "taught",
+     "thought"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Au prétérit simple, la négation se construit avec didn't + base verbale.",
+    true
+   ],
+   [
+    "« Buyed » est le prétérit de « buy ».",
+    false
+   ]
+  ]
+ },
+ "2de-anglais-3": {
+  "niveau": "2de",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "The past in the present : le present perfect",
+  "video": "",
+  "cours": [
+   "Le present perfect se forme avec have ou has suivi du participe passé.",
+   "Il relie le passé au présent : I have lost my keys.",
+   "For introduit une durée et since un point de départ.",
+   "Avec une date ou un moment passé précis, on emploie le prétérit et non le present perfect."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « J'habite ici depuis 2020 » ?",
+    "I have lived here since 2020."
+   ],
+   [
+    "Que signifie heritage ?",
+    "Le patrimoine, l'héritage."
+   ],
+   [
+    "Quel est le participe passé de « see » ?",
+    "seen"
+   ]
+  ],
+  "qcm": [
+   [
+    "I have known her … ten years.",
+    [
+     "since",
+     "for",
+     "during"
+    ],
+    1
+   ],
+   [
+    "He has worked there … Monday.",
+    [
+     "since",
+     "for",
+     "ago"
+    ],
+    0
+   ],
+   [
+    "Quelle phrase est correcte ?",
+    [
+     "I have saw him yesterday.",
+     "I have seen him yesterday.",
+     "I saw him yesterday."
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Have you ever been to Scotland? » interroge sur une expérience.",
+    true
+   ],
+   [
+    "« Since three hours » exprime correctement une durée.",
+    false
+   ]
+  ]
+ },
+ "2de-anglais-4": {
+  "niveau": "2de",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Challenges and transitions : parler de l'avenir",
+  "video": "",
+  "cours": [
+   "Will exprime une prédiction ou une décision prise sur le moment.",
+   "Be going to exprime une intention ou une prévision fondée sur des indices.",
+   "Dans une subordonnée de temps ou de condition portant sur l'avenir, on emploie le présent : if it rains, we will stay.",
+   "Le présent en be + -ing peut exprimer un projet déjà organisé."
+  ],
+  "cartes": [
+   [
+    "Que signifie sustainable ?",
+    "Durable."
+   ],
+   [
+    "Que signifie climate change ?",
+    "Le changement climatique."
+   ],
+   [
+    "Quelle est la forme négative contractée de « will » ?",
+    "won't"
+   ]
+  ],
+  "qcm": [
+   [
+    "If we … now, we will save energy.",
+    [
+     "acted",
+     "will act",
+     "act"
+    ],
+    2
+   ],
+   [
+    "Look at those clouds! It … rain.",
+    [
+     "is going to",
+     "will to",
+     "goes to"
+    ],
+    0
+   ],
+   [
+    "« Il se peut qu'il vienne » se dit :",
+    [
+     "He should to come.",
+     "He may come.",
+     "He must come."
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« I'll help you » peut exprimer une décision spontanée.",
+    true
+   ],
+   [
+    "« When I will be 18 » est correct pour dire « Quand j'aurai 18 ans ».",
+    false
+   ]
+  ]
+ },
+ "2de-anglais-5": {
+  "niveau": "2de",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Creating and recreating : la voix passive et les arts",
+  "video": "",
+  "cours": [
+   "La voix passive se forme avec be suivi du participe passé.",
+   "Elle met en avant l'action ou l'objet plutôt que son auteur.",
+   "L'agent est introduit par by : it was painted by Turner.",
+   "Le temps de l'auxiliaire be indique le temps de la phrase."
+  ],
+  "cartes": [
+   [
+    "Mettez au passif : « Shakespeare wrote Hamlet. »",
+    "Hamlet was written by Shakespeare."
+   ],
+   [
+    "Que signifie a painting ?",
+    "Un tableau, une peinture."
+   ],
+   [
+    "Comment dit-on « une réécriture » ou « une reprise » d'une œuvre ?",
+    "A remake, a rewriting ou an adaptation."
+   ]
+  ],
+  "qcm": [
+   [
+    "The song … in 1965.",
+    [
+     "has record",
+     "was recorded",
+     "recorded was"
+    ],
+    1
+   ],
+   [
+    "Romeo and Juliet was written by :",
+    [
+     "William Shakespeare",
+     "Jane Austen",
+     "Charles Dickens"
+    ],
+    0
+   ],
+   [
+    "« English is spoken here » est à la :",
+    [
+     "voix passive au futur",
+     "voix active au passé",
+     "voix passive au présent"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Frankenstein » a été écrit par Mary Shelley.",
+    true
+   ],
+   [
+    "À la voix passive, on utilise l'auxiliaire « do ».",
+    false
+   ]
+  ]
+ },
+ "2de-anglais-6": {
+  "niveau": "2de",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Les modaux : conseil, obligation, capacité",
+  "video": "",
+  "cours": [
+   "Les modaux sont suivis de la base verbale sans to et ne prennent pas de -s.",
+   "Can exprime la capacité, should le conseil.",
+   "Must exprime une obligation forte, mustn't une interdiction.",
+   "Don't have to signifie qu'il n'y a pas d'obligation."
+  ],
+  "cartes": [
+   [
+    "Comment dit-on « Tu devrais dormir » ?",
+    "You should sleep."
+   ],
+   [
+    "Quel est le passé de « can » ?",
+    "could"
+   ],
+   [
+    "Que signifie « You mustn't smoke here » ?",
+    "Il est interdit de fumer ici."
+   ]
+  ],
+  "qcm": [
+   [
+    "« Tu n'es pas obligé de venir » :",
+    [
+     "You can't come.",
+     "You don't have to come.",
+     "You mustn't come."
+    ],
+    1
+   ],
+   [
+    "She can … very fast.",
+    [
+     "run",
+     "to run",
+     "runs"
+    ],
+    0
+   ],
+   [
+    "Pour donner un conseil, on utilise :",
+    [
+     "would rather not to",
+     "did",
+     "should"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« He can swim » ne prend pas de -s à « can ».",
+    true
+   ],
+   [
+    "« Must » est suivi de « to » devant le verbe.",
+    false
+   ]
+  ]
+ },
+ "2de-anglais-7": {
+  "niveau": "2de",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Comparer : comparatifs et superlatifs",
+  "video": "",
+  "cours": [
+   "Les adjectifs courts forment le comparatif avec -er than et le superlatif avec the -est.",
+   "Les adjectifs longs utilisent more et the most.",
+   "L'égalité s'exprime avec as… as.",
+   "Good, bad et far ont des formes irrégulières."
+  ],
+  "cartes": [
+   [
+    "Quel est le comparatif de « good » ?",
+    "better"
+   ],
+   [
+    "Quel est le superlatif de « bad » ?",
+    "the worst"
+   ],
+   [
+    "Comment dit-on « aussi grand que » ?",
+    "as tall as"
+   ]
+  ],
+  "qcm": [
+   [
+    "London is … than Bath.",
+    [
+     "biggest",
+     "bigger",
+     "more big"
+    ],
+    1
+   ],
+   [
+    "This is the … film I have seen.",
+    [
+     "most interesting",
+     "more interesting",
+     "interestingest"
+    ],
+    0
+   ],
+   [
+    "« Moins cher que » se dit :",
+    [
+     "least expensive that",
+     "as expensive than",
+     "less expensive than"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Happier » est le comparatif de « happy ».",
+    true
+   ],
+   [
+    "« More better » est correct.",
+    false
+   ]
+  ]
+ },
+ "2de-anglais-8": {
+  "niveau": "2de",
+  "nom": "Anglais",
+  "icone": "🇬🇧",
+  "titre": "Le monde anglophone et le Commonwealth",
+  "video": "",
+  "cours": [
+   "L'anglais est langue officielle ou d'usage dans de nombreux pays sur tous les continents.",
+   "Le Commonwealth réunit plus de cinquante États, pour la plupart liés à l'ancien Empire britannique.",
+   "L'Inde, le Canada, l'Australie et le Nigeria en sont membres.",
+   "Les États-Unis n'en font pas partie."
+  ],
+  "cartes": [
+   [
+    "Quelle est la capitale de l'Australie ?",
+    "Canberra."
+   ],
+   [
+    "Quelle est la capitale du Canada ?",
+    "Ottawa."
+   ],
+   [
+    "Qui est le chef du Commonwealth depuis 2022 ?",
+    "Le roi Charles III."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel pays n'est pas membre du Commonwealth ?",
+    [
+     "L'Inde",
+     "Le Canada",
+     "Les États-Unis"
+    ],
+    2
+   ],
+   [
+    "En quelle année l'Inde devient-elle indépendante ?",
+    [
+     "1947",
+     "1918",
+     "1990"
+    ],
+    0
+   ],
+   [
+    "La capitale de la Nouvelle-Zélande est :",
+    [
+     "Sydney",
+     "Wellington",
+     "Auckland"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'anglais est l'une des langues officielles de l'Afrique du Sud.",
+    true
+   ],
+   [
+    "Sydney est la capitale de l'Australie.",
+    false
+   ]
+  ]
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "5e-arts-plastiques-1": {
+  "niveau": "5e",
+  "nom": "Arts plastiques",
+  "icone": "🖼️",
+  "titre": "La représentation : ressemblance et écart",
+  "video": "",
+  "cours": [
+   "Représenter, c'est donner une image de quelque chose, réel ou imaginé.",
+   "L'artiste peut chercher la ressemblance ou s'en écarter volontairement.",
+   "Le cadrage, le point de vue et l'échelle changent le sens d'une image."
+  ],
+  "cartes": [
+   [
+    "Représentation d'une personne",
+    "Un portrait"
+   ],
+   [
+    "Portrait de l'artiste par l'artiste",
+    "Un autoportrait"
+   ],
+   [
+    "Image d'objets inanimés",
+    "Une nature morte"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une vue « en plongée » est prise :",
+    [
+     "d'en haut",
+     "d'en bas",
+     "de face"
+    ],
+    0
+   ],
+   [
+    "Une œuvre abstraite :",
+    [
+     "est toujours un portrait",
+     "est forcément une photo",
+     "ne représente pas le réel de façon reconnaissable"
+    ],
+    2
+   ],
+   [
+    "Quel peintre est associé au cubisme ?",
+    [
+     "Monet",
+     "Picasso",
+     "Léonard de Vinci"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "S'écarter de la ressemblance peut exprimer une émotion.",
+    true
+   ],
+   [
+    "La photographie montre toujours toute la réalité.",
+    false
+   ]
+  ]
+ },
+ "5e-arts-plastiques-2": {
+  "niveau": "5e",
+  "nom": "Arts plastiques",
+  "icone": "🎬",
+  "titre": "Narration et fiction par l'image",
+  "video": "",
+  "cours": [
+   "Une image ou une suite d'images peut raconter une histoire.",
+   "La bande dessinée, le cinéma et la photographie utilisent le cadrage et le montage.",
+   "Une image peut documenter le réel ou créer une fiction."
+  ],
+  "cartes": [
+   [
+    "Image isolée d'une bande dessinée",
+    "Une case (vignette)"
+   ],
+   [
+    "Assemblage des plans d'un film",
+    "Le montage"
+   ],
+   [
+    "Plan montrant un détail du visage",
+    "Un gros plan"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un plan d'ensemble montre :",
+    [
+     "un œil",
+     "le décor et les personnages en entier",
+     "le générique"
+    ],
+    1
+   ],
+   [
+    "La tapisserie de Bayeux raconte :",
+    [
+     "la conquête de l'Angleterre par Guillaume de Normandie",
+     "la Révolution française",
+     "la guerre de Troie"
+    ],
+    0
+   ],
+   [
+    "Un photomontage :",
+    [
+     "est une sculpture en marbre",
+     "n'utilise que des mots",
+     "combine des images"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une image retouchée peut tromper.",
+    true
+   ],
+   [
+    "Une image fixe ne peut jamais suggérer une action.",
+    false
+   ]
+  ]
+ },
+ "5e-arts-plastiques-3": {
+  "niveau": "5e",
+  "nom": "Arts plastiques",
+  "icone": "🧱",
+  "titre": "La matérialité de l'œuvre",
+  "video": "",
+  "cours": [
+   "La matérialité désigne les matériaux, les outils et les gestes visibles dans l'œuvre.",
+   "La couleur peut être posée en aplat ou en épaisseur.",
+   "Des artistes utilisent des objets et des matériaux non traditionnels."
+  ],
+  "cartes": [
+   [
+    "Coller des papiers et matières sur un support",
+    "Le collage"
+   ],
+   [
+    "Couleurs primaires en peinture",
+    "Cyan, magenta, jaune"
+   ],
+   [
+    "Couleur unie sans nuance",
+    "Un aplat"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a réalisé des « papiers découpés » célèbres ?",
+    [
+     "Rodin",
+     "Vermeer",
+     "Matisse"
+    ],
+    2
+   ],
+   [
+    "Un « ready-made » de Duchamp est :",
+    [
+     "une fresque antique",
+     "un objet manufacturé présenté comme œuvre",
+     "une aquarelle"
+    ],
+    1
+   ],
+   [
+    "Magenta et jaune mélangés donnent :",
+    [
+     "du rouge",
+     "du vert",
+     "du bleu"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le geste de l'artiste peut rester visible dans la peinture.",
+    true
+   ],
+   [
+    "Seuls l'huile et le marbre peuvent servir à créer une œuvre.",
+    false
+   ]
+  ]
+ },
+ "5e-arts-plastiques-4": {
+  "niveau": "5e",
+  "nom": "Arts plastiques",
+  "icone": "🗿",
+  "titre": "L'œuvre et l'espace",
+  "video": "",
+  "cours": [
+   "Une sculpture ou une installation occupe l'espace réel.",
+   "La taille d'une œuvre et son emplacement changent la perception.",
+   "Une œuvre in situ est conçue pour un lieu précis."
+  ],
+  "cartes": [
+   [
+    "Œuvre pensée pour un lieu",
+    "In situ"
+   ],
+   [
+    "Sculpture qu'on peut contourner",
+    "La ronde-bosse"
+   ],
+   [
+    "Sculpture attachée à un fond",
+    "Le relief"
+   ]
+  ],
+  "qcm": [
+   [
+    "La perspective sert à :",
+    [
+     "suggérer la profondeur",
+     "mélanger les couleurs",
+     "dater une œuvre"
+    ],
+    0
+   ],
+   [
+    "Une installation :",
+    [
+     "tient toujours dans un cadre",
+     "est un dessin au crayon",
+     "organise des éléments dans un espace"
+    ],
+    2
+   ],
+   [
+    "Qui a sculpté « Le Penseur » ?",
+    [
+     "Picasso",
+     "Rodin",
+     "Monet"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le spectateur peut parfois entrer dans une œuvre.",
+    true
+   ],
+   [
+    "L'architecture n'a aucun lien avec les arts.",
+    false
+   ]
+  ]
+ },
+ "5e-arts-plastiques-5": {
+  "niveau": "5e",
+  "nom": "Arts plastiques",
+  "icone": "👁️",
+  "titre": "L'auteur, le spectateur et la diffusion",
+  "video": "",
+  "cours": [
+   "Une œuvre est pensée par un auteur et reçue par des spectateurs.",
+   "Musées, rues, livres et écrans diffusent les œuvres.",
+   "L'image numérique se copie facilement : il faut respecter le droit d'auteur."
+  ],
+  "cartes": [
+   [
+    "Peinture réalisée dans la rue",
+    "Le street art"
+   ],
+   [
+    "Lieu qui conserve et expose des œuvres",
+    "Le musée"
+   ],
+   [
+    "Droit protégeant une création",
+    "Le droit d'auteur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le musée du Louvre se trouve à :",
+    [
+     "Londres",
+     "Paris",
+     "Rome"
+    ],
+    1
+   ],
+   [
+    "Une reproduction est :",
+    [
+     "une copie d'une œuvre",
+     "l'original",
+     "un échafaudage"
+    ],
+    0
+   ],
+   [
+    "Pour publier la photo d'une personne, il faut en général :",
+    [
+     "rien du tout",
+     "un diplôme d'art",
+     "son accord"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux personnes peuvent interpréter différemment la même œuvre.",
+    true
+   ],
+   [
+    "Toute image trouvée sur Internet est libre de droits.",
+    false
+   ]
+  ]
+ }
+}

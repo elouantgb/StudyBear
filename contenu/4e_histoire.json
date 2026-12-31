@@ -1,0 +1,596 @@
+{
+ "4e-histoire-1": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "⛵",
+  "titre": "Bourgeoisies marchandes et traites négrières au XVIIIe siècle",
+  "video": "",
+  "cours": [
+   "Au XVIIIe siècle, le commerce maritime enrichit les ports européens comme Nantes, Bordeaux ou Liverpool.",
+   "La traite atlantique déporte des Africains réduits en esclavage vers les colonies d'Amérique.",
+   "Le commerce triangulaire relie l'Europe, l'Afrique et les Amériques.",
+   "Dans les plantations, les esclaves produisent notamment du sucre, du café et du coton."
+  ],
+  "cartes": [
+   [
+    "Premier port négrier français ?",
+    "Nantes"
+   ],
+   [
+    "Les trois pôles du commerce triangulaire ?",
+    "Europe, Afrique, Amériques"
+   ],
+   [
+    "Texte de 1685 réglementant l'esclavage aux colonies françaises ?",
+    "Le Code noir"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les captifs africains étaient surtout déportés vers :",
+    [
+     "les Amériques",
+     "l'Australie",
+     "la Scandinavie"
+    ],
+    0
+   ],
+   [
+    "Une grande colonie sucrière française au XVIIIe siècle :",
+    [
+     "l'Algérie",
+     "l'Indochine",
+     "Saint-Domingue"
+    ],
+    2
+   ],
+   [
+    "Un négociant est :",
+    [
+     "un soldat",
+     "un grand commerçant",
+     "un paysan sans terre"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La traite atlantique a concerné des millions de personnes.",
+    true
+   ],
+   [
+    "Le Code noir accordait aux esclaves les mêmes droits qu'aux colons.",
+    false
+   ]
+  ]
+ },
+ "4e-histoire-2": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "💡",
+  "titre": "L'Europe des Lumières",
+  "video": "",
+  "cours": [
+   "Les philosophes des Lumières défendent la raison, la tolérance et la liberté.",
+   "Ils critiquent l'absolutisme et l'intolérance religieuse.",
+   "L'Encyclopédie, dirigée par Diderot et d'Alembert, diffuse les savoirs.",
+   "Les idées circulent dans les salons, les cafés, les académies et les livres."
+  ],
+  "cartes": [
+   [
+    "Auteur de « De l'esprit des lois » ?",
+    "Montesquieu"
+   ],
+   [
+    "Qui dirige l'Encyclopédie avec d'Alembert ?",
+    "Diderot"
+   ],
+   [
+    "Auteur de « Du contrat social » ?",
+    "Rousseau"
+   ]
+  ],
+  "qcm": [
+   [
+    "Montesquieu préconise :",
+    [
+     "le pouvoir absolu",
+     "la séparation des pouvoirs",
+     "la suppression des lois"
+    ],
+    1
+   ],
+   [
+    "Voltaire est connu pour son combat en faveur de :",
+    [
+     "la tolérance",
+     "la censure",
+     "la monarchie de droit divin"
+    ],
+    0
+   ],
+   [
+    "Un salon au XVIIIe siècle est :",
+    [
+     "un tribunal",
+     "une assemblée élue",
+     "un lieu de réunion et de discussion"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Des souverains comme Frédéric II de Prusse se sont intéressés aux Lumières.",
+    true
+   ],
+   [
+    "Les Lumières défendent la censure des livres.",
+    false
+   ]
+  ]
+ },
+ "4e-histoire-3": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "🇫🇷",
+  "titre": "La Révolution française",
+  "video": "",
+  "cours": [
+   "En 1789, les états généraux se réunissent et le tiers état se proclame Assemblée nationale.",
+   "La Bastille est prise le 14 juillet, puis les privilèges sont abolis dans la nuit du 4 août.",
+   "La Déclaration des droits de l'homme et du citoyen est adoptée le 26 août 1789.",
+   "La monarchie chute en 1792 et Louis XVI est exécuté en 1793."
+  ],
+  "cartes": [
+   [
+    "Date de la prise de la Bastille ?",
+    "14 juillet 1789"
+   ],
+   [
+    "Proclamation de la Ire République ?",
+    "Septembre 1792"
+   ],
+   [
+    "Qu'abolit la nuit du 4 août 1789 ?",
+    "Les privilèges"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quand la DDHC est-elle adoptée ?",
+    [
+     "Juillet 1790",
+     "Janvier 1793",
+     "Août 1789"
+    ],
+    2
+   ],
+   [
+    "La période 1793-1794 est appelée :",
+    [
+     "le Consulat",
+     "la Terreur",
+     "la Restauration"
+    ],
+    1
+   ],
+   [
+    "Qui domine le Comité de salut public en 1793-1794 ?",
+    [
+     "Robespierre",
+     "Louis XVI",
+     "Voltaire"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Louis XVI a été guillotiné en 1793.",
+    true
+   ],
+   [
+    "La DDHC de 1789 donne le droit de vote aux femmes.",
+    false
+   ]
+  ]
+ },
+ "4e-histoire-4": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "👑",
+  "titre": "Le Consulat et l'Empire",
+  "video": "",
+  "cours": [
+   "Bonaparte prend le pouvoir par le coup d'État du 18 Brumaire en 1799.",
+   "Il devient empereur des Français et est sacré en 1804 sous le nom de Napoléon Ier.",
+   "Le Code civil de 1804 unifie le droit et consacre l'égalité civile des hommes, mais place la femme mariée sous l'autorité du mari.",
+   "Les guerres étendent l'Empire avant la défaite de Waterloo en 1815."
+  ],
+  "cartes": [
+   [
+    "Année du sacre de Napoléon ?",
+    "1804"
+   ],
+   [
+    "Qu'est-ce que le Code civil ?",
+    "Un recueil unifiant le droit civil"
+   ],
+   [
+    "Dernière grande bataille de Napoléon ?",
+    "Waterloo (1815)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le coup d'État du 18 Brumaire date de :",
+    [
+     "1799",
+     "1789",
+     "1815"
+    ],
+    0
+   ],
+   [
+    "Qui administre le département sous Napoléon ?",
+    [
+     "Le seigneur",
+     "Le maire élu au suffrage universel direct",
+     "Le préfet"
+    ],
+    2
+   ],
+   [
+    "Bataille de 1805 remportée par Napoléon :",
+    [
+     "Trafalgar",
+     "Austerlitz",
+     "Waterloo"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Napoléon a rétabli l'esclavage en 1802.",
+    true
+   ],
+   [
+    "Waterloo est une victoire de Napoléon.",
+    false
+   ]
+  ]
+ },
+ "4e-histoire-5": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "🏭",
+  "titre": "L'Europe de la révolution industrielle",
+  "video": "",
+  "cours": [
+   "À partir de la fin du XVIIIe siècle en Grande-Bretagne, la machine à vapeur transforme la production.",
+   "Le charbon, le fer puis l'électricité et le pétrole soutiennent l'industrialisation.",
+   "L'usine et le chemin de fer se développent et les villes grandissent.",
+   "La bourgeoisie s'affirme tandis que le monde ouvrier s'organise face à des conditions difficiles."
+  ],
+  "cartes": [
+   [
+    "Pays où commence la révolution industrielle ?",
+    "La Grande-Bretagne"
+   ],
+   [
+    "Énergie principale de la première industrialisation ?",
+    "Le charbon"
+   ],
+   [
+    "Organisation défendant les salariés ?",
+    "Un syndicat"
+   ]
+  ],
+  "qcm": [
+   [
+    "James Watt a perfectionné :",
+    [
+     "le téléphone",
+     "la machine à vapeur",
+     "l'avion"
+    ],
+    1
+   ],
+   [
+    "L'exode rural désigne :",
+    [
+     "le départ des campagnes vers les villes",
+     "le départ des villes vers les campagnes",
+     "l'émigration des rois"
+    ],
+    0
+   ],
+   [
+    "En France, le droit de grève est reconnu par la suppression du délit de coalition en :",
+    [
+     "1789",
+     "1936",
+     "1864"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Des enfants travaillaient dans les usines et les mines au XIXe siècle.",
+    true
+   ],
+   [
+    "Le chemin de fer apparaît après la Seconde Guerre mondiale.",
+    false
+   ]
+  ]
+ },
+ "4e-histoire-6": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "🗺️",
+  "titre": "Conquêtes et sociétés coloniales",
+  "video": "",
+  "cours": [
+   "Au XIXe siècle, les puissances européennes se constituent de vastes empires, surtout en Afrique et en Asie.",
+   "La conquête répond à des motifs économiques, politiques et à un discours prétendant « civiliser ».",
+   "La France conquiert l'Algérie à partir de 1830.",
+   "Les sociétés coloniales reposent sur la domination et l'inégalité entre colonisateurs et colonisés."
+  ],
+  "cartes": [
+   [
+    "Début de la conquête de l'Algérie ?",
+    "1830"
+   ],
+   [
+    "Conférence sur l'Afrique en 1884-1885 ?",
+    "Conférence de Berlin"
+   ],
+   [
+    "Deux plus grands empires coloniaux vers 1914 ?",
+    "Britannique et français"
+   ]
+  ],
+  "qcm": [
+   [
+    "En Algérie, la plupart des « indigènes » musulmans :",
+    [
+     "élisaient librement le gouverneur",
+     "étaient tous députés",
+     "n'avaient pas les droits des citoyens français"
+    ],
+    2
+   ],
+   [
+    "Une métropole est ici :",
+    [
+     "une colonie lointaine",
+     "l'État qui possède des colonies",
+     "un navire de commerce"
+    ],
+    1
+   ],
+   [
+    "Territoire colonisé par la France en Asie :",
+    [
+     "l'Indochine",
+     "l'Inde entière",
+     "l'Australie"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La colonisation a rencontré des résistances.",
+    true
+   ],
+   [
+    "Les colonisés avaient partout les mêmes droits que les colons.",
+    false
+   ]
+  ]
+ },
+ "4e-histoire-7": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "🗳️",
+  "titre": "Voter en France de 1815 à 1870",
+  "video": "",
+  "cours": [
+   "Après 1815, la monarchie réserve le vote à une petite minorité d'hommes riches : c'est le suffrage censitaire.",
+   "Les révolutions de 1830 et 1848 renversent des rois.",
+   "En 1848, la IIe République instaure le suffrage universel masculin et abolit l'esclavage.",
+   "Louis-Napoléon Bonaparte établit ensuite le Second Empire en 1852."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que le suffrage censitaire ?",
+    "Un vote réservé à ceux qui paient un certain impôt"
+   ],
+   [
+    "Année du suffrage universel masculin ?",
+    "1848"
+   ],
+   [
+    "Abolition définitive de l'esclavage en France ?",
+    "1848"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui a porté le décret d'abolition de 1848 ?",
+    [
+     "Victor Schœlcher",
+     "Adolphe Thiers",
+     "Guizot"
+    ],
+    0
+   ],
+   [
+    "Le Second Empire prend fin en :",
+    [
+     "1848",
+     "1914",
+     "1870"
+    ],
+    2
+   ],
+   [
+    "La révolution de 1830 porte au pouvoir :",
+    [
+     "Charles X",
+     "Louis-Philippe",
+     "Napoléon III"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "En 1848, les femmes obtiennent le droit de vote.",
+    false
+   ],
+   [
+    "Le Second Empire est dirigé par Napoléon III.",
+    true
+   ]
+  ]
+ },
+ "4e-histoire-8": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La Troisième République",
+  "video": "",
+  "cours": [
+   "Proclamée en 1870, la IIIe République s'enracine à partir des années 1880.",
+   "Les lois Ferry de 1881-1882 rendent l'école primaire publique gratuite, puis l'instruction obligatoire et l'enseignement public laïque.",
+   "La loi de 1905 sépare les Églises et l'État.",
+   "L'affaire Dreyfus divise profondément le pays."
+  ],
+  "cartes": [
+   [
+    "Année de la loi de séparation des Églises et de l'État ?",
+    "1905"
+   ],
+   [
+    "Qui écrit « J'accuse » en 1898 ?",
+    "Émile Zola"
+   ],
+   [
+    "Symboles républicains : en citer deux",
+    "Marseillaise et 14 juillet"
+   ]
+  ],
+  "qcm": [
+   [
+    "Les lois Ferry concernent :",
+    [
+     "le chemin de fer",
+     "l'école",
+     "le service postal"
+    ],
+    1
+   ],
+   [
+    "Le capitaine Dreyfus était :",
+    [
+     "accusé à tort de trahison",
+     "président de la République",
+     "chef de la Commune"
+    ],
+    0
+   ],
+   [
+    "La Commune de Paris a lieu en :",
+    [
+     "1848",
+     "1905",
+     "1871"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La loi de 1901 reconnaît la liberté d'association.",
+    true
+   ],
+   [
+    "La loi de 1905 fait du catholicisme la religion d'État.",
+    false
+   ]
+  ]
+ },
+ "4e-histoire-9": {
+  "niveau": "4e",
+  "nom": "Histoire",
+  "icone": "👩‍🏭",
+  "titre": "Conditions féminines au XIXe siècle",
+  "video": "",
+  "cours": [
+   "Au XIXe siècle, les femmes sont privées du droit de vote et, mariées, juridiquement soumises à leur mari.",
+   "Beaucoup travaillent aux champs, comme domestiques ou à l'usine, avec des salaires inférieurs à ceux des hommes.",
+   "Des femmes réclament l'égalité des droits, comme George Sand par ses écrits ou Hubertine Auclert pour le suffrage.",
+   "L'instruction des filles progresse, notamment avec la loi Camille Sée de 1880 sur l'enseignement secondaire."
+  ],
+  "cartes": [
+   [
+    "Année du droit de vote des femmes en France ?",
+    "1944"
+   ],
+   [
+    "Militante du suffrage féminin sous la IIIe République ?",
+    "Hubertine Auclert"
+   ],
+   [
+    "Loi de 1880 sur les lycées de jeunes filles ?",
+    "Loi Camille Sée"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une femme mariée sous le Code civil de 1804 :",
+    [
+     "votait aux municipales",
+     "gérait seule tous ses biens",
+     "devait obéissance à son mari"
+    ],
+    2
+   ],
+   [
+    "Louise Michel s'est illustrée lors de :",
+    [
+     "la prise de la Bastille",
+     "la Commune de Paris",
+     "la bataille d'Austerlitz"
+    ],
+    1
+   ],
+   [
+    "Une « suffragette » réclame :",
+    [
+     "le droit de vote",
+     "une baisse du pain",
+     "la restauration du roi"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les femmes votaient aux législatives sous la IIIe République.",
+    false
+   ],
+   [
+    "Des femmes travaillaient en usine au XIXe siècle.",
+    true
+   ]
+  ]
+ }
+}

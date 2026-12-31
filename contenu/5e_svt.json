@@ -1,0 +1,595 @@
+{
+ "5e-svt-1": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "🌦️",
+  "titre": "Météo et climat",
+  "video": "",
+  "cours": [
+   "La météo décrit le temps à un moment et en un lieu donnés.",
+   "Le climat est défini par des moyennes sur au moins 30 ans.",
+   "L'énergie du Soleil, inégalement reçue selon la latitude, met en mouvement l'air et les océans.",
+   "Les activités humaines renforcent l'effet de serre."
+  ],
+  "cartes": [
+   [
+    "Durée de référence pour définir un climat",
+    "30 ans"
+   ],
+   [
+    "Appareil mesurant la température",
+    "Le thermomètre"
+   ],
+   [
+    "Appareil mesurant la pression",
+    "Le baromètre"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le vent est un déplacement d'air :",
+    [
+     "des basses vers les hautes pressions",
+     "toujours du nord au sud",
+     "des hautes vers les basses pressions"
+    ],
+    2
+   ],
+   [
+    "La zone recevant le plus d'énergie solaire est :",
+    [
+     "le pôle Nord",
+     "l'équateur",
+     "le pôle Sud"
+    ],
+    1
+   ],
+   [
+    "Lequel est un gaz à effet de serre ?",
+    [
+     "Le dioxyde de carbone",
+     "Le diazote",
+     "Le dioxygène"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'effet de serre naturel rend la Terre habitable.",
+    true
+   ],
+   [
+    "Un hiver froid suffit à prouver que le climat ne se réchauffe pas.",
+    false
+   ]
+  ]
+ },
+ "5e-svt-2": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "🌋",
+  "titre": "Séismes et volcans",
+  "video": "",
+  "cours": [
+   "Un séisme est une vibration due à la rupture brutale de roches en profondeur, au foyer.",
+   "L'épicentre est le point de la surface situé à la verticale du foyer.",
+   "Un volcan émet de la lave, des gaz et des cendres ; l'éruption peut être effusive ou explosive.",
+   "Séismes et volcans sont surtout répartis aux limites des plaques."
+  ],
+  "cartes": [
+   [
+    "Appareil qui enregistre les séismes",
+    "Le sismographe"
+   ],
+   [
+    "Point de départ de la rupture",
+    "Le foyer"
+   ],
+   [
+    "Roche fondue en profondeur",
+    "Le magma"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une éruption effusive se caractérise par :",
+    [
+     "des coulées de lave fluide",
+     "de violentes explosions",
+     "aucune lave"
+    ],
+    0
+   ],
+   [
+    "La magnitude mesure :",
+    [
+     "le nombre de victimes",
+     "la profondeur de l'océan",
+     "l'énergie libérée par le séisme"
+    ],
+    2
+   ],
+   [
+    "L'épicentre est :",
+    [
+     "au centre de la Terre",
+     "à la surface, au-dessus du foyer",
+     "dans le cratère"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "On sait aujourd'hui prévoir précisément la date des séismes.",
+    false
+   ],
+   [
+    "La surveillance d'un volcan aide à prévoir une éruption.",
+    true
+   ]
+  ]
+ },
+ "5e-svt-3": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "⛰️",
+  "titre": "Paysages, roches et ressources",
+  "video": "",
+  "cours": [
+   "L'eau, le vent et le gel érodent les roches.",
+   "Les débris transportés se déposent et peuvent former des roches sédimentaires.",
+   "Les fossiles renseignent sur les milieux anciens.",
+   "L'être humain exploite des ressources du sous-sol, souvent non renouvelables."
+  ],
+  "cartes": [
+   [
+    "Usure des roches",
+    "L'érosion"
+   ],
+   [
+    "Dépôt des particules",
+    "La sédimentation"
+   ],
+   [
+    "Trace d'un être vivant ancien dans une roche",
+    "Un fossile"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le calcaire est le plus souvent une roche :",
+    [
+     "volcanique",
+     "sédimentaire",
+     "métallique"
+    ],
+    1
+   ],
+   [
+    "Le principal agent d'érosion dans les vallées est :",
+    [
+     "l'eau",
+     "la Lune",
+     "le magma"
+    ],
+    0
+   ],
+   [
+    "Le pétrole provient :",
+    [
+     "de la fonte des glaciers",
+     "des volcans uniquement",
+     "de la transformation très lente de matière organique"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un paysage évolue au cours du temps.",
+    true
+   ],
+   [
+    "Le charbon se reforme en quelques semaines.",
+    false
+   ]
+  ]
+ },
+ "5e-svt-4": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "🌱",
+  "titre": "La nutrition des plantes vertes",
+  "video": "",
+  "cours": [
+   "À la lumière, les plantes vertes fabriquent leur matière organique par photosynthèse.",
+   "Elles prélèvent eau et sels minéraux par les racines et le dioxyde de carbone par les feuilles.",
+   "La photosynthèse libère du dioxygène.",
+   "La sève transporte ces substances dans la plante."
+  ],
+  "cartes": [
+   [
+    "Pigment vert des feuilles",
+    "La chlorophylle"
+   ],
+   [
+    "Gaz absorbé pour la photosynthèse",
+    "Le dioxyde de carbone"
+   ],
+   [
+    "Organes qui absorbent l'eau",
+    "Les racines"
+   ]
+  ],
+  "qcm": [
+   [
+    "La photosynthèse rejette :",
+    [
+     "du diazote",
+     "du méthane",
+     "du dioxygène"
+    ],
+    2
+   ],
+   [
+    "La photosynthèse nécessite :",
+    [
+     "l'obscurité totale",
+     "de la lumière",
+     "de la viande"
+    ],
+    1
+   ],
+   [
+    "Les échanges gazeux de la feuille passent par :",
+    [
+     "les stomates",
+     "les poils absorbants",
+     "les graines"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les plantes respirent aussi, de jour comme de nuit.",
+    true
+   ],
+   [
+    "Les plantes tirent toute leur matière du sol.",
+    false
+   ]
+  ]
+ },
+ "5e-svt-5": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "🦁",
+  "titre": "Nutrition des animaux et réseaux alimentaires",
+  "video": "",
+  "cours": [
+   "Les animaux se nourrissent de matière provenant d'autres êtres vivants.",
+   "Une chaîne alimentaire commence généralement par un végétal, producteur primaire.",
+   "Les décomposeurs transforment la matière morte en matière minérale."
+  ],
+  "cartes": [
+   [
+    "Animal qui mange des végétaux",
+    "Un herbivore"
+   ],
+   [
+    "Êtres vivants qui recyclent la matière morte",
+    "Les décomposeurs"
+   ],
+   [
+    "La flèche dans « herbe → lapin » signifie",
+    "« est mangée par »"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un producteur primaire est :",
+    [
+     "un végétal chlorophyllien",
+     "un renard",
+     "un champignon"
+    ],
+    0
+   ],
+   [
+    "Lequel est un décomposeur ?",
+    [
+     "L'aigle",
+     "Le chêne",
+     "Le ver de terre"
+    ],
+    2
+   ],
+   [
+    "Les poissons respirent le dioxygène dissous grâce à :",
+    [
+     "leurs poumons",
+     "leurs branchies",
+     "leurs nageoires"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Plusieurs chaînes alimentaires forment un réseau alimentaire.",
+    true
+   ],
+   [
+    "Les champignons font la photosynthèse.",
+    false
+   ]
+  ]
+ },
+ "5e-svt-6": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "🌸",
+  "titre": "Reproduction des êtres vivants",
+  "video": "",
+  "cours": [
+   "La reproduction sexuée unit une cellule mâle et une cellule femelle : c'est la fécondation.",
+   "La reproduction asexuée produit de nouveaux individus à partir d'un seul.",
+   "Chez les plantes à fleurs, le pollen est transporté vers le pistil.",
+   "Après la fécondation, l'ovule devient graine et l'ovaire devient fruit."
+  ],
+  "cartes": [
+   [
+    "Cellule issue de la fécondation",
+    "La cellule-œuf"
+   ],
+   [
+    "Transport du pollen",
+    "La pollinisation"
+   ],
+   [
+    "Ce que devient l'ovaire de la fleur",
+    "Le fruit"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qui peut transporter le pollen ?",
+    [
+     "Les racines",
+     "Les insectes et le vent",
+     "Les roches"
+    ],
+    1
+   ],
+   [
+    "Un fraisier qui se multiplie par stolons se reproduit :",
+    [
+     "de façon asexuée",
+     "de façon sexuée",
+     "par pondaison"
+    ],
+    0
+   ],
+   [
+    "L'ovule d'une fleur devient :",
+    [
+     "une feuille",
+     "un pétale",
+     "une graine"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La reproduction sexuée donne des descendants différents les uns des autres.",
+    true
+   ],
+   [
+    "Toutes les fécondations ont lieu à l'intérieur du corps.",
+    false
+   ]
+  ]
+ },
+ "5e-svt-7": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Biodiversité et classification",
+  "video": "",
+  "cours": [
+   "La biodiversité désigne la diversité des milieux, des espèces et des individus.",
+   "On classe les êtres vivants selon les caractères qu'ils partagent.",
+   "Les espèces évoluent et certaines disparaissent au cours des temps géologiques.",
+   "Les activités humaines peuvent menacer ou protéger la biodiversité."
+  ],
+  "cartes": [
+   [
+    "Unité de base du vivant",
+    "La cellule"
+   ],
+   [
+    "Animaux avec une colonne vertébrale",
+    "Les vertébrés"
+   ],
+   [
+    "Nombre de pattes d'un insecte",
+    "6"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une araignée n'est pas un insecte car elle a :",
+    [
+     "6 pattes",
+     "des plumes",
+     "8 pattes"
+    ],
+    2
+   ],
+   [
+    "Quel animal est un mammifère ?",
+    [
+     "Le requin",
+     "La baleine",
+     "Le manchot"
+    ],
+    1
+   ],
+   [
+    "Les groupes emboîtés d'une classification indiquent :",
+    [
+     "des liens de parenté",
+     "la taille des animaux",
+     "leur lieu de vie seulement"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'être humain est un primate.",
+    true
+   ],
+   [
+    "La biodiversité est restée identique depuis l'origine de la vie.",
+    false
+   ]
+  ]
+ },
+ "5e-svt-8": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "🫁",
+  "titre": "Le corps à l'effort",
+  "video": "",
+  "cours": [
+   "Pendant un effort, les muscles consomment plus de dioxygène et de nutriments.",
+   "Le rythme cardiaque et le rythme respiratoire augmentent.",
+   "Le sang transporte le dioxygène et les nutriments jusqu'aux organes.",
+   "L'entraînement, le sommeil et l'alimentation protègent la santé."
+  ],
+  "cartes": [
+   [
+    "Lieu des échanges gazeux dans les poumons",
+    "Les alvéoles"
+   ],
+   [
+    "Organe qui propulse le sang",
+    "Le cœur"
+   ],
+   [
+    "Gaz rejeté par les muscles",
+    "Le dioxyde de carbone"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lors d'un effort, le cœur bat :",
+    [
+     "plus vite",
+     "moins vite",
+     "au même rythme"
+    ],
+    0
+   ],
+   [
+    "Le dioxygène passe des alvéoles vers :",
+    [
+     "l'estomac",
+     "les os",
+     "le sang"
+    ],
+    2
+   ],
+   [
+    "Les muscles sont attachés aux os par :",
+    [
+     "les nerfs",
+     "les tendons",
+     "les artères"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le corps prélève davantage de dioxygène pendant l'effort.",
+    true
+   ],
+   [
+    "Le dopage est sans danger pour la santé.",
+    false
+   ]
+  ]
+ },
+ "5e-svt-9": {
+  "niveau": "5e",
+  "nom": "SVT",
+  "icone": "🍎",
+  "titre": "Digestion et alimentation",
+  "video": "",
+  "cours": [
+   "La digestion transforme les aliments en nutriments.",
+   "Les enzymes des sucs digestifs découpent les grosses molécules.",
+   "Les nutriments passent dans le sang surtout au niveau de l'intestin grêle.",
+   "Le microbiote intestinal participe à la digestion."
+  ],
+  "cartes": [
+   [
+    "Lieu principal d'absorption des nutriments",
+    "L'intestin grêle"
+   ],
+   [
+    "Ensemble des micro-organismes de l'intestin",
+    "Le microbiote"
+   ],
+   [
+    "Tube reliant la bouche à l'estomac",
+    "L'œsophage"
+   ]
+  ],
+  "qcm": [
+   [
+    "Où commence la digestion ?",
+    [
+     "Dans le côlon",
+     "Dans la bouche",
+     "Dans les poumons"
+    ],
+    1
+   ],
+   [
+    "La salive contient une enzyme qui agit sur :",
+    [
+     "l'amidon",
+     "les os",
+     "l'eau"
+    ],
+    0
+   ],
+   [
+    "Une alimentation équilibrée est :",
+    [
+     "composée d'un seul aliment",
+     "sans eau",
+     "variée et en quantité adaptée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Toutes les bactéries sont dangereuses.",
+    false
+   ],
+   [
+    "Les nutriments sont distribués aux organes par le sang.",
+    true
+   ]
+  ]
+ }
+}

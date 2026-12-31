@@ -1,0 +1,459 @@
+{
+ "5e-allemand-1": {
+  "niveau": "5e",
+  "nom": "Allemand",
+  "icone": "👋",
+  "titre": "Begrüßen und sich vorstellen",
+  "video": "",
+  "cours": [
+   "On salue avec « Hallo » ou « Guten Tag ».",
+   "Pour se présenter : Ich heiße…, Ich bin zwölf Jahre alt, Ich wohne in…",
+   "Tous les noms communs prennent une majuscule."
+  ],
+  "cartes": [
+   [
+    "« Comment t'appelles-tu ? »",
+    "Wie heißt du?"
+   ],
+   [
+    "« Au revoir »",
+    "Auf Wiedersehen"
+   ],
+   [
+    "« J'habite à Paris »",
+    "Ich wohne in Paris."
+   ]
+  ],
+  "qcm": [
+   [
+    "« Danke » signifie :",
+    [
+     "merci",
+     "pardon",
+     "salut"
+    ],
+    0
+   ],
+   [
+    "Ich … Lena.",
+    [
+     "heißt",
+     "heißen",
+     "heiße"
+    ],
+    2
+   ],
+   [
+    "« Wie alt bist du? » demande :",
+    [
+     "le nom",
+     "l'âge",
+     "l'adresse"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les noms allemands commencent par une majuscule.",
+    true
+   ],
+   [
+    "« Gute Nacht » se dit le matin.",
+    false
+   ]
+  ]
+ },
+ "5e-allemand-2": {
+  "niveau": "5e",
+  "nom": "Allemand",
+  "icone": "🔢",
+  "titre": "Zahlen und Kalender",
+  "video": "",
+  "cours": [
+   "De 1 à 10 : eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn.",
+   "Les jours : Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag.",
+   "De 21 à 99, on dit l'unité avant la dizaine : einundzwanzig."
+  ],
+  "cartes": [
+   [
+    "12 en allemand",
+    "zwölf"
+   ],
+   [
+    "« Lundi »",
+    "Montag"
+   ],
+   [
+    "25 en allemand",
+    "fünfundzwanzig"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Zwanzig » vaut :",
+    [
+     "12",
+     "20",
+     "2"
+    ],
+    1
+   ],
+   [
+    "Après « Dienstag » vient :",
+    [
+     "Mittwoch",
+     "Donnerstag",
+     "Montag"
+    ],
+    0
+   ],
+   [
+    "« Vierunddreißig » vaut :",
+    [
+     "43",
+     "14",
+     "34"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Sonntag » est dimanche.",
+    true
+   ],
+   [
+    "« Sechs » vaut 7.",
+    false
+   ]
+  ]
+ },
+ "5e-allemand-3": {
+  "niveau": "5e",
+  "nom": "Allemand",
+  "icone": "📦",
+  "titre": "Artikel und Genus",
+  "video": "",
+  "cours": [
+   "L'allemand a trois genres : der (masculin), die (féminin), das (neutre).",
+   "Au pluriel, l'article est « die ».",
+   "L'article indéfini est ein ou eine.",
+   "Le genre s'apprend avec le mot."
+  ],
+  "cartes": [
+   [
+    "Article de « Hund » (chien)",
+    "der"
+   ],
+   [
+    "Article de « Katze » (chat)",
+    "die"
+   ],
+   [
+    "Article de « Buch » (livre)",
+    "das"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel est l'article de « Mädchen » (fille) ?",
+    [
+     "die",
+     "der",
+     "das"
+    ],
+    2
+   ],
+   [
+    "Au pluriel, on dit :",
+    [
+     "der Hunde",
+     "die Hunde",
+     "das Hunde"
+    ],
+    1
+   ],
+   [
+    "« Eine » accompagne un nom :",
+    [
+     "féminin",
+     "masculin",
+     "neutre"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Die Schule » signifie « l'école ».",
+    true
+   ],
+   [
+    "L'allemand n'a que deux genres.",
+    false
+   ]
+  ]
+ },
+ "5e-allemand-4": {
+  "niveau": "5e",
+  "nom": "Allemand",
+  "icone": "🧩",
+  "titre": "Das Verb im Präsens",
+  "video": "",
+  "cours": [
+   "Le verbe se conjugue avec des terminaisons : ich -e, du -st, er/sie/es -t.",
+   "Au pluriel : wir -en, ihr -t, sie -en.",
+   "Dans une phrase déclarative, le verbe conjugué est en 2e position.",
+   "« Sein » et « haben » sont irréguliers."
+  ],
+  "cartes": [
+   [
+    "« Je suis »",
+    "ich bin"
+   ],
+   [
+    "« Tu as »",
+    "du hast"
+   ],
+   [
+    "« Nous jouons »",
+    "wir spielen"
+   ]
+  ],
+  "qcm": [
+   [
+    "Du … Fußball.",
+    [
+     "spielst",
+     "spielt",
+     "spiele"
+    ],
+    0
+   ],
+   [
+    "Er … zwölf.",
+    [
+     "bin",
+     "bist",
+     "ist"
+    ],
+    2
+   ],
+   [
+    "Quelle phrase est correcte ?",
+    [
+     "Heute ich gehe ins Kino.",
+     "Heute gehe ich ins Kino.",
+     "Heute ich ins Kino gehe."
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Sie haben » peut signifier « ils ont ».",
+    true
+   ],
+   [
+    "Avec « ich », le verbe finit par -st.",
+    false
+   ]
+  ]
+ },
+ "5e-allemand-5": {
+  "niveau": "5e",
+  "nom": "Allemand",
+  "icone": "👨‍👩‍👧",
+  "titre": "Familie und Porträt",
+  "video": "",
+  "cours": [
+   "La famille : der Vater, die Mutter, der Bruder, die Schwester, die Großeltern.",
+   "Les possessifs : mein, dein au masculin et au neutre ; meine, deine au féminin et au pluriel.",
+   "Pour décrire : Er ist groß. Sie hat blaue Augen."
+  ],
+  "cartes": [
+   [
+    "« La sœur »",
+    "die Schwester"
+   ],
+   [
+    "« Grand »",
+    "groß"
+   ],
+   [
+    "« Les yeux »",
+    "die Augen"
+   ]
+  ],
+  "qcm": [
+   [
+    "… Mutter heißt Anna.",
+    [
+     "Mein",
+     "Meine",
+     "Meinen"
+    ],
+    1
+   ],
+   [
+    "« Klein » signifie :",
+    [
+     "petit",
+     "propre",
+     "gentil"
+    ],
+    0
+   ],
+   [
+    "« Der Bruder » désigne :",
+    [
+     "le père",
+     "l'oncle",
+     "le frère"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Nett » signifie « gentil ».",
+    true
+   ],
+   [
+    "« Die Eltern » désigne les grands-parents.",
+    false
+   ]
+  ]
+ },
+ "5e-allemand-6": {
+  "niveau": "5e",
+  "nom": "Allemand",
+  "icone": "⚽",
+  "titre": "Schule und Freizeit",
+  "video": "",
+  "cours": [
+   "On exprime un goût avec « gern » : Ich spiele gern Tennis.",
+   "La négation se fait avec « nicht » ou « kein ».",
+   "En Allemagne, les cours finissent souvent en début d'après-midi."
+  ],
+  "cartes": [
+   [
+    "« J'aime nager »",
+    "Ich schwimme gern."
+   ],
+   [
+    "« Le professeur (homme) »",
+    "der Lehrer"
+   ],
+   [
+    "« La pause, récréation »",
+    "die Pause"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ich habe … Hund.",
+    [
+     "nicht",
+     "keine",
+     "keinen"
+    ],
+    2
+   ],
+   [
+    "« Lesen » signifie :",
+    [
+     "écrire",
+     "lire",
+     "courir"
+    ],
+    1
+   ],
+   [
+    "« Das Fach » désigne à l'école :",
+    [
+     "la matière",
+     "le cartable",
+     "la cantine"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Gern » se place après le verbe.",
+    true
+   ],
+   [
+    "« Hausaufgaben » signifie « vacances ».",
+    false
+   ]
+  ]
+ },
+ "5e-allemand-7": {
+  "niveau": "5e",
+  "nom": "Allemand",
+  "icone": "🏰",
+  "titre": "Die deutschsprachigen Länder",
+  "video": "",
+  "cours": [
+   "L'allemand est parlé notamment en Allemagne, en Autriche et en Suisse.",
+   "La capitale de l'Allemagne est Berlin, celle de l'Autriche Vienne.",
+   "Le Mur de Berlin est tombé en 1989."
+  ],
+  "cartes": [
+   [
+    "Capitale de l'Autriche",
+    "Wien (Vienne)"
+   ],
+   [
+    "Fleuve qui longe la frontière franco-allemande",
+    "Le Rhin"
+   ],
+   [
+    "Marché de Noël",
+    "Der Weihnachtsmarkt"
+   ]
+  ],
+  "qcm": [
+   [
+    "La porte de Brandebourg se trouve à :",
+    [
+     "Berlin",
+     "Munich",
+     "Hambourg"
+    ],
+    0
+   ],
+   [
+    "La fête de la bière « Oktoberfest » a lieu à :",
+    [
+     "Vienne",
+     "Berne",
+     "Munich"
+    ],
+    2
+   ],
+   [
+    "Les frères Grimm sont connus pour :",
+    [
+     "leurs symphonies",
+     "leurs contes",
+     "leurs voitures"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'allemand est une des langues officielles de la Suisse.",
+    true
+   ],
+   [
+    "Zurich est la capitale de l'Allemagne.",
+    false
+   ]
+  ]
+ }
+}

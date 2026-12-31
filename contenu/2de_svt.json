@@ -1,0 +1,596 @@
+{
+ "2de-svt-1": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "L'organisation des êtres vivants et la cellule",
+  "video": "",
+  "cours": [
+   "La cellule est l'unité structurale et fonctionnelle des êtres vivants.",
+   "Les cellules eucaryotes possèdent un noyau, contrairement aux bactéries.",
+   "Chez les organismes pluricellulaires, des cellules spécialisées forment des tissus, des organes et des systèmes.",
+   "La matrice extracellulaire contribue à la cohésion de certains tissus."
+  ],
+  "cartes": [
+   [
+    "Quel organite réalise la photosynthèse ?",
+    "Le chloroplaste."
+   ],
+   [
+    "Quel organite assure la respiration cellulaire ?",
+    "La mitochondrie."
+   ],
+   [
+    "Quelles molécules forment l'essentiel de la membrane plasmique ?",
+    "Des phospholipides et des protéines."
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est une cellule procaryote ?",
+    [
+     "Un neurone",
+     "Une bactérie",
+     "Une cellule de feuille"
+    ],
+    1
+   ],
+   [
+    "Un tissu est :",
+    [
+     "une molécule",
+     "un organite",
+     "un ensemble de cellules assurant une même fonction"
+    ],
+    2
+   ],
+   [
+    "La paroi cellulosique se trouve chez :",
+    [
+     "les cellules végétales",
+     "les virus",
+     "les cellules animales"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Toutes les cellules d'un individu issu d'une même cellule-œuf possèdent en principe la même information génétique.",
+    true
+   ],
+   [
+    "Les bactéries possèdent un noyau.",
+    false
+   ]
+  ]
+ },
+ "2de-svt-2": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "L'ADN, support de l'information génétique",
+  "video": "",
+  "cours": [
+   "L'ADN est une molécule formée de deux brins enroulés en double hélice.",
+   "Chaque brin est un enchaînement de nucléotides contenant les bases A, T, G ou C.",
+   "Les bases s'apparient de façon complémentaire : A avec T et G avec C.",
+   "Un gène est une portion d'ADN dont la séquence porte une information ; la spécialisation cellulaire vient de l'expression de gènes différents."
+  ],
+  "cartes": [
+   [
+    "Quelle base s'apparie avec l'adénine dans l'ADN ?",
+    "La thymine."
+   ],
+   [
+    "Qu'est-ce qu'une mutation ?",
+    "Une modification de la séquence de l'ADN."
+   ],
+   [
+    "Qu'est-ce qu'un allèle ?",
+    "Une version d'un gène."
+   ]
+  ],
+  "qcm": [
+   [
+    "La séquence complémentaire de ATGC est :",
+    [
+     "TACG",
+     "UACG",
+     "GCAT"
+    ],
+    0
+   ],
+   [
+    "La structure de l'ADN a été décrite en 1953 par :",
+    [
+     "Darwin et Wallace",
+     "Pasteur et Koch",
+     "Watson et Crick, avec les données de Rosalind Franklin"
+    ],
+    2
+   ],
+   [
+    "Une cellule spécialisée :",
+    [
+     "perd tous les autres gènes",
+     "exprime seulement une partie de ses gènes",
+     "n'a pas d'ADN"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Dans un ADN double brin, la quantité de A est égale à celle de T.",
+    true
+   ],
+   [
+    "L'ADN contient de l'uracile à la place de la thymine.",
+    false
+   ]
+  ]
+ },
+ "2de-svt-3": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Le métabolisme des cellules",
+  "video": "",
+  "cours": [
+   "Le métabolisme est l'ensemble des réactions chimiques d'une cellule.",
+   "Les enzymes accélèrent ces réactions.",
+   "La photosynthèse produit de la matière organique à partir d'eau, de CO2 et d'énergie lumineuse.",
+   "La respiration et la fermentation libèrent de l'énergie à partir de la matière organique."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un organisme autotrophe ?",
+    "Un organisme qui fabrique sa matière organique à partir de matière minérale."
+   ],
+   [
+    "Qu'est-ce qu'un organisme hétérotrophe ?",
+    "Un organisme qui a besoin de matière organique provenant d'autres êtres vivants."
+   ],
+   [
+    "Que rejette la photosynthèse ?",
+    "Du dioxygène."
+   ]
+  ],
+  "qcm": [
+   [
+    "La respiration cellulaire consomme :",
+    [
+     "uniquement de l'eau",
+     "du CO2 et de la lumière",
+     "du dioxygène et du glucose"
+    ],
+    2
+   ],
+   [
+    "La fermentation alcoolique des levures produit :",
+    [
+     "de l'amidon",
+     "de l'éthanol et du CO2",
+     "du dioxygène"
+    ],
+    1
+   ],
+   [
+    "Une enzyme est généralement :",
+    [
+     "une protéine",
+     "un sel minéral",
+     "un lipide"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La photosynthèse nécessite de la lumière.",
+    true
+   ],
+   [
+    "Les animaux sont autotrophes.",
+    false
+   ]
+  ]
+ },
+ "2de-svt-4": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "La biodiversité et son évolution",
+  "video": "",
+  "cours": [
+   "La biodiversité s'observe à l'échelle des écosystèmes, des espèces et des individus.",
+   "Elle a changé au cours de l'histoire de la Terre, avec des crises d'extinction massives.",
+   "La sélection naturelle favorise les caractères qui augmentent la survie ou la reproduction dans un milieu donné.",
+   "La dérive génétique modifie au hasard la fréquence des allèles, surtout dans les petites populations."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une espèce selon la définition biologique ?",
+    "Des individus capables de se reproduire entre eux et d'avoir une descendance fertile."
+   ],
+   [
+    "Qu'est-ce que la spéciation ?",
+    "L'apparition de nouvelles espèces."
+   ],
+   [
+    "Quand a eu lieu la crise marquant la fin des dinosaures non aviens ?",
+    "Il y a environ 66 millions d'années."
+   ]
+  ],
+  "qcm": [
+   [
+    "La dérive génétique est :",
+    [
+     "un choix volontaire de l'individu",
+     "un processus aléatoire",
+     "toujours avantageuse"
+    ],
+    1
+   ],
+   [
+    "Qui a publié « L'Origine des espèces » en 1859 ?",
+    [
+     "Mendel",
+     "Lamarck",
+     "Darwin"
+    ],
+    2
+   ],
+   [
+    "La diversité des allèles provient à l'origine :",
+    [
+     "des mutations",
+     "de la digestion",
+     "de l'usage des organes"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Les activités humaines accélèrent l'érosion de la biodiversité.",
+    true
+   ],
+   [
+    "La sélection naturelle agit pour atteindre un but fixé à l'avance.",
+    false
+   ]
+  ]
+ },
+ "2de-svt-5": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Communication et sélection sexuelle",
+  "video": "",
+  "cours": [
+   "La communication est l'émission d'un signal qui modifie le comportement d'un récepteur.",
+   "Les signaux peuvent être sonores, visuels, chimiques ou tactiles.",
+   "La sélection sexuelle favorise les caractères qui augmentent les chances d'accès à la reproduction.",
+   "Certains caractères peuvent être avantageux pour la reproduction mais coûteux pour la survie."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'une phéromone ?",
+    "Un signal chimique émis entre individus d'une même espèce."
+   ],
+   [
+    "Citez un exemple classique de caractère issu de la sélection sexuelle.",
+    "La traîne du paon."
+   ],
+   [
+    "De quoi dépend l'efficacité d'un signal sonore ?",
+    "Notamment du milieu et de la capacité du récepteur à le percevoir."
+   ]
+  ],
+  "qcm": [
+   [
+    "Le chant d'un oiseau mâle au printemps sert souvent à :",
+    [
+     "réaliser la photosynthèse",
+     "digérer",
+     "attirer des partenaires et défendre un territoire"
+    ],
+    2
+   ],
+   [
+    "La communication intraspécifique a lieu entre :",
+    [
+     "une plante et un minéral",
+     "individus d'une même espèce",
+     "deux espèces uniquement"
+    ],
+    1
+   ],
+   [
+    "La préférence d'un partenaire pour un caractère peut :",
+    [
+     "augmenter sa fréquence dans la population",
+     "modifier l'ADN du choisi pendant sa vie",
+     "supprimer la reproduction"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La communication peut contribuer à la séparation de populations en espèces différentes.",
+    true
+   ],
+   [
+    "Tous les signaux de communication sont sonores.",
+    false
+   ]
+  ]
+ },
+ "2de-svt-6": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Érosion, sédimentation et paysages",
+  "video": "",
+  "cours": [
+   "L'altération chimique et l'érosion mécanique dégradent les roches.",
+   "L'eau, le vent et la glace transportent les produits de l'érosion.",
+   "Ces matériaux se déposent ensuite et peuvent devenir des roches sédimentaires.",
+   "Les activités humaines prélèvent ces matériaux et peuvent modifier les paysages."
+  ],
+  "cartes": [
+   [
+    "Quel est le principal agent d'érosion et de transport à la surface de la Terre ?",
+    "L'eau."
+   ],
+   [
+    "Comment un sable devient-il un grès ?",
+    "Par compaction et cimentation (diagenèse)."
+   ],
+   [
+    "Citez une roche sédimentaire.",
+    "Le calcaire."
+   ]
+  ],
+  "qcm": [
+   [
+    "Un courant rapide peut transporter :",
+    [
+     "uniquement des ions",
+     "des particules plus grosses qu'un courant lent",
+     "aucune particule"
+    ],
+    1
+   ],
+   [
+    "Quelle roche n'est pas sédimentaire ?",
+    [
+     "Le grès",
+     "L'argile",
+     "Le granite"
+    ],
+    2
+   ],
+   [
+    "La végétation tend à :",
+    [
+     "limiter l'érosion des sols",
+     "accélérer toujours le ruissellement",
+     "dissoudre le granite instantanément"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La nature d'une roche influence sa résistance à l'érosion.",
+    true
+   ],
+   [
+    "L'érosion ne modifie jamais les paysages.",
+    false
+   ]
+  ]
+ },
+ "2de-svt-7": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Agrosystèmes et sols",
+  "video": "",
+  "cours": [
+   "Un agrosystème est un écosystème géré par l'être humain pour produire.",
+   "L'exportation des récoltes prélève de la matière, compensée en partie par des apports d'engrais.",
+   "Le sol résulte de l'altération de la roche et de l'action des êtres vivants.",
+   "Des pratiques adaptées limitent l'érosion, la pollution et l'appauvrissement des sols."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'humus ?",
+    "La matière organique transformée présente dans le sol."
+   ],
+   [
+    "Quel est le rôle des décomposeurs ?",
+    "Transformer la matière organique morte en matière minérale."
+   ],
+   [
+    "Qu'est-ce qu'un intrant ?",
+    "Un produit apporté à la culture : engrais, pesticide, eau."
+   ]
+  ],
+  "qcm": [
+   [
+    "Un sol se forme :",
+    [
+     "très lentement, sur des centaines à des milliers d'années",
+     "en quelques jours",
+     "uniquement par le vent"
+    ],
+    0
+   ],
+   [
+    "L'excès de nitrates dans l'eau peut provoquer :",
+    [
+     "une glaciation",
+     "des séismes",
+     "l'eutrophisation"
+    ],
+    2
+   ],
+   [
+    "Les vers de terre contribuent à :",
+    [
+     "produire de la roche mère",
+     "aérer et mélanger le sol",
+     "stériliser le sol"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un sol est une ressource difficilement renouvelable à l'échelle humaine.",
+    true
+   ],
+   [
+    "Un agrosystème fonctionne sans aucune intervention humaine.",
+    false
+   ]
+  ]
+ },
+ "2de-svt-8": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Procréation et sexualité humaine",
+  "video": "",
+  "cours": [
+   "Le sexe génétique dépend généralement des chromosomes XX ou XY, et le gène SRY oriente le développement des testicules.",
+   "À la puberté, l'appareil reproducteur devient fonctionnel sous contrôle hormonal.",
+   "L'hypothalamus et l'hypophyse commandent les ovaires et les testicules.",
+   "La contraception permet d'éviter une grossesse, et le préservatif protège aussi des infections sexuellement transmissibles."
+  ],
+  "cartes": [
+   [
+    "Quelles hormones hypophysaires agissent sur les gonades ?",
+    "La FSH et la LH."
+   ],
+   [
+    "Quelle hormone est principalement produite par les testicules ?",
+    "La testostérone."
+   ],
+   [
+    "Qu'est-ce que la fécondation ?",
+    "La fusion d'un spermatozoïde et d'un ovocyte."
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel moyen protège à la fois des grossesses et des IST ?",
+    [
+     "Le préservatif",
+     "Le stérilet",
+     "La pilule"
+    ],
+    0
+   ],
+   [
+    "Le pic de LH déclenche :",
+    [
+     "la puberté du père",
+     "l'ovulation",
+     "les règles immédiatement"
+    ],
+    1
+   ],
+   [
+    "Quelles hormones sont produites par les ovaires ?",
+    [
+     "Insuline et glucagon",
+     "Adrénaline seulement",
+     "Œstrogènes et progestérone"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La sexualité humaine implique aussi le système de récompense du cerveau.",
+    true
+   ],
+   [
+    "La pilule contraceptive protège du VIH.",
+    false
+   ]
+  ]
+ },
+ "2de-svt-9": {
+  "niveau": "2de",
+  "nom": "SVT",
+  "icone": "🧬",
+  "titre": "Microorganismes, microbiote et santé",
+  "video": "",
+  "cours": [
+   "Le microbiote est l'ensemble des microorganismes qui vivent sur et dans un organisme.",
+   "Il participe à la digestion et à la protection contre certains pathogènes.",
+   "Un agent pathogène est un organisme ou un virus capable de provoquer une maladie.",
+   "L'hygiène, la vaccination et les traitements limitent la propagation des maladies."
+  ],
+  "cartes": [
+   [
+    "Contre quoi les antibiotiques sont-ils efficaces ?",
+    "Contre des bactéries, pas contre les virus."
+   ],
+   [
+    "Qu'est-ce qu'une zoonose ?",
+    "Une maladie transmise entre animaux et humains."
+   ],
+   [
+    "Qu'est-ce qu'un vecteur ?",
+    "Un organisme qui transmet un agent pathogène, comme un moustique."
+   ]
+  ],
+  "qcm": [
+   [
+    "Le paludisme est transmis par :",
+    [
+     "l'eau salée",
+     "une tique uniquement",
+     "un moustique anophèle"
+    ],
+    2
+   ],
+   [
+    "L'agent du paludisme est :",
+    [
+     "un parasite (Plasmodium)",
+     "un champignon",
+     "un virus"
+    ],
+    0
+   ],
+   [
+    "Le VIH est :",
+    [
+     "un parasite pluricellulaire",
+     "un virus",
+     "une bactérie"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Certaines bactéries du microbiote sont bénéfiques.",
+    true
+   ],
+   [
+    "Les antibiotiques soignent la grippe.",
+    false
+   ]
+  ]
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "4e-latin-1": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "🏺",
+  "titre": "Cas et déclinaisons",
+  "video": "",
+  "cours": [
+   "En latin, la terminaison d'un nom indique sa fonction : c'est le cas.",
+   "Les six cas sont nominatif, vocatif, accusatif, génitif, datif et ablatif.",
+   "Le nominatif marque le sujet, l'accusatif le complément d'objet direct et le génitif le complément du nom.",
+   "La 1re déclinaison a un génitif en -ae et la 2e en -i."
+  ],
+  "cartes": [
+   [
+    "Cas du sujet ?",
+    "Le nominatif"
+   ],
+   [
+    "Génitif singulier de « rosa » ?",
+    "rosae"
+   ],
+   [
+    "Accusatif singulier de « dominus » ?",
+    "dominum"
+   ]
+  ],
+  "qcm": [
+   [
+    "« puellam » est :",
+    [
+     "un accusatif singulier",
+     "un génitif pluriel",
+     "un nominatif pluriel"
+    ],
+    0
+   ],
+   [
+    "Génitif pluriel de « dominus » :",
+    [
+     "dominos",
+     "dominis",
+     "dominorum"
+    ],
+    2
+   ],
+   [
+    "Le complément d'attribution se met au :",
+    [
+     "vocatif",
+     "datif",
+     "nominatif"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'ordre des mots est plus libre en latin qu'en français.",
+    true
+   ],
+   [
+    "Le vocatif sert à indiquer le complément du nom.",
+    false
+   ]
+  ]
+ },
+ "4e-latin-2": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "📜",
+  "titre": "La troisième déclinaison",
+  "video": "",
+  "cours": [
+   "Les noms de la 3e déclinaison ont un génitif singulier en -is.",
+   "Le radical se trouve à partir du génitif, comme rex, regis.",
+   "Au masculin et au féminin, l'accusatif singulier se termine généralement par -em.",
+   "Les neutres ont le même nominatif et accusatif."
+  ],
+  "cartes": [
+   [
+    "Génitif de « rex » ?",
+    "regis"
+   ],
+   [
+    "Accusatif singulier de « miles, militis » ?",
+    "militem"
+   ],
+   [
+    "Sens de « urbs » ?",
+    "La ville"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le génitif singulier d'un nom de la 3e déclinaison finit par :",
+    [
+     "-ae",
+     "-is",
+     "-us"
+    ],
+    1
+   ],
+   [
+    "Nominatif pluriel de « consul, consulis » :",
+    [
+     "consules",
+     "consuli",
+     "consulorum"
+    ],
+    0
+   ],
+   [
+    "Accusatif singulier du neutre « nomen, nominis » :",
+    [
+     "nominem",
+     "nomines",
+     "nomen"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Homo, hominis » signifie « l'être humain ».",
+    true
+   ],
+   [
+    "Pour trouver le radical, on utilise toujours le nominatif seul.",
+    false
+   ]
+  ]
+ },
+ "4e-latin-3": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "⏳",
+  "titre": "L'imparfait et le parfait",
+  "video": "",
+  "cours": [
+   "L'imparfait se reconnaît souvent à la marque -ba-, comme amabat.",
+   "Le parfait exprime une action passée achevée.",
+   "Ses terminaisons sont -i, -isti, -it, -imus, -istis, -erunt.",
+   "Le parfait de sum est fui."
+  ],
+  "cartes": [
+   [
+    "« amabam » ?",
+    "j'aimais"
+   ],
+   [
+    "Parfait de « sum », 1re personne ?",
+    "fui"
+   ],
+   [
+    "Imparfait de « sum », il ?",
+    "erat"
+   ]
+  ],
+  "qcm": [
+   [
+    "« amaverunt » signifie :",
+    [
+     "ils aiment",
+     "ils aimeront",
+     "ils aimèrent / ils ont aimé"
+    ],
+    2
+   ],
+   [
+    "La forme « monebat » est à :",
+    [
+     "au présent",
+     "l'imparfait",
+     "au parfait"
+    ],
+    1
+   ],
+   [
+    "Parfait de « venio », 3e personne du singulier :",
+    [
+     "venit",
+     "veniet",
+     "veniebat"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La désinence -mus correspond à « nous ».",
+    true
+   ],
+   [
+    "« Erant » signifie « ils seront ».",
+    false
+   ]
+  ]
+ },
+ "4e-latin-4": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "🔮",
+  "titre": "Le futur",
+  "video": "",
+  "cours": [
+   "Aux 1re et 2e conjugaisons, le futur utilise -bo, -bis, -bit.",
+   "Aux autres conjugaisons, on trouve -am puis -es, -et.",
+   "Le futur de sum est ero, eris, erit."
+  ],
+  "cartes": [
+   [
+    "« amabo » ?",
+    "j'aimerai"
+   ],
+   [
+    "Futur de « sum », il ?",
+    "erit"
+   ],
+   [
+    "« audiet » ?",
+    "il entendra"
+   ]
+  ],
+  "qcm": [
+   [
+    "« monebimus » signifie :",
+    [
+     "nous avertirons",
+     "nous avertissions",
+     "nous avertissons"
+    ],
+    0
+   ],
+   [
+    "Futur de « lego », 2e personne du singulier :",
+    [
+     "legebas",
+     "legis",
+     "leges"
+    ],
+    2
+   ],
+   [
+    "« erunt » signifie :",
+    [
+     "ils étaient",
+     "ils seront",
+     "ils furent"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Amabit » est un futur.",
+    true
+   ],
+   [
+    "Tous les verbes latins forment leur futur avec -bo.",
+    false
+   ]
+  ]
+ },
+ "4e-latin-5": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "🦅",
+  "titre": "Auguste et la naissance de l'Empire",
+  "video": "",
+  "cours": [
+   "Après les guerres civiles, Octave reste seul maître de Rome.",
+   "En 27 av. J.-C., le Sénat lui donne le titre d'Auguste.",
+   "Il garde les apparences de la République tout en concentrant les pouvoirs.",
+   "La « paix romaine » s'installe durablement dans l'Empire."
+  ],
+  "cartes": [
+   [
+    "Premier empereur romain ?",
+    "Auguste"
+   ],
+   [
+    "Année du titre d'Auguste ?",
+    "27 av. J.-C."
+   ],
+   [
+    "Victoire d'Octave en 31 av. J.-C. ?",
+    "Actium"
+   ]
+  ],
+  "qcm": [
+   [
+    "À Actium, Octave a vaincu :",
+    [
+     "Pompée",
+     "Antoine et Cléopâtre",
+     "Hannibal"
+    ],
+    1
+   ],
+   [
+    "Le père adoptif d'Octave :",
+    [
+     "Jules César",
+     "Néron",
+     "Cicéron"
+    ],
+    0
+   ],
+   [
+    "Expression désignant la stabilité de l'Empire :",
+    [
+     "Carpe diem",
+     "Veni vidi vici",
+     "Pax Romana"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Auguste a gouverné après Jules César.",
+    true
+   ],
+   [
+    "Auguste s'est officiellement proclamé roi.",
+    false
+   ]
+  ]
+ },
+ "4e-latin-6": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "🏛️",
+  "titre": "Gouverner et vivre dans l'Empire",
+  "video": "",
+  "cours": [
+   "L'Empire romain s'étend autour de la Méditerranée, appelée Mare nostrum.",
+   "Les provinces sont administrées par des gouverneurs.",
+   "La romanisation diffuse le latin, le droit et le mode de vie urbain.",
+   "En 212, l'édit de Caracalla accorde la citoyenneté à presque tous les hommes libres."
+  ],
+  "cartes": [
+   [
+    "Sens de « Mare nostrum » ?",
+    "Notre mer"
+   ],
+   [
+    "Édit de 212 ?",
+    "L'édit de Caracalla"
+   ],
+   [
+    "Place publique centrale d'une ville romaine ?",
+    "Le forum"
+   ]
+  ],
+  "qcm": [
+   [
+    "La capitale de la Gaule lyonnaise et centre majeur des Gaules :",
+    [
+     "Massilia",
+     "Carthago",
+     "Lugdunum"
+    ],
+    2
+   ],
+   [
+    "Lutetia est le nom antique de :",
+    [
+     "Lyon",
+     "Paris",
+     "Nîmes"
+    ],
+    1
+   ],
+   [
+    "Un aqueduc sert à :",
+    [
+     "transporter l'eau",
+     "rendre la justice",
+     "donner des spectacles"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le pont du Gard fait partie d'un aqueduc romain.",
+    true
+   ],
+   [
+    "La romanisation a effacé instantanément toutes les cultures locales.",
+    false
+   ]
+  ]
+ },
+ "4e-latin-7": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "🏠",
+  "titre": "Vie privée et vie publique à Rome",
+  "video": "",
+  "cours": [
+   "La famille romaine est placée sous l'autorité du pater familias.",
+   "La domus est une maison aisée ; beaucoup habitent des immeubles appelés insulae.",
+   "Les thermes, le forum et les spectacles rythment la vie publique.",
+   "La société distingue les personnes libres et les esclaves."
+  ],
+  "cartes": [
+   [
+    "Chef de la famille ?",
+    "Le pater familias"
+   ],
+   [
+    "Bains publics romains ?",
+    "Les thermes"
+   ],
+   [
+    "Vêtement du citoyen ?",
+    "La toge"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une insula est :",
+    [
+     "un immeuble à étages",
+     "un temple",
+     "une arme"
+    ],
+    0
+   ],
+   [
+    "Les combats de gladiateurs avaient lieu :",
+    [
+     "aux thermes",
+     "dans l'atrium",
+     "à l'amphithéâtre"
+    ],
+    2
+   ],
+   [
+    "La pièce d'accueil ouverte d'une domus :",
+    [
+     "le cirque",
+     "l'atrium",
+     "la curie"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les courses de chars avaient lieu au cirque.",
+    true
+   ],
+   [
+    "Les esclaves avaient les mêmes droits que les citoyens.",
+    false
+   ]
+  ]
+ },
+ "4e-latin-8": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "⚡",
+  "titre": "Dieux et mythes",
+  "video": "",
+  "cours": [
+   "La religion romaine est polythéiste et les rites comptent beaucoup.",
+   "Plusieurs dieux romains sont rapprochés de dieux grecs, comme Jupiter et Zeus.",
+   "Les Lares et les Pénates protègent le foyer.",
+   "Des empereurs sont divinisés après leur mort."
+  ],
+  "cartes": [
+   [
+    "Équivalent romain d'Héra ?",
+    "Junon"
+   ],
+   [
+    "Dieu romain de la guerre ?",
+    "Mars"
+   ],
+   [
+    "Déesse de la sagesse à Rome ?",
+    "Minerve"
+   ]
+  ],
+  "qcm": [
+   [
+    "Vénus correspond à la déesse grecque :",
+    [
+     "Artémis",
+     "Aphrodite",
+     "Athéna"
+    ],
+    1
+   ],
+   [
+    "Le dieu romain de la mer :",
+    [
+     "Neptune",
+     "Vulcain",
+     "Mercure"
+    ],
+    0
+   ],
+   [
+    "Les Vestales entretenaient :",
+    [
+     "les routes",
+     "les aqueducs",
+     "le feu sacré"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Janus est représenté avec deux visages.",
+    true
+   ],
+   [
+    "Les Romains ne croyaient qu'en un seul dieu à l'époque d'Auguste.",
+    false
+   ]
+  ]
+ },
+ "4e-latin-9": {
+  "niveau": "4e",
+  "nom": "Latin",
+  "icone": "🔤",
+  "titre": "Du latin au français",
+  "video": "",
+  "cours": [
+   "Le français vient principalement du latin parlé.",
+   "De nombreuses racines latines aident à comprendre le vocabulaire.",
+   "Des expressions latines sont encore employées.",
+   "Les langues romanes comprennent aussi l'italien et l'espagnol."
+  ],
+  "cartes": [
+   [
+    "Sens de « aqua » ?",
+    "L'eau"
+   ],
+   [
+    "Sens de « et cetera » ?",
+    "Et les autres choses"
+   ],
+   [
+    "Citer deux langues romanes",
+    "Italien et espagnol"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le mot « équestre » vient du latin « equus », qui signifie :",
+    [
+     "égalité",
+     "eau",
+     "cheval"
+    ],
+    2
+   ],
+   [
+    "« Manuel » vient d'un mot latin désignant :",
+    [
+     "la mer",
+     "la main",
+     "le maître"
+    ],
+    1
+   ],
+   [
+    "Laquelle n'est pas une langue romane ?",
+    [
+     "L'allemand",
+     "Le portugais",
+     "Le roumain"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le mot « agriculture » contient la racine « ager », le champ.",
+    true
+   ],
+   [
+    "Le français ne doit rien au latin.",
+    false
+   ]
+  ]
+ }
+}

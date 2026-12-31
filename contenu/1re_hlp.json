@@ -1,0 +1,398 @@
+{
+ "1re-hlp-1": {
+  "niveau": "1re",
+  "nom": "HLP",
+  "icone": "🗣️",
+  "titre": "L'art de la parole",
+  "video": "",
+  "cours": [
+   "Dès l'Antiquité, la rhétorique enseigne à persuader par le discours.",
+   "Aristote distingue trois moyens : l'ethos (image de l'orateur), le pathos (émotions) et le logos (raisonnement).",
+   "Les genres rhétoriques sont le judiciaire, le délibératif et l'épidictique.",
+   "La préparation comprend l'invention, la disposition, l'élocution, la mémoire et l'action."
+  ],
+  "cartes": [
+   [
+    "Trois moyens de persuasion selon Aristote ?",
+    "Ethos, pathos, logos"
+   ],
+   [
+    "Genre du discours d'éloge ou de blâme ?",
+    "L'épidictique"
+   ],
+   [
+    "Grand orateur romain auteur des Catilinaires ?",
+    "Cicéron"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le genre délibératif porte sur",
+    [
+     "une décision à prendre pour l'avenir",
+     "un crime passé",
+     "un éloge funèbre seulement"
+    ],
+    0
+   ],
+   [
+    "Le logos désigne",
+    [
+     "l'argumentation rationnelle",
+     "l'émotion",
+     "la réputation"
+    ],
+    0
+   ],
+   [
+    "Quintilien est l'auteur de",
+    [
+     "Gorgias",
+     "L'Institution oratoire",
+     "La Poétique"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La rhétorique est née dans le monde grec.",
+    true
+   ],
+   [
+    "Le pathos s'adresse uniquement à la raison.",
+    false
+   ]
+  ]
+ },
+ "1re-hlp-2": {
+  "niveau": "1re",
+  "nom": "HLP",
+  "icone": "👑",
+  "titre": "L'autorité de la parole",
+  "video": "",
+  "cours": [
+   "La parole tire son autorité de celui qui parle, de l'institution et de la situation.",
+   "La parole sacrée, politique ou savante n'est pas reçue de la même manière.",
+   "Certaines paroles accomplissent une action : Austin parle d'énoncés performatifs.",
+   "L'autorité de la parole peut être contestée au nom de la raison et de la preuve."
+  ],
+  "cartes": [
+   [
+    "Philosophe des énoncés performatifs ?",
+    "John L. Austin"
+   ],
+   [
+    "Exemple d'énoncé performatif ?",
+    "« Je vous déclare unis par le mariage »"
+   ],
+   [
+    "Qu'est-ce qu'un argument d'autorité ?",
+    "Invoquer le prestige de quelqu'un au lieu de prouver"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un énoncé performatif",
+    [
+     "décrit seulement un fait",
+     "accomplit ce qu'il dit",
+     "est toujours faux"
+    ],
+    1
+   ],
+   [
+    "Un performatif réussit si",
+    [
+     "on parle très fort",
+     "la phrase rime",
+     "les conditions et la personne sont appropriées"
+    ],
+    2
+   ],
+   [
+    "L'oracle antique illustre",
+    [
+     "une preuve scientifique",
+     "un contrat commercial",
+     "une parole d'autorité sacrée"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'autorité d'un locuteur garantit la vérité de ses propos.",
+    false
+   ],
+   [
+    "Dire « je promets » peut constituer un acte.",
+    true
+   ]
+  ]
+ },
+ "1re-hlp-3": {
+  "niveau": "1re",
+  "nom": "HLP",
+  "icone": "🐍",
+  "titre": "Les séductions de la parole",
+  "video": "",
+  "cours": [
+   "La parole peut charmer, émouvoir, flatter ou manipuler.",
+   "Platon critique les sophistes qui recherchent la persuasion plus que la vérité.",
+   "La poésie, le théâtre et la déclaration amoureuse exploitent le pouvoir de séduction des mots.",
+   "L'analyse critique permet de repérer sophismes et manipulation."
+  ],
+  "cartes": [
+   [
+    "Héros grec qui résiste au chant des Sirènes ?",
+    "Ulysse"
+   ],
+   [
+    "Dialogue de Platon sur la rhétorique ?",
+    "Gorgias"
+   ],
+   [
+    "Qu'est-ce qu'un sophisme ?",
+    "Un raisonnement faux d'apparence valide"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le flatteur du Corbeau et du Renard est",
+    [
+     "le Corbeau",
+     "le Renard",
+     "le fromage"
+    ],
+    1
+   ],
+   [
+    "Protagoras est un",
+    [
+     "empereur romain",
+     "sophiste",
+     "poète tragique"
+    ],
+    1
+   ],
+   [
+    "Une attaque ad hominem vise",
+    [
+     "la personne plutôt que l'argument",
+     "la logique du discours",
+     "les faits"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Pour Platon, la rhétorique sophistique est une forme de flatterie.",
+    true
+   ],
+   [
+    "Convaincre et manipuler sont toujours la même chose.",
+    false
+   ]
+  ]
+ },
+ "1re-hlp-4": {
+  "niveau": "1re",
+  "nom": "HLP",
+  "icone": "🧭",
+  "titre": "Découverte du monde et pluralité des cultures",
+  "video": "",
+  "cours": [
+   "Aux XVe et XVIe siècles, les voyages européens font découvrir d'autres peuples et remettent en cause des certitudes.",
+   "Montaigne, dans « Des cannibales », interroge la notion de barbarie.",
+   "La controverse de Valladolid (1550-1551) débat du sort des Indiens d'Amérique.",
+   "La réflexion sur la diversité des cultures oppose ethnocentrisme et relativisme."
+  ],
+  "cartes": [
+   [
+    "Auteur des Essais ?",
+    "Montaigne"
+   ],
+   [
+    "Défenseur des Indiens à Valladolid ?",
+    "Bartolomé de Las Casas"
+   ],
+   [
+    "Qu'est-ce que l'ethnocentrisme ?",
+    "Juger les autres à partir de sa propre culture"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour Montaigne, chacun appelle barbarie",
+    [
+     "ce qui n'est pas de son usage",
+     "ce qui est ancien",
+     "ce qui est écrit"
+    ],
+    0
+   ],
+   [
+    "L'adversaire de Las Casas à Valladolid est",
+    [
+     "Colomb",
+     "Sepúlveda",
+     "Magellan"
+    ],
+    1
+   ],
+   [
+    "Christophe Colomb atteint l'Amérique en",
+    [
+     "1453",
+     "1550",
+     "1492"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La découverte du Nouveau Monde a nourri l'esprit critique européen.",
+    true
+   ],
+   [
+    "La colonisation de l'Amérique s'est faite sans violence.",
+    false
+   ]
+  ]
+ },
+ "1re-hlp-5": {
+  "niveau": "1re",
+  "nom": "HLP",
+  "icone": "🔭",
+  "titre": "Décrire, figurer, imaginer le monde",
+  "video": "",
+  "cours": [
+   "La révolution scientifique, avec Copernic, Galilée et Newton, change la représentation de l'Univers.",
+   "On passe d'un monde clos à un univers infini, selon la formule d'Alexandre Koyré.",
+   "La description, la cartographie et la fiction sont autant de manières de figurer le monde.",
+   "L'utopie imagine une société idéale pour critiquer la société réelle."
+  ],
+  "cartes": [
+   [
+    "Auteur d'Utopie (1516) ?",
+    "Thomas More"
+   ],
+   [
+    "Ouvrage de Fontenelle sur les mondes ?",
+    "Entretiens sur la pluralité des mondes"
+   ],
+   [
+    "Modèle plaçant la Terre au centre ?",
+    "Le géocentrisme"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pascal évoque avec effroi",
+    [
+     "la forêt tropicale",
+     "la vie des abeilles",
+     "le silence des espaces infinis"
+    ],
+    2
+   ],
+   [
+    "La projection de Mercator sert surtout",
+    [
+     "à mesurer les surfaces exactes",
+     "à dessiner les reliefs seuls",
+     "à la navigation"
+    ],
+    2
+   ],
+   [
+    "Les Principia de Newton datent de",
+    [
+     "1543",
+     "1905",
+     "1687"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Galilée a été condamné par l'Inquisition en 1633.",
+    true
+   ],
+   [
+    "Le mot utopie désigne étymologiquement un lieu très ancien.",
+    false
+   ]
+  ]
+ },
+ "1re-hlp-6": {
+  "niveau": "1re",
+  "nom": "HLP",
+  "icone": "🐘",
+  "titre": "L'homme et l'animal",
+  "video": "",
+  "cours": [
+   "La frontière entre l'homme et l'animal est une question philosophique et littéraire ancienne.",
+   "Descartes défend la théorie des animaux-machines, dépourvus de pensée.",
+   "Montaigne puis d'autres critiquent la présomption humaine et soulignent la sensibilité animale.",
+   "Les sciences et l'éthique contemporaines renouvellent la réflexion sur la condition animale."
+  ],
+  "cartes": [
+   [
+    "Philosophe des animaux-machines ?",
+    "Descartes"
+   ],
+   [
+    "Fabuliste qui contredit cette thèse ?",
+    "La Fontaine"
+   ],
+   [
+    "Auteur qui relie droits et capacité de souffrir ?",
+    "Jeremy Bentham"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour Descartes, l'absence chez l'animal de",
+    [
+     "mouvement montre qu'il est mort",
+     "corps montre qu'il est esprit",
+     "langage signifiant montre l'absence de pensée"
+    ],
+    2
+   ],
+   [
+    "Darwin montre que l'homme",
+    [
+     "partage des ancêtres avec les animaux",
+     "descend du chimpanzé actuel",
+     "n'est pas un être vivant"
+    ],
+    0
+   ],
+   [
+    "Aristote définit l'homme comme",
+    [
+     "un animal politique",
+     "une machine",
+     "un pur esprit"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le droit français reconnaît les animaux comme des êtres vivants doués de sensibilité.",
+    true
+   ],
+   [
+    "La Fontaine refuse toute intelligence aux animaux.",
+    false
+   ]
+  ]
+ }
+}

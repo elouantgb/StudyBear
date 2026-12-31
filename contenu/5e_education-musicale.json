@@ -1,0 +1,396 @@
+{
+ "5e-education-musicale-1": {
+  "niveau": "5e",
+  "nom": "Éducation musicale",
+  "icone": "🎤",
+  "titre": "La voix et le chant",
+  "video": "",
+  "cours": [
+   "La voix est le premier instrument.",
+   "On distingue les voix aiguës et graves : soprano, alto, ténor, basse.",
+   "Une bonne posture et une respiration contrôlée aident à chanter.",
+   "Un chœur réunit plusieurs chanteurs."
+  ],
+  "cartes": [
+   [
+    "Voix de femme la plus aiguë",
+    "Soprano"
+   ],
+   [
+    "Voix d'homme la plus grave",
+    "Basse"
+   ],
+   [
+    "Chant sans instruments",
+    "A cappella"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un chef de chœur sert à :",
+    [
+     "vendre les billets",
+     "fabriquer les instruments",
+     "diriger et coordonner"
+    ],
+    2
+   ],
+   [
+    "La voix de ténor est :",
+    [
+     "une voix de femme grave",
+     "une voix d'homme aiguë",
+     "un instrument à vent"
+    ],
+    1
+   ],
+   [
+    "Chanter à l'unisson, c'est chanter :",
+    [
+     "la même mélodie ensemble",
+     "chacun une chanson différente",
+     "sans son"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Il faut échauffer sa voix avant de chanter.",
+    true
+   ],
+   [
+    "Crier est la meilleure façon de chanter fort.",
+    false
+   ]
+  ]
+ },
+ "5e-education-musicale-2": {
+  "niveau": "5e",
+  "nom": "Éducation musicale",
+  "icone": "🎻",
+  "titre": "Timbres et familles d'instruments",
+  "video": "",
+  "cours": [
+   "Le timbre permet de reconnaître une voix ou un instrument.",
+   "On distingue notamment les cordes, les vents et les percussions.",
+   "Les vents comprennent les bois et les cuivres."
+  ],
+  "cartes": [
+   [
+    "Famille du violon",
+    "Les cordes"
+   ],
+   [
+    "Famille de la trompette",
+    "Les cuivres"
+   ],
+   [
+    "Famille de la flûte traversière",
+    "Les bois"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le piano produit le son avec :",
+    [
+     "des cordes frappées",
+     "des anches",
+     "une peau"
+    ],
+    0
+   ],
+   [
+    "Quel instrument est une percussion ?",
+    [
+     "Le hautbois",
+     "Le violoncelle",
+     "Les timbales"
+    ],
+    2
+   ],
+   [
+    "Le saxophone, bien qu'en métal, appartient aux :",
+    [
+     "cuivres",
+     "bois",
+     "cordes"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La contrebasse joue plus grave que le violon.",
+    true
+   ],
+   [
+    "La harpe est un instrument à vent.",
+    false
+   ]
+  ]
+ },
+ "5e-education-musicale-3": {
+  "niveau": "5e",
+  "nom": "Éducation musicale",
+  "icone": "🥁",
+  "titre": "Rythme, pulsation et tempo",
+  "video": "",
+  "cours": [
+   "La pulsation est le battement régulier de la musique.",
+   "Le tempo est la vitesse de cette pulsation.",
+   "Une blanche vaut deux noires."
+  ],
+  "cartes": [
+   [
+    "Vitesse de la musique",
+    "Le tempo"
+   ],
+   [
+    "Durée d'une ronde en noires",
+    "4 noires"
+   ],
+   [
+    "Tempo lent en italien",
+    "Adagio (ou lento)"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Allegro » indique un tempo :",
+    [
+     "très lent",
+     "rapide",
+     "sans pulsation"
+    ],
+    1
+   ],
+   [
+    "Une noire vaut :",
+    [
+     "deux croches",
+     "une ronde",
+     "quatre blanches"
+    ],
+    0
+   ],
+   [
+    "Le métronome sert à :",
+    [
+     "accorder un piano seul",
+     "amplifier le son",
+     "donner un tempo régulier"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un silence a une durée.",
+    true
+   ],
+   [
+    "Accélérer signifie ralentir le tempo.",
+    false
+   ]
+  ]
+ },
+ "5e-education-musicale-4": {
+  "niveau": "5e",
+  "nom": "Éducation musicale",
+  "icone": "🔊",
+  "titre": "Nuances et hauteur",
+  "video": "",
+  "cours": [
+   "Les nuances indiquent l'intensité : piano (doux), forte (fort).",
+   "Un crescendo augmente progressivement l'intensité.",
+   "La hauteur distingue les sons graves et aigus.",
+   "Il faut protéger son audition des volumes élevés."
+  ],
+  "cartes": [
+   [
+    "Signification de « forte »",
+    "Fort"
+   ],
+   [
+    "Intensité qui diminue",
+    "Decrescendo"
+   ],
+   [
+    "Noms des notes",
+    "do, ré, mi, fa, sol, la, si"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Pianissimo » signifie :",
+    [
+     "très fort",
+     "très rapide",
+     "très doux"
+    ],
+    2
+   ],
+   [
+    "L'intensité sonore se mesure en :",
+    [
+     "mètres",
+     "décibels",
+     "degrés"
+    ],
+    1
+   ],
+   [
+    "Un son de fréquence élevée est :",
+    [
+     "aigu",
+     "grave",
+     "silencieux"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une exposition prolongée à un son fort peut abîmer l'oreille.",
+    true
+   ],
+   [
+    "Une nuance indique la vitesse.",
+    false
+   ]
+  ]
+ },
+ "5e-education-musicale-5": {
+  "niveau": "5e",
+  "nom": "Éducation musicale",
+  "icone": "🔁",
+  "titre": "La forme musicale",
+  "video": "",
+  "cours": [
+   "La forme est l'organisation des parties d'une œuvre.",
+   "Une chanson alterne souvent couplets et refrain.",
+   "Un canon fait entrer les voix les unes après les autres sur la même mélodie.",
+   "Un ostinato est un motif répété."
+  ],
+  "cartes": [
+   [
+    "Partie qui revient dans une chanson",
+    "Le refrain"
+   ],
+   [
+    "Motif répété obstinément",
+    "Un ostinato"
+   ],
+   [
+    "Même mélodie en entrées décalées",
+    "Un canon"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans un rondeau (ou rondo) :",
+    [
+     "un refrain alterne avec des couplets",
+     "rien n'est répété",
+     "il n'y a qu'une seule note"
+    ],
+    0
+   ],
+   [
+    "« Frère Jacques » se chante souvent :",
+    [
+     "sans mélodie",
+     "en silence",
+     "en canon"
+    ],
+    2
+   ],
+   [
+    "La forme ABA signifie que la première partie :",
+    [
+     "ne revient jamais",
+     "revient après une partie différente",
+     "dure deux fois plus"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La répétition aide à reconnaître la structure d'une œuvre.",
+    true
+   ],
+   [
+    "Un refrain change entièrement à chaque fois.",
+    false
+   ]
+  ]
+ },
+ "5e-education-musicale-6": {
+  "niveau": "5e",
+  "nom": "Éducation musicale",
+  "icone": "🏛️",
+  "titre": "La musique à travers l'histoire",
+  "video": "",
+  "cours": [
+   "Au Moyen Âge, le chant grégorien est chanté à une seule voix.",
+   "La polyphonie se développe et s'épanouit à la Renaissance.",
+   "La période baroque (environ 1600-1750) voit naître l'opéra.",
+   "Suivent le classicisme, le romantisme puis les musiques des XXe et XXIe siècles."
+  ],
+  "cartes": [
+   [
+    "Compositeur des « Quatre Saisons »",
+    "Vivaldi"
+   ],
+   [
+    "Musique à plusieurs voix indépendantes",
+    "La polyphonie"
+   ],
+   [
+    "Spectacle chanté et mis en scène",
+    "L'opéra"
+   ]
+  ],
+  "qcm": [
+   [
+    "Mozart appartient à la période :",
+    [
+     "médiévale",
+     "classique",
+     "baroque ancienne"
+    ],
+    1
+   ],
+   [
+    "Jean-Sébastien Bach est un compositeur :",
+    [
+     "baroque",
+     "romantique",
+     "contemporain"
+    ],
+    0
+   ],
+   [
+    "Le jazz est né :",
+    [
+     "en Chine",
+     "en Norvège",
+     "aux États-Unis"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Beethoven a composé malgré une surdité croissante.",
+    true
+   ],
+   [
+    "Le chant grégorien utilise des guitares électriques.",
+    false
+   ]
+  ]
+ }
+}

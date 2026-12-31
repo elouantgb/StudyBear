@@ -1,0 +1,662 @@
+{
+ "1re-sciences-ingenieur-1": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "🧩",
+  "titre": "Analyse des systèmes",
+  "video": "",
+  "cours": [
+   "Un système répond à un besoin et remplit des fonctions décrites dans un cahier des charges.",
+   "Le langage SysML le représente par des diagrammes (exigences, cas d'utilisation, blocs, états, séquences).",
+   "On compare les performances attendues, simulées et mesurées.",
+   "Les écarts entre ces trois permettent d'améliorer le modèle ou le système."
+  ],
+  "cartes": [
+   [
+    "Que précise un cahier des charges ?",
+    "Les exigences à satisfaire et leurs critères"
+   ],
+   [
+    "Diagramme SysML des composants ?",
+    "Le diagramme de définition de blocs"
+   ],
+   [
+    "Quels écarts analyse l'ingénieur ?",
+    "Entre performances attendues, simulées et mesurées"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le diagramme d'exigences décrit",
+    [
+     "les attentes et contraintes",
+     "le câblage seul",
+     "le prix de vente uniquement"
+    ],
+    0
+   ],
+   [
+    "Le diagramme d'états montre",
+    [
+     "les matériaux",
+     "la masse",
+     "les états et les transitions"
+    ],
+    2
+   ],
+   [
+    "Un diagramme de cas d'utilisation montre",
+    [
+     "les tensions",
+     "les efforts internes",
+     "les services rendus aux acteurs"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une exigence doit pouvoir être vérifiée.",
+    true
+   ],
+   [
+    "Une simulation remplace toujours les essais réels.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-2": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "⛓️",
+  "titre": "Chaîne d'information et chaîne de puissance",
+  "video": "",
+  "cours": [
+   "La chaîne d'information acquiert, traite et communique les informations.",
+   "La chaîne de puissance alimente, distribue, convertit et transmet l'énergie pour agir.",
+   "Le préactionneur, comme un relais ou un hacheur, est commandé par la partie traitement.",
+   "L'actionneur, par exemple un moteur, convertit l'énergie pour produire l'action."
+  ],
+  "cartes": [
+   [
+    "Trois fonctions de la chaîne d'information ?",
+    "Acquérir, traiter, communiquer"
+   ],
+   [
+    "Fonctions de la chaîne de puissance ?",
+    "Alimenter, distribuer, convertir, transmettre"
+   ],
+   [
+    "Exemple d'actionneur ?",
+    "Un moteur électrique"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un capteur appartient à la fonction",
+    [
+     "convertir",
+     "acquérir",
+     "transmettre"
+    ],
+    1
+   ],
+   [
+    "Un réducteur à engrenages assure la fonction",
+    [
+     "acquérir",
+     "communiquer",
+     "transmettre"
+    ],
+    2
+   ],
+   [
+    "Une batterie assure la fonction",
+    [
+     "alimenter",
+     "traiter",
+     "communiquer"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le microcontrôleur réalise souvent la fonction traiter.",
+    true
+   ],
+   [
+    "Un moteur est un capteur.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-3": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "⚖️",
+  "titre": "Statique",
+  "video": "",
+  "cours": [
+   "Une action mécanique se modélise par une force ou un couple, réunis dans un torseur.",
+   "Le moment d'une force vaut F × d, où d est le bras de levier.",
+   "Un solide en équilibre vérifie une somme des forces nulle et une somme des moments nulle.",
+   "On isole le système puis on fait le bilan des actions extérieures."
+  ],
+  "cartes": [
+   [
+    "Unité du moment d'une force ?",
+    "Le newton-mètre"
+   ],
+   [
+    "Conditions d'équilibre ?",
+    "Somme des forces nulle et somme des moments nulle"
+   ],
+   [
+    "Première étape d'une étude statique ?",
+    "Isoler le système"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une force de 50 N à 0,4 m de bras de levier crée un moment de",
+    [
+     "20 N·m",
+     "125 N·m",
+     "50,4 N·m"
+    ],
+    0
+   ],
+   [
+    "Deux forces maintiennent un solide en équilibre : elles sont",
+    [
+     "de même sens",
+     "opposées et de même droite d'action",
+     "perpendiculaires"
+    ],
+    1
+   ],
+   [
+    "Le poids s'applique",
+    [
+     "au point de contact le plus haut",
+     "n'importe où sans effet",
+     "au centre de gravité"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une force dont la droite d'action passe par le point a un moment nul en ce point.",
+    true
+   ],
+   [
+    "Allonger une clé diminue le couple produit à force égale.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-4": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "⚙️",
+  "titre": "Cinématique",
+  "video": "",
+  "cours": [
+   "La cinématique étudie les mouvements sans considérer leurs causes.",
+   "En rotation, la vitesse d'un point vaut V = R × ω.",
+   "Les liaisons entre solides (pivot, glissière, hélicoïdale) autorisent certains degrés de liberté.",
+   "Un réducteur diminue la vitesse de rotation et augmente le couple, aux pertes près."
+  ],
+  "cartes": [
+   [
+    "Degrés de liberté d'une liaison pivot ?",
+    "Un (une rotation)"
+   ],
+   [
+    "Relation entre V, R et ω ?",
+    "V = R × ω"
+   ],
+   [
+    "Rapport de transmission de deux roues dentées ?",
+    "Z menante / Z menée"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une glissière autorise",
+    [
+     "une rotation",
+     "six mouvements",
+     "une translation"
+    ],
+    2
+   ],
+   [
+    "Pignon de 20 dents menant une roue de 60 dents à 900 tr/min en entrée : sortie",
+    [
+     "300 tr/min",
+     "2700 tr/min",
+     "900 tr/min"
+    ],
+    0
+   ],
+   [
+    "ω s'exprime en unité SI en",
+    [
+     "tr",
+     "rad/s",
+     "m/s²"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Deux roues en contact extérieur tournent en sens opposés.",
+    true
+   ],
+   [
+    "Un réducteur augmente à la fois la vitesse et le couple sans apport d'énergie.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-5": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "🔋",
+  "titre": "Énergie, puissance et rendement",
+  "video": "",
+  "cours": [
+   "La puissance est l'énergie transférée par unité de temps.",
+   "Elle s'écrit P = U I en électricité, P = F V en translation et P = C ω en rotation.",
+   "Le rendement d'une chaîne est le produit des rendements de ses éléments.",
+   "Le stockage, comme dans une batterie, s'exprime en wattheures ou en ampères-heures à tension donnée."
+  ],
+  "cartes": [
+   [
+    "Puissance en rotation ?",
+    "P = C × ω"
+   ],
+   [
+    "Rendement global de deux éléments de 0,9 et 0,8 ?",
+    "0,72"
+   ],
+   [
+    "Énergie d'une batterie 12 V, 5 Ah ?",
+    "60 Wh"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un couple de 2 N·m à 100 rad/s fournit",
+    [
+     "200 W",
+     "50 W",
+     "102 W"
+    ],
+    0
+   ],
+   [
+    "Un moteur absorbe 500 W et fournit 400 W : rendement",
+    [
+     "1,25",
+     "0,20",
+     "0,80"
+    ],
+    2
+   ],
+   [
+    "Les pertes se retrouvent souvent sous forme de",
+    [
+     "masse",
+     "information",
+     "chaleur"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La puissance utile est inférieure à la puissance absorbée.",
+    true
+   ],
+   [
+    "L'ampère-heure est une unité de puissance.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-6": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "🔌",
+  "titre": "Circuits électriques et composants",
+  "video": "",
+  "cours": [
+   "La loi des nœuds et la loi des mailles permettent d'analyser un circuit.",
+   "Une résistance suit U = R I.",
+   "Un transistor utilisé en commutation joue le rôle d'un interrupteur commandé.",
+   "La modulation de largeur d'impulsion (MLI) règle la valeur moyenne d'une tension par le rapport cyclique."
+  ],
+  "cartes": [
+   [
+    "Loi des nœuds ?",
+    "La somme des courants entrants égale la somme des courants sortants"
+   ],
+   [
+    "Valeur moyenne d'une MLI 0-12 V à 25 % ?",
+    "3 V"
+   ],
+   [
+    "Rôle d'un pont en H ?",
+    "Inverser le sens de rotation d'un moteur"
+   ]
+  ],
+  "qcm": [
+   [
+    "Deux résistances de 100 Ω en série valent",
+    [
+     "200 Ω",
+     "50 Ω",
+     "100 Ω"
+    ],
+    0
+   ],
+   [
+    "Deux résistances de 100 Ω en parallèle valent",
+    [
+     "200 Ω",
+     "100 Ω",
+     "50 Ω"
+    ],
+    2
+   ],
+   [
+    "Une diode laisse passer le courant",
+    [
+     "dans les deux sens également",
+     "dans un seul sens",
+     "jamais"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un voltmètre se branche en dérivation.",
+    true
+   ],
+   [
+    "Un ampèremètre se branche en dérivation.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-7": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "📟",
+  "titre": "Capteurs et numérisation",
+  "video": "",
+  "cours": [
+   "Un capteur transforme une grandeur physique en signal exploitable, logique, analogique ou numérique.",
+   "Un convertisseur analogique-numérique de n bits distingue 2^n niveaux.",
+   "Son quantum vaut la pleine échelle divisée par le nombre de niveaux.",
+   "L'échantillonnage doit être assez rapide, au moins le double de la fréquence maximale du signal."
+  ],
+  "cartes": [
+   [
+    "Nombre de niveaux d'un CAN 10 bits ?",
+    "1024"
+   ],
+   [
+    "Exemple de capteur logique ?",
+    "Un interrupteur de fin de course"
+   ],
+   [
+    "Que fournit un codeur incrémental ?",
+    "Des impulsions liées à la rotation"
+   ]
+  ],
+  "qcm": [
+   [
+    "CAN 8 bits sur 0-5,12 V : quantum",
+    [
+     "20 mV",
+     "5,12 mV",
+     "8 mV"
+    ],
+    0
+   ],
+   [
+    "Un signal analogique peut prendre",
+    [
+     "deux valeurs seulement",
+     "une seule valeur",
+     "une infinité de valeurs dans un intervalle"
+    ],
+    2
+   ],
+   [
+    "Un signal de 1 kHz doit être échantillonné à plus de",
+    [
+     "500 Hz",
+     "1 Hz",
+     "2 kHz"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Augmenter le nombre de bits améliore la résolution.",
+    true
+   ],
+   [
+    "Un capteur est un actionneur.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-8": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "💻",
+  "titre": "Algorithmique et commande",
+  "video": "",
+  "cours": [
+   "Un microcontrôleur exécute un programme qui lit des entrées et pilote des sorties.",
+   "La logique combinatoire dépend seulement des entrées, la logique séquentielle aussi de l'histoire du système.",
+   "Un diagramme d'états décrit le comportement séquentiel.",
+   "En boucle fermée, la sortie mesurée est comparée à la consigne pour corriger l'erreur."
+  ],
+  "cartes": [
+   [
+    "Différence combinatoire / séquentiel ?",
+    "Le séquentiel dépend aussi des états antérieurs"
+   ],
+   [
+    "Qu'est-ce qu'une consigne ?",
+    "La valeur souhaitée de la sortie"
+   ],
+   [
+    "Sortie d'une porte ET avec 1 et 0 ?",
+    "0"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une boucle fermée utilise",
+    [
+     "un capteur de retour",
+     "aucune mesure",
+     "uniquement une minuterie"
+    ],
+    0
+   ],
+   [
+    "La porte OU donne 0 seulement si",
+    [
+     "une entrée vaut 1",
+     "les deux valent 1",
+     "les deux entrées valent 0"
+    ],
+    2
+   ],
+   [
+    "Une transition d'état est déclenchée par",
+    [
+     "un événement ou une condition",
+     "la couleur du boîtier",
+     "la masse"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un asservissement peut compenser des perturbations.",
+    true
+   ],
+   [
+    "La boucle ouverte corrige automatiquement les erreurs.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-9": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "🌐",
+  "titre": "Communication et réseaux",
+  "video": "",
+  "cours": [
+   "Les systèmes communiquent par liaisons filaires ou sans fil.",
+   "Une liaison série transmet les bits les uns après les autres.",
+   "Un protocole fixe les règles de l'échange, dont le format des trames.",
+   "Le débit s'exprime en bits par seconde, et les objets connectés utilisent souvent des adresses IP."
+  ],
+  "cartes": [
+   [
+    "Unité du débit binaire ?",
+    "bit/s"
+   ],
+   [
+    "Exemple de bus série ?",
+    "I2C"
+   ],
+   [
+    "Durée pour 1000 bits à 500 bit/s ?",
+    "2 s"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le Bluetooth est une liaison",
+    [
+     "filaire",
+     "optique sous-marine",
+     "sans fil à courte portée"
+    ],
+    2
+   ],
+   [
+    "Une trame contient généralement",
+    [
+     "un en-tête, des données et un contrôle",
+     "seulement du bruit",
+     "une pièce mécanique"
+    ],
+    0
+   ],
+   [
+    "Un octet transmis à 8 kbit/s prend environ",
+    [
+     "8 ms",
+     "1 s",
+     "1 ms"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Un bit de parité permet de détecter certaines erreurs.",
+    true
+   ],
+   [
+    "Deux appareils peuvent communiquer sans aucune règle commune.",
+    false
+   ]
+  ]
+ },
+ "1re-sciences-ingenieur-10": {
+  "niveau": "1re",
+  "nom": "Sciences de l'ingénieur",
+  "icone": "🌱",
+  "titre": "Innovation et développement durable",
+  "video": "",
+  "cours": [
+   "La conception tient compte des besoins, des coûts, des délais et des impacts environnementaux.",
+   "L'analyse du cycle de vie évalue un produit de l'extraction des matières à sa fin de vie.",
+   "L'écoconception vise à réduire ces impacts dès la conception.",
+   "Le choix des matériaux repose sur leurs propriétés mécaniques, leur coût et leur recyclabilité."
+  ],
+  "cartes": [
+   [
+    "Que signifie ACV ?",
+    "Analyse du cycle de vie"
+   ],
+   [
+    "Première étape du cycle de vie ?",
+    "L'extraction des matières premières"
+   ],
+   [
+    "Qu'est-ce qu'un prototype ?",
+    "Un premier exemplaire servant à valider des choix"
+   ]
+  ],
+  "qcm": [
+   [
+    "L'écoconception intervient",
+    [
+     "uniquement à la mise au rebut",
+     "dès la conception",
+     "jamais"
+    ],
+    1
+   ],
+   [
+    "Le module de Young caractérise",
+    [
+     "sa couleur",
+     "sa conductivité",
+     "la rigidité d'un matériau"
+    ],
+    2
+   ],
+   [
+    "Une démarche de projet itérative",
+    [
+     "interdit les corrections",
+     "améliore la solution par essais successifs",
+     "supprime les tests"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La fin de vie fait partie du cycle de vie.",
+    true
+   ],
+   [
+    "L'impact d'un produit se limite à sa phase d'utilisation.",
+    false
+   ]
+  ]
+ }
+}

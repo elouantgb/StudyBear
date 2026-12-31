@@ -1,0 +1,398 @@
+{
+ "6e-geographie-1": {
+  "niveau": "6e",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Habiter une métropole aujourd'hui",
+  "video": "",
+  "cours": [
+   "Une métropole est une très grande ville qui concentre population, activités et pouvoirs de commandement.",
+   "Ses habitants s'y déplacent beaucoup entre le domicile, le travail et les loisirs : ce sont les mobilités.",
+   "On y distingue un centre, souvent ancien ou d'affaires, et des périphéries qui s'étendent : c'est l'étalement urbain.",
+   "Les métropoles connaissent aussi de fortes inégalités, entre quartiers aisés et quartiers pauvres ou bidonvilles."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce que l'étalement urbain ?",
+    "L'extension de la ville sur les espaces ruraux voisins"
+   ],
+   [
+    "Comment appelle-t-on un quartier d'habitat précaire et souvent sans équipements ?",
+    "Un bidonville"
+   ],
+   [
+    "Qu'est-ce qu'une mobilité pendulaire ?",
+    "Le trajet quotidien entre domicile et travail ou études"
+   ]
+  ],
+  "qcm": [
+   [
+    "Qu'est-ce qu'un quartier d'affaires ?",
+    [
+     "Un quartier agricole",
+     "Un quartier qui concentre les sièges d'entreprises et les bureaux",
+     "Une zone sans habitants ni activités"
+    ],
+    1
+   ],
+   [
+    "Laquelle de ces villes est une métropole mondiale ?",
+    [
+     "Saumur",
+     "Guéret",
+     "Tokyo"
+    ],
+    2
+   ],
+   [
+    "Quel problème est fréquent dans une métropole ?",
+    [
+     "Les embouteillages et la pollution",
+     "Le manque d'habitants",
+     "L'absence de services"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une métropole exerce une influence sur un vaste territoire.",
+    true
+   ],
+   [
+    "Tous les habitants d'une métropole ont les mêmes conditions de vie.",
+    false
+   ]
+  ]
+ },
+ "6e-geographie-2": {
+  "niveau": "6e",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "La ville de demain",
+  "video": "",
+  "cours": [
+   "La population mondiale est aujourd'hui majoritairement urbaine et les villes continuent de grandir.",
+   "Le développement durable vise à répondre aux besoins actuels sans compromettre ceux des générations futures.",
+   "Les villes durables cherchent à réduire la pollution avec les transports en commun, le vélo, l'isolation des bâtiments et les espaces verts.",
+   "Les habitants peuvent participer aux projets, par exemple lors de consultations."
+  ],
+  "cartes": [
+   [
+    "Quels sont les trois piliers du développement durable ?",
+    "Économique, social et environnemental"
+   ],
+   [
+    "Qu'est-ce qu'un écoquartier ?",
+    "Un quartier conçu pour limiter son impact sur l'environnement"
+   ],
+   [
+    "Citer un transport peu polluant en ville.",
+    "Le vélo (ou le tramway, la marche)"
+   ]
+  ],
+  "qcm": [
+   [
+    "Aujourd'hui, la population mondiale vit :",
+    [
+     "presque entièrement à la campagne",
+     "à 5 % en ville",
+     "à plus de la moitié en ville"
+    ],
+    2
+   ],
+   [
+    "Quel aménagement aide à limiter la chaleur en ville ?",
+    [
+     "Planter des arbres",
+     "Bitumer les parcs",
+     "Ajouter des parkings"
+    ],
+    0
+   ],
+   [
+    "Quelle action réduit la consommation d'énergie ?",
+    [
+     "Chauffer fenêtres ouvertes",
+     "Isoler les bâtiments",
+     "Éclairer toute la journée"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le développement durable ne concerne que la nature.",
+    false
+   ],
+   [
+    "Le tramway permet de transporter beaucoup de personnes.",
+    true
+   ]
+  ]
+ },
+ "6e-geographie-3": {
+  "niveau": "6e",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Habiter un espace de faible densité",
+  "video": "",
+  "cours": [
+   "La densité de population est le nombre d'habitants par kilomètre carré.",
+   "Certains espaces sont peu peuplés à cause de contraintes fortes : déserts chauds ou froids, hautes montagnes, forêts denses.",
+   "Les habitants s'y adaptent et peuvent exploiter des ressources : élevage, agriculture, mines, tourisme.",
+   "Des campagnes de faible densité peuvent aussi attirer des nouveaux habitants ou des visiteurs pour leur cadre de vie."
+  ],
+  "cartes": [
+   [
+    "Comment calcule-t-on une densité ?",
+    "Population divisée par la superficie"
+   ],
+   [
+    "Qu'est-ce qu'une contrainte naturelle ?",
+    "Un élément du milieu qui rend l'installation ou l'activité difficile"
+   ],
+   [
+    "Qu'est-ce qu'une oasis ?",
+    "Un espace cultivé dans le désert grâce à la présence d'eau"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un territoire de 100 km² compte 500 habitants. Sa densité est de :",
+    [
+     "50 hab./km²",
+     "5 hab./km²",
+     "50 000 hab./km²"
+    ],
+    1
+   ],
+   [
+    "Lequel est un désert chaud ?",
+    [
+     "L'Antarctique",
+     "L'Amazonie",
+     "Le Sahara"
+    ],
+    2
+   ],
+   [
+    "Quelle activité peut développer un espace de montagne ?",
+    [
+     "Le tourisme",
+     "La pêche en haute mer",
+     "Un port de commerce maritime"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un espace de faible densité est forcément vide d'habitants.",
+    false
+   ],
+   [
+    "L'Antarctique n'a pas de population permanente.",
+    true
+   ]
+  ]
+ },
+ "6e-geographie-4": {
+  "niveau": "6e",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Habiter les littoraux",
+  "video": "",
+  "cours": [
+   "Le littoral est la zone de contact entre la terre et la mer ; il attire de nombreux habitants et activités.",
+   "Les littoraux industrialo-portuaires associent de grands ports, des usines et des zones de stockage liés au commerce mondial.",
+   "Les littoraux touristiques accueillent hôtels, ports de plaisance et plages, avec une forte fréquentation saisonnière.",
+   "Ces espaces sont fragiles : pollution, érosion, submersion et concurrence entre les usages obligent à les protéger."
+  ],
+  "cartes": [
+   [
+    "Qu'est-ce qu'un conteneur ?",
+    "Une grande caisse métallique standardisée pour transporter des marchandises"
+   ],
+   [
+    "Qu'est-ce qu'une station balnéaire ?",
+    "Une ville touristique aménagée au bord de la mer"
+   ],
+   [
+    "Quel établissement public français achète des terrains côtiers pour les protéger ?",
+    "Le Conservatoire du littoral"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel est le plus grand port à conteneurs parmi ces trois ?",
+    [
+     "Nantes",
+     "Brest",
+     "Shanghai"
+    ],
+    2
+   ],
+   [
+    "Qu'est-ce que l'érosion côtière ?",
+    [
+     "Le recul du rivage usé par la mer",
+     "La construction d'un port",
+     "La pêche excessive"
+    ],
+    0
+   ],
+   [
+    "Quelle activité domine sur un littoral touristique ?",
+    [
+     "La sidérurgie",
+     "L'accueil des vacanciers",
+     "L'extraction de charbon"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Les littoraux sont en général peu attractifs pour les populations.",
+    false
+   ],
+   [
+    "La montée du niveau de la mer menace certains littoraux.",
+    true
+   ]
+  ]
+ },
+ "6e-geographie-5": {
+  "niveau": "6e",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "La répartition de la population mondiale",
+  "video": "",
+  "cours": [
+   "La Terre compte plus de 8 milliards d'habitants, répartis très inégalement.",
+   "Les trois principaux foyers de population sont l'Asie de l'Est, l'Asie du Sud et l'Europe.",
+   "Les humains se concentrent souvent dans les plaines, les vallées fluviales et près des côtes.",
+   "Les grands vides correspondent surtout à des milieux très contraignants."
+  ],
+  "cartes": [
+   [
+    "Quel continent est le plus peuplé ?",
+    "L'Asie"
+   ],
+   [
+    "Quels sont les deux pays les plus peuplés du monde ?",
+    "L'Inde et la Chine"
+   ],
+   [
+    "Qu'est-ce qu'un foyer de population ?",
+    "Un vaste espace très densément peuplé"
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien d'habitants compte à peu près la Terre ?",
+    [
+     "8 milliards",
+     "800 millions",
+     "80 milliards"
+    ],
+    0
+   ],
+   [
+    "Lequel est un des trois grands foyers de peuplement ?",
+    [
+     "La Sibérie",
+     "L'Asie du Sud",
+     "L'Australie intérieure"
+    ],
+    1
+   ],
+   [
+    "Lequel est un « vide » humain ?",
+    [
+     "La vallée du Gange",
+     "La côte est de la Chine",
+     "Le Groenland"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La population est répartie de façon égale sur la Terre.",
+    false
+   ],
+   [
+    "L'Inde est aujourd'hui le pays le plus peuplé.",
+    true
+   ]
+  ]
+ },
+ "6e-geographie-6": {
+  "niveau": "6e",
+  "nom": "Géographie",
+  "icone": "🌍",
+  "titre": "Se repérer sur la Terre",
+  "video": "",
+  "cours": [
+   "La surface de la Terre est couverte à environ 70 % par les mers et les océans.",
+   "On distingue les continents (Afrique, Amérique, Antarctique, Asie, Europe, Océanie) et les océans (Pacifique, Atlantique, Indien, Arctique, Austral).",
+   "L'équateur sépare l'hémisphère Nord de l'hémisphère Sud.",
+   "La latitude et la longitude permettent de localiser précisément un lieu."
+  ],
+  "cartes": [
+   [
+    "Quel est le plus grand océan ?",
+    "L'océan Pacifique"
+   ],
+   [
+    "Quel est le méridien d'origine ?",
+    "Le méridien de Greenwich"
+   ],
+   [
+    "À quoi sert la légende d'une carte ?",
+    "À expliquer les couleurs et les symboles utilisés"
+   ]
+  ],
+  "qcm": [
+   [
+    "La latitude se mesure à partir :",
+    [
+     "du méridien de Greenwich",
+     "du pôle Est",
+     "de l'équateur"
+    ],
+    2
+   ],
+   [
+    "Quel océan sépare l'Europe de l'Amérique ?",
+    [
+     "L'océan Atlantique",
+     "L'océan Indien",
+     "L'océan Pacifique"
+    ],
+    0
+   ],
+   [
+    "Que montre l'échelle d'une carte ?",
+    [
+     "La température",
+     "Le rapport entre les distances sur la carte et dans la réalité",
+     "La date de la carte uniquement"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un planisphère représente la Terre entière à plat.",
+    true
+   ],
+   [
+    "L'équateur passe par le pôle Nord.",
+    false
+   ]
+  ]
+ }
+}

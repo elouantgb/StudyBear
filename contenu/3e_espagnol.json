@@ -1,0 +1,522 @@
+{
+ "3e-espagnol-1": {
+  "niveau": "3e",
+  "nom": "Espagnol",
+  "icone": "🟢",
+  "titre": "Ser, estar et hay",
+  "video": "",
+  "cours": [
+   "Ser exprime l'identité, la profession, les caractéristiques essentielles.",
+   "Estar exprime la localisation et les états.",
+   "Hay signifie « il y a »."
+  ],
+  "cartes": [
+   [
+    "Traduire « Je suis élève »",
+    "Soy alumno / alumna."
+   ],
+   [
+    "Traduire « Madrid est en Espagne »",
+    "Madrid está en España."
+   ],
+   [
+    "Traduire « Il y a un parc »",
+    "Hay un parque."
+   ]
+  ],
+  "qcm": [
+   [
+    "Mi hermana … médica.",
+    [
+     "está",
+     "hay",
+     "es"
+    ],
+    2
+   ],
+   [
+    "Hoy … cansado.",
+    [
+     "soy",
+     "estoy",
+     "hay"
+    ],
+    1
+   ],
+   [
+    "En mi ciudad … dos museos.",
+    [
+     "hay",
+     "están",
+     "son"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "On utilise estar pour situer un lieu.",
+    true
+   ],
+   [
+    "« Soy en casa » est correct.",
+    false
+   ]
+  ]
+ },
+ "3e-espagnol-2": {
+  "niveau": "3e",
+  "nom": "Espagnol",
+  "icone": "⏰",
+  "titre": "Le présent et la diphtongue",
+  "video": "",
+  "cours": [
+   "Les verbes se répartissent en -ar, -er et -ir.",
+   "Certains verbes diphtonguent : e → ie (pensar), o → ue (poder).",
+   "La diphtongue ne touche pas nosotros ni vosotros."
+  ],
+  "cartes": [
+   [
+    "« Je peux » ?",
+    "puedo"
+   ],
+   [
+    "« Nous pensons » ?",
+    "pensamos"
+   ],
+   [
+    "« Je fais » ?",
+    "hago"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ellos … (querer) salir.",
+    [
+     "quieren",
+     "queren",
+     "quierem"
+    ],
+    0
+   ],
+   [
+    "Yo … (tener) quince años.",
+    [
+     "tieno",
+     "teno",
+     "tengo"
+    ],
+    2
+   ],
+   [
+    "Nosotros … (volver) tarde.",
+    [
+     "vuelvemos",
+     "volvemos",
+     "volvimos a"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Yo sé » signifie « je sais ».",
+    true
+   ],
+   [
+    "« Nosotros puedemos » est correct.",
+    false
+   ]
+  ]
+ },
+ "3e-espagnol-3": {
+  "niveau": "3e",
+  "nom": "Espagnol",
+  "icone": "⏪",
+  "titre": "Les temps du passé",
+  "video": "",
+  "cours": [
+   "Le passé composé se forme avec haber + participe passé invariable.",
+   "Le passé simple (pretérito indefinido) exprime une action achevée.",
+   "L'imparfait sert à décrire ou à exprimer une habitude."
+  ],
+  "cartes": [
+   [
+    "« J'ai mangé » ?",
+    "He comido."
+   ],
+   [
+    "Passé simple de « hablar » à la 1re personne ?",
+    "hablé"
+   ],
+   [
+    "Participe passé de « hacer » ?",
+    "hecho"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ayer … al cine.",
+    [
+     "fui",
+     "voy",
+     "iré"
+    ],
+    0
+   ],
+   [
+    "De niño, … mucho.",
+    [
+     "jugaré",
+     "juego",
+     "jugaba"
+    ],
+    2
+   ],
+   [
+    "Hoy hemos … una carta.",
+    [
+     "escribido",
+     "escrito",
+     "escrita"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Avec haber, le participe passé ne s'accorde pas.",
+    true
+   ],
+   [
+    "« Ayer » s'emploie surtout avec le futur.",
+    false
+   ]
+  ]
+ },
+ "3e-espagnol-4": {
+  "niveau": "3e",
+  "nom": "Espagnol",
+  "icone": "🔮",
+  "titre": "Futur, projets et conditionnel",
+  "video": "",
+  "cours": [
+   "Le futur se forme sur l'infinitif : hablaré, comerás.",
+   "« Ir a + infinitif » exprime un futur proche.",
+   "Le conditionnel prend les terminaisons -ía : hablaría."
+  ],
+  "cartes": [
+   [
+    "« Je vais voyager » ?",
+    "Voy a viajar."
+   ],
+   [
+    "Futur de « tener » à la 1re personne ?",
+    "tendré"
+   ],
+   [
+    "« J'aimerais » ?",
+    "Me gustaría."
+   ]
+  ],
+  "qcm": [
+   [
+    "Mañana … (hacer, yo) deporte.",
+    [
+     "haceré",
+     "haré",
+     "hice"
+    ],
+    1
+   ],
+   [
+    "El año que viene … a estudiar más.",
+    [
+     "he",
+     "estoy",
+     "voy"
+    ],
+    2
+   ],
+   [
+    "Yo que tú, … al médico.",
+    [
+     "iría",
+     "iré",
+     "fui"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le futur de « poder » est « podré ».",
+    true
+   ],
+   [
+    "« Voy viajar » est correct.",
+    false
+   ]
+  ]
+ },
+ "3e-espagnol-5": {
+  "niveau": "3e",
+  "nom": "Espagnol",
+  "icone": "❤️",
+  "titre": "Goûts et opinions",
+  "video": "",
+  "cours": [
+   "Avec gustar, le sujet est la chose aimée : me gusta el cine.",
+   "On emploie gustan avec un sujet pluriel.",
+   "Pour donner son avis : creo que, me parece que, en mi opinión."
+  ],
+  "cartes": [
+   [
+    "« J'aime les chats » ?",
+    "Me gustan los gatos."
+   ],
+   [
+    "« Moi aussi » (après « me gusta ») ?",
+    "A mí también."
+   ],
+   [
+    "« À mon avis » ?",
+    "En mi opinión."
+   ]
+  ],
+  "qcm": [
+   [
+    "Me … las películas.",
+    [
+     "gusta",
+     "gusto",
+     "gustan"
+    ],
+    2
+   ],
+   [
+    "A Pedro … gusta nadar.",
+    [
+     "le",
+     "lo",
+     "se"
+    ],
+    0
+   ],
+   [
+    "« Je suis d'accord » :",
+    [
+     "Soy de acuerdo.",
+     "Estoy de acuerdo.",
+     "Tengo acuerdo."
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Me gusta leer » signifie « j'aime lire ».",
+    true
+   ],
+   [
+    "« Yo gusto el fútbol » veut dire « j'aime le football ».",
+    false
+   ]
+  ]
+ },
+ "3e-espagnol-6": {
+  "niveau": "3e",
+  "nom": "Espagnol",
+  "icone": "📢",
+  "titre": "Obligation, impératif et subjonctif",
+  "video": "",
+  "cours": [
+   "« Tener que » et « hay que » expriment l'obligation.",
+   "L'impératif sert à donner des ordres ou des conseils.",
+   "Le subjonctif présent s'emploie après « quiero que » ou « para que »."
+  ],
+  "cartes": [
+   [
+    "« Il faut étudier » ?",
+    "Hay que estudiar."
+   ],
+   [
+    "Impératif « parle » (tú) ?",
+    "habla"
+   ],
+   [
+    "Impératif de « venir » (tú) ?",
+    "ven"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quiero que tú … .",
+    [
+     "vienes",
+     "vendrás",
+     "vengas"
+    ],
+    2
+   ],
+   [
+    "« Ne parle pas » :",
+    [
+     "No habla.",
+     "No hables.",
+     "No hablar."
+    ],
+    1
+   ],
+   [
+    "Tengo … hacer los deberes.",
+    [
+     "que",
+     "de",
+     "a"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Hay que » est impersonnel.",
+    true
+   ],
+   [
+    "L'impératif négatif utilise le subjonctif.",
+    true
+   ]
+  ]
+ },
+ "3e-espagnol-7": {
+  "niveau": "3e",
+  "nom": "Espagnol",
+  "icone": "⚖️",
+  "titre": "Comparer",
+  "video": "",
+  "cours": [
+   "más … que : plus … que.",
+   "menos … que : moins … que.",
+   "tan … como : aussi … que."
+  ],
+  "cartes": [
+   [
+    "« Plus grand que » ?",
+    "más grande que"
+   ],
+   [
+    "« Meilleur » ?",
+    "mejor"
+   ],
+   [
+    "« Très beau » avec -ísimo ?",
+    "guapísimo"
+   ]
+  ],
+  "qcm": [
+   [
+    "Ana es … alta como Luis.",
+    [
+     "tanto",
+     "tan",
+     "más"
+    ],
+    1
+   ],
+   [
+    "« Pire » se dit :",
+    [
+     "peor",
+     "más malo que peor",
+     "menor"
+    ],
+    0
+   ],
+   [
+    "Tengo … libros como tú.",
+    [
+     "tan",
+     "tanta",
+     "tantos"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« El más rápido » est un superlatif.",
+    true
+   ],
+   [
+    "« Más bueno » est la forme habituelle pour « meilleur ».",
+    false
+   ]
+  ]
+ },
+ "3e-espagnol-8": {
+  "niveau": "3e",
+  "nom": "Espagnol",
+  "icone": "🌎",
+  "titre": "Culture hispanique",
+  "video": "",
+  "cours": [
+   "L'espagnol est parlé en Espagne et dans une grande partie de l'Amérique latine.",
+   "La guerre civile espagnole (1936-1939) précède la dictature de Franco, qui dure jusqu'en 1975.",
+   "Picasso a peint « Guernica » en 1937."
+  ],
+  "cartes": [
+   [
+    "Capitale de l'Argentine ?",
+    "Buenos Aires"
+   ],
+   [
+    "Peintre de « Guernica » ?",
+    "Pablo Picasso"
+   ],
+   [
+    "Fête mexicaine en hommage aux défunts ?",
+    "El Día de Muertos"
+   ]
+  ],
+  "qcm": [
+   [
+    "La capitale du Pérou est :",
+    [
+     "Lima",
+     "Quito",
+     "Bogotá"
+    ],
+    0
+   ],
+   [
+    "La dictature de Franco s'achève en :",
+    [
+     "1945",
+     "1992",
+     "1975"
+    ],
+    2
+   ],
+   [
+    "Dans quel pays ne parle-t-on pas officiellement espagnol ?",
+    [
+     "le Chili",
+     "le Brésil",
+     "la Colombie"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Frida Kahlo était une peintre mexicaine.",
+    true
+   ],
+   [
+    "L'Espagne est une république.",
+    false
+   ]
+  ]
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "5e-espagnol-1": {
+  "niveau": "5e",
+  "nom": "Espagnol",
+  "icone": "👋",
+  "titre": "Saludar y presentarse",
+  "video": "",
+  "cours": [
+   "On salue avec « Hola », « Buenos días » ou « Buenas tardes ».",
+   "Pour se nommer : Me llamo…, pour dire son âge : Tengo doce años.",
+   "Les questions commencent par ¿ et les exclamations par ¡."
+  ],
+  "cartes": [
+   [
+    "« Comment t'appelles-tu ? »",
+    "¿Cómo te llamas?"
+   ],
+   [
+    "« J'ai douze ans »",
+    "Tengo doce años."
+   ],
+   [
+    "« Au revoir »",
+    "Adiós"
+   ]
+  ],
+  "qcm": [
+   [
+    "Pour dire son âge, on utilise le verbe :",
+    [
+     "tener",
+     "ser",
+     "estar"
+    ],
+    0
+   ],
+   [
+    "« Gracias » signifie :",
+    [
+     "bonjour",
+     "s'il te plaît",
+     "merci"
+    ],
+    2
+   ],
+   [
+    "« Yo vivo en Francia » signifie :",
+    [
+     "Je vais en France",
+     "J'habite en France",
+     "J'aime la France"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "En espagnol, une question commence par « ¿ ».",
+    true
+   ],
+   [
+    "« Buenas noches » se dit au réveil.",
+    false
+   ]
+  ]
+ },
+ "5e-espagnol-2": {
+  "niveau": "5e",
+  "nom": "Espagnol",
+  "icone": "🔢",
+  "titre": "Números y fecha",
+  "video": "",
+  "cours": [
+   "De 1 à 10 : uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.",
+   "Les jours : lunes, martes, miércoles, jueves, viernes, sábado, domingo.",
+   "On dit la date ainsi : el cinco de mayo."
+  ],
+  "cartes": [
+   [
+    "15 en espagnol",
+    "quince"
+   ],
+   [
+    "« Lundi »",
+    "lunes"
+   ],
+   [
+    "« Janvier »",
+    "enero"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Veinte » vaut :",
+    [
+     "12",
+     "20",
+     "30"
+    ],
+    1
+   ],
+   [
+    "Le jour après « martes » est :",
+    [
+     "miércoles",
+     "jueves",
+     "lunes"
+    ],
+    0
+   ],
+   [
+    "« Siete » vaut :",
+    [
+     "6",
+     "9",
+     "7"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Les jours s'écrivent avec une minuscule en espagnol.",
+    true
+   ],
+   [
+    "« Doce » signifie 2.",
+    false
+   ]
+  ]
+ },
+ "5e-espagnol-3": {
+  "niveau": "5e",
+  "nom": "Espagnol",
+  "icone": "🪞",
+  "titre": "Retratos",
+  "video": "",
+  "cours": [
+   "Le verbe « ser » sert à décrire : Soy alto. Es simpática.",
+   "Le verbe « tener » sert pour les yeux et les cheveux : Tiene los ojos azules.",
+   "L'adjectif s'accorde en genre et en nombre."
+  ],
+  "cartes": [
+   [
+    "« Sympathique »",
+    "simpático / simpática"
+   ],
+   [
+    "« Les yeux »",
+    "los ojos"
+   ],
+   [
+    "« Grand (de taille) »",
+    "alto"
+   ]
+  ],
+  "qcm": [
+   [
+    "Mi hermana es … .",
+    [
+     "alto",
+     "altos",
+     "alta"
+    ],
+    2
+   ],
+   [
+    "Él … el pelo negro.",
+    [
+     "es",
+     "tiene",
+     "está"
+    ],
+    1
+   ],
+   [
+    "« Tímido » signifie :",
+    [
+     "timide",
+     "timbré",
+     "gourmand"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "« Rubio » signifie « blond ».",
+    true
+   ],
+   [
+    "Au féminin, « bajo » reste « bajo ».",
+    false
+   ]
+  ]
+ },
+ "5e-espagnol-4": {
+  "niveau": "5e",
+  "nom": "Espagnol",
+  "icone": "👨‍👩‍👧",
+  "titre": "La familia y la casa",
+  "video": "",
+  "cours": [
+   "La famille : el padre, la madre, el hermano, la hermana, los abuelos.",
+   "Les possessifs sont mi, tu, su au singulier et mis, tus, sus au pluriel.",
+   "« Hay » signifie « il y a » : En mi casa hay un jardín."
+  ],
+  "cartes": [
+   [
+    "« Le grand-père »",
+    "el abuelo"
+   ],
+   [
+    "« La cuisine » (pièce)",
+    "la cocina"
+   ],
+   [
+    "« Mes parents »",
+    "mis padres"
+   ]
+  ],
+  "qcm": [
+   [
+    "« La hermana » désigne :",
+    [
+     "la sœur",
+     "la mère",
+     "la tante"
+    ],
+    0
+   ],
+   [
+    "En mi habitación … una cama.",
+    [
+     "es",
+     "tiene",
+     "hay"
+    ],
+    2
+   ],
+   [
+    "« Los tíos » peut signifier :",
+    [
+     "les grands-parents",
+     "l'oncle et la tante",
+     "les cousins"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "« Padres » désigne les parents (père et mère).",
+    true
+   ],
+   [
+    "« Dormitorio » signifie « salle de bains ».",
+    false
+   ]
+  ]
+ },
+ "5e-espagnol-5": {
+  "niveau": "5e",
+  "nom": "Espagnol",
+  "icone": "⏰",
+  "titre": "La vida cotidiana",
+  "video": "",
+  "cours": [
+   "Au présent, les verbes en -ar, -er et -ir ont des terminaisons différentes.",
+   "Les verbes pronominaux comme levantarse utilisent me, te, se, nos, os, se.",
+   "Pour l'heure : Es la una, Son las dos."
+  ],
+  "cartes": [
+   [
+    "« Je me lève »",
+    "Me levanto."
+   ],
+   [
+    "« Nous parlons »",
+    "Hablamos."
+   ],
+   [
+    "« Il est trois heures »",
+    "Son las tres."
+   ]
+  ],
+  "qcm": [
+   [
+    "Yo … (comer) a las doce.",
+    [
+     "comes",
+     "como",
+     "come"
+    ],
+    1
+   ],
+   [
+    "Tú … (vivir) en Sevilla.",
+    [
+     "vives",
+     "vive",
+     "vivo"
+    ],
+    0
+   ],
+   [
+    "Pour 1 h, on dit :",
+    [
+     "Son la una",
+     "Es las uno",
+     "Es la una"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "« Desayunar » signifie prendre le petit-déjeuner.",
+    true
+   ],
+   [
+    "« Ellos hablan » signifie « nous parlons ».",
+    false
+   ]
+  ]
+ },
+ "5e-espagnol-6": {
+  "niveau": "5e",
+  "nom": "Espagnol",
+  "icone": "⚽",
+  "titre": "El colegio y los gustos",
+  "video": "",
+  "cours": [
+   "Le verbe « gustar » s'accorde avec ce qui plaît : Me gusta el fútbol, me gustan los gatos.",
+   "On précise la personne avec me, te, le, nos, os, les.",
+   "Les matières : las matemáticas, la historia, el inglés."
+  ],
+  "cartes": [
+   [
+    "« J'aime la musique »",
+    "Me gusta la música."
+   ],
+   [
+    "« La récréation »",
+    "el recreo"
+   ],
+   [
+    "« L'emploi du temps »",
+    "el horario"
+   ]
+  ],
+  "qcm": [
+   [
+    "Me … los videojuegos.",
+    [
+     "gusta",
+     "gusto",
+     "gustan"
+    ],
+    2
+   ],
+   [
+    "« Deberes » signifie :",
+    [
+     "cahiers",
+     "devoirs",
+     "vacances"
+    ],
+    1
+   ],
+   [
+    "A Juan … gusta leer.",
+    [
+     "le",
+     "se",
+     "lo"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Devant un infinitif, on emploie « gusta » au singulier.",
+    true
+   ],
+   [
+    "« Asignatura » signifie « signature ».",
+    false
+   ]
+  ]
+ },
+ "5e-espagnol-7": {
+  "niveau": "5e",
+  "nom": "Espagnol",
+  "icone": "🌎",
+  "titre": "El mundo hispanohablante",
+  "video": "",
+  "cours": [
+   "L'espagnol est une langue officielle en Espagne et dans une vingtaine de pays, surtout en Amérique latine.",
+   "La capitale de l'Espagne est Madrid.",
+   "La fête des Morts, el Día de Muertos, est célébrée au Mexique début novembre."
+  ],
+  "cartes": [
+   [
+    "Capitale du Mexique",
+    "Ciudad de México"
+   ],
+   [
+    "Capitale de l'Argentine",
+    "Buenos Aires"
+   ],
+   [
+    "Monnaie de l'Espagne",
+    "El euro"
+   ]
+  ],
+  "qcm": [
+   [
+    "Dans quel pays parle-t-on surtout portugais ?",
+    [
+     "Brésil",
+     "Pérou",
+     "Colombie"
+    ],
+    0
+   ],
+   [
+    "La Sagrada Familia se trouve à :",
+    [
+     "Madrid",
+     "Séville",
+     "Barcelone"
+    ],
+    2
+   ],
+   [
+    "Le Machu Picchu est au :",
+    [
+     "Chili",
+     "Pérou",
+     "Mexique"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le catalan est une langue parlée en Espagne.",
+    true
+   ],
+   [
+    "Lima est la capitale de l'Espagne.",
+    false
+   ]
+  ]
+ }
+}

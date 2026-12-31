@@ -1,0 +1,794 @@
+{
+ "2de-physique-chimie-1": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Corps purs et mélanges",
+  "video": "",
+  "cours": [
+   "Un corps pur est constitué d'une seule espèce chimique, un mélange de plusieurs.",
+   "Une espèce chimique peut être identifiée par sa température de changement d'état, sa masse volumique ou une chromatographie.",
+   "La masse volumique s'écrit ρ = m/V.",
+   "L'air contient environ 78 % de diazote et 21 % de dioxygène en volume."
+  ],
+  "cartes": [
+   [
+    "Quelle est la masse volumique approximative de l'eau liquide ?",
+    "1,0 g/mL, soit 1 000 kg/m³."
+   ],
+   [
+    "Quel test identifie l'eau ?",
+    "Le sulfate de cuivre anhydre blanc devient bleu."
+   ],
+   [
+    "Quel test identifie le dioxyde de carbone ?",
+    "L'eau de chaux se trouble."
+   ]
+  ],
+  "qcm": [
+   [
+    "Une masse de 27 g occupe 10 cm³. La masse volumique vaut :",
+    [
+     "0,37 g/cm³",
+     "270 g/cm³",
+     "2,7 g/cm³"
+    ],
+    2
+   ],
+   [
+    "Le dihydrogène se reconnaît avec :",
+    [
+     "une flamme, qui provoque une détonation",
+     "l'eau de chaux",
+     "une bûchette incandescente qui se ravive"
+    ],
+    0
+   ],
+   [
+    "En chromatographie, un produit donnant deux taches est :",
+    [
+     "un corps pur",
+     "un mélange",
+     "forcément de l'eau"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le dioxygène ravive une bûchette incandescente.",
+    true
+   ],
+   [
+    "L'air est un corps pur.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-2": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Les solutions aqueuses et la concentration",
+  "video": "",
+  "cours": [
+   "Une solution est obtenue en dissolvant un soluté dans un solvant.",
+   "La concentration en masse vaut Cm = m/V, où V est le volume de la solution.",
+   "Une dilution diminue la concentration sans changer la quantité de soluté prélevée.",
+   "Lors d'une dilution, C1 × V1 = C2 × V2."
+  ],
+  "cartes": [
+   [
+    "Quel est le solvant d'une solution aqueuse ?",
+    "L'eau."
+   ],
+   [
+    "Quelle verrerie permet de préparer précisément un volume de solution ?",
+    "La fiole jaugée."
+   ],
+   [
+    "Qu'est-ce que le facteur de dilution ?",
+    "Le rapport C mère / C fille, égal à V fille / V mère."
+   ]
+  ],
+  "qcm": [
+   [
+    "On dissout 5 g de sel pour obtenir 250 mL de solution. La concentration en masse est :",
+    [
+     "2 g/L",
+     "20 g/L",
+     "1 250 g/L"
+    ],
+    1
+   ],
+   [
+    "On dilue 10 fois une solution à 50 g/L. La concentration obtenue est :",
+    [
+     "40 g/L",
+     "500 g/L",
+     "5 g/L"
+    ],
+    2
+   ],
+   [
+    "Pour prélever exactement 10,0 mL, on utilise :",
+    [
+     "une pipette jaugée",
+     "un erlenmeyer",
+     "un bécher"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Une solution saturée ne peut plus dissoudre de soluté dans les mêmes conditions.",
+    true
+   ],
+   [
+    "Diluer une solution augmente sa concentration.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-3": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "L'atome et les éléments chimiques",
+  "video": "",
+  "cours": [
+   "Un atome est formé d'un noyau, contenant protons et neutrons, entouré d'électrons.",
+   "Le symbole A sur Z note un noyau à Z protons et A nucléons.",
+   "Un atome est électriquement neutre : il a autant d'électrons que de protons.",
+   "Un élément chimique est caractérisé par son numéro atomique Z."
+  ],
+  "cartes": [
+   [
+    "Que sont des isotopes ?",
+    "Des noyaux de même Z mais de nombres de neutrons différents."
+   ],
+   [
+    "Combien de neutrons contient le carbone 14 (Z = 6) ?",
+    "8."
+   ],
+   [
+    "Qu'est-ce qu'un cation ?",
+    "Un ion positif, qui a perdu un ou plusieurs électrons."
+   ]
+  ],
+  "qcm": [
+   [
+    "Le noyau d'un atome de sodium (Z = 11, A = 23) contient :",
+    [
+     "11 protons et 12 neutrons",
+     "12 protons et 11 neutrons",
+     "23 protons"
+    ],
+    0
+   ],
+   [
+    "La configuration électronique du carbone (Z = 6) est :",
+    [
+     "1s² 2s⁴",
+     "1s⁶",
+     "1s² 2s² 2p²"
+    ],
+    2
+   ],
+   [
+    "L'ion Mg²⁺ (Z = 12) possède :",
+    [
+     "14 électrons",
+     "10 électrons",
+     "12 électrons"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La masse d'un atome est essentiellement concentrée dans son noyau.",
+    true
+   ],
+   [
+    "L'électron porte une charge positive.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-4": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Molécules, entités stables et mole",
+  "video": "",
+  "cours": [
+   "Les gaz nobles sont très stables grâce à leur couche électronique externe complète.",
+   "Les autres atomes gagnent en stabilité en formant des ions ou des liaisons covalentes.",
+   "Une liaison covalente est la mise en commun d'un doublet d'électrons.",
+   "Une mole contient 6,02 × 10²³ entités."
+  ],
+  "cartes": [
+   [
+    "Comment calcule-t-on une quantité de matière à partir d'un nombre N d'entités ?",
+    "n = N / NA."
+   ],
+   [
+    "Combien de liaisons covalentes le carbone forme-t-il généralement ?",
+    "4."
+   ],
+   [
+    "Quel ion monoatomique forme le chlore ?",
+    "L'ion chlorure Cl⁻."
+   ]
+  ],
+  "qcm": [
+   [
+    "Combien d'entités contiennent 2 mol ?",
+    [
+     "2",
+     "1,204 × 10²⁴",
+     "3,01 × 10²³"
+    ],
+    1
+   ],
+   [
+    "Combien de doublets liants compte la molécule d'eau ?",
+    [
+     "2",
+     "4",
+     "1"
+    ],
+    0
+   ],
+   [
+    "Quel élément est un gaz noble ?",
+    [
+     "L'azote",
+     "L'oxygène",
+     "Le néon"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La molécule de diazote possède une triple liaison.",
+    true
+   ],
+   [
+    "L'atome de sodium forme facilement l'ion Na⁻.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-5": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Les transformations physiques",
+  "video": "",
+  "cours": [
+   "Lors d'un changement d'état, les molécules restent les mêmes mais leur organisation change.",
+   "La fusion, la vaporisation et la sublimation absorbent de l'énergie.",
+   "La solidification et la liquéfaction en libèrent.",
+   "L'énergie massique de changement d'état L relie l'énergie à la masse : Q = m × L."
+  ],
+  "cartes": [
+   [
+    "Comment s'appelle le passage de liquide à solide ?",
+    "La solidification."
+   ],
+   [
+    "Comment s'appelle le passage de solide à gaz ?",
+    "La sublimation."
+   ],
+   [
+    "La température d'un corps pur change-t-elle pendant son changement d'état à pression constante ?",
+    "Non, elle reste constante."
+   ]
+  ],
+  "qcm": [
+   [
+    "La fusion est :",
+    [
+     "exothermique",
+     "endothermique",
+     "nucléaire"
+    ],
+    1
+   ],
+   [
+    "Avec L = 334 kJ/kg, fondre 2 kg de glace à 0 °C demande :",
+    [
+     "167 kJ",
+     "336 kJ",
+     "668 kJ"
+    ],
+    2
+   ],
+   [
+    "La buée sur une vitre froide est due à :",
+    [
+     "la liquéfaction de la vapeur d'eau",
+     "la sublimation du verre",
+     "la fusion de l'air"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La masse se conserve lors d'un changement d'état.",
+    true
+   ],
+   [
+    "L'ébullition de l'eau transforme les molécules H2O en H2 et O2.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-6": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Les réactions chimiques",
+  "video": "",
+  "cours": [
+   "Lors d'une réaction chimique, des réactifs disparaissent et des produits se forment.",
+   "Les éléments chimiques et la charge électrique se conservent.",
+   "Les nombres stœchiométriques servent à ajuster l'équation.",
+   "Le réactif limitant est celui qui est entièrement consommé en premier et arrête la réaction."
+  ],
+  "cartes": [
+   [
+    "Ajustez : H2 + O2 → H2O.",
+    "2 H2 + O2 → 2 H2O"
+   ],
+   [
+    "Qu'est-ce qu'une réaction exothermique ?",
+    "Une réaction qui libère de l'énergie thermique."
+   ],
+   [
+    "Qu'est-ce qu'une espèce spectatrice ?",
+    "Une espèce présente qui ne participe pas à la réaction."
+   ]
+  ],
+  "qcm": [
+   [
+    "L'équation ajustée de la combustion du méthane est :",
+    [
+     "CH4 + 3 O2 → CO2 + 2 H2O",
+     "CH4 + 2 O2 → CO2 + 2 H2O",
+     "CH4 + O2 → CO2 + H2O"
+    ],
+    1
+   ],
+   [
+    "Pour 2 H2 + O2 → 2 H2O, avec 4 mol de H2 et 3 mol de O2, le réactif limitant est :",
+    [
+     "H2O",
+     "O2",
+     "H2"
+    ],
+    2
+   ],
+   [
+    "Pour N2 + 3 H2 → 2 NH3, 2 mol de N2 consomment :",
+    [
+     "6 mol de H2",
+     "3 mol de H2",
+     "2 mol de H2"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La synthèse d'une espèce naturelle donne des molécules identiques à celles d'origine naturelle.",
+    true
+   ],
+   [
+    "Lors d'une réaction chimique, des atomes peuvent disparaître.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-7": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Les transformations nucléaires",
+  "video": "",
+  "cours": [
+   "Une transformation nucléaire modifie les noyaux et peut changer les éléments chimiques.",
+   "La fission scinde un noyau lourd en noyaux plus légers.",
+   "La fusion réunit des noyaux légers en un noyau plus lourd.",
+   "Le nombre de nucléons et la charge électrique se conservent dans les équations nucléaires."
+  ],
+  "cartes": [
+   [
+    "Quelle transformation a lieu au cœur du Soleil ?",
+    "La fusion de l'hydrogène."
+   ],
+   [
+    "Quelle transformation est utilisée dans les centrales nucléaires actuelles ?",
+    "La fission."
+   ],
+   [
+    "Qu'est-ce qu'un noyau radioactif ?",
+    "Un noyau instable qui se désintègre spontanément en émettant un rayonnement."
+   ]
+  ],
+  "qcm": [
+   [
+    "La fission concerne typiquement :",
+    [
+     "l'uranium 235",
+     "l'hydrogène 1",
+     "l'hélium 4"
+    ],
+    0
+   ],
+   [
+    "Une transformation où un élément change est :",
+    [
+     "chimique",
+     "nucléaire",
+     "physique"
+    ],
+    1
+   ],
+   [
+    "Dans 14/6 C → 14/7 N + particule, la particule émise est :",
+    [
+     "un proton",
+     "un noyau d'hélium",
+     "un électron"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La fusion et la fission peuvent libérer une très grande énergie.",
+    true
+   ],
+   [
+    "L'évaporation de l'eau est une transformation nucléaire.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-8": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Description des mouvements",
+  "video": "",
+  "cours": [
+   "Le mouvement se décrit par rapport à un référentiel.",
+   "La trajectoire est l'ensemble des positions successives d'un point.",
+   "La vitesse moyenne vaut v = d / Δt.",
+   "Un mouvement rectiligne uniforme a une trajectoire droite et un vecteur vitesse constant."
+  ],
+  "cartes": [
+   [
+    "Comment convertit-on des m/s en km/h ?",
+    "En multipliant par 3,6."
+   ],
+   [
+    "Quelles sont les caractéristiques d'un vecteur vitesse ?",
+    "Direction, sens et valeur."
+   ],
+   [
+    "Qu'est-ce qu'un mouvement accéléré ?",
+    "Un mouvement dont la valeur de la vitesse augmente."
+   ]
+  ],
+  "qcm": [
+   [
+    "20 m/s correspondent à :",
+    [
+     "5,6 km/h",
+     "200 km/h",
+     "72 km/h"
+    ],
+    2
+   ],
+   [
+    "Un coureur parcourt 100 m en 12,5 s. Sa vitesse moyenne est :",
+    [
+     "8 m/s",
+     "12,5 m/s",
+     "1 250 m/s"
+    ],
+    0
+   ],
+   [
+    "Dans un mouvement circulaire uniforme, le vecteur vitesse :",
+    [
+     "est nul",
+     "change de direction",
+     "est constant"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un passager assis dans un train est immobile par rapport au train.",
+    true
+   ],
+   [
+    "La trajectoire d'un objet est la même dans tous les référentiels.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-9": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Forces et principe d'inertie",
+  "video": "",
+  "cours": [
+   "Une force modélise une action mécanique et se représente par un vecteur, en newtons.",
+   "Selon le principe des actions réciproques, deux corps en interaction exercent l'un sur l'autre des forces opposées.",
+   "Le poids vaut P = m × g.",
+   "Selon le principe d'inertie, si les forces se compensent, un corps reste au repos ou en mouvement rectiligne uniforme dans un référentiel galiléen."
+  ],
+  "cartes": [
+   [
+    "Quelle est la valeur approximative de g sur Terre ?",
+    "9,8 N/kg."
+   ],
+   [
+    "De quoi dépend la force de gravitation entre deux corps ?",
+    "De leurs masses et de la distance qui les sépare."
+   ],
+   [
+    "Un objet dont le mouvement change subit-il des forces qui se compensent ?",
+    "Non."
+   ]
+  ],
+  "qcm": [
+   [
+    "Le poids d'une masse de 10 kg sur Terre est d'environ :",
+    [
+     "10 N",
+     "98 N",
+     "0,98 N"
+    ],
+    1
+   ],
+   [
+    "Si la distance entre deux corps double, la force gravitationnelle est :",
+    [
+     "multipliée par 2",
+     "divisée par 2",
+     "divisée par 4"
+    ],
+    2
+   ],
+   [
+    "Un palet glisse sans frottement sur une surface horizontale. Son mouvement est :",
+    [
+     "rectiligne uniforme",
+     "circulaire",
+     "accéléré"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La masse d'un objet est la même sur la Terre et sur la Lune.",
+    true
+   ],
+   [
+    "Il faut toujours une force pour entretenir un mouvement rectiligne uniforme.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-10": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Les signaux sonores",
+  "video": "",
+  "cours": [
+   "Le son est produit par une vibration et a besoin d'un milieu matériel pour se propager.",
+   "Sa vitesse dans l'air est d'environ 340 m/s.",
+   "La fréquence, inverse de la période, détermine la hauteur du son.",
+   "Le niveau d'intensité sonore se mesure en décibels, et une exposition forte abîme l'audition."
+  ],
+  "cartes": [
+   [
+    "Quel est le domaine des fréquences audibles par l'être humain ?",
+    "Environ de 20 Hz à 20 000 Hz."
+   ],
+   [
+    "Qu'est-ce qui distingue deux instruments jouant la même note ?",
+    "Le timbre."
+   ],
+   [
+    "Comment appelle-t-on les sons de fréquence supérieure à 20 kHz ?",
+    "Les ultrasons."
+   ]
+  ],
+  "qcm": [
+   [
+    "Un signal de période 2 ms a pour fréquence :",
+    [
+     "200 Hz",
+     "2 Hz",
+     "500 Hz"
+    ],
+    2
+   ],
+   [
+    "Dans le vide, le son :",
+    [
+     "va à 340 m/s",
+     "ne se propage pas",
+     "va à 300 000 km/s"
+    ],
+    1
+   ],
+   [
+    "Plus la fréquence est élevée, plus le son est :",
+    [
+     "aigu",
+     "silencieux",
+     "grave"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le son se propage plus vite dans l'eau que dans l'air.",
+    true
+   ],
+   [
+    "L'amplitude d'un son détermine sa hauteur.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-11": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "La lumière : spectres, réflexion et réfraction",
+  "video": "",
+  "cours": [
+   "La lumière se propage dans le vide à environ 3,00 × 10⁸ m/s.",
+   "La lumière blanche peut être dispersée en un spectre continu par un prisme.",
+   "Lors de la réfraction, la loi de Snell-Descartes s'écrit n1 × sin i1 = n2 × sin i2.",
+   "Une lentille convergente permet de former une image, et le modèle de l'œil réduit l'utilise."
+  ],
+  "cartes": [
+   [
+    "Que dit la loi de la réflexion ?",
+    "L'angle de réflexion est égal à l'angle d'incidence."
+   ],
+   [
+    "Quel est le domaine visible en longueur d'onde ?",
+    "Environ de 400 à 800 nm."
+   ],
+   [
+    "À quoi sert un spectre de raies d'émission ?",
+    "À identifier les éléments présents dans la source."
+   ]
+  ],
+  "qcm": [
+   [
+    "Les angles d'incidence se mesurent par rapport à :",
+    [
+     "la surface",
+     "la normale",
+     "la verticale toujours"
+    ],
+    1
+   ],
+   [
+    "Plus un corps est chaud, plus son spectre continu :",
+    [
+     "s'enrichit vers le violet",
+     "se limite au rouge",
+     "disparaît"
+    ],
+    0
+   ],
+   [
+    "Les rayons parallèles à l'axe d'une lentille convergente passent par :",
+    [
+     "le foyer objet",
+     "le centre optique toujours",
+     "le foyer image"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "L'indice de réfraction de l'air est proche de 1,00.",
+    true
+   ],
+   [
+    "Un laser produit un spectre continu de toutes les couleurs.",
+    false
+   ]
+  ]
+ },
+ "2de-physique-chimie-12": {
+  "niveau": "2de",
+  "nom": "Physique-chimie",
+  "icone": "⚗️",
+  "titre": "Signaux électriques et capteurs",
+  "video": "",
+  "cours": [
+   "Dans un circuit en série, l'intensité est la même en tout point.",
+   "La loi des nœuds indique que les intensités entrant dans un nœud égalent celles qui en sortent.",
+   "La loi des mailles relie les tensions le long d'une boucle fermée.",
+   "Pour un conducteur ohmique, U = R × I, et certains capteurs voient leur résistance varier avec une grandeur physique."
+  ],
+  "cartes": [
+   [
+    "Comment branche-t-on un ampèremètre ?",
+    "En série."
+   ],
+   [
+    "Comment branche-t-on un voltmètre ?",
+    "En dérivation."
+   ],
+   [
+    "Qu'est-ce qu'une thermistance ?",
+    "Une résistance qui varie avec la température."
+   ]
+  ],
+  "qcm": [
+   [
+    "Avec R = 100 Ω et I = 0,05 A, la tension vaut :",
+    [
+     "0,5 V",
+     "5 V",
+     "2 000 V"
+    ],
+    1
+   ],
+   [
+    "Un nœud reçoit 0,5 A ; une branche sortante porte 0,2 A, l'autre porte :",
+    [
+     "0,7 A",
+     "0,1 A",
+     "0,3 A"
+    ],
+    2
+   ],
+   [
+    "La caractéristique d'un conducteur ohmique est :",
+    [
+     "une droite passant par l'origine",
+     "une droite horizontale",
+     "un cercle"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'unité de résistance est l'ohm.",
+    true
+   ],
+   [
+    "Un voltmètre se branche en série pour mesurer une tension.",
+    false
+   ]
+  ]
+ }
+}

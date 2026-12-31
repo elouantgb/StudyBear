@@ -1,0 +1,1043 @@
+{
+ "3e-maths-1": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "🔢",
+  "titre": "Arithmétique et nombres premiers",
+  "video": "",
+  "cours": [
+   "Un nombre premier a exactement deux diviseurs : 1 et lui-même.",
+   "Tout entier supérieur ou égal à 2 se décompose en un produit de facteurs premiers.",
+   "Une fraction est irréductible quand le numérateur et le dénominateur n'ont que 1 comme diviseur commun."
+  ],
+  "cartes": [
+   [
+    "Les cinq premiers nombres premiers ?",
+    "2, 3, 5, 7, 11"
+   ],
+   [
+    "Décomposition de 60 ?",
+    "2² × 3 × 5"
+   ],
+   [
+    "Forme irréductible de 18/24 ?",
+    "3/4"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est premier ?",
+    [
+     "29",
+     "27",
+     "51"
+    ],
+    0
+   ],
+   [
+    "Décomposition de 84 :",
+    [
+     "2 × 6 × 7",
+     "2² × 3 × 7",
+     "2² × 21"
+    ],
+    1
+   ],
+   [
+    "Plus grand diviseur commun à 36 et 48 :",
+    [
+     "6",
+     "18",
+     "12"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "1 est un nombre premier.",
+    false
+   ],
+   [
+    "91 est divisible par 7.",
+    true
+   ]
+  ]
+ },
+ "3e-maths-2": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "⚡",
+  "titre": "Puissances et écriture scientifique",
+  "video": "",
+  "cours": [
+   "10ⁿ (n entier positif) s'écrit 1 suivi de n zéros.",
+   "10⁻ⁿ est égal à 1/10ⁿ.",
+   "L'écriture scientifique est a × 10ⁿ avec 1 ≤ a < 10 pour un nombre positif."
+  ],
+  "cartes": [
+   [
+    "Valeur de 2⁵ ?",
+    "32"
+   ],
+   [
+    "Écriture scientifique de 45 000 ?",
+    "4,5 × 10⁴"
+   ],
+   [
+    "10⁻³ en écriture décimale ?",
+    "0,001"
+   ]
+  ],
+  "qcm": [
+   [
+    "10³ × 10⁴ = ?",
+    [
+     "10¹²",
+     "100⁷",
+     "10⁷"
+    ],
+    2
+   ],
+   [
+    "Écriture scientifique de 0,0072 :",
+    [
+     "7,2 × 10⁻³",
+     "72 × 10⁻⁴",
+     "7,2 × 10³"
+    ],
+    0
+   ],
+   [
+    "5⁰ = ?",
+    [
+     "0",
+     "1",
+     "5"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "3² = 6",
+    false
+   ],
+   [
+    "10⁶ / 10² = 10⁴",
+    true
+   ]
+  ]
+ },
+ "3e-maths-3": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "➗",
+  "titre": "Calcul avec les fractions",
+  "video": "",
+  "cours": [
+   "Pour additionner deux fractions, on les réduit au même dénominateur.",
+   "Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux.",
+   "Diviser par une fraction non nulle revient à multiplier par son inverse."
+  ],
+  "cartes": [
+   [
+    "Inverse de 3/5 ?",
+    "5/3"
+   ],
+   [
+    "1/3 + 1/6 = ?",
+    "1/2"
+   ],
+   [
+    "2/3 × 9/4 = ?",
+    "3/2"
+   ]
+  ],
+  "qcm": [
+   [
+    "3/4 − 1/8 = ?",
+    [
+     "2/4",
+     "1/4",
+     "5/8"
+    ],
+    2
+   ],
+   [
+    "(2/5) ÷ (4/15) = ?",
+    [
+     "8/75",
+     "3/2",
+     "2/3"
+    ],
+    1
+   ],
+   [
+    "−2/7 × 7/4 = ?",
+    [
+     "−1/2",
+     "1/2",
+     "−9/11"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'opposé de 2/3 est 3/2.",
+    false
+   ],
+   [
+    "1/2 + 1/3 = 5/6",
+    true
+   ]
+  ]
+ },
+ "3e-maths-4": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "🧮",
+  "titre": "Calcul littéral",
+  "video": "",
+  "cours": [
+   "Développer, c'est transformer un produit en somme ; factoriser, c'est l'inverse.",
+   "La distributivité s'écrit k(a + b) = ka + kb.",
+   "(a + b)(c + d) = ac + ad + bc + bd.",
+   "Identité remarquable : (a + b)(a − b) = a² − b²."
+  ],
+  "cartes": [
+   [
+    "Développer 3(x + 4)",
+    "3x + 12"
+   ],
+   [
+    "Factoriser x² − 9",
+    "(x − 3)(x + 3)"
+   ],
+   [
+    "Réduire 5x − 2x + 7",
+    "3x + 7"
+   ]
+  ],
+  "qcm": [
+   [
+    "(x + 2)(x + 3) = ?",
+    [
+     "x² + 5x + 6",
+     "x² + 6x + 5",
+     "x² + 5"
+    ],
+    0
+   ],
+   [
+    "Factorisation de 6x + 9 :",
+    [
+     "3(2x + 9)",
+     "6(x + 9)",
+     "3(2x + 3)"
+    ],
+    2
+   ],
+   [
+    "Valeur de 2x² − 1 pour x = −3 :",
+    [
+     "−19",
+     "17",
+     "35"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "(2x)² = 2x²",
+    false
+   ],
+   [
+    "(x − 5)(x + 5) = x² − 25",
+    true
+   ]
+  ]
+ },
+ "3e-maths-5": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "⚖️",
+  "titre": "Équations et inéquations",
+  "video": "",
+  "cours": [
+   "Résoudre une équation, c'est trouver toutes les valeurs qui rendent l'égalité vraie.",
+   "On peut ajouter un même nombre aux deux membres, ou les multiplier par un même nombre non nul.",
+   "Un produit est nul si et seulement si l'un au moins de ses facteurs est nul."
+  ],
+  "cartes": [
+   [
+    "Solution de 2x + 3 = 11 ?",
+    "x = 4"
+   ],
+   [
+    "Solutions de (x − 1)(x + 5) = 0 ?",
+    "1 et −5"
+   ],
+   [
+    "Solutions de x² = 49 ?",
+    "7 et −7"
+   ]
+  ],
+  "qcm": [
+   [
+    "Solution de 5x − 4 = 2x + 8 :",
+    [
+     "4",
+     "12",
+     "4/7"
+    ],
+    0
+   ],
+   [
+    "Solution de 3x = −12 :",
+    [
+     "4",
+     "−4",
+     "−15"
+    ],
+    1
+   ],
+   [
+    "Solutions de (2x − 6)(x + 2) = 0 :",
+    [
+     "6 et −2",
+     "−3 et 2",
+     "3 et −2"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "3 est solution de x² − 9 = 0.",
+    true
+   ],
+   [
+    "L'équation x² = −4 a deux solutions.",
+    false
+   ]
+  ]
+ },
+ "3e-maths-6": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "📈",
+  "titre": "Notion de fonction",
+  "video": "",
+  "cours": [
+   "Une fonction associe à un nombre x un unique nombre noté f(x), son image.",
+   "Un antécédent de y est un nombre x tel que f(x) = y.",
+   "La courbe représentative est formée des points de coordonnées (x ; f(x))."
+  ],
+  "cartes": [
+   [
+    "Si f(x) = x² + 1, image de 3 ?",
+    "10"
+   ],
+   [
+    "Sur un graphique, sur quel axe lit-on les images ?",
+    "L'axe des ordonnées"
+   ],
+   [
+    "Si f(x) = 2x, antécédent de 14 ?",
+    "7"
+   ]
+  ],
+  "qcm": [
+   [
+    "Si f(x) = 3x − 5, f(4) = ?",
+    [
+     "12",
+     "−1",
+     "7"
+    ],
+    2
+   ],
+   [
+    "Antécédents de 25 par x ↦ x² :",
+    [
+     "5 seulement",
+     "5 et −5",
+     "625"
+    ],
+    1
+   ],
+   [
+    "Le point (2 ; 7) est sur la courbe de f signifie :",
+    [
+     "f(2) = 7",
+     "f(7) = 2",
+     "f(0) = 9"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un nombre peut avoir plusieurs antécédents.",
+    true
+   ],
+   [
+    "Un nombre peut avoir deux images par une même fonction.",
+    false
+   ]
+  ]
+ },
+ "3e-maths-7": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "📉",
+  "titre": "Fonctions linéaires et affines",
+  "video": "",
+  "cours": [
+   "Une fonction linéaire s'écrit f(x) = ax ; sa droite passe par l'origine.",
+   "Une fonction affine s'écrit f(x) = ax + b.",
+   "a est le coefficient directeur et b l'ordonnée à l'origine."
+  ],
+  "cartes": [
+   [
+    "Coefficient directeur de f(x) = −2x + 5 ?",
+    "−2"
+   ],
+   [
+    "Ordonnée à l'origine de f(x) = 4x − 3 ?",
+    "−3"
+   ],
+   [
+    "Quelle fonction traduit une proportionnalité ?",
+    "La fonction linéaire"
+   ]
+  ],
+  "qcm": [
+   [
+    "Laquelle est linéaire ?",
+    [
+     "f(x) = 7x + 1",
+     "f(x) = x²",
+     "f(x) = 7x"
+    ],
+    2
+   ],
+   [
+    "Fonction affine avec f(0) = 2 et f(1) = 5 :",
+    [
+     "f(x) = 3x + 2",
+     "f(x) = 2x + 3",
+     "f(x) = 5x"
+    ],
+    0
+   ],
+   [
+    "Si a est négatif, la droite :",
+    [
+     "monte",
+     "descend",
+     "est horizontale"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La droite d'une fonction linéaire passe par l'origine.",
+    true
+   ],
+   [
+    "f(x) = 5 n'est pas une fonction affine.",
+    false
+   ]
+  ]
+ },
+ "3e-maths-8": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "💯",
+  "titre": "Proportionnalité et pourcentages",
+  "video": "",
+  "cours": [
+   "Augmenter de t % revient à multiplier par 1 + t/100.",
+   "Diminuer de t % revient à multiplier par 1 − t/100.",
+   "Sur un graphique, une proportionnalité est une droite passant par l'origine."
+  ],
+  "cartes": [
+   [
+    "Coefficient pour une hausse de 20 % ?",
+    "1,2"
+   ],
+   [
+    "Coefficient pour une baisse de 35 % ?",
+    "0,65"
+   ],
+   [
+    "15 % de 80 ?",
+    "12"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un article à 40 € soldé à −25 % coûte :",
+    [
+     "30 €",
+     "15 €",
+     "39,75 €"
+    ],
+    0
+   ],
+   [
+    "Une hausse de 10 % puis une baisse de 10 % donne :",
+    [
+     "aucun changement",
+     "une hausse de 1 %",
+     "une baisse de 1 %"
+    ],
+    2
+   ],
+   [
+    "3 kg coûtent 7,50 €. 5 kg coûtent :",
+    [
+     "10,50 €",
+     "12,50 €",
+     "15 €"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Multiplier par 2 correspond à une hausse de 200 %.",
+    false
+   ],
+   [
+    "Multiplier par 0,9 correspond à une baisse de 10 %.",
+    true
+   ]
+  ]
+ },
+ "3e-maths-9": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "📊",
+  "titre": "Statistiques",
+  "video": "",
+  "cours": [
+   "La moyenne est la somme des valeurs divisée par l'effectif total.",
+   "La médiane partage la série ordonnée en deux groupes de même effectif.",
+   "L'étendue est la différence entre la plus grande et la plus petite valeur."
+  ],
+  "cartes": [
+   [
+    "Moyenne de 8, 12 et 16 ?",
+    "12"
+   ],
+   [
+    "Médiane de 3, 5, 9, 10, 20 ?",
+    "9"
+   ],
+   [
+    "Étendue de 4, 11, 7, 2 ?",
+    "9"
+   ]
+  ],
+  "qcm": [
+   [
+    "Médiane de 2, 4, 6, 100 :",
+    [
+     "28",
+     "6",
+     "5"
+    ],
+    2
+   ],
+   [
+    "Moyenne de 10 (coefficient 1) et 16 (coefficient 2) :",
+    [
+     "13",
+     "14",
+     "12"
+    ],
+    1
+   ],
+   [
+    "Effectif 6 sur 24 : la fréquence est",
+    [
+     "25 %",
+     "6 %",
+     "40 %"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "La médiane est toujours égale à la moyenne.",
+    false
+   ],
+   [
+    "Une fréquence est comprise entre 0 et 1.",
+    true
+   ]
+  ]
+ },
+ "3e-maths-10": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "🎲",
+  "titre": "Probabilités",
+  "video": "",
+  "cours": [
+   "En cas d'équiprobabilité, la probabilité est le nombre d'issues favorables divisé par le nombre d'issues possibles.",
+   "Une probabilité est comprise entre 0 et 1.",
+   "La probabilité de l'événement contraire de A est 1 − P(A)."
+  ],
+  "cartes": [
+   [
+    "Probabilité d'obtenir 6 avec un dé équilibré ?",
+    "1/6"
+   ],
+   [
+    "Probabilité d'un événement certain ?",
+    "1"
+   ],
+   [
+    "Si P(A) = 0,3, P(non A) ?",
+    "0,7"
+   ]
+  ],
+  "qcm": [
+   [
+    "Probabilité d'un nombre pair avec un dé à 6 faces :",
+    [
+     "1/2",
+     "1/3",
+     "2/3"
+    ],
+    0
+   ],
+   [
+    "Une urne a 3 boules rouges et 5 bleues. P(rouge) =",
+    [
+     "3/5",
+     "5/8",
+     "3/8"
+    ],
+    2
+   ],
+   [
+    "Deux pièces équilibrées : P(deux fois pile) =",
+    [
+     "1/2",
+     "1/4",
+     "1/3"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Après cinq « pile », « face » devient plus probable.",
+    false
+   ],
+   [
+    "Une probabilité peut valoir 1,5.",
+    false
+   ]
+  ]
+ },
+ "3e-maths-11": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "📐",
+  "titre": "Le théorème de Pythagore",
+  "video": "",
+  "cours": [
+   "Dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.",
+   "La réciproque permet de prouver qu'un triangle est rectangle.",
+   "L'hypoténuse est le côté opposé à l'angle droit, c'est le plus long."
+  ],
+  "cartes": [
+   [
+    "ABC rectangle en A : quelle égalité ?",
+    "BC² = AB² + AC²"
+   ],
+   [
+    "Côtés de l'angle droit 6 et 8 : hypoténuse ?",
+    "10"
+   ],
+   [
+    "Hypoténuse 13, un côté 5 : l'autre ?",
+    "12"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel triangle est rectangle ?",
+    [
+     "4 ; 5 ; 6",
+     "5 ; 7 ; 9",
+     "8 ; 15 ; 17"
+    ],
+    2
+   ],
+   [
+    "Côtés de l'angle droit 9 et 12 : hypoténuse",
+    [
+     "21",
+     "15",
+     "225"
+    ],
+    1
+   ],
+   [
+    "√81 = ?",
+    [
+     "9",
+     "40,5",
+     "8"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Le théorème s'applique à tout triangle.",
+    false
+   ],
+   [
+    "Un triangle de côtés 3, 4 et 5 est rectangle.",
+    true
+   ]
+  ]
+ },
+ "3e-maths-12": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "🔺",
+  "titre": "Le théorème de Thalès",
+  "video": "",
+  "cours": [
+   "Si (BC) et (MN) sont parallèles, avec A, M, B alignés et A, N, C alignés, alors AM/AB = AN/AC = MN/BC.",
+   "Il sert à calculer des longueurs.",
+   "Sa réciproque permet de démontrer que deux droites sont parallèles, à condition que les points soient alignés dans le même ordre."
+  ],
+  "cartes": [
+   [
+    "AM = 2, AB = 6, BC = 9, (MN)//(BC) : MN ?",
+    "3"
+   ],
+   [
+    "À quoi sert la réciproque ?",
+    "Prouver un parallélisme"
+   ],
+   [
+    "AM/AB = 1/2 et AC = 14 : AN ?",
+    "7"
+   ]
+  ],
+  "qcm": [
+   [
+    "AM = 3, AB = 5, AC = 10 : AN =",
+    [
+     "8",
+     "1,5",
+     "6"
+    ],
+    2
+   ],
+   [
+    "Condition indispensable pour appliquer Thalès :",
+    [
+     "un angle droit",
+     "des droites parallèles",
+     "deux côtés égaux"
+    ],
+    1
+   ],
+   [
+    "AM/AB = 0,4 et AN/AC = 0,5 : les droites (MN) et (BC)",
+    [
+     "ne sont pas parallèles",
+     "sont parallèles",
+     "sont confondues"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Thalès s'applique aussi dans la configuration « papillon ».",
+    true
+   ],
+   [
+    "Thalès exige un triangle rectangle.",
+    false
+   ]
+  ]
+ },
+ "3e-maths-13": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "🔭",
+  "titre": "La trigonométrie",
+  "video": "",
+  "cours": [
+   "Dans un triangle rectangle, cos = côté adjacent / hypoténuse.",
+   "sin = côté opposé / hypoténuse.",
+   "tan = côté opposé / côté adjacent."
+  ],
+  "cartes": [
+   [
+    "Formule du cosinus ?",
+    "adjacent / hypoténuse"
+   ],
+   [
+    "Formule de la tangente ?",
+    "opposé / adjacent"
+   ],
+   [
+    "cos 60° ?",
+    "0,5"
+   ]
+  ],
+  "qcm": [
+   [
+    "Côté opposé 3, hypoténuse 6 : l'angle mesure",
+    [
+     "45°",
+     "60°",
+     "30°"
+    ],
+    2
+   ],
+   [
+    "tan 45° = ?",
+    [
+     "1",
+     "0",
+     "0,5"
+    ],
+    0
+   ],
+   [
+    "Hypoténuse 10, angle de 30° : le côté opposé mesure",
+    [
+     "10",
+     "5",
+     "20"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le cosinus d'un angle aigu peut dépasser 1.",
+    false
+   ],
+   [
+    "La trigonométrie du collège s'applique dans un triangle rectangle.",
+    true
+   ]
+  ]
+ },
+ "3e-maths-14": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "🔄",
+  "titre": "Transformations et homothéties",
+  "video": "",
+  "cours": [
+   "Symétries, translations et rotations conservent les longueurs et les angles.",
+   "Une homothétie de rapport k positif multiplie les distances par k à partir d'un centre.",
+   "Si k est négatif, l'image est de l'autre côté du centre et les distances sont multipliées par la valeur absolue de k."
+  ],
+  "cartes": [
+   [
+    "Transformation correspondant à un glissement ?",
+    "La translation"
+   ],
+   [
+    "Homothétie de rapport 3 : un segment de 2 cm devient ?",
+    "6 cm"
+   ],
+   [
+    "Une symétrie centrale est une rotation de quel angle ?",
+    "180°"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une homothétie de rapport 0,5 :",
+    [
+     "agrandit la figure",
+     "réduit la figure",
+     "la laisse identique"
+    ],
+    1
+   ],
+   [
+    "Une rotation est définie par :",
+    [
+     "un centre, un angle et un sens",
+     "un axe seulement",
+     "un rapport seulement"
+    ],
+    0
+   ],
+   [
+    "Homothétie de rapport −2 : un segment de 4 cm devient",
+    [
+     "2 cm",
+     "−8 cm",
+     "8 cm"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une homothétie conserve les angles.",
+    true
+   ],
+   [
+    "Une translation change les longueurs.",
+    false
+   ]
+  ]
+ },
+ "3e-maths-15": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "📦",
+  "titre": "Volumes, agrandissement et réduction",
+  "video": "",
+  "cours": [
+   "Volume d'une pyramide ou d'un cône : aire de la base × hauteur / 3.",
+   "Volume d'une boule de rayon R : 4πR³/3.",
+   "Dans un agrandissement de rapport k, les longueurs sont multipliées par k, les aires par k² et les volumes par k³."
+  ],
+  "cartes": [
+   [
+    "Volume d'un cube d'arête 4 cm ?",
+    "64 cm³"
+   ],
+   [
+    "1 L correspond à ?",
+    "1 dm³"
+   ],
+   [
+    "Aire d'une sphère de rayon R ?",
+    "4πR²"
+   ]
+  ],
+  "qcm": [
+   [
+    "Rapport 2 : un volume de 5 cm³ devient",
+    [
+     "10 cm³",
+     "20 cm³",
+     "40 cm³"
+    ],
+    2
+   ],
+   [
+    "Pyramide de base 30 cm² et de hauteur 7 cm :",
+    [
+     "70 cm³",
+     "210 cm³",
+     "105 cm³"
+    ],
+    0
+   ],
+   [
+    "Volume d'un cylindre de rayon r et de hauteur h :",
+    [
+     "2πrh",
+     "πr²h",
+     "πr²h/3"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Dans un agrandissement de rapport 3, les aires sont multipliées par 9.",
+    true
+   ],
+   [
+    "1 m³ = 100 L",
+    false
+   ]
+  ]
+ },
+ "3e-maths-16": {
+  "niveau": "3e",
+  "nom": "Maths",
+  "icone": "🤖",
+  "titre": "Algorithmique et programmation",
+  "video": "",
+  "cours": [
+   "Un algorithme est une suite d'instructions permettant de résoudre un problème.",
+   "Une variable stocke une valeur qui peut changer.",
+   "Une boucle répète des instructions, une condition « si » permet de choisir."
+  ],
+  "cartes": [
+   [
+    "Logiciel de programmation par blocs courant au collège ?",
+    "Scratch"
+   ],
+   [
+    "Comment appelle-t-on une répétition ?",
+    "Une boucle"
+   ],
+   [
+    "x vaut 4, puis on fait x ← x + 3 : x ?",
+    "7"
+   ]
+  ],
+  "qcm": [
+   [
+    "x ← 2 ; répéter 3 fois x ← 2 × x. x vaut :",
+    [
+     "12",
+     "16",
+     "8"
+    ],
+    1
+   ],
+   [
+    "Pour tracer un carré avec « répéter 4 fois : avancer, tourner de … » :",
+    [
+     "90°",
+     "45°",
+     "360°"
+    ],
+    0
+   ],
+   [
+    "Pour tracer un triangle équilatéral, on tourne à chaque sommet de :",
+    [
+     "60°",
+     "90°",
+     "120°"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une variable peut changer de valeur pendant le programme.",
+    true
+   ],
+   [
+    "Une instruction conditionnelle s'exécute toujours.",
+    false
+   ]
+  ]
+ }
+}

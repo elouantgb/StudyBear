@@ -1,0 +1,727 @@
+{
+ "3e-histoire-1": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "🪖",
+  "titre": "La Première Guerre mondiale (1914-1918)",
+  "video": "",
+  "cours": [
+   "La guerre oppose la Triple-Entente et ses alliés aux Empires centraux.",
+   "Après la guerre de mouvement vient la guerre des tranchées, marquée par Verdun en 1916.",
+   "C'est une guerre totale : toute la société et l'économie sont mobilisées.",
+   "Les Arméniens de l'Empire ottoman sont victimes d'un génocide à partir de 1915."
+  ],
+  "cartes": [
+   [
+    "Date de l'armistice ?",
+    "11 novembre 1918"
+   ],
+   [
+    "Année de la bataille de Verdun ?",
+    "1916"
+   ],
+   [
+    "Traité signé avec l'Allemagne en 1919 ?",
+    "Le traité de Versailles"
+   ]
+  ],
+  "qcm": [
+   [
+    "En quelle année les États-Unis entrent-ils en guerre ?",
+    [
+     "1917",
+     "1914",
+     "1916"
+    ],
+    0
+   ],
+   [
+    "Que désigne « l'arrière » ?",
+    [
+     "la dernière tranchée",
+     "les prisonniers",
+     "les civils qui soutiennent l'effort de guerre"
+    ],
+    2
+   ],
+   [
+    "Le génocide de 1915 vise :",
+    [
+     "les Grecs de Crète",
+     "les Arméniens",
+     "les Serbes"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La France et l'Allemagne étaient alliées en 1914.",
+    false
+   ],
+   [
+    "Les femmes ont travaillé dans les usines d'armement.",
+    true
+   ]
+  ]
+ },
+ "3e-histoire-2": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "☭",
+  "titre": "Démocraties fragilisées et régimes totalitaires",
+  "video": "",
+  "cours": [
+   "En URSS, Staline impose la collectivisation des terres, la planification et la terreur.",
+   "En Allemagne, Hitler devient chancelier en 1933 et installe une dictature raciste et antisémite.",
+   "En France, le Front populaire arrive au pouvoir en 1936."
+  ],
+  "cartes": [
+   [
+    "Camps de travail forcé soviétiques ?",
+    "Le Goulag"
+   ],
+   [
+    "Lois antisémites allemandes de 1935 ?",
+    "Les lois de Nuremberg"
+   ],
+   [
+    "Chef du gouvernement du Front populaire ?",
+    "Léon Blum"
+   ]
+  ],
+  "qcm": [
+   [
+    "Année de l'arrivée d'Hitler au pouvoir :",
+    [
+     "1929",
+     "1939",
+     "1933"
+    ],
+    2
+   ],
+   [
+    "Une réforme du Front populaire :",
+    [
+     "le droit de vote des femmes",
+     "les congés payés",
+     "la Sécurité sociale"
+    ],
+    1
+   ],
+   [
+    "Un régime totalitaire :",
+    [
+     "contrôle toute la société par la propagande et la terreur",
+     "organise des élections libres",
+     "respecte la liberté de la presse"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Staline dirigeait l'Italie.",
+    false
+   ],
+   [
+    "La crise économique de 1929 a fragilisé les démocraties.",
+    true
+   ]
+  ]
+ },
+ "3e-histoire-3": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "✈️",
+  "titre": "La Seconde Guerre mondiale, guerre d'anéantissement",
+  "video": "",
+  "cours": [
+   "La guerre commence en septembre 1939 après l'invasion de la Pologne.",
+   "Les civils sont massivement visés ; la bataille de Stalingrad marque un tournant en 1942-1943.",
+   "L'Allemagne nazie commet le génocide des Juifs et des Tsiganes.",
+   "La guerre finit en 1945 : capitulation allemande en mai, japonaise après les bombes atomiques."
+  ],
+  "cartes": [
+   [
+    "Plus grand centre de mise à mort nazi ?",
+    "Auschwitz-Birkenau"
+   ],
+   [
+    "Date du débarquement de Normandie ?",
+    "6 juin 1944"
+   ],
+   [
+    "Villes japonaises frappées par la bombe atomique ?",
+    "Hiroshima et Nagasaki"
+   ]
+  ],
+  "qcm": [
+   [
+    "Capitulation de l'Allemagne fêtée en France le :",
+    [
+     "8 mai 1945",
+     "11 novembre 1945",
+     "14 juillet 1945"
+    ],
+    0
+   ],
+   [
+    "La Shoah désigne :",
+    [
+     "une bataille du Pacifique",
+     "un traité de paix",
+     "le génocide des Juifs"
+    ],
+    2
+   ],
+   [
+    "Attaque japonaise de décembre 1941 :",
+    [
+     "Midway",
+     "Pearl Harbor",
+     "Okinawa"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "L'URSS a été envahie par l'Allemagne en 1941.",
+    true
+   ],
+   [
+    "La guerre s'est terminée en 1944.",
+    false
+   ]
+  ]
+ },
+ "3e-histoire-4": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "🕯️",
+  "titre": "La France défaite et occupée : Vichy et la Résistance",
+  "video": "",
+  "cours": [
+   "Après la défaite de 1940, le maréchal Pétain signe l'armistice.",
+   "Le régime de Vichy supprime la République, collabore avec l'Allemagne et participe à la déportation des Juifs.",
+   "Depuis Londres, le général de Gaulle appelle à poursuivre le combat.",
+   "Jean Moulin unifie la Résistance avec le Conseil national de la Résistance en 1943."
+  ],
+  "cartes": [
+   [
+    "Date de l'appel du général de Gaulle ?",
+    "18 juin 1940"
+   ],
+   [
+    "Devise de Vichy ?",
+    "Travail, Famille, Patrie"
+   ],
+   [
+    "Premier président du CNR ?",
+    "Jean Moulin"
+   ]
+  ],
+  "qcm": [
+   [
+    "La rafle du Vél' d'Hiv a lieu en :",
+    [
+     "1940",
+     "1942",
+     "1944"
+    ],
+    1
+   ],
+   [
+    "La collaboration, c'est :",
+    [
+     "l'aide apportée à l'occupant",
+     "le combat clandestin",
+     "le départ à Londres"
+    ],
+    0
+   ],
+   [
+    "La zone « libre » est occupée à partir de :",
+    [
+     "juin 1940",
+     "août 1944",
+     "novembre 1942"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La police française a participé à des rafles.",
+    true
+   ],
+   [
+    "Pétain dirigeait la France libre.",
+    false
+   ]
+  ]
+ },
+ "3e-histoire-5": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "🌍",
+  "titre": "Indépendances et nouveaux États",
+  "video": "",
+  "cours": [
+   "Après 1945, les peuples colonisés réclament leur indépendance.",
+   "L'Inde devient indépendante en 1947, de façon séparée du Pakistan.",
+   "L'Algérie obtient son indépendance en 1962 après une guerre commencée en 1954.",
+   "En 1955, la conférence de Bandung affirme la voix de l'Asie et de l'Afrique."
+  ],
+  "cartes": [
+   [
+    "Accords qui mettent fin à la guerre d'Algérie ?",
+    "Les accords d'Évian (1962)"
+   ],
+   [
+    "Figure non violente de l'indépendance indienne ?",
+    "Gandhi"
+   ],
+   [
+    "Année de l'indépendance de nombreux États d'Afrique subsaharienne française ?",
+    "1960"
+   ]
+  ],
+  "qcm": [
+   [
+    "La guerre d'Algérie commence en :",
+    [
+     "1945",
+     "1954",
+     "1962"
+    ],
+    1
+   ],
+   [
+    "La conférence de Bandung a lieu en :",
+    [
+     "1955",
+     "1947",
+     "1968"
+    ],
+    0
+   ],
+   [
+    "La décolonisation désigne :",
+    [
+     "la conquête de nouveaux territoires",
+     "la création de l'Union européenne",
+     "l'accès des colonies à l'indépendance"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La guerre d'Indochine s'achève en 1954.",
+    true
+   ],
+   [
+    "L'Inde était une colonie française.",
+    false
+   ]
+  ]
+ },
+ "3e-histoire-6": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "🧊",
+  "titre": "La guerre froide (1947-1991)",
+  "video": "",
+  "cours": [
+   "Elle oppose le bloc de l'Ouest mené par les États-Unis au bloc de l'Est mené par l'URSS, sans affrontement militaire direct entre eux.",
+   "Berlin en est un symbole : le mur est construit en 1961 et tombe en 1989.",
+   "La crise de Cuba en 1962 fait craindre une guerre nucléaire.",
+   "L'URSS disparaît en 1991."
+  ],
+  "cartes": [
+   [
+    "Année de construction du mur de Berlin ?",
+    "1961"
+   ],
+   [
+    "Alliance militaire de l'Ouest ?",
+    "L'OTAN"
+   ],
+   [
+    "Alliance militaire de l'Est ?",
+    "Le pacte de Varsovie"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le mur de Berlin tombe en :",
+    [
+     "1989",
+     "1991",
+     "1961"
+    ],
+    0
+   ],
+   [
+    "La crise des missiles de 1962 concerne :",
+    [
+     "la Corée",
+     "le Vietnam",
+     "Cuba"
+    ],
+    2
+   ],
+   [
+    "Le plan Marshall est :",
+    [
+     "un traité soviétique",
+     "une aide économique américaine à l'Europe",
+     "un plan d'invasion"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "États-Unis et URSS se sont déclaré la guerre.",
+    false
+   ],
+   [
+    "La course à l'espace fait partie de la rivalité.",
+    true
+   ]
+  ]
+ },
+ "3e-histoire-7": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "🇪🇺",
+  "titre": "La construction européenne",
+  "video": "",
+  "cours": [
+   "La CECA est créée en 1951 pour mettre en commun le charbon et l'acier.",
+   "Le traité de Rome de 1957 crée la CEE.",
+   "Le traité de Maastricht, signé en 1992, crée l'Union européenne.",
+   "L'euro circule en pièces et billets depuis 2002."
+  ],
+  "cartes": [
+   [
+    "Ministre français qui propose la CECA en 1950 ?",
+    "Robert Schuman"
+   ],
+   [
+    "Nombre d'États fondateurs de la CEE ?",
+    "Six"
+   ],
+   [
+    "Année de signature du traité de Maastricht ?",
+    "1992"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le traité de Rome date de :",
+    [
+     "1951",
+     "1957",
+     "1992"
+    ],
+    1
+   ],
+   [
+    "Un fondateur de la CEE :",
+    [
+     "le Royaume-Uni",
+     "l'Espagne",
+     "l'Italie"
+    ],
+    2
+   ],
+   [
+    "Quel pays a quitté l'UE en 2020 ?",
+    [
+     "le Royaume-Uni",
+     "la Grèce",
+     "le Danemark"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "L'UE compte 27 États membres.",
+    true
+   ],
+   [
+    "Tous les États de l'UE utilisent l'euro.",
+    false
+   ]
+  ]
+ },
+ "3e-histoire-8": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "🌐",
+  "titre": "Le monde après 1989",
+  "video": "",
+  "cours": [
+   "La fin de la guerre froide laisse les États-Unis seule superpuissance pendant un temps.",
+   "De nouveaux conflits éclatent, comme en ex-Yougoslavie, et un génocide frappe les Tutsi au Rwanda en 1994.",
+   "Les attentats du 11 septembre 2001 ouvrent une période de lutte contre le terrorisme.",
+   "Le monde devient multipolaire, avec notamment la montée de la Chine."
+  ],
+  "cartes": [
+   [
+    "Organisation chargée de maintenir la paix ?",
+    "L'ONU"
+   ],
+   [
+    "Année du génocide des Tutsi ?",
+    "1994"
+   ],
+   [
+    "Date des attentats de New York et Washington ?",
+    "11 septembre 2001"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Multipolaire » signifie :",
+    [
+     "plusieurs grandes puissances",
+     "une seule puissance",
+     "deux blocs seulement"
+    ],
+    0
+   ],
+   [
+    "L'ex-Yougoslavie a connu la guerre dans les années :",
+    [
+     "1960",
+     "2010",
+     "1990"
+    ],
+    2
+   ],
+   [
+    "Les soldats de la paix de l'ONU sont appelés :",
+    [
+     "les Casques blancs",
+     "les Casques bleus",
+     "les Bérets verts"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le terrorisme a disparu depuis 2001.",
+    false
+   ],
+   [
+    "La Chine est devenue une grande puissance économique.",
+    true
+   ]
+  ]
+ },
+ "3e-histoire-9": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "🗳️",
+  "titre": "Refonder la République (1944-1947)",
+  "video": "",
+  "cours": [
+   "À la Libération, le gouvernement provisoire dirigé par de Gaulle rétablit la République.",
+   "Les femmes votent pour la première fois en 1945.",
+   "La Sécurité sociale est créée en 1945.",
+   "La IVe République est instaurée en 1946."
+  ],
+  "cartes": [
+   [
+    "Année de l'ordonnance accordant le droit de vote aux femmes ?",
+    "1944"
+   ],
+   [
+    "Année de création de la Sécurité sociale ?",
+    "1945"
+   ],
+   [
+    "Programme dont s'inspirent ces réformes ?",
+    "Celui du Conseil national de la Résistance"
+   ]
+  ],
+  "qcm": [
+   [
+    "La IVe République naît en :",
+    [
+     "1944",
+     "1958",
+     "1946"
+    ],
+    2
+   ],
+   [
+    "Les Françaises votent pour la première fois en :",
+    [
+     "1945",
+     "1936",
+     "1958"
+    ],
+    0
+   ],
+   [
+    "Des entreprises passées sous contrôle de l'État à la Libération sont :",
+    [
+     "privatisées",
+     "nationalisées",
+     "délocalisées"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "La IVe République se caractérise par une grande instabilité des gouvernements.",
+    true
+   ],
+   [
+    "La Sécurité sociale date de 1968.",
+    false
+   ]
+  ]
+ },
+ "3e-histoire-10": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "🏛️",
+  "titre": "La Ve République",
+  "video": "",
+  "cours": [
+   "En 1958, en pleine guerre d'Algérie, de Gaulle revient au pouvoir et fait adopter une nouvelle Constitution.",
+   "Depuis la réforme de 1962, le président est élu au suffrage universel direct.",
+   "En 1981, François Mitterrand permet la première alternance avec la gauche.",
+   "Il y a cohabitation quand le président et la majorité de l'Assemblée sont de bords opposés."
+  ],
+  "cartes": [
+   [
+    "Premier président de la Ve République ?",
+    "Charles de Gaulle"
+   ],
+   [
+    "Durée actuelle du mandat présidentiel ?",
+    "5 ans"
+   ],
+   [
+    "Année de la première cohabitation ?",
+    "1986"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le quinquennat est adopté en :",
+    [
+     "1962",
+     "2000",
+     "1981"
+    ],
+    1
+   ],
+   [
+    "La première élection présidentielle au suffrage direct a lieu en :",
+    [
+     "1965",
+     "1958",
+     "1969"
+    ],
+    0
+   ],
+   [
+    "En 1981, la peine de mort est :",
+    [
+     "rétablie",
+     "maintenue",
+     "abolie"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La Constitution de la Ve République date de 1958.",
+    true
+   ],
+   [
+    "Sous la Ve République, le Parlement a disparu.",
+    false
+   ]
+  ]
+ },
+ "3e-histoire-11": {
+  "niveau": "3e",
+  "nom": "Histoire",
+  "icone": "👩",
+  "titre": "Femmes et hommes dans la société (années 1950-1980)",
+  "video": "",
+  "cours": [
+   "Les Trente Glorieuses transforment les modes de vie et développent la société de consommation.",
+   "Les femmes accèdent massivement au travail salarié et conquièrent de nouveaux droits.",
+   "La loi Neuwirth de 1967 autorise la contraception ; la loi Veil de 1975 légalise l'IVG.",
+   "La majorité passe à 18 ans en 1974."
+  ],
+  "cartes": [
+   [
+    "Loi de 1975 sur l'IVG ?",
+    "La loi Veil"
+   ],
+   [
+    "Année depuis laquelle une femme peut travailler et ouvrir un compte sans l'accord du mari ?",
+    "1965"
+   ],
+   [
+    "Que désigne « baby-boom » ?",
+    "La forte hausse des naissances après 1945"
+   ]
+  ],
+  "qcm": [
+   [
+    "La contraception est autorisée par la loi de :",
+    [
+     "1967",
+     "1945",
+     "1981"
+    ],
+    0
+   ],
+   [
+    "L'autorité parentale remplace la puissance paternelle en :",
+    [
+     "1958",
+     "1970",
+     "1999"
+    ],
+    1
+   ],
+   [
+    "Mai 1968 est :",
+    [
+     "une guerre",
+     "une élection européenne",
+     "un vaste mouvement étudiant et social"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La majorité à 18 ans date de 1974.",
+    true
+   ],
+   [
+    "Les Trente Glorieuses sont une période de crise continue.",
+    false
+   ]
+  ]
+ }
+}

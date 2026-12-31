@@ -1,0 +1,459 @@
+{
+ "5e-technologie-1": {
+  "niveau": "5e",
+  "nom": "Technologie",
+  "icone": "🧰",
+  "titre": "Objets techniques et besoins",
+  "video": "",
+  "cours": [
+   "Un objet ou système technique est conçu pour répondre à un besoin.",
+   "La fonction d'usage décrit ce à quoi il sert.",
+   "Les contraintes, comme le coût, la sécurité ou l'environnement, encadrent la conception."
+  ],
+  "cartes": [
+   [
+    "À quoi sert la fonction d'usage ?",
+    "À dire le service rendu"
+   ],
+   [
+    "Document listant besoins et contraintes",
+    "Le cahier des charges"
+   ],
+   [
+    "Fonction d'usage d'un vélo",
+    "Se déplacer"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une contrainte est :",
+    [
+     "une condition à respecter",
+     "une panne",
+     "un outil"
+    ],
+    0
+   ],
+   [
+    "La fonction d'estime concerne :",
+    [
+     "la consommation",
+     "la réparation",
+     "le goût, l'apparence"
+    ],
+    2
+   ],
+   [
+    "Qu'est-ce qu'un besoin ?",
+    [
+     "Un matériau",
+     "Une attente d'un utilisateur",
+     "Une machine"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un même besoin peut recevoir plusieurs solutions techniques.",
+    true
+   ],
+   [
+    "Le coût n'est jamais une contrainte.",
+    false
+   ]
+  ]
+ },
+ "5e-technologie-2": {
+  "niveau": "5e",
+  "nom": "Technologie",
+  "icone": "🕰️",
+  "titre": "Évolution des objets et développement durable",
+  "video": "",
+  "cours": [
+   "Les objets évoluent avec les découvertes, les matériaux et les énergies.",
+   "Le cycle de vie va de l'extraction des matières à la fin de vie.",
+   "L'écoconception réduit les impacts sur l'environnement.",
+   "Réparer et réemployer prolonge la durée de vie."
+  ],
+  "cartes": [
+   [
+    "Dernière étape du cycle de vie",
+    "La fin de vie (recyclage, élimination)"
+   ],
+   [
+    "Concevoir en limitant les impacts",
+    "L'écoconception"
+   ],
+   [
+    "Donner une seconde vie sans transformer",
+    "Le réemploi"
+   ]
+  ],
+  "qcm": [
+   [
+    "La première étape du cycle de vie est :",
+    [
+     "la vente",
+     "l'extraction des matières premières",
+     "le recyclage"
+    ],
+    1
+   ],
+   [
+    "L'indice de réparabilité indique :",
+    [
+     "la facilité à réparer un appareil",
+     "son prix",
+     "sa couleur"
+    ],
+    0
+   ],
+   [
+    "Un déchet électronique doit être :",
+    [
+     "jeté avec les ordures ménagères",
+     "brûlé au jardin",
+     "rapporté dans un point de collecte"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "La fabrication d'un smartphone consomme des métaux.",
+    true
+   ],
+   [
+    "Recycler supprime tout impact environnemental.",
+    false
+   ]
+  ]
+ },
+ "5e-technologie-3": {
+  "niveau": "5e",
+  "nom": "Technologie",
+  "icone": "⚙️",
+  "titre": "Fonctions et solutions techniques",
+  "video": "",
+  "cours": [
+   "Une fonction technique est assurée par une ou plusieurs solutions techniques.",
+   "La chaîne d'énergie alimente, distribue, convertit et transmet l'énergie.",
+   "La chaîne d'information acquiert, traite et communique."
+  ],
+  "cartes": [
+   [
+    "Composant qui détecte une information",
+    "Un capteur"
+   ],
+   [
+    "Composant qui agit",
+    "Un actionneur"
+   ],
+   [
+    "Rôle d'un moteur électrique",
+    "Convertir l'énergie électrique en mouvement"
+   ]
+  ],
+  "qcm": [
+   [
+    "Lequel est un capteur ?",
+    [
+     "Un moteur",
+     "Une batterie",
+     "Un détecteur de présence"
+    ],
+    2
+   ],
+   [
+    "La batterie assure la fonction :",
+    [
+     "acquérir",
+     "alimenter en énergie",
+     "communiquer"
+    ],
+    1
+   ],
+   [
+    "La carte programmable assure surtout :",
+    [
+     "traiter l'information",
+     "transmettre le mouvement",
+     "porter la structure"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un afficheur permet de communiquer une information.",
+    true
+   ],
+   [
+    "Un capteur sert à stocker l'énergie électrique.",
+    false
+   ]
+  ]
+ },
+ "5e-technologie-4": {
+  "niveau": "5e",
+  "nom": "Technologie",
+  "icone": "🪵",
+  "titre": "Matériaux et structures",
+  "video": "",
+  "cours": [
+   "On choisit un matériau selon ses propriétés : résistance, masse, conductivité, aspect, coût.",
+   "On distingue les métaux, les matières plastiques, les céramiques, les matériaux organiques et les composites.",
+   "La forme d'une structure influence sa solidité."
+  ],
+  "cartes": [
+   [
+    "Famille de l'acier",
+    "Les métaux"
+   ],
+   [
+    "Matériau issu de l'arbre",
+    "Le bois"
+   ],
+   [
+    "Forme qui rigidifie une charpente",
+    "Le triangle"
+   ]
+  ],
+  "qcm": [
+   [
+    "Quel matériau conduit bien l'électricité ?",
+    [
+     "Le cuivre",
+     "Le verre",
+     "Le bois sec"
+    ],
+    0
+   ],
+   [
+    "Un matériau composite :",
+    [
+     "est toujours naturel",
+     "ne contient qu'un élément",
+     "associe au moins deux matériaux"
+    ],
+    2
+   ],
+   [
+    "Pour un objet léger et résistant à la corrosion, on peut choisir :",
+    [
+     "la fonte",
+     "l'aluminium",
+     "le plomb"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Le verre se recycle.",
+    true
+   ],
+   [
+    "Tous les plastiques sont biodégradables.",
+    false
+   ]
+  ]
+ },
+ "5e-technologie-5": {
+  "niveau": "5e",
+  "nom": "Technologie",
+  "icone": "💻",
+  "titre": "Algorithmes et programmation",
+  "video": "",
+  "cours": [
+   "Un algorithme est une suite d'étapes pour résoudre un problème.",
+   "Un programme traduit l'algorithme dans un langage compris par la machine.",
+   "On utilise des séquences, des boucles, des conditions et des variables."
+  ],
+  "cartes": [
+   [
+    "Structure « si… alors… sinon »",
+    "Une condition"
+   ],
+   [
+    "Structure qui répète",
+    "Une boucle"
+   ],
+   [
+    "Représentation graphique d'un algorithme",
+    "Un algorigramme"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Si la luminosité est faible, allumer la lampe » est :",
+    [
+     "une variable",
+     "une condition",
+     "un capteur"
+    ],
+    1
+   ],
+   [
+    "Un bogue est :",
+    [
+     "une erreur dans un programme",
+     "un type de câble",
+     "un langage"
+    ],
+    0
+   ],
+   [
+    "Dans un programme, une variable sert à :",
+    [
+     "refroidir l'ordinateur",
+     "alimenter le circuit",
+     "mémoriser une valeur"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "On teste un programme pour vérifier qu'il fait ce qui est attendu.",
+    true
+   ],
+   [
+    "Un ordinateur devine ce qu'on voulait dire sans instructions.",
+    false
+   ]
+  ]
+ },
+ "5e-technologie-6": {
+  "niveau": "5e",
+  "nom": "Technologie",
+  "icone": "🌐",
+  "titre": "Réseaux et données",
+  "video": "",
+  "cours": [
+   "Un réseau relie des appareils pour échanger des données.",
+   "Chaque appareil connecté possède une adresse IP.",
+   "Un routeur dirige les données entre réseaux.",
+   "Les données personnelles doivent être protégées : le RGPD les encadre dans l'Union européenne."
+  ],
+  "cartes": [
+   [
+    "Plus petite unité d'information",
+    "Le bit"
+   ],
+   [
+    "1 octet en bits",
+    "8"
+   ],
+   [
+    "Réseau mondial des réseaux",
+    "Internet"
+   ]
+  ],
+  "qcm": [
+   [
+    "Le Wi-Fi est une liaison :",
+    [
+     "par câble",
+     "mécanique",
+     "sans fil"
+    ],
+    2
+   ],
+   [
+    "Un bon mot de passe est :",
+    [
+     "sa date de naissance",
+     "long et unique",
+     "le même partout"
+    ],
+    1
+   ],
+   [
+    "Le Web est :",
+    [
+     "un service d'Internet",
+     "la même chose qu'un câble",
+     "un ordinateur"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un serveur fournit des services à d'autres machines.",
+    true
+   ],
+   [
+    "Tout ce qu'on publie en ligne peut être effacé à coup sûr.",
+    false
+   ]
+  ]
+ },
+ "5e-technologie-7": {
+  "niveau": "5e",
+  "nom": "Technologie",
+  "icone": "📐",
+  "titre": "Concevoir et réaliser un prototype",
+  "video": "",
+  "cours": [
+   "La démarche de projet part d'un besoin et d'un cahier des charges.",
+   "On cherche des idées, on modélise, puis on fabrique un prototype.",
+   "Les tests permettent de comparer les performances aux attentes et d'améliorer."
+  ],
+  "cartes": [
+   [
+    "Première version d'essai d'un objet",
+    "Un prototype"
+   ],
+   [
+    "Dessin en 3D sur ordinateur",
+    "La modélisation"
+   ],
+   [
+    "Machine qui fabrique couche par couche",
+    "L'imprimante 3D"
+   ]
+  ],
+  "qcm": [
+   [
+    "Après les tests, si le résultat ne convient pas :",
+    [
+     "on améliore la solution",
+     "on abandonne toujours",
+     "on modifie le besoin sans le dire"
+    ],
+    0
+   ],
+   [
+    "Une découpeuse laser sert à :",
+    [
+     "mesurer une température",
+     "stocker des fichiers",
+     "découper des plaques de matière"
+    ],
+    2
+   ],
+   [
+    "En projet, travailler en équipe permet de :",
+    [
+     "éviter de planifier",
+     "se répartir les tâches",
+     "supprimer les tests"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un croquis aide à communiquer une idée.",
+    true
+   ],
+   [
+    "Un prototype est toujours le produit final vendu.",
+    false
+   ]
+  ]
+ }
+}

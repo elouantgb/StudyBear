@@ -1,0 +1,398 @@
+{
+ "4e-arts-plastiques-1": {
+  "niveau": "4e",
+  "nom": "Arts plastiques",
+  "icone": "🖼️",
+  "titre": "La représentation : réalité et fiction",
+  "video": "",
+  "cours": [
+   "Une image peut chercher la ressemblance ou s'écarter volontairement du réel.",
+   "Cadrage, point de vue, lumière et couleurs orientent la perception.",
+   "La perspective suggère la profondeur sur une surface plane.",
+   "L'art abstrait ne cherche pas à représenter le monde visible."
+  ],
+  "cartes": [
+   [
+    "Vue du dessus : comment s'appelle-t-elle ?",
+    "La plongée"
+   ],
+   [
+    "Vue d'en bas ?",
+    "La contre-plongée"
+   ],
+   [
+    "Image en trompant l'œil sur le réel ?",
+    "Un trompe-l'œil"
+   ]
+  ],
+  "qcm": [
+   [
+    "Une contre-plongée tend à :",
+    [
+     "l'écraser vu d'en haut",
+     "grandir le sujet",
+     "supprimer le cadre"
+    ],
+    1
+   ],
+   [
+    "Un des pionniers de l'art abstrait :",
+    [
+     "Kandinsky",
+     "Léonard de Vinci",
+     "Vermeer"
+    ],
+    0
+   ],
+   [
+    "La perspective sert à :",
+    [
+     "sécher la peinture",
+     "signer l'œuvre",
+     "créer une impression de profondeur"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Une photographie résulte aussi de choix de son auteur.",
+    true
+   ],
+   [
+    "Une image est toujours une copie fidèle de la réalité.",
+    false
+   ]
+  ]
+ },
+ "4e-arts-plastiques-2": {
+  "niveau": "4e",
+  "nom": "Arts plastiques",
+  "icone": "📷",
+  "titre": "Images : fabriquer, détourner, raconter",
+  "video": "",
+  "cours": [
+   "La photographie, le montage et le numérique transforment les images.",
+   "Le photomontage assemble des fragments pour créer un sens nouveau.",
+   "Détourner une image, c'est changer son usage ou son message.",
+   "Une suite d'images peut construire une narration."
+  ],
+  "cartes": [
+   [
+    "Assemblage de photos découpées ?",
+    "Un photomontage"
+   ],
+   [
+    "Image fixe d'une séquence de film dessinée avant le tournage ?",
+    "Une vignette de storyboard"
+   ],
+   [
+    "Changer le sens d'une œuvre connue ?",
+    "La détourner"
+   ]
+  ],
+  "qcm": [
+   [
+    "Duchamp a détourné La Joconde en lui ajoutant :",
+    [
+     "un parapluie",
+     "des ailes",
+     "une moustache"
+    ],
+    2
+   ],
+   [
+    "Un gros plan montre :",
+    [
+     "un vaste paysage",
+     "un détail ou un visage de près",
+     "toujours la scène entière"
+    ],
+    1
+   ],
+   [
+    "Le droit à l'image protège :",
+    [
+     "les personnes représentées",
+     "les pinceaux",
+     "les musées seulement"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Un montage peut faire croire à une scène qui n'a jamais existé.",
+    true
+   ],
+   [
+    "Détourner une image ne change jamais son sens.",
+    false
+   ]
+  ]
+ },
+ "4e-arts-plastiques-3": {
+  "niveau": "4e",
+  "nom": "Arts plastiques",
+  "icone": "🧱",
+  "titre": "La matérialité de l'œuvre",
+  "video": "",
+  "cours": [
+   "La matière, les outils et les gestes participent au sens de l'œuvre.",
+   "La couleur peut être appliquée en aplats, en empâtements ou en transparence.",
+   "Le support et le format influencent la réalisation.",
+   "Des artistes utilisent des matériaux non traditionnels."
+  ],
+  "cartes": [
+   [
+    "Surface de couleur uniforme ?",
+    "Un aplat"
+   ],
+   [
+    "Peinture épaisse en relief ?",
+    "Un empâtement"
+   ],
+   [
+    "Peinture délayée à l'eau, très transparente ?",
+    "L'aquarelle"
+   ]
+  ],
+  "qcm": [
+   [
+    "Jackson Pollock est connu pour :",
+    [
+     "le dripping",
+     "la mosaïque romaine",
+     "la gravure sur cuivre seulement"
+    ],
+    0
+   ],
+   [
+    "Le collage consiste à :",
+    [
+     "tailler un bloc de pierre",
+     "fondre du bronze",
+     "assembler et fixer des éléments sur un support"
+    ],
+    2
+   ],
+   [
+    "Le modelage utilise typiquement :",
+    [
+     "la lumière seule",
+     "l'argile",
+     "le fusain"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Un déchet peut devenir matériau artistique.",
+    true
+   ],
+   [
+    "La matière n'a aucun effet sur la perception d'une œuvre.",
+    false
+   ]
+  ]
+ },
+ "4e-arts-plastiques-4": {
+  "niveau": "4e",
+  "nom": "Arts plastiques",
+  "icone": "🚲",
+  "titre": "L'objet et l'œuvre",
+  "video": "",
+  "cours": [
+   "Au XXe siècle, des objets du quotidien entrent dans l'art.",
+   "Avec le ready-made, Marcel Duchamp choisit un objet fabriqué et le présente comme œuvre.",
+   "L'assemblage combine des objets en volume.",
+   "Le contexte d'exposition change le regard."
+  ],
+  "cartes": [
+   [
+    "Inventeur du ready-made ?",
+    "Marcel Duchamp"
+   ],
+   [
+    "Titre de l'urinoir de 1917 ?",
+    "Fontaine"
+   ],
+   [
+    "Œuvre en trois dimensions ?",
+    "Un volume ou une sculpture"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Roue de bicyclette » (1913) est de :",
+    [
+     "Monet",
+     "Duchamp",
+     "Rodin"
+    ],
+    1
+   ],
+   [
+    "La « Tête de taureau » de Picasso assemble :",
+    [
+     "une selle et un guidon",
+     "deux chaises",
+     "des bouteilles"
+    ],
+    0
+   ],
+   [
+    "Andy Warhol a représenté :",
+    [
+     "des cathédrales gothiques en pierre",
+     "des fresques préhistoriques",
+     "des boîtes de soupe"
+    ],
+    2
+   ]
+  ],
+  "quiz": [
+   [
+    "Présenter un objet dans un musée peut modifier son statut.",
+    true
+   ],
+   [
+    "La sculpture se limite au marbre.",
+    false
+   ]
+  ]
+ },
+ "4e-arts-plastiques-5": {
+  "niveau": "4e",
+  "nom": "Arts plastiques",
+  "icone": "🏟️",
+  "titre": "L'œuvre, l'espace et le spectateur",
+  "video": "",
+  "cours": [
+   "Une installation occupe un espace que le visiteur peut parcourir.",
+   "Une œuvre in situ est conçue pour un lieu précis.",
+   "L'échelle et l'emplacement modifient l'expérience du spectateur.",
+   "Le land art intervient dans le paysage."
+  ],
+  "cartes": [
+   [
+    "Œuvre pensée pour un lieu précis ?",
+    "Une œuvre in situ"
+   ],
+   [
+    "Art réalisé dans la nature ?",
+    "Le land art"
+   ],
+   [
+    "Action artistique en direct ?",
+    "Une performance"
+   ]
+  ],
+  "qcm": [
+   [
+    "« Les Deux Plateaux » au Palais-Royal sont de :",
+    [
+     "Claude Monet",
+     "Auguste Rodin",
+     "Daniel Buren"
+    ],
+    2
+   ],
+   [
+    "« Spiral Jetty » est une œuvre de :",
+    [
+     "Andy Warhol",
+     "Robert Smithson",
+     "Frida Kahlo"
+    ],
+    1
+   ],
+   [
+    "Une installation :",
+    [
+     "peut entourer le spectateur",
+     "est toujours une toile encadrée",
+     "ne prend jamais d'espace"
+    ],
+    0
+   ]
+  ],
+  "quiz": [
+   [
+    "Certaines œuvres sont éphémères.",
+    true
+   ],
+   [
+    "Une œuvre in situ garde le même sens où qu'on la déplace.",
+    false
+   ]
+  ]
+ },
+ "4e-arts-plastiques-6": {
+  "niveau": "4e",
+  "nom": "Arts plastiques",
+  "icone": "🎨",
+  "titre": "L'auteur et l'exposition",
+  "video": "",
+  "cours": [
+   "L'auteur d'une œuvre bénéficie de droits sur sa création.",
+   "Une exposition met en scène les œuvres par des choix d'accrochage et d'éclairage.",
+   "Certaines œuvres sont collectives ou participatives.",
+   "Le patrimoine est conservé et montré au public par les musées."
+  ],
+  "cartes": [
+   [
+    "Personne organisant une exposition ?",
+    "Le ou la commissaire"
+   ],
+   [
+    "Petit texte identifiant une œuvre ?",
+    "Un cartel"
+   ],
+   [
+    "Disposition des œuvres aux murs ?",
+    "L'accrochage"
+   ]
+  ],
+  "qcm": [
+   [
+    "Un cartel indique souvent :",
+    [
+     "auteur, titre et date",
+     "la météo",
+     "le menu"
+    ],
+    0
+   ],
+   [
+    "Copier l'œuvre d'un auteur vivant et la diffuser librement :",
+    [
+     "est toujours permis",
+     "fait de nous l'auteur",
+     "nécessite en principe son autorisation"
+    ],
+    2
+   ],
+   [
+    "Une œuvre participative :",
+    [
+     "interdit toute présence",
+     "sollicite l'action du public",
+     "est forcément anonyme et ancienne"
+    ],
+    1
+   ]
+  ],
+  "quiz": [
+   [
+    "Plusieurs artistes peuvent signer une même œuvre.",
+    true
+   ],
+   [
+    "Le lieu d'exposition n'a aucune influence sur le spectateur.",
+    false
+   ]
+  ]
+ }
+}
