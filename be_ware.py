@@ -1,9 +1,8 @@
 """
 StudyBear - application de révision (Flask)
 
-Installation :  python3 -m pip install flask
-Lancement    :  gunicorn be_ware:app
-Puis ouvrir  :  http://127.0.0.1:8000 (ou https://studybear.onrender.com)
+Parcours : Niveau -> Matières générales -> Chapitres / Cours détaillés / QCM enchaînés
+Lancement : gunicorn be_ware:app
 """
 import json
 import os
@@ -29,6 +28,8 @@ MATIERES_ALIAS = {
     "histoire-geo": "Histoire-Géographie",
     "histoire-géographie": "Histoire-Géographie",
     "histoire-geographie": "Histoire-Géographie",
+    "géographie": "Histoire-Géographie",
+    "geographie": "Histoire-Géographie",
     "svt": "SVT",
     "francais": "Français",
     "français": "Français",
@@ -45,269 +46,325 @@ ICONES_MATIERES = {
 }
 
 # ---------------------------------------------------------------------------
-# 1. CONTENU : matières générales, sous-catégories et niveaux
+# 1. CONTENU : chapitres développés (cours longs, méthode, pièges, QCM + explications)
 # ---------------------------------------------------------------------------
 MATIERES = {
-    "fr_grammaire": {
+    "fr_3e_synthese": {
         "matiere": "Français",
-        "sous_categorie": "Grammaire",
-        "niveau": "4e",
-        "nom": "Français",
-        "icone": "✍️",
-        "titre": "Les propositions subordonnées relatives",
-        "video": "",
-        "cours": [
-            "La proposition subordonnée relative complète un nom ou un pronom appelé antécédent.",
-            "Elle est introduite par un pronom relatif : qui, que, quoi, dont, où, lequel, auquel, duquel…",
-            "Astuce : « dont » remplace souvent un groupe en « de » (ex. : le livre dont tu parles = tu parles de ce livre).",
-        ],
-        "cartes": [
-            ("Qu'est-ce que l'antécédent ?", "Le nom ou pronom complété par la subordonnée relative."),
-            ("Quel pronom relatif indique le lieu ou le temps ?", "Où."),
-            ("Quelle fonction a « qui » dans la relative ?", "Sujet du verbe de la proposition relative."),
-        ],
-        "qcm": [
-            ("Dans « La ville où j'ai grandi », quel est l'antécédent ?", ["j'ai grandi", "La ville", "où"], 1),
-            ("Quel pronom complète « le film … tu m'as parlé » ?", ["qui", "dont", "où"], 1),
-            ("Dans « L'élève qui écoute comprend », « qui » est…", ["COD", "sujet", "CC de lieu"], 1),
-        ],
-        "quiz": [
-            ("Une subordonnée relative peut être supprimée sans changer le sens de base.", False),
-            ("« Lequel » est un pronom relatif composé.", True),
-        ],
-    },
-    "fr_conjugaison": {
-        "matiere": "Français",
-        "sous_categorie": "Conjugaison",
-        "niveau": "5e",
-        "nom": "Français",
-        "icone": "⏳",
-        "titre": "Passé simple et imparfait dans le récit",
-        "video": "",
-        "cours": [
-            "L'imparfait décrit l'arrière-plan, le décor, la durée ou une habitude.",
-            "Le passé simple fait avancer l'action principale : événements brefs, soudains ou successifs.",
-            "Verbes irréguliers fréquents au passé simple : il vint, il prit, il fit, ils dirent.",
-        ],
-        "cartes": [
-            ("Quel temps pour le décor d'un récit ?", "L'imparfait."),
-            ("Quel temps pour une action soudaine ?", "Le passé simple."),
-            ("3e personne du singulier de « faire » au passé simple ?", "Il fit."),
-        ],
-        "qcm": [
-            ("« Le vent soufflait, quand soudain la porte … »", ["s'ouvrait", "s'ouvrit", "ouvrira"], 1),
-            ("L'imparfait est surtout un temps de…", ["premier plan", "arrière-plan", "hypothèse"], 1),
-        ],
-        "quiz": [
-            ("Le passé simple s'emploie surtout à l'écrit narratif.", True),
-            ("« Ils allaient » est au passé simple.", False),
-        ],
-    },
-    "fr_orthographe": {
-        "matiere": "Français",
-        "sous_categorie": "Orthographe",
-        "niveau": "6e",
-        "nom": "Français",
-        "icone": "🔤",
-        "titre": "Homophones grammaticaux & accords du participe passé",
-        "video": "",
-        "cours": [
-            "a / à : on peut tester « avait » pour « a » ; « à » est une préposition.",
-            "et / est : on peut tester « et puis » pour « et » ; « était » pour « est ».",
-            "Avec « être », le participe passé s'accorde avec le sujet. Avec « avoir », jamais avec le sujet.",
-        ],
-        "cartes": [
-            ("Test pour distinguer « a » et « à » ?", "Remplacer par « avait »."),
-            ("Accord avec « être » ?", "Avec le sujet (genre et nombre)."),
-            ("« Les lettres qu'elle a écrites » : pourquoi -es ?", "COD « que » (les lettres) placé avant « avoir »."),
-        ],
-        "qcm": [
-            ("« Il … parti tôt ce matin. »", ["a", "à", "as"], 1),
-            ("« Elles se sont … dans la cour. »", ["retrouvé", "retrouvées", "retrouvés"], 1),
-            ("« Le pain … chaud. »", ["et", "est", "es"], 1),
-        ],
-        "quiz": [
-            ("Avec « avoir », le participe passé s'accorde toujours avec le sujet.", False),
-            ("« Ou » sans accent peut se remplacer par « ou bien ».", True),
-        ],
-    },
-    "fr_litterature": {
-        "matiere": "Français",
-        "sous_categorie": "Littérature",
         "niveau": "3e",
-        "nom": "Français",
-        "icone": "📖",
-        "titre": "Figures de style et registres littéraires",
+        "icone": "📚",
+        "titre": "Analyse de texte, figures de style et syntaxe au brevet",
         "video": "",
+        "resume": "Cours complet pour comprendre un texte littéraire, justifier un procédé et éviter les fautes de syntaxe.",
         "cours": [
-            "Métaphore : comparaison sans outil de comparaison (ex. : « un océan de lumière »).",
-            "Hyperbole : exagération pour amplifier une idée ou une émotion.",
-            "Registres : lyrique (émotions), tragique (fatalité), comique (rire), satirique (critique moqueuse).",
+            {
+                "titre": "1. Lire et situer un texte avant de répondre",
+                "texte": (
+                    "Ne te précipite jamais sur les questions. Repère d'abord l'auteur, l'époque, le genre "
+                    "(roman, théâtre, poésie, discours) et la situation d'énonciation (qui parle, à qui, dans quel but). "
+                    "Un même mot n'a pas la même portée dans un pamphlet engagé du XIXe siècle que dans une scène d'exposition."
+                ),
+                "exemple": "Dans un récit de guerre à la 1re personne, le « je » crée une proximité émotionnelle et limite le savoir au point de vue du narrateur.",
+                "piege": "Confondre l'auteur (personne réelle) et le narrateur (voix fictive dans le texte).",
+            },
+            {
+                "titre": "2. Figures de style et effets de sens",
+                "texte": (
+                    "Une figure de style ne se résume pas à un nom : il faut toujours expliquer l'effet produit. "
+                    "La comparaison utilise un outil explicite (comme, tel, semblable à) ; la métaphore rapproche deux réalités sans outil. "
+                    "L'hyperbole exagère pour amplifier une émotion ou une critique ; l'anaphore martèle une idée en début de phrase ou de vers."
+                ),
+                "exemple": "« Tout est brûlé, tout est détruit, tout est perdu » : l'anaphore et l'accumulation traduisent l'effondrement total.",
+                "piege": "Dire « c'est une métaphore » sans préciser ce qu'elle valorise, dénonce ou dramatise.",
+            },
+            {
+                "titre": "3. Propositions relatives et accords essentiels",
+                "texte": (
+                    "La subordonnée relative complète un nom ou un pronom (l'antécédent). Choisis le pronom selon sa fonction : "
+                    "« qui » (sujet), « que » (COD), « dont » (complément introduit par « de »), « où » (lieu ou temps). "
+                    "Pour les participes passés : avec « être », accord avec le sujet ; avec « avoir », jamais avec le sujet (sauf COD antéposé)."
+                ),
+                "exemple": "« Le roman dont je t'ai parlé » : on dit « parler de ce roman », donc « dont » est obligatoire.",
+                "piege": "Écrire « que » à la place de « dont » dans une relative issue d'un verbe en « de ».",
+            },
         ],
         "cartes": [
-            ("Différence entre comparaison et métaphore ?", "La comparaison utilise un outil (comme, tel, semblable à)."),
-            ("Registre de la satire ?", "La critique moqueuse ou ironique."),
+            ("Quelle différence entre comparaison et métaphore ?", "La comparaison contient un outil explicite (comme, tel...) ; la métaphore rapproche directement."),
+            ("Quel pronom relatif remplace « de ce livre » ?", "Dont."),
+            ("Règle d'accord du participe passé avec « être » ?", "Il s'accorde en genre et en nombre avec le sujet."),
         ],
         "qcm": [
-            ("« Je meurs de soif » est une…", ["métaphore", "hyperbole", "litote"], 1),
-            ("Le registre lyrique exprime surtout…", ["des lois", "des émotions intimes", "des statistiques"], 1),
+            {
+                "q": "Dans « Le projet dont nous rêvions », pourquoi utilise-t-on « dont » ?",
+                "choix": ["Parce que « rêver de » exige un complément en « de »", "Parce que c'est un complément de lieu", "Parce que le verbe est au futur"],
+                "bon": 0,
+                "explication": "On construit « rêver de quelque chose » : « dont » reprend « de ce projet ».",
+            },
+            {
+                "q": "Quel procédé domine dans « Plus jamais, plus jamais, plus jamais » ?",
+                "choix": ["Une litote", "Une anaphore / répétition insistance", "Un oxymore"],
+                "bon": 1,
+                "explication": "La répétition en tête de segment accentue l'obsession et l'irréversibilité.",
+            },
+            {
+                "q": "Dans « Les lettres qu'elle a écrites », pourquoi « écrites » prend-il -es ?",
+                "choix": ["Accord avec le sujet « elle »", "Accord avec le COD « que » (les lettres) placé avant « avoir »", "Accord obligatoire après « avoir »"],
+                "bon": 1,
+                "explication": "Avec « avoir », le participe passé s'accorde avec le COD s'il est placé avant le verbe.",
+            },
+            {
+                "q": "Quelle erreur faut-il éviter dans un commentaire de texte ?",
+                "choix": ["Citer un extrait court", "Paraphraser sans expliquer l'effet du procédé", "Identifier le registre"],
+                "bon": 1,
+                "explication": "Relever un procédé sans son effet rapporte très peu de points : il faut toujours lier forme et sens.",
+            },
         ],
         "quiz": [
-            ("L'anaphore répète un mot ou groupe de mots en début de vers ou de phrase.", True),
+            ("Le narrateur est toujours l'auteur du livre.", False),
+            ("Une hyperbole sert à exagérer une idée ou un sentiment.", True),
         ],
     },
-    "hist_guerres_mondiales": {
+    "hist_3e_guerres": {
         "matiere": "Histoire-Géographie",
-        "sous_categorie": "Guerre mondiale",
         "niveau": "3e",
-        "nom": "Histoire-Géographie",
-        "icone": "🌍",
+        "icone": "🏰",
         "titre": "Les deux guerres mondiales (1914-1918 & 1939-1945)",
         "video": "",
+        "resume": "Cours approfondi : guerres totales, régimes totalitaires, génocides, Résistance, Libération et nouvel ordre mondial.",
         "cours": [
-            "1914-1918 : guerre totale mobilisant l'arrière, tranchées (Verdun, Somme), traité de Versailles (1919).",
-            "Années 1930 : crise de 1929 et montée des totalitarismes (fascisme en Italie, nazisme en Allemagne, stalinisme en URSS).",
-            "1939-1945 : invasion de la Pologne, occupation et collaboration (régime de Vichy), Résistance, débarquements de 1944, capitulations de 1945.",
-            "Conséquences : création de l'ONU, guerre froide et construction européenne.",
+            {
+                "titre": "1. 1914-1918 : la première guerre totale",
+                "texte": (
+                    "Après l'attentat de Sarajevo et le jeu des alliances, le conflit s'enlise dans une guerre de positions "
+                    "(tranchées, barbelés, gaz, artillerie). C'est une guerre totale : elle mobilise les armées, l'économie, "
+                    "la propagande et l'arrière (femmes à l'usine, emprunts, rationnement). Le génocide des Arméniens (1915) "
+                    "marque un basculement dramatique. Le traité de Versailles (1919) impose de lourdes réparations à l'Allemagne."
+                ),
+                "exemple": "Verdun (1916) illustre l'usure extrême : des mois de pilonnage pour quelques kilomètres sans issue décisive.",
+                "piege": "Réduire 14-18 aux combats de tranchées en oubliant la mobilisation de l'arrière.",
+            },
+            {
+                "titre": "2. Crise des années 1930 et totalitarismes",
+                "texte": (
+                    "Le krach de 1929 déclenche une crise économique et sociale mondiale qui fragilise les démocraties. "
+                    "Trois régimes totalitaires s'imposent : le fascisme de Mussolini en Italie, le nazisme d'Hitler en Allemagne "
+                    "(idéologie raciale, antisémitisme, espace vital) et le stalinisme en URSS (parti unique, terreur, Goulag)."
+                ),
+                "exemple": "En France, la crise nourrit les ligues d'extrême droite puis mène au Front populaire (1936) pour défendre la République.",
+                "piege": "Mettre nazisme et stalinisme sur le même plan idéologique au lieu de distinguer leurs projets tout en notant leurs méthodes totalitaires.",
+            },
+            {
+                "titre": "3. 1939-1945 : guerre d'anéantissement, Vichy et Résistance",
+                "texte": (
+                    "L'invasion de la Pologne (1er septembre 1939) déclenche le conflit. En France, la défaite de 1940 aboutit "
+                    "à l'armistice et au régime de Vichy (Pétain), qui collabore avec l'Allemagne nazie (statut des Juifs, STO). "
+                    "Face à cela, la Résistance s'organise : appel du 18 juin de De Gaulle (France libre) et Résistance intérieure "
+                    "(unifiée par Jean Moulin au sein du CNR)."
+                ),
+                "exemple": "Le programme du CNR prépare dès 1943 la reconstruction sociale (Sécurité sociale, droit de vote des femmes en 1944).",
+                "piege": "Croire que Vichy « protégeait » la France : le régime a activement participé à la collaboration et à la déportation.",
+            },
+            {
+                "titre": "4. Génocides et monde d'après 1945",
+                "texte": (
+                    "Les nazis mettent en œuvre l'extermination systématique des Juifs d'Europe (Shoah, environ 6 millions de morts) "
+                    "et des Tsiganes, notamment dans les centres d'extermination comme Auschwitz-Birkenau. "
+                    "Après les débarquements de 1944 et les capitulations de 1945 (bombes d'Hiroshima et Nagasaki en août), "
+                    "l'ONU est créée pour préserver la paix, tandis que s'ouvre la guerre froide entre États-Unis et URSS."
+                ),
+                "exemple": "La Déclaration universelle des droits de l'homme (1948) et la construction européenne répondent au traumatisme de 1939-1945.",
+                "piege": "Confondre camps de concentration (détention, travail forcé) et centres d'extermination (mise à mort industrielle dès l'arrivée).",
+            },
         ],
         "cartes": [
-            ("Traité mettant fin à la Première Guerre mondiale avec l'Allemagne ?", "Le traité de Versailles (1919)."),
-            ("Date du débarquement de Normandie ?", "6 juin 1944."),
-            ("Organisation créée en 1945 pour la paix ?", "L'ONU."),
+            ("Date du début de la Seconde Guerre mondiale en Europe ?", "1er septembre 1939 (invasion de la Pologne)."),
+            ("Qu'est-ce que le CNR ?", "Le Conseil national de la Résistance, unifié en 1943."),
+            ("Quel traité suit la Première Guerre mondiale ?", "Le traité de Versailles (juin 1919)."),
         ],
         "qcm": [
-            ("Quel événement déclenche la Seconde Guerre mondiale en Europe ?", ["L'invasion de la Pologne (1939)", "La bataille de Stalingrad", "Le traité de Versailles"], 0),
-            ("Quelle bataille de 1916 symbolise la guerre d'usure ?", ["Verdun", "Midway", "El-Alamein"], 0),
-            ("Qu'est-ce que le régime de Vichy ?", ["Un gouvernement de collaboration", "Le gouvernement en exil à Londres", "Un traité de paix"], 0),
-            ("Quel organisme remplace la SDN après 1945 ?", ["L'OTAN", "L'ONU", "L'UE"], 1),
+            {
+                "q": "Qu'est-ce qui caractérise une « guerre totale » en 1914-1918 ?",
+                "choix": ["Uniquement des combats entre armées professionnelles", "La mobilisation militaire, économique, médiatique et civile", "Une guerre sans pertes humaines"],
+                "bon": 1,
+                "explication": "L'État mobilise l'industrie, les finances, la propagande et les civils à l'arrière.",
+            },
+            {
+                "q": "Quel rôle joue le régime de Vichy entre 1940 et 1944 ?",
+                "choix": ["Il dirige la Résistance depuis Londres", "Il mène une politique de collaboration avec l'Allemagne nazie", "Il reste strictement neutre sans lois antisémites"],
+                "bon": 1,
+                "explication": "Vichy adopte la collaboration d'État, promulgue des lois antisémites et organise le STO.",
+            },
+            {
+                "q": "Quel événement marque la fin des combats de la Seconde Guerre mondiale en 1945 ?",
+                "choix": ["La bataille de Verdun", "Les capitulations de l'Allemagne (mai) puis du Japon (août/septembre)", "Le traité de Rome"],
+                "bon": 1,
+                "explication": "L'Allemagne capitule en mai 1945, puis le Japon après les bombardements d'Hiroshima et Nagasaki et l'entrée en guerre soviétique.",
+            },
+            {
+                "q": "Quel organisme international est fondé en 1945 pour remplacer la SDN ?",
+                "choix": ["L'OTAN", "L'ONU", "L'OCDE"],
+                "bon": 1,
+                "explication": "L'Organisation des Nations unies vise à maintenir la paix et la coopération internationale.",
+            },
         ],
         "quiz": [
-            ("La Seconde Guerre mondiale a débuté en 1939.", True),
-            ("Le régime de Vichy a combattu aux côtés des Alliés en 1940.", False),
+            ("La Shoah est l'extermination systématique des Juifs d'Europe par le régime nazi.", True),
+            ("Le droit de vote des femmes en France date de 1919.", False),
         ],
     },
-    "histoire": {
-        "matiere": "Histoire-Géographie",
-        "sous_categorie": "Révolution & République",
-        "niveau": "4e",
-        "nom": "Histoire",
-        "icone": "🏰",
-        "titre": "La Révolution française",
-        "video": "",
-        "cours": [
-            "En 1789, la France traverse une grave crise. Le roi Louis XVI réunit les états généraux.",
-            "Le 14 juillet 1789, les Parisiens prennent la Bastille.",
-            "Le 26 août 1789 est adoptée la Déclaration des droits de l'homme et du citoyen.",
-        ],
-        "cartes": [
-            ("Date de la prise de la Bastille ?", "Le 14 juillet 1789"),
-            ("Quel roi règne en 1789 ?", "Louis XVI"),
-            ("Quand la République est-elle proclamée ?", "En septembre 1792"),
-        ],
-        "qcm": [
-            ("Qui est roi en 1789 ?", ["Louis XIV", "Louis XVI", "Napoléon"], 1),
-            ("La Déclaration des droits de l'homme date de…", ["1789", "1804", "1715"], 0),
-            ("La Bastille était…", ["un palais royal", "une église", "une prison"], 2),
-        ],
-        "quiz": [("Louis XVI a été guillotiné en 1793.", True), ("La Bastille a été prise en 1792.", False)],
-    },
-    "maths": {
+    "maths_4e_pythagore": {
         "matiere": "Maths",
-        "sous_categorie": "Géométrie",
         "niveau": "4e",
-        "nom": "Maths",
         "icone": "📐",
-        "titre": "Le théorème de Pythagore",
+        "titre": "Théorème de Pythagore, réciproque et rédaction",
         "video": "",
+        "resume": "Cours complet pour calculer une longueur, démontrer qu'un triangle est rectangle ou prouver qu'il ne l'est pas.",
         "cours": [
-            "Dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.",
-            "L'hypoténuse est le côté opposé à l'angle droit : c'est le plus long.",
-            "Exemple : avec des côtés de 3 et 4, l'hypoténuse vaut 5, car 9 + 16 = 25.",
+            {
+                "titre": "1. Calculer l'hypoténuse ou un côté",
+                "texte": (
+                    "Si un triangle est rectangle, le carré de l'hypoténuse (le côté opposé à l'angle droit) "
+                    "est égal à la somme des carrés des deux autres côtés. Rédige toujours en 3 étapes : "
+                    "énoncé de l'hypothèse, égalité de Pythagore, calcul puis racine carrée."
+                ),
+                "exemple": "ABC rectangle en A, AB = 6, AC = 8 : BC² = 6² + 8² = 36 + 64 = 100, donc BC = 10.",
+                "piege": "Additionner les carrés alors que l'on cherche un côté de l'angle droit (il faut soustraire).",
+            },
+            {
+                "titre": "2. Réciproque et contraposée",
+                "texte": (
+                    "Pour tester si un triangle est rectangle à partir de ses 3 longueurs, calcule séparément "
+                    "le carré du plus grand côté et la somme des carrés des deux autres. S'il y a égalité : triangle rectangle "
+                    "(réciproque). S'il n'y a pas égalité : triangle non rectangle (contraposée)."
+                ),
+                "exemple": "Côtés 5, 12, 13 : 13² = 169 et 5² + 12² = 25 + 144 = 169 -> rectangle.",
+                "piege": "Écrire l'égalité avant d'avoir vérifié qu'elle est vraie.",
+            },
         ],
         "cartes": [
-            ("Qu'est-ce que l'hypoténuse ?", "Le côté opposé à l'angle droit."),
-            ("Formule pour un triangle ABC rectangle en A ?", "BC² = AB² + AC²"),
-            ("Racine carrée de 144 ?", "12"),
+            ("Comment repérer l'hypoténuse ?", "C'est le côté le plus long, opposé à l'angle droit."),
+            ("Que faire si on cherche un côté de l'angle droit ?", "hypoténuse² - autre_côté²."),
         ],
         "qcm": [
-            ("Côtés de l'angle droit : 6 et 8. Hypoténuse ?", ["10", "14", "48"], 0),
-            ("Le théorème s'applique à un triangle…", ["isocèle", "rectangle", "quelconque"], 1),
-            ("Hypoténuse 13, un côté 5. L'autre côté ?", ["8", "18", "12"], 2),
+            {
+                "q": "Dans RST rectangle en S, RS = 9 et ST = 12. Que vaut RT ?",
+                "choix": ["15", "21", "10,8"],
+                "bon": 0,
+                "explication": "RT² = 9² + 12² = 81 + 144 = 225, donc RT = 15.",
+            },
+            {
+                "q": "Dans DEF rectangle en E, DF = 17 et EF = 8. Que vaut DE ?",
+                "choix": ["25", "15", "9"],
+                "bon": 1,
+                "explication": "DE² = 17² - 8² = 289 - 64 = 225, donc DE = 15.",
+            },
         ],
-        "quiz": [("L'hypoténuse est le plus petit côté.", False), ("5² + 12² = 13²", True)],
+        "quiz": [
+            ("Un triangle de côtés 3, 4 et 6 est rectangle.", False),
+            ("Le théorème de Pythagore ne s'applique qu'aux triangles rectangles.", True),
+        ],
     },
-    "derivees": {
-        "matiere": "Maths",
-        "sous_categorie": "Analyse",
-        "niveau": "1re",
-        "nom": "Maths",
-        "icone": "📈",
-        "titre": "La dérivation",
-        "video": "",
-        "cours": [
-            "Le nombre dérivé en a est le coefficient directeur de la tangente en a.",
-            "La dérivée de x² est 2x ; celle de x³ est 3x².",
-            "Sur un intervalle, si la dérivée est positive, la fonction est croissante.",
-        ],
-        "cartes": [
-            ("Dérivée de x² ?", "2x"),
-            ("Dérivée d'une constante ?", "0"),
-            ("Dérivée de 5x + 2 ?", "5"),
-        ],
-        "qcm": [
-            ("Dérivée de 3x² ?", ["3x", "6x", "6"], 1),
-            ("Dérivée de x³ ?", ["3x²", "x²", "3x"], 0),
-            ("f' négative : f est…", ["croissante", "constante", "décroissante"], 2),
-        ],
-        "quiz": [("La dérivée de 7 vaut 7.", False), ("La dérivée de 4x est 4.", True)],
-    },
-    "svt": {
+    "svt_5e_photosynthese": {
         "matiere": "SVT",
-        "sous_categorie": "Métabolisme",
         "niveau": "5e",
-        "nom": "SVT",
         "icone": "🌿",
-        "titre": "La photosynthèse",
+        "titre": "Nutrition des végétaux chlorophylliens et photosynthèse",
         "video": "",
+        "resume": "Comprendre les échanges gazeux, le rôle de la chlorophylle et la fabrication de matière organique.",
         "cours": [
-            "Les plantes vertes fabriquent leur matière organique grâce à la lumière.",
-            "Elles absorbent du dioxyde de carbone et de l'eau, et rejettent du dioxygène.",
-            "La photosynthèse a lieu dans les chloroplastes, qui contiennent la chlorophylle.",
+            {
+                "titre": "1. Les besoins des plantes vertes",
+                "texte": (
+                    "Les végétaux chlorophylliens sont autotrophes : ils fabriquent eux-mêmes leur matière organique "
+                    "(glucides) à partir d'eau, de sels minéraux, de dioxyde de carbone (CO₂) et d'énergie lumineuse."
+                ),
+                "exemple": "À la lumière, une plante absorbe du CO₂ et rejette du dioxygène (O₂).",
+                "piege": "Oublier que la respiration cellulaire existe aussi chez les plantes.",
+            },
         ],
         "cartes": [
-            ("Quel gaz la photosynthèse consomme-t-elle ?", "Le dioxyde de carbone (CO₂)"),
-            ("Quel gaz rejette-t-elle ?", "Le dioxygène (O₂)"),
-            ("Où a-t-elle lieu ?", "Dans les chloroplastes"),
+            ("Où se trouve la chlorophylle ?", "Dans les chloroplastes des cellules végétales."),
+            ("Gaz absorbé pour la photosynthèse ?", "Le dioxyde de carbone (CO₂)."),
         ],
         "qcm": [
-            ("La photosynthèse a besoin de…", ["lumière", "obscurité", "sel"], 0),
-            ("Le pigment vert s'appelle…", ["l'hémoglobine", "la chlorophylle", "la mélanine"], 1),
-            ("Elle produit notamment…", ["de l'azote", "du CO₂", "du dioxygène"], 2),
+            {
+                "q": "Quel élément est indispensable à la photosynthèse ?",
+                "choix": ["La lumière", "L'obscurité totale", "Le sel"],
+                "bon": 0,
+                "explication": "L'énergie lumineuse permet la conversion chimique dans les chloroplastes.",
+            },
         ],
-        "quiz": [("Les champignons font la photosynthèse.", False), ("Les plantes ont besoin d'eau.", True)],
+        "quiz": [
+            ("Les champignons font de la photosynthèse.", False),
+        ],
     },
-    "philo": {
-        "matiere": "Philosophie",
-        "sous_categorie": "Le sujet",
-        "niveau": "Terminale",
-        "nom": "Philosophie",
-        "icone": "💭",
-        "titre": "La conscience",
+    "maths_1re_derivees": {
+        "matiere": "Maths",
+        "niveau": "1re",
+        "icone": "📐",
+        "titre": "Dérivation, tangente et variations",
         "video": "",
+        "resume": "Nombre dérivé, formules usuelles, équation de tangente et lien avec le sens de variation.",
         "cours": [
-            "La conscience est la capacité de se représenter soi-même et le monde.",
-            "Descartes : « Je pense, donc je suis. »",
-            "Freud soutient qu'une partie de la vie psychique est inconsciente.",
+            {
+                "titre": "1. Nombre dérivé et tangente",
+                "texte": (
+                    "Le nombre dérivé f'(a) est le coefficient directeur de la tangente à la courbe de f au point d'abscisse a. "
+                    "L'équation réduite de cette tangente est y = f'(a)(x - a) + f(a)."
+                ),
+                "exemple": "Pour f(x) = x², f'(x) = 2x ; en a = 2, f'(2) = 4.",
+                "piege": "Confondre f(a) (ordonnée du point) et f'(a) (pente de la tangente).",
+            },
         ],
         "cartes": [
-            ("Qui a écrit « Je pense, donc je suis » ?", "Descartes"),
-            ("Quel auteur a théorisé l'inconscient en psychanalyse ?", "Freud"),
+            ("Dérivée de x³ ?", "3x²."),
+            ("Dérivée d'une constante ?", "0."),
         ],
         "qcm": [
-            ("Le cogito est associé à…", ["Platon", "Descartes", "Nietzsche"], 1),
-            ("La psychanalyse est fondée par…", ["Freud", "Kant", "Hume"], 0),
+            {
+                "q": "Si f(x) = 4x³ - 5x + 1, alors f'(x) vaut :",
+                "choix": ["12x² - 5", "4x² - 5", "12x³ - 5"],
+                "bon": 0,
+                "explication": "La dérivée de x³ est 3x², donc 4 × 3x² = 12x², et la dérivée de -5x est -5.",
+            },
         ],
-        "quiz": [("Pour Freud, nous avons conscience de tout.", False)],
+        "quiz": [
+            ("Si f'(x) > 0 sur un intervalle, alors f est strictement croissante.", True),
+        ],
+    },
+    "philo_tle_conscience": {
+        "matiere": "Philosophie",
+        "niveau": "Terminale",
+        "icone": "💭",
+        "titre": "La conscience, le sujet et l'inconscient",
+        "video": "",
+        "resume": "Construire une dissertation : Descartes, Husserl, Freud et limites de la maîtrise de soi.",
+        "cours": [
+            {
+                "titre": "1. Conscience de soi et intentionnalité",
+                "texte": (
+                    "Chez Descartes, le doute méthodique aboutit au cogito (« Je pense, donc je suis »), socle de la certitude. "
+                    "Husserl précise que toute conscience est conscience de quelque chose (intentionnalité)."
+                ),
+                "exemple": "On ne pense pas dans le vide : on perçoit, on craint ou on se souvient d'un objet.",
+                "piege": "Réduire l'inconscient freudien à un simple « oubli momentané ».",
+            },
+        ],
+        "cartes": [
+            ("Auteur du cogito ?", "Descartes."),
+            ("Concept central de la psychanalyse ?", "L'inconscient."),
+        ],
+        "qcm": [
+            {
+                "q": "Quelle thèse défend Freud à propos du psychisme ?",
+                "choix": ["Le moi est entièrement transparent à lui-même", "Une part déterminante de la vie psychique échappe à la conscience", "La conscience n'existe pas"],
+                "bon": 1,
+                "explication": "L'inconscient freudien désigne des désirs, conflits et mécanismes refoulés actifs.",
+            },
+        ],
+        "quiz": [
+            ("Pour Freud, la conscience suffit à expliquer tous nos actes.", False),
+        ],
     },
 }
 
@@ -317,7 +374,60 @@ def normaliser_matiere(valeur: str) -> str:
     return MATIERES_ALIAS.get(cle, (valeur or "Autres").strip().title())
 
 
-# Chargement des chapitres JSON dans contenu/ (racine ou sous-dossiers)
+def normaliser_qcm_liste(raw_qcm):
+    out = []
+    for q in raw_qcm or []:
+        if isinstance(q, dict):
+            out.append({
+                "q": q.get("q") or q.get("question") or "",
+                "choix": list(q.get("choix") or []),
+                "bon": int(q.get("bon", q.get("reponse", 0))),
+                "explication": q.get("explication") or "Vérifie la règle du cours correspondant.",
+            })
+        elif isinstance(q, (list, tuple)) and len(q) >= 3:
+            out.append({
+                "q": q[0],
+                "choix": list(q[1]),
+                "bon": int(q[2]),
+                "explication": q[3] if len(q) > 3 else "Relis la fiche de cours pour justifier ce choix.",
+            })
+    return out
+
+
+def normaliser_cours_liste(raw_cours):
+    out = []
+    for c in raw_cours or []:
+        if isinstance(c, dict):
+            out.append({
+                "titre": c.get("titre") or "Point de cours",
+                "texte": c.get("texte") or "",
+                "exemple": c.get("exemple") or "",
+                "piege": c.get("piege") or "",
+            })
+        else:
+            out.append({"titre": "Point de cours", "texte": str(c), "exemple": "", "piege": ""})
+    return out
+
+
+def preparer_chapitre(item: dict) -> dict:
+    mat = normaliser_matiere(item.get("matiere") or item.get("nom") or "Autres")
+    chap = dict(item)
+    chap["matiere"] = mat
+    chap["nom"] = mat
+    chap["niveau"] = str(item.get("niveau") or "3e")
+    chap["icone"] = ICONES_MATIERES.get(mat, item.get("icone") or "📘")
+    chap["resume"] = item.get("resume") or "Fiche de révision complète."
+    chap["cours"] = normaliser_cours_liste(item.get("cours"))
+    chap["cartes"] = [tuple(x) for x in (item.get("cartes") or []) if len(x) >= 2]
+    chap["qcm"] = normaliser_qcm_liste(item.get("qcm"))
+    chap["quiz"] = [tuple(x) for x in (item.get("quiz") or []) if len(x) >= 2]
+    chap["video"] = item.get("video") or ""
+    return chap
+
+
+for cle, item in list(MATIERES.items()):
+    MATIERES[cle] = preparer_chapitre(item)
+
 contenu_dir = Path(__file__).with_name("contenu")
 if contenu_dir.exists():
     for fichier in sorted(contenu_dir.rglob("*.json")):
@@ -327,20 +437,8 @@ if contenu_dir.exists():
             continue
         if isinstance(donnees, dict):
             for cle, item in donnees.items():
-                if not isinstance(item, dict):
-                    continue
-                mat = normaliser_matiere(item.get("matiere") or item.get("nom") or fichier.stem)
-                item.setdefault("matiere", mat)
-                item.setdefault("nom", mat)
-                item.setdefault("sous_categorie", item.get("categorie") or "Général")
-                item.setdefault("niveau", "Tous")
-                item.setdefault("icone", ICONES_MATIERES.get(mat, "📘"))
-                item.setdefault("video", "")
-                item.setdefault("cours", [])
-                item.setdefault("cartes", [])
-                item.setdefault("qcm", [])
-                item.setdefault("quiz", [])
-                MATIERES[cle] = item
+                if isinstance(item, dict):
+                    MATIERES[cle] = preparer_chapitre(item)
 
 # ---------------------------------------------------------------------------
 # 2. APPARENCE
@@ -362,20 +460,21 @@ PAGE = """<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:ui-rounded,"Avenir Next",system-ui,sans-serif;background:#fff6ec;color:#3b2619}
-main{max-width:680px;margin:auto;padding:16px}
+main{max-width:720px;margin:auto;padding:16px}
 header{display:flex;align-items:center;gap:10px}
 header a{display:flex;align-items:center;gap:8px;text-decoration:none;color:inherit;font-weight:800;font-size:1.5rem;margin-right:auto}
 .puce{display:inline-block;background:#ffe2c2;border-radius:20px;padding:6px 12px;font-size:.85rem;font-weight:700;text-decoration:none;color:inherit}
-.puce.actif{background:#8b5a3c;color:#fff}
-.souscats{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
-.carte{display:block;background:#fff;border-radius:22px;padding:20px;margin:14px 0;box-shadow:0 6px 18px #8b5a3c22;text-decoration:none;color:inherit;line-height:1.5}
+.carte{display:block;background:#fff;border-radius:22px;padding:20px;margin:14px 0;box-shadow:0 6px 18px #8b5a3c22;text-decoration:none;color:inherit;line-height:1.55}
+.encadre{background:#fff6ec;border-left:4px solid #e8793a;padding:10px 14px;border-radius:12px;margin-top:10px;font-size:.95rem}
+.piege{background:#fdecea;border-left:4px solid #c8473c;padding:10px 14px;border-radius:12px;margin-top:8px;font-size:.93rem}
 button,.bouton{display:block;width:100%;border:0;border-radius:16px;padding:14px;margin:8px 0;font:700 1rem inherit;font-family:inherit;background:#e8793a;color:#fff;text-align:center;text-decoration:none;cursor:pointer}
-input,select{width:100%;padding:12px;margin:6px 0 12px;border:2px solid #f0d3b8;border-radius:14px;font:inherit;background:#fff}
-button.choix{background:#fff;color:#3b2619;border:2px solid #f0d3b8}
-button.juste{background:#3c9d6b;color:#fff}button.faux{background:#c8473c;color:#fff}
+button.secondaire{background:#ffe2c2;color:#3b2619}
+input,select,textarea{width:100%;padding:12px;margin:6px 0 12px;border:2px solid #f0d3b8;border-radius:14px;font:inherit;background:#fff}
+button.choix{background:#fff;color:#3b2619;border:2px solid #f0d3b8;text-align:left}
+button.juste{background:#3c9d6b;color:#fff;text-align:left}button.faux{background:#c8473c;color:#fff;text-align:left}
 nav{display:flex;gap:6px;flex-wrap:wrap}nav button{width:auto;flex:1;background:#ffe2c2;color:#3b2619}
 nav button.actif{background:#8b5a3c;color:#fff}
-.flash{min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.3rem;cursor:pointer}
+.flash{min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.25rem;cursor:pointer}
 iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px}
 </style></head><body><main>
 <header><a href="/">{{ ours(46) }} StudyBear</a>
@@ -383,52 +482,43 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px}
 {{ contenu }}
 </main></body></html>"""
 
-ACCUEIL = """<div class="carte" style="text-align:center">{{ ours(130) }}
-<h1>Révise avec StudyBear</h1><p>Toutes les matières regroupées, avec leurs sous-catégories et niveaux.</p></div>
+ACCUEIL = """<div class="carte" style="text-align:center">{{ ours(125) }}
+<h1>StudyBear</h1>
+<p>1. Choisis ton niveau · 2. Accède à toutes les matières en général · 3. Cours détaillés &amp; QCM enchaînés.</p></div>
 <a class="bouton" href="/orientation">🧭 Mon orientation</a>
-<h2>Matières (tous niveaux)</h2>
-{% for matiere, infos in matieres.items() %}
-<a class="carte" href="{{ url_for('matiere_vue', nom_matiere=matiere) }}">
-  <b>{{ infos.icone }} {{ matiere }}</b> · <small>{{ infos.nb_chapitres }} chapitres · {{ infos.nb_qcm }} QCM</small><br>
-  <small>Sous-catégories : {{ infos.sous_categories|join(", ") }}</small>
-</a>
+<h2>Choisis ton niveau</h2>
+{% for n in classes %}
+<a class="carte" href="{{ url_for('classe', niveau=n) }}"><b>{{ n }}</b> · <small>Voir toutes les matières</small></a>
 {% endfor %}
 <a class="bouton" href="/premium">⭐ Passer en illimité</a>"""
 
-MATIERE_PAGE = """<p><a class="puce" href="/">← Toutes les matières</a></p>
-<h2>{{ icone }} {{ nom_matiere }}</h2>
-<form method="get" class="carte" style="padding:14px">
-  <label>Filtrer par niveau</label>
-  <select name="niveau" onchange="this.form.submit()">
-    <option value="">Tous les niveaux</option>
-    {% for n in niveaux_dispos %}
-      <option value="{{ n }}" {% if niveau == n %}selected{% endif %}>{{ n }}</option>
-    {% endfor %}
-  </select>
-  {% if sous_categorie %}<input type="hidden" name="sous_categorie" value="{{ sous_categorie }}">{% endif %}
-</form>
-<div class="souscats">
-  <a class="puce {% if not sous_categorie %}actif{% endif %}" href="{{ url_for('matiere_vue', nom_matiere=nom_matiere, niveau=niveau or None) }}">Toutes</a>
-  {% for sc in sous_categories %}
-    <a class="puce {% if sous_categorie == sc %}actif{% endif %}" href="{{ url_for('matiere_vue', nom_matiere=nom_matiere, sous_categorie=sc, niveau=niveau or None) }}">{{ sc }}</a>
-  {% endfor %}
-</div>
+CLASSE = """<p><a class="puce" href="/">← Changer de niveau</a></p>
+<h2>Niveau {{ niveau }} — Matières en général</h2>
+{% for nom_matiere, infos in matieres.items() %}
+<a class="carte" href="{{ url_for('niveau_matiere', niveau=niveau, nom_matiere=nom_matiere) }}">
+  <b>{{ infos.icone }} {{ nom_matiere }}</b> · <small>{{ infos.nb_chapitres }} chapitre(s) · {{ infos.nb_qcm }} QCM</small>
+</a>
+{% else %}<div class="carte">🐻 Aucune matière enregistrée pour ce niveau pour l'instant.</div>{% endfor %}"""
+
+NIVEAU_MATIERE = """<p><a class="puce" href="{{ url_for('classe', niveau=niveau) }}">← Matières ({{ niveau }})</a></p>
+<h2>{{ icone }} {{ nom_matiere }} · {{ niveau }}</h2>
 {% for cle, m in chapitres.items() %}
 <a class="carte" href="{{ url_for('matiere', cle=cle) }}">
-  <b>{{ m.icone }} {{ m.sous_categorie }}</b> <span class="puce">{{ m.niveau }}</span><br>
-  {{ m.titre }} · <small>{{ m.qcm|length }} QCM · {{ m.quiz|length }} quiz</small>
+  <b>{{ m.titre }}</b><br>
+  <small>{{ m.resume }} ({{ m.qcm|length }} QCM · {{ m.quiz|length }} quiz)</small>
 </a>
-{% else %}<div class="carte">🐻 Aucun chapitre pour ce filtre.</div>{% endfor %}"""
+{% endfor %}"""
 
-LECON = """<p><a class="puce" href="{{ url_for('matiere_vue', nom_matiere=m.matiere) }}">← {{ m.matiere }}</a></p>
+LECON = """<p><a class="puce" href="{{ url_for('niveau_matiere', niveau=m.niveau, nom_matiere=m.matiere) }}">← {{ m.matiere }} ({{ m.niveau }})</a></p>
 <h2>{{ m.icone }} {{ m.titre }}</h2>
-<p><span class="puce">{{ m.matiere }}</span> <span class="puce">{{ m.sous_categorie }}</span> <span class="puce">{{ m.niveau }}</span></p>
+<p><span class="puce">{{ m.niveau }}</span> <span class="puce">{{ m.matiere }}</span></p>
+<p class="carte">{{ m.resume }}</p>
 <p>{% for nom, url in liens %}<a class="puce" href="{{ url }}" target="_blank" rel="noopener">🔗 {{ nom }}</a> {% endfor %}</p>
-<nav>{% for o in ["Cours","Vidéo","Flashcards","QCM","Quiz"] %}<button data-o="{{ o }}">{{ o }}</button>{% endfor %}</nav>
+<nav>{% for o in ["Cours","Vidéo","Flashcards","QCM","Quiz","Ajouter QCM"] %}<button data-o="{{ o }}">{{ o }}</button>{% endfor %}</nav>
 <div id="zone"></div>
 <script>
-const M = {{ m|tojson }}, zone = document.getElementById("zone");
-let i = 0, score = 0;
+const M = {{ m|tojson }}, CLE = {{ cle|tojson }}, zone = document.getElementById("zone");
+let i = 0, score = 0, serie = 0;
 
 function el(tag, texte, classe, action) {
   const e = document.createElement(tag);
@@ -438,37 +528,113 @@ function el(tag, texte, classe, action) {
 }
 async function essai() {
   const r = await (await fetch("/api/essai", {method: "POST"})).json();
-  if (!r.ok) { zone.innerHTML = ""; el("div", "🐻 Tu as utilisé tes essais du jour. Reviens demain ou passe en illimité.", "carte");
-    el("a", "⭐ Voir l'offre illimitée", "bouton").href = "/premium"; return false; }
+  if (!r.ok) {
+    zone.innerHTML = "";
+    el("div", "🐻 Tu as utilisé tes essais du jour. Reviens demain ou passe en illimité.", "carte");
+    el("a", "⭐ Voir l'offre illimitée", "bouton").href = "/premium";
+    return false;
+  }
   if (r.reste !== null) document.getElementById("reste").textContent = r.reste + " essais";
   return true;
 }
 function fin(total, relancer) {
-  el("div", "🎉 Terminé !" + (total ? " Score : " + score + " / " + total : ""), "carte");
-  el("button", "Recommencer", "", () => { i = 0; score = 0; relancer(); });
+  el("div", "🎉 Série terminée !" + (total ? " Score : " + score + " / " + total : ""), "carte");
+  el("button", "QCM suivant sur le même sujet (recommencer)", "", () => { i = 0; score = 0; serie++; relancer(); });
 }
 const vues = {
-  "Cours": () => M.cours.forEach(p => el("div", p, "carte")),
+  "Cours": () => {
+    M.cours.forEach(bloc => {
+      const c = el("div", "", "carte");
+      const h = document.createElement("h3"); h.textContent = bloc.titre; c.appendChild(h);
+      const p = document.createElement("p"); p.textContent = bloc.texte; c.appendChild(p);
+      if (bloc.exemple) {
+        const ex = document.createElement("div"); ex.className = "encadre";
+        ex.textContent = "Exemple : " + bloc.exemple; c.appendChild(ex);
+      }
+      if (bloc.piege) {
+        const pi = document.createElement("div"); pi.className = "piege";
+        pi.textContent = "Piège à éviter : " + bloc.piege; c.appendChild(pi);
+      }
+    });
+  },
   "Vidéo": () => {
     if (!M.video) return el("div", "🎬 La vidéo explicative arrive bientôt.", "carte");
     const f = el("iframe"); f.src = M.video; f.allowFullscreen = true;
   },
   "Flashcards": function cartes() {
     zone.innerHTML = "";
+    if (!M.cartes.length) return el("div", "Aucune flashcard pour ce chapitre.", "carte");
     if (i >= M.cartes.length) return fin(0, cartes);
     let vue = false;
     const c = el("div", M.cartes[i][0], "carte flash", async () => {
       if (vue) return; vue = true;
-      if (await essai()) { c.textContent = M.cartes[i][1];
-        el("button", "Carte suivante", "", () => { i++; cartes(); }); }
+      if (await essai()) {
+        c.textContent = M.cartes[i][1];
+        el("button", "Continuer (carte suivante)", "", () => { i++; cartes(); });
+      }
     });
     el("p", "Touche la carte pour voir la réponse.");
   },
   "QCM": function qcm() {
-    questions(M.qcm.map(q => [q[0], q[1], q[2]]), qcm);
+    zone.innerHTML = "";
+    if (!M.qcm.length) return el("div", "Aucun QCM pour le moment.", "carte");
+    if (i >= M.qcm.length) return fin(M.qcm.length, qcm);
+    const q = M.qcm[i];
+    el("div", `Série ${serie + 1} · Question ${i + 1} / ${M.qcm.length} (Score : ${score})`, "puce");
+    el("div", q.q, "carte");
+    let repondu = false;
+    const boutons = q.choix.map((c, n) => el("button", c, "choix", async () => {
+      if (repondu) return; repondu = true;
+      if (!await essai()) return;
+      boutons[q.bon].className = "juste";
+      if (n === q.bon) { score++; } else { boutons[n].className = "faux"; }
+      const exp = el("div", "Explication : " + q.explication, "encadre");
+      zone.appendChild(exp);
+      el("button", "Continuer — QCM suivant sur le même sujet", "", () => { i++; qcm(); });
+      el("button", "Recommencer depuis le début", "secondaire", () => { i = 0; score = 0; qcm(); });
+    }));
   },
   "Quiz": function quiz() {
-    questions(M.quiz.map(q => [q[0], ["Vrai", "Faux"], q[1] ? 0 : 1]), quiz);
+    questions(M.quiz.map(q => [q[0], ["Vrai", "Faux"], q[1] ? 0 : 1, ""]), quiz);
+  },
+  "Ajouter QCM": () => {
+    const form = document.createElement("form");
+    form.className = "carte";
+    form.innerHTML = `
+      <h3>Rajouter un QCM sur ce sujet</h3>
+      <label>Question</label>
+      <input name="q" required placeholder="Ex. Quelle est la date du traité de Versailles ?">
+      <label>Choix 1</label><input name="c0" required>
+      <label>Choix 2</label><input name="c1" required>
+      <label>Choix 3</label><input name="c2" required>
+      <label>Bonne réponse</label>
+      <select name="bon"><option value="0">Choix 1</option><option value="1">Choix 2</option><option value="2">Choix 3</option></select>
+      <label>Explication</label>
+      <textarea name="exp" rows="2" placeholder="Pourquoi cette réponse est juste..."></textarea>
+      <button type="submit">Ajouter au chapitre</button>
+    `;
+    form.onsubmit = async (ev) => {
+      ev.preventDefault();
+      const fd = new FormData(form);
+      const payload = {
+        q: fd.get("q"),
+        choix: [fd.get("c0"), fd.get("c1"), fd.get("c2")],
+        bon: Number(fd.get("bon")),
+        explication: fd.get("exp") || "Question ajoutée par l'utilisateur."
+      };
+      const r = await fetch(`/api/matiere/${encodeURIComponent(CLE)}/qcm`, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(payload)
+      });
+      const data = await r.json();
+      if (data.ok) {
+        M.qcm.push(payload);
+        i = M.qcm.length - 1;
+        document.querySelector('nav button[data-o="QCM"]').click();
+      }
+    };
+    zone.appendChild(form);
   }
 };
 function questions(liste, relancer) {
@@ -494,7 +660,6 @@ document.querySelector("nav button").click();
 
 OFFRE = """<div class="carte" style="text-align:center">{{ ours(100) }}<h2>StudyBear Illimité</h2>
 <p>Gratuit : {{ limite }} essais par jour.<br>Illimité : flashcards, QCM et quiz sans limite.</p>
-<p><small>Démonstration : aucun paiement n'est demandé.</small></p>
 <form method="post"><input type="hidden" name="jeton" value="{{ jeton }}">
 <button>Tester le mode illimité</button></form></div>"""
 
@@ -524,8 +689,7 @@ ORIENTATION = """<h2>🧭 Mon orientation</h2>
 {% for s in specialites %}<label style="display:block"><input type="checkbox" name="spe" value="{{ s }}" style="width:auto" {% if s in choisies %}checked{% endif %}> {{ s }}</label>{% endfor %}
 <button>Voir mes pistes</button></form>
 {% for titre, liste in resultats.items() if liste %}<h3>{{ titre }}</h3>
-{% for nom, detail in liste %}<div class="carte"><b>{{ nom }}</b><br><small>{{ detail }}</small></div>{% endfor %}{% endfor %}
-<p><small>Repères indicatifs uniquement. Vérifie sur parcoursup.gouv.fr ou onisep.fr.</small></p>"""
+{% for nom, detail in liste %}<div class="carte"><b>{{ nom }}</b><br><small>{{ detail }}</small></div>{% endfor %}{% endfor %}"""
 
 
 def pistes(classe, moyenne, choisies):
@@ -562,61 +726,35 @@ def afficher(modele, **donnees):
                                   reste=essais_restants(), premium=session.get("premium"))
 
 
-def regrouper_matieres():
-    groupes = defaultdict(lambda: {"icone": "📘", "nb_chapitres": 0, "nb_qcm": 0, "sous_categories": []})
-    for m in MATIERES.values():
-        nom = normaliser_matiere(m.get("matiere") or m.get("nom") or "Autres")
-        g = groupes[nom]
-        g["icone"] = ICONES_MATIERES.get(nom, m.get("icone", "📘"))
-        g["nb_chapitres"] += 1
-        g["nb_qcm"] += len(m.get("qcm", []))
-        sc = m.get("sous_categorie") or "Général"
-        if sc not in g["sous_categories"]:
-            g["sous_categories"].append(sc)
-    ordre = ["Français", "Maths", "Histoire-Géographie", "SVT", "Philosophie"]
-    return dict(sorted(groupes.items(), key=lambda x: (0, ordre.index(x[0])) if x[0] in ordre else (1, x[0])))
-
-
 @app.get("/")
 def accueil():
-    return afficher(ACCUEIL, matieres=regrouper_matieres())
-
-
-@app.get("/matiere-groupe/<nom_matiere>")
-def matiere_vue(nom_matiere):
-    cible = normaliser_matiere(nom_matiere)
-    niveau = request.args.get("niveau", "").strip()
-    sous_cat = request.args.get("sous_categorie", "").strip()
-    items_matiere = {
-        k: m for k, m in MATIERES.items()
-        if normaliser_matiere(m.get("matiere") or m.get("nom") or "Autres") == cible
-    }
-    if not items_matiere:
-        abort(404)
-    sous_categories = sorted({m.get("sous_categorie") or "Général" for m in items_matiere.values()})
-    niveaux_dispos = [n for n in CLASSES if any(m.get("niveau") == n for m in items_matiere.values())]
-    chapitres = {
-        k: m for k, m in items_matiere.items()
-        if (not niveau or m.get("niveau") == niveau)
-        and (not sous_cat or (m.get("sous_categorie") or "Général") == sous_cat)
-    }
-    return afficher(
-        MATIERE_PAGE,
-        nom_matiere=cible,
-        icone=ICONES_MATIERES.get(cible, "📘"),
-        chapitres=chapitres,
-        sous_categories=sous_categories,
-        niveaux_dispos=niveaux_dispos,
-        niveau=niveau,
-        sous_categorie=sous_cat,
-    )
+    return afficher(ACCUEIL, classes=CLASSES)
 
 
 @app.get("/classe/<niveau>")
 def classe(niveau):
     if niveau not in CLASSES:
         abort(404)
-    return redirect(url_for("accueil"))
+    groupes = defaultdict(lambda: {"icone": "📘", "nb_chapitres": 0, "nb_qcm": 0})
+    for m in MATIERES.values():
+        if m["niveau"] == niveau:
+            nom = m["matiere"]
+            groupes[nom]["icone"] = m["icone"]
+            groupes[nom]["nb_chapitres"] += 1
+            groupes[nom]["nb_qcm"] += len(m["qcm"])
+    ordre = ["Français", "Maths", "Histoire-Géographie", "SVT", "Philosophie"]
+    matieres = dict(sorted(groupes.items(), key=lambda x: (0, ordre.index(x[0])) if x[0] in ordre else (1, x[0])))
+    return afficher(CLASSE, niveau=niveau, matieres=matieres)
+
+
+@app.get("/classe/<niveau>/<nom_matiere>")
+def niveau_matiere(niveau, nom_matiere):
+    if niveau not in CLASSES:
+        abort(404)
+    cible = normaliser_matiere(nom_matiere)
+    chapitres = {k: m for k, m in MATIERES.items() if m["niveau"] == niveau and m["matiere"] == cible}
+    return afficher(NIVEAU_MATIERE, niveau=niveau, nom_matiere=cible,
+                    icone=ICONES_MATIERES.get(cible, "📘"), chapitres=chapitres)
 
 
 @app.get("/matiere/<cle>")
@@ -624,11 +762,36 @@ def matiere(cle):
     if cle not in MATIERES:
         abort(404)
     m = dict(MATIERES[cle])
-    m["matiere"] = normaliser_matiere(m.get("matiere") or m.get("nom") or "Autres")
+    extra = session.get("qcm_ajoutes", {}).get(cle, [])
+    m["qcm"] = list(m["qcm"]) + extra
     liens = [("Lumni", "https://www.lumni.fr/")]
     if m["matiere"].startswith("Maths"):
         liens.insert(0, ("Yvan Monka", "https://www.maths-et-tiques.fr/"))
-    return afficher(LECON, m=m, liens=liens)
+    return afficher(LECON, cle=cle, m=m, liens=liens)
+
+
+@app.post("/api/matiere/<cle>/qcm")
+def ajouter_qcm(cle):
+    if cle not in MATIERES:
+        abort(404)
+    data = request.get_json(silent=True) or {}
+    q = (data.get("q") or "").strip()
+    choix = [str(x).strip() for x in (data.get("choix") or []) if str(x).strip()]
+    if not q or len(choix) < 2:
+        return jsonify(ok=False), 400
+    bon = int(data.get("bon", 0))
+    if not 0 <= bon < len(choix):
+        bon = 0
+    item = {
+        "q": q,
+        "choix": choix,
+        "bon": bon,
+        "explication": (data.get("explication") or "Question ajoutée par l'utilisateur.").strip(),
+    }
+    ajoutes = session.get("qcm_ajoutes", {})
+    ajoutes.setdefault(cle, []).append(item)
+    session["qcm_ajoutes"] = ajoutes
+    return jsonify(ok=True)
 
 
 @app.route("/orientation", methods=["GET", "POST"])
