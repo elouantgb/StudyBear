@@ -19,6 +19,7 @@ from pathlib import Path
 
 from flask import Flask, abort, jsonify, redirect, render_template_string, request, session, url_for
 from markupsafe import Markup
+true, false = True, False
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
