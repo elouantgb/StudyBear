@@ -333,42 +333,42 @@ MATIERES = {
             ],
             [
                 "Le traité de Versailles a été signé en 1919.",
-                true,
+                True,
                 "Le 28 juin 1919."
             ],
             [
                 "Les États-Unis sont entrés en guerre dès août 1914.",
-                false,
+                False,
                 "Ils entrent en guerre en avril 1917."
             ],
             [
                 "La propagande et la censure faisaient partie de la guerre totale.",
-                true,
+                True,
                 "Elles encadraient le moral des soldats et des civils."
             ],
             [
                 "L'Empire austro-hongrois a survécu intact après 1918.",
-                false,
+                False,
                 "Il s'est disloqué en plusieurs États."
             ],
             [
                 "Le génocide des Arméniens a débuté en 1915.",
-                true,
+                True,
                 "Dès le printemps 1915 dans l'Empire ottoman."
             ],
             [
                 "L'armistice de 1918 a eu lieu le 8 mai.",
-                false,
+                False,
                 "Le 8 mai correspond à la capitulation allemande de 1945."
             ],
             [
                 "Les poilus désignaient les soldats français de 14–18.",
-                true,
+                True,
                 "Surnom lié à leur apparence dans les tranchées."
             ],
             [
                 "La SDN a réussi à empêcher la Seconde Guerre mondiale.",
-                false,
+                False,
                 "Elle s'est révélée impuissante face aux agressions des années 1930."
             ]
         ]
