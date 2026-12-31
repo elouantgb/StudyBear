@@ -322,7 +322,7 @@ MATIERES = {
         "quiz": [
             [
                 "La guerre de tranchées domine le front ouest dès l'automne 1914.",
-                true,
+                True,
                 "Après la Marne, les armées s'enterrent."
             ],
             [
